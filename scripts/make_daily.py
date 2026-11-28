@@ -985,7 +985,7 @@ If an item has no source text, judge its wording only and don't reject it for ac
 Also pick "best": the id of the REAL story that should open the paper: the most surprising, funny and clear.
 
 Reply with ONE JSON object only: {"items":[{"id":0,"verdict":"keep","h":"...","hint":"...","why":"..."}],"best":0}
-verdict is "keep" (no change), "fix" (give the corrected "h" and/or "hint"; give both fields, unchanged if fine) or "reject" (unfixable: inaccurate, unsafe, dull or confusing; say why). Fakes have no "hint" field.
+verdict is "keep" (no change), "fix" (give the corrected "h" and/or "hint"; give both fields, unchanged if fine) or "reject" (unfixable: inaccurate, unsafe, dull or confusing; say why). Fakes have no "hint" field, but when you change a FAKE's "h" you MUST also give a new "tell" (one short sentence saying what is wrong with the story, shown to players after the call) that matches the NEW headline: the old tell belongs to the old headline.
 
 Paper:
 """
@@ -1038,11 +1038,13 @@ def final_desk(reals, fakes, model, texts, can_reject=True):
                 continue
             h = (x.get("h") or "").strip()
             if h and h != f.get("h"):
-                if valid_fake(dict(f, h=h)):
+                tell = (x.get("tell") or "").strip()
+                if valid_fake(dict(f, h=h)) and 10 <= len(tell) <= 200:      # a new headline needs its own tell, or the reveal would explain a different story
                     print(f"  desk fake: {f.get('h')}  ->  {h}", file=sys.stderr)
                     f["h"] = h
+                    f["tell"] = tell
                 else:
-                    print(f"  desk fake refused: {h}", file=sys.stderr)
+                    print(f"  desk fake refused (no matching tell, or not a valid fake): {h}", file=sys.stderr)
     try:
         best = int(res.get("best"))
         best = reals[best] if 0 <= best < len(reals) and reals[best] not in bad_real else None
