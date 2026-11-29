@@ -4,7 +4,7 @@
  "call": [
   {
    "real": true,
-   "h": "Woman in {} files nominations for one council post as three candidates in three outfits, then wins unopposed",
+   "h": "Woman in {} files three nominations for the same council seat, each time in a different outfit, then wins unopposed",
    "hint": "a district in the east of the Pink City's state",
    "lat": 27.4773,
    "lng": 77.3257,
@@ -37,13 +37,13 @@
   },
   {
    "real": false,
-   "h": "Eighth-century tomb opened in {} holds a fortune cookie with its slip still readable",
-   "tell": "Fortune cookies are a 20th-century invention from California; they did not exist 1,200 years ago."
+   "h": "Villagers in {} sit through a total solar eclipse that lasts 38 minutes and turn the darkness into a street party",
+   "tell": "A total solar eclipse never lasts longer than about seven and a half minutes at any one spot."
   },
   {
    "real": true,
-   "h": "Man dumps his tyre-biting dog at an industrial estate in {}, where it bursts a stranger's tyre and he pays up",
-   "hint": "where Roman emperor Trajan died in 117 AD",
+   "h": "Man abandons his tyre-biting dog at an industrial estate in {}; it bursts a stranger's tyre and he has to pay for it",
+   "hint": "the Mediterranean town where Roman emperor Trajan died",
    "lat": 36.2683,
    "lng": 32.3175,
    "place": "Gazipaşa, Antalya, Turkey",
