@@ -1,6 +1,26 @@
 {
  "real": [
   {
+   "h": "Swimmer, 95, from Brussels breaks the world record in the 200-metre breaststroke at a pool in {}",
+   "hint": "a city in Tintin's homeland",
+   "lat": 50.8279,
+   "lng": 3.2649,
+   "place": "Kortrijk, Belgium",
+   "src": "https://www.vrt.be/vrtnws/nl/2026/11/28/agnes-van-obberghen-95-uit-brussel-verbreekt-wereldrecord-200/",
+   "published": "2026-11-28",
+   "clue": "VRT NWS, 28 Nov 2026: Agnes Van Obberghen (95) of Brussels breaks the world record in the 200 m breaststroke in Kortrijk (suggested by a Belgian player; headline translated, article not fetched; age-group record not confirmed)",
+   "banked": "2026-11-29",
+   "rules": 2,
+   "unbelievable": 3,
+   "theme": "sport",
+   "cc": "BE",
+   "country": "Belgium",
+   "geocode": "Kortrijk, Belgium",
+   "mappable": 3,
+   "clue_strength": 2,
+   "jargon_only": false
+  },
+  {
    "id": 34,
    "h": "Man, 41, in {} fills his heart-covered car with the names of nearly 800 young women",
    "h2": "Man, 41, in Bursa, Turkey fills his heart-covered [] with the names of nearly 800 young women",
