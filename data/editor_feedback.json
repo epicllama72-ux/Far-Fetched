@@ -38,7 +38,12 @@
   "HINTS (the clue shown before the pin): write each as a riddle-style definition a player can DEDUCE the place from using general knowledge, with no geography needed: 'the capital of the world's largest democracy', 'the city that straddles two continents', 'the city that gave its name to a famous syndrome', 'birthplace of Franz Kafka'. It should point to ONE place by a famous fact, nickname or claim, never name the country, state or a neighbouring place, and never reuse an earlier hint. A hint may run up to 14 words (90 characters) when that is what it takes to point to one place; a longer clue that fits one place beats a short one that fits two.",
   "HEADLINES: the place token {} must come right after a preposition (in {}, at {}, near {}, outside {}) and never act as an adjective. Before the call the place is hidden, so 'Plane turns back at {} airport' reads 'Plane turns back airport'. Write 'Plane turns back at an airport in {}', 'police in {}', 'a council seat in {}'.",
   "HINTS MUST POINT TO ONE PLACE: best hint types are a world-famous person/landmark/film/event tied to that place, then a famous product or food of it; never a superlative, ranking, or nickname, and never a description that fits several places far apart (e.g. 'a capital high in the Andes'). The builder blind-tests every hint and rewrites ones that fail.",
-  "HEADLINES MUST READ AS COMPLETE GRAMMATICAL SENTENCES WITH THE PLACE REMOVED: the game shows the headline before the call with the place and its preposition stripped. Never end on a bare noun that needs the place to finish it ('becomes the beloved mascot of {}'); write 'becomes a beloved mascot in {}' so 'becomes a beloved mascot' still stands alone."
+  "HEADLINES MUST READ AS COMPLETE GRAMMATICAL SENTENCES WITH THE PLACE REMOVED: the game shows the headline before the call with the place and its preposition stripped. Never end on a bare noun that needs the place to finish it ('becomes the beloved mascot of {}'); write 'becomes a beloved mascot in {}' so 'becomes a beloved mascot' still stands alone.",
+  "HEADLINE CLARITY (owner, Nov 28: 'those rewordings are much better'): a headline must be understood at first read, with plain who-did-what order. Avoid tangled clauses ('files nominations for one council post as three candidates in three outfits, then wins unopposed' made no sense); write it plainly ('files three nominations for the same council seat, each time in a different outfit, then wins unopposed'). Two short clauses beat one knotted one, and a clause that ends in 'he pays up' should say what he pays for.",
+  "HINT WORDING: keep a hint plain and short; drop years and dates that only a historian knows ('the Mediterranean town where Roman emperor Trajan died', not '... died in 117 AD').",
+  "FAKES MUST DIFFER IN KIND FROM RECENT FAKES: never reuse a trick, object or theme from any fake in the last 14 days (a fortune-cookie fake the day after a fortune-cookie fake was refused), and vary the KIND of trick from day to day: historical anachronism, health or animal myth, physics, astronomy, biology of a species, geography, a cultural fact. Look at the recent fakes before writing a new one.",
+  "FAKES MUST NOT BE TOO EASY: the tell must take one small step of deduction (a fact most readers know, applied to one detail), never a contradiction a reader can see inside the headline itself ('a 24-year-old robs a bank twice, 31 years apart' was far too easy). Aim for about half of careful players to catch it. A fake that sounds like a real quirky news story is better than one that announces itself.",
+  "A REWRITTEN FAKE NEEDS ITS OWN TELL: whenever a fake's headline changes, its reveal sentence must be rewritten to match the new headline."
  ],
  "edits": [
   {
@@ -875,6 +880,27 @@
    "before": "home of the Nobel banquet",
    "after": "the city that gave its name to a famous syndrome",
    "why": "owner (Nov 24): better clue; a world-famous fact about the city (two continents; Stockholm syndrome) instead of a sports or banquet reference"
+  },
+  {
+   "kind": "headline",
+   "place": "Deeg",
+   "before": "Woman in {} files nominations for one council post as three candidates in three outfits, then wins unopposed",
+   "after": "Woman in {} files three nominations for the same council seat, each time in a different outfit, then wins unopposed",
+   "why": "owner (Nov 28): the first wording made no sense; the plain rewrite is much better"
+  },
+  {
+   "kind": "headline",
+   "place": "Gazipasa",
+   "before": "Man dumps his tyre-biting dog at an industrial estate in {}, where it bursts a stranger's tyre and he pays up",
+   "after": "Man abandons his tyre-biting dog at an industrial estate in {}; it bursts a stranger's tyre and he has to pay for it",
+   "why": "owner (Nov 28): worded better; also hint 'where Roman emperor Trajan died in 117 AD' became 'the Mediterranean town where Roman emperor Trajan died'"
+  },
+  {
+   "kind": "fake",
+   "place": "-",
+   "before": "Man, 24, in {} is arrested for robbing the same bank twice, 31 years apart, in the same stocking mask",
+   "after": "Fisherman in {} lands a 214-centimetre male sturgeon and finds 3.7 kilograms of caviar inside it",
+   "why": "owner (Nov 28): the first fake was way too easy; the replacement needs one small step of deduction (caviar is eggs; males have none)"
   }
  ]
 }
