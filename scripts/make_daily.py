@@ -1922,6 +1922,83 @@ def unlimited_extras(day, used, prior, model):
     return out
 
 
+BANK_FLOOR = 20          # the nightly refill never lets the bank end a night below this, or below its size when the night began
+REFILL_MAX = 8           # most stories one night's refill may add
+REFILL_POOL = 26         # best unused candidates shown to the editor for the refill
+
+
+def refill_bank(need, pool, used, prior, model):
+    """Top the bank back up with the best stories the night found but did not print. Screening reads ~8,000 stories and the editor sees the best 50, but only a handful
+    survive the checks, so the leftovers (the shortlist stories the editor did not pick, then the next-best runners-up) are the supply. One editor-quality call turns
+    them into bankable stories; each then goes through the same checks as a printed story. Returns the new bank entries (never more than `need`)."""
+    pool = [c for c in pool if c.get("link") and c["link"] not in used][:REFILL_POOL]
+    if need <= 0 or len(pool) < 4:
+        return []
+    head = PROMPT.split('\n2) "fake"')[0]
+    head = UNLIMITED_PROMPT_CUT.sub("", head)
+    head = re.sub(r"pick 16 of the best stories for the game, best first\. You MUST return at least 12, never fewer\.",
+                  f"pick up to {need + 3} of the best stories for the game, best first. Fewer is fine: skip any whose place, facts or punchline are unclear, and never pick a story that only breaks a mild category record.", head, count=1)
+    if "pick up to" not in head:
+        return []                                              # the editor prompt changed shape: do nothing rather than guess
+    tail = '\n\nOutput format:\n{"real":[{"id":0,"h":"...","place":"...","geocode":"...","lat":0,"lng":0,"country":"...","cc":"..","hint":"...","clue":"...","mappable":0,"unbelievable":1}]}\n\nCandidates:\n'
+    payload = []
+    for i, c in enumerate(pool):
+        p_ = {"id": i, "title": c["title"], "summary": (c.get("summary") or "")[:500], "source": c.get("source", ""), "published": c.get("published", "")}
+        if c.get("text"):
+            p_["text"] = c["text"][:1500]
+        payload.append(p_)
+    res = call_claude(styled(TASTE + "\n\n" + head + tail, "Candidates:") + json.dumps(payload, ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["real"])
+    out = []
+    why = {"returned": len((res or {}).get("real", [])), "dull": 0, "unmappable": 0, "invalid": 0, "bad_hint": 0, "seen": 0, "no_geocode": 0, "far": 0}
+    for r_ in (res or {}).get("real", []):
+        try:
+            c = pool[int(r_["id"])]
+        except Exception:
+            continue
+        r_["src"], r_["published"] = c["link"], c.get("published", "")
+        r_["_title"], r_["_summary"], r_["_text"] = c.get("title", ""), c.get("summary", ""), c.get("text", "")
+        if not r_.get("cc") and c.get("cc") and c["cc"] != "?":
+            r_["cc"] = c["cc"]
+        try:
+            if int(r_.get("unbelievable", 3) or 3) < 3:
+                why["dull"] += 1
+                continue                                       # not good enough for a future Daily Dig
+            if int(r_.get("mappable", 2)) < 2:
+                why["unmappable"] += 1
+                continue
+        except Exception:
+            continue
+        if valid_real(r_):
+            why["invalid"] += 1
+            continue
+        if not hint_ok(r_.get("hint"), r_.get("place", "")):
+            why["bad_hint"] += 1
+            continue
+        if seen_before(r_, prior):
+            why["seen"] += 1
+            continue
+        g = geocode(r_.get("geocode") or r_.get("place", ""))
+        if not g:
+            why["no_geocode"] += 1
+            continue
+        try:
+            if km(g[0], g[1], float(r_["lat"]), float(r_["lng"])) >= 400:
+                why["far"] += 1
+                continue
+        except Exception:
+            pass
+        r_["lat"], r_["lng"] = g
+        out.append(r_)
+    out = fact_check(out, model)
+    try:
+        verify_hints(out, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"), model)      # the same blind test the printed stories get
+    except Exception as e:
+        print(f"  refill hint test skipped ({e})", file=sys.stderr)
+    out = out[:need]
+    print(f"  bank refill: {len(out)} stories added from {len(pool)} leftover candidates, needed {need} (not kept: {', '.join(f'{k} {v}' for k, v in why.items() if v)})", file=sys.stderr)
+    return out
+
+
 UNLIMITED_REAL_RESERVE = 60      # real stories kept in the bank for future Daily Digs; strong ones beyond that go to Unlimited instead
 UNLIMITED_MIN_FAKE_TASTE = 5     # the taste judge's 1-10 score a spilled fake needs to join Unlimited
 
@@ -2446,6 +2523,28 @@ def main():
         gone = {r["src"] for r in spill_real}
         keep_real = [r for r in keep_real if r.get("src") not in gone]
     print(f"  to Unlimited instead of being dropped: {len(spill_real)} real stories, {len(spill_fake)} fakes", file=sys.stderr)
+    # the bank must not shrink night after night: refill it to its size at the start of the night (never below BANK_FLOOR) from the best leftovers
+    if not args.picks:
+        try:
+            need = min(REFILL_MAX, max(len(bank.get("real", [])), BANK_FLOOR) - len(keep_real))
+            if need > 0:
+                taken = {r_.get("id") for r_ in picks.get("real", []) if isinstance(r_.get("id"), int)}
+                left = [c for i, c in enumerate(locals().get("cands") or []) if i not in taken]
+                left.sort(key=lambda c: c.get("screen", 0), reverse=True)
+                pool_r = left + [c for c in RUNNERS_UP if c not in left]
+                added = refill_bank(need, pool_r, set(used) | {r_.get("src") for r_ in keep_real}, prior, model)
+                for r_ in added:
+                    r_["banked"], r_["rules"] = day, RULES
+                    item = {k: v for k, v in r_.items() if k not in ("_fresh", "vec", "_title", "_summary", "_text")}
+                    if not (r_.get("h2") and r_.get("ans")):
+                        item["daily_only"] = True
+                    keep_real.append(item)
+                try:
+                    used.update(r_["src"] for r_ in added)         # Unlimited's extras must not take the same stories
+                except Exception:
+                    pass
+        except Exception as e:
+            print(f"  bank refill skipped ({e})", file=sys.stderr)
     with open(bank_path, "w") as f:
         json.dump({"real": keep_real[:BANK_MAX], "fake": keep_fake[:45],
                    "pol": [r for r in keep_pol if r.get("src") not in pol_src][:60], "polfake": keep_polfake[:20]},
