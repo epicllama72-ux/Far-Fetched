@@ -1877,7 +1877,7 @@ def unlimited_extras(day, used, prior, model):
                for i, c in enumerate(pool)]
     res = call_claude(styled(head + tail, "Candidates:") + json.dumps(payload, ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["real"])
     out = []
-    why = {"returned": len((res or {}).get("real", [])), "strong": 0, "unmappable": 0, "invalid": 0, "bad_hint": 0, "seen": 0, "no_geocode": 0, "far": 0}     # why a runner-up was not kept, for the log
+    why = {"returned": len((res or {}).get("real", [])), "strong": 0, "unmappable": 0, "invalid": 0, "hint_rewritten": 0, "seen": 0, "no_geocode": 0, "far": 0}     # why a runner-up was not kept, for the log
     for r in (res or {}).get("real", []):
         try:
             c = pool[int(r["id"])]
@@ -1899,8 +1899,8 @@ def unlimited_extras(day, used, prior, model):
             why["invalid"] += 1
             continue
         if not hint_ok(r.get("hint"), r.get("place", "")):
-            why["bad_hint"] += 1
-            continue
+            why["hint_rewritten"] += 1
+            r["hint"] = ""                                     # the hint writer writes a new one below instead of losing the story
         if seen_before(r, prior):
             why["seen"] += 1
             continue
@@ -1918,8 +1918,28 @@ def unlimited_extras(day, used, prior, model):
         out.append(r)
         if len(out) >= UNLIMITED_EXTRAS_MAX:
             break
+    for r in out:
+        r.setdefault("_text", "")
+    out = ensure_hints(out, os.environ.get("FF_MODEL", "claude-sonnet-5-5"))
     print(f"  Unlimited extras: {len(out)} stories from {len(pool)} runners-up (not kept: {', '.join(f'{k} {v}' for k, v in why.items() if v)})", file=sys.stderr)
     return out
+
+
+def ensure_hints(stories, model, tries=3):
+    """A story is never thrown away for a poor hint: the hint writer simply writes a new one. Stories still without a usable hint after a few tries are dropped."""
+    for _ in range(tries):
+        miss = [r_ for r_ in stories if not (r_.get("hint") or "").strip()]
+        if not miss:
+            break
+        try:
+            sharpen(miss, model, {r_.get("src"): r_.get("_text", "") for r_ in miss})
+        except Exception as e:
+            print(f"  hint writer failed ({e})", file=sys.stderr)
+            break
+    keep = [r_ for r_ in stories if (r_.get("hint") or "").strip()]
+    if len(keep) < len(stories):
+        print(f"  {len(stories) - len(keep)} stories dropped: no usable hint after {tries} tries", file=sys.stderr)
+    return keep
 
 
 BANK_FLOOR = 20          # the nightly refill never lets the bank end a night below this, or below its size when the night began
@@ -1949,7 +1969,7 @@ def refill_bank(need, pool, used, prior, model):
         payload.append(p_)
     res = call_claude(styled(TASTE + "\n\n" + head + tail, "Candidates:") + json.dumps(payload, ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["real"])
     out = []
-    why = {"returned": len((res or {}).get("real", [])), "dull": 0, "unmappable": 0, "invalid": 0, "bad_hint": 0, "seen": 0, "no_geocode": 0, "far": 0}
+    why = {"returned": len((res or {}).get("real", [])), "dull": 0, "unmappable": 0, "invalid": 0, "hint_rewritten": 0, "seen": 0, "no_geocode": 0, "far": 0}
     for r_ in (res or {}).get("real", []):
         try:
             c = pool[int(r_["id"])]
@@ -1972,8 +1992,8 @@ def refill_bank(need, pool, used, prior, model):
             why["invalid"] += 1
             continue
         if not hint_ok(r_.get("hint"), r_.get("place", "")):
-            why["bad_hint"] += 1
-            continue
+            why["hint_rewritten"] += 1
+            r_["hint"] = ""                                    # a poor hint is no reason to lose a good story: the hint writer writes a new one below
         if seen_before(r_, prior):
             why["seen"] += 1
             continue
@@ -1990,6 +2010,7 @@ def refill_bank(need, pool, used, prior, model):
         r_["lat"], r_["lng"] = g
         out.append(r_)
     out = fact_check(out, model)
+    out = ensure_hints(out, model)
     try:
         verify_hints(out, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"), model)      # the same blind test the printed stories get
     except Exception as e:
