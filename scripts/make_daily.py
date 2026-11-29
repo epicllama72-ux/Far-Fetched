@@ -447,7 +447,7 @@ def ask_claude(cands, model, prompt=None, avoid=None):
     if avoid:
         extra = ("\n\nALREADY USED in earlier games. Never pick any of these stories again, even if a candidate tells it "
                  "with different words or comes from a different outlet:\n" + "\n".join("- " + a for a in avoid) + "\n")
-    return call_claude(styled(prompt or (TASTE + "\n\n" + FAKE_GUIDE + "\n\n" + PROMPT), "Candidates:") + json.dumps(payload, ensure_ascii=False) + extra, model, max_tokens=24000, keys=["real", "fake"])
+    return call_claude(styled(prompt or (TASTE + "\n\n" + FAKE_GUIDE + "\n\n" + PROMPT), "Candidates:") + json.dumps(payload, ensure_ascii=False) + extra, model, max_tokens=32000, keys=["real", "fake"])
 
 
 PRICES = {"haiku": (0.10, 0.50), "sonnet": (2.0, 10.0), "opus": (5.0, 25.0)}   # USD per million tokens (in, out)
@@ -920,11 +920,19 @@ def hint_ok(hint, place):
     return bool(hint) and len(hint) <= HINT_MAX_CHARS and len(hint.split()) <= HINT_MAX_WORDS and "{}" not in hint and not leaks(hint, place) and not geo_name(hint) and not vague_hint(hint)      # no place, state, region, country, nationality or neighbour: a hint works by trivia, never by naming where
 
 
+_REJECTED_HINTS = {}      # story -> hints the checks refused, so a retry is told what NOT to write again (the same refused hint came back four times for Shimla)
+
+
 def sharpen(stories, model, texts):
     """Give every Daily Dig story a true knowledge hint (shown after the real-or-fake call) and rate how well headline plus hint point to a region."""
     items = [{"id": i, "h": r.get("h", ""), "hint": r.get("hint", ""), "place": r.get("place", ""), "clue": r.get("clue", ""),
               "text": texts.get(r.get("src"), "")} for i, r in enumerate(stories)]
-    res = call_claude(styled(SHARPEN_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False, keys=["real"])
+    for it, r in zip(items, stories):
+        if _REJECTED_HINTS.get(r.get("src") or r.get("h")):
+            it["rejected"] = _REJECTED_HINTS[r.get("src") or r.get("h")]
+    note = ('\n\nItems with a "rejected" list: those hints were REFUSED by the checks (they named the place, its country, state or region, used a nationality or demonym such as '
+            '"British", "French" or "Indian", or were vague). Never write them or anything close to them; write a hint of a different kind (a famous person, film, food, landmark or event tied to the place).\n\n')
+    res = call_claude(styled(SHARPEN_PROMPT, "Reply with ONE JSON object only") + note + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False, keys=["real"])
     if not res or "real" not in res:
         print("  hint pass unavailable; keeping the stories as they are", file=sys.stderr)
         return
@@ -936,6 +944,7 @@ def sharpen(stories, model, texts):
         hint = (x.get("hint") or "").strip()
         if hint and not hint_ok(hint, r.get("place", "")):
             print(f"  hint rejected (names the place, too long or malformed), dropped: {hint}", file=sys.stderr)
+            _REJECTED_HINTS.setdefault(r.get("src") or r.get("h"), []).append(hint)
             hint = ""
         if hint != (r.get("hint") or ""):
             print(f"  hint: {r.get('h', '')[:60]}  ->  {hint or '(none)'}", file=sys.stderr)
@@ -1108,7 +1117,12 @@ def fact_check(reals, model):
     for ch in res["checks"]:
         try:
             if ch.get("ok") is False:
-                bad[int(ch["id"])] = ch.get("why", "")
+                i = int(ch["id"])
+                if "hint" in (ch.get("why") or "").lower() and 0 <= i < len(reals):
+                    reals[i]["hint"] = ""                       # a hint that names the region is fixed by writing a new one, not by dropping the story
+                    print(f"  fact-check: hint cleared for rewriting ({ch.get('why')}): {reals[i].get('h')}", file=sys.stderr)
+                else:
+                    bad[i] = ch.get("why", "")
         except Exception:
             pass
     for i, why in bad.items():
@@ -1869,8 +1883,8 @@ def unlimited_extras(day, used, prior, model):
     head = PROMPT.split('\n2) "fake"')[0]
     head = UNLIMITED_PROMPT_CUT.sub("", head)
     head = re.sub(r"pick 16 of the best stories for the game, best first\. You MUST return at least 12, never fewer\.",
-                  "pick up to 8 stories that work as playable stories, best first. Fewer is fine: skip any whose place or facts are unclear.", head, count=1)
-    if "pick up to 8 stories" not in head:
+                  "pick the 8 best stories that work as playable stories, best first, and return as many as you can: be generous, a story only needs a clear place and accurate facts.", head, count=1)
+    if "pick the 8 best stories" not in head:
         return []                                              # the editor prompt changed shape: do nothing rather than guess
     tail = '\n\nOutput format:\n{"real":[{"id":0,"h":"...","place":"...","geocode":"...","lat":0,"lng":0,"country":"...","cc":"..","hint":"...","clue":"...","mappable":0,"unbelievable":1}]}\n\nCandidates:\n'
     payload = [{"id": i, "title": c["title"], "summary": (c.get("summary") or "")[:400], "source": c.get("source", ""), "published": c.get("published", "")}
@@ -1887,9 +1901,7 @@ def unlimited_extras(day, used, prior, model):
         if not r.get("cc") and c.get("cc") and c["cc"] != "?":
             r["cc"] = c["cc"]
         try:
-            if int(r.get("unbelievable", 3) or 3) >= 4:
-                why["strong"] += 1
-                continue                                       # strong stories wait for a Daily Dig
+            # strong stories are kept too: the bank refill already took the ones the Daily Dig can use, and a good story left over is better in Unlimited than lost
             if int(r.get("mappable", 2)) < 2:
                 why["unmappable"] += 1
                 continue                                       # unmappable ones are no use
@@ -1944,7 +1956,7 @@ def ensure_hints(stories, model, tries=3):
 
 BANK_FLOOR = 20          # the nightly refill never lets the bank end a night below this, or below its size when the night began
 REFILL_MAX = 8           # most stories one night's refill may add
-REFILL_POOL = 26         # best unused candidates shown to the editor for the refill
+REFILL_POOL = 40         # best unused candidates shown to the editor for the refill
 
 
 def refill_bank(need, pool, used, prior, model):
@@ -1957,8 +1969,8 @@ def refill_bank(need, pool, used, prior, model):
     head = PROMPT.split('\n2) "fake"')[0]
     head = UNLIMITED_PROMPT_CUT.sub("", head)
     head = re.sub(r"pick 16 of the best stories for the game, best first\. You MUST return at least 12, never fewer\.",
-                  f"pick up to {need + 3} of the best stories for the game, best first. Fewer is fine: skip any whose place, facts or punchline are unclear, and never pick a story that only breaks a mild category record.", head, count=1)
-    if "pick up to" not in head:
+                  f"pick the {need + 4} best stories for the game, best first, and return as many as you can that work: be generous, a story only needs a clear place, accurate facts and a punchline. Skip only those whose place or facts are unclear, and any story that only breaks a mild category record.", head, count=1)
+    if "return as many as you can" not in head:
         return []                                              # the editor prompt changed shape: do nothing rather than guess
     tail = '\n\nOutput format:\n{"real":[{"id":0,"h":"...","place":"...","geocode":"...","lat":0,"lng":0,"country":"...","cc":"..","hint":"...","clue":"...","mappable":0,"unbelievable":1}]}\n\nCandidates:\n'
     payload = []
