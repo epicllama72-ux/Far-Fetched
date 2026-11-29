@@ -1877,6 +1877,7 @@ def unlimited_extras(day, used, prior, model):
                for i, c in enumerate(pool)]
     res = call_claude(styled(head + tail, "Candidates:") + json.dumps(payload, ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["real"])
     out = []
+    why = {"returned": len((res or {}).get("real", [])), "strong": 0, "unmappable": 0, "invalid": 0, "bad_hint": 0, "seen": 0, "no_geocode": 0, "far": 0}     # why a runner-up was not kept, for the log
     for r in (res or {}).get("real", []):
         try:
             c = pool[int(r["id"])]
@@ -1886,17 +1887,30 @@ def unlimited_extras(day, used, prior, model):
         if not r.get("cc") and c.get("cc") and c["cc"] != "?":
             r["cc"] = c["cc"]
         try:
-            if int(r.get("unbelievable", 3) or 3) >= 4 or int(r.get("mappable", 2)) < 2:
-                continue                                       # strong stories wait for a Daily Dig; unmappable ones are no use
+            if int(r.get("unbelievable", 3) or 3) >= 4:
+                why["strong"] += 1
+                continue                                       # strong stories wait for a Daily Dig
+            if int(r.get("mappable", 2)) < 2:
+                why["unmappable"] += 1
+                continue                                       # unmappable ones are no use
         except Exception:
             continue
-        if valid_real(r) or not hint_ok(r.get("hint"), r.get("place", "")) or seen_before(r, prior):
+        if valid_real(r):
+            why["invalid"] += 1
+            continue
+        if not hint_ok(r.get("hint"), r.get("place", "")):
+            why["bad_hint"] += 1
+            continue
+        if seen_before(r, prior):
+            why["seen"] += 1
             continue
         g = geocode(r.get("geocode") or r.get("place", ""))
         if not g:
+            why["no_geocode"] += 1
             continue
         try:
             if km(g[0], g[1], float(r["lat"]), float(r["lng"])) >= 400:
+                why["far"] += 1
                 continue                                       # the model and the geocoder disagree: a same-name town elsewhere
         except Exception:
             pass
@@ -1904,7 +1918,7 @@ def unlimited_extras(day, used, prior, model):
         out.append(r)
         if len(out) >= UNLIMITED_EXTRAS_MAX:
             break
-    print(f"  Unlimited extras: {len(out)} stories from {len(pool)} runners-up", file=sys.stderr)
+    print(f"  Unlimited extras: {len(out)} stories from {len(pool)} runners-up (not kept: {', '.join(f'{k} {v}' for k, v in why.items() if v)})", file=sys.stderr)
     return out
 
 
