@@ -2552,10 +2552,20 @@ function markPractised(rounds){
   rounds.forEach(s=>{ const k=storyKey(s); seen=seen.filter(x=>x!==k); seen.push(k); });
   store(PSEEN_KEY, seen.slice(-3000));
 }
-function freshFirst(list,r){                      // stories you have not seen (shuffled), then the ones you saw longest ago
-  const order=new Map((load(PSEEN_KEY)||[]).map((k,i)=>[k,i]));
-  const fresh=list.filter(s=>!order.has(storyKey(s))), old=list.filter(s=>order.has(storyKey(s))).sort((a,b)=>order.get(storyKey(a))-order.get(storyKey(b)));
-  return shuffle(fresh,r).concat(old);
+/* A story counts as seen if the player practised it OR played the daily paper (or back issue) it appeared in: data/practice.json tags each archived story with
+   the papers that showed it ("2026-11-20:call"). Unlimited serves stories not seen in ANY mode first, then those seen only in a paper, then the ones practised longest ago. */
+function paperSeenSet(){
+  const hist=load('ff_hist')||{};
+  return k=>{ if(hist[k]) return true; try{ return !!localStorage.getItem('ff_back:'+k); }catch(e){ return false; } };
+}
+function freshFirst(list,r){
+  const order=new Map((load(PSEEN_KEY)||[]).map((k,i)=>[k,i])), played=paperSeenSet();
+  const viaPaper=s=>Array.isArray(s.pk) && s.pk.some(played);
+  const practised=s=>order.has(storyKey(s));
+  const fresh=list.filter(s=>!practised(s) && !viaPaper(s));            // never seen in any mode
+  const paperOnly=list.filter(s=>!practised(s) && viaPaper(s));          // seen in a daily paper or back issue, never practised
+  const old=list.filter(practised).sort((a,b)=>order.get(storyKey(a))-order.get(storyKey(b)));
+  return shuffle(fresh,r).concat(shuffle(paperOnly,r),old);
 }
 const _stop=new Set('the and for with that this from have into over after their been were was are his her its who but not you all can had has out one two new off say says said about than them then when what which while will would'.split(' '));
 function evWords(s){ const t=(s.h||'')+' '+(s.h2||'').replace('[]',(s.ans||[''])[0]||''); return new Set((t.toLowerCase().match(/[a-z0-9]{4,}/g)||[]).filter(w=>!_stop.has(w))); }
