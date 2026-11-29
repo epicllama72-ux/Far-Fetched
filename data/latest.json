@@ -4,7 +4,7 @@
  "call": [
   {
    "real": true,
-   "h": "Tourists cycling in {} meet a Russian who hid in the jungle for 19 years; he climbs down a palm and offers coconuts",
+   "h": "Tourists cycling through a jungle in {} meet a Russian who hid there for 19 years; he climbs down a palm to offer coconuts",
    "hint": "the mainland gateway to the Full Moon Party islands",
    "lat": 9.4675,
    "lng": 98.83,
@@ -58,7 +58,7 @@
   },
   {
    "real": true,
-   "h": "Man, 52, and partner, 28, steal two portable toilets in {}: one eyed on a family visit, the second grabbed on the way",
+   "h": "Man, 52, and partner, 28, steal two portable toilets in {}, spotting one on a family visit and grabbing the other on the way",
    "hint": "a village in Chopin's home region",
    "lat": 51.2482,
    "lng": 21.5741,
