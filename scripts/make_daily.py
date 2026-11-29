@@ -2585,12 +2585,25 @@ def main():
     have = {x.get("src") or x.get("h") or x.get("h2") for x in arch["real"]} | {x.get("h") for x in arch["fake"]}
     pol_src = {r.get("src") for r in result.get("politics", []) if r.get("real")}
 
-    def add_real(r, d, is_pol=False):
+    ent = {(x.get("src") or x.get("h") or x.get("h2")): x for x in arch["real"]}
+    ent_fake = {x.get("h"): x for x in arch["fake"]}
+
+    def tag_paper(x, tag):
+        """Remember which daily paper and mode showed a story ("2026-11-20:call"): the game puts Unlimited stories a player has not seen in ANY mode first."""
+        if tag:
+            x["pk"] = sorted(set(x.get("pk", [])) | {tag})
+
+    def add_real(r, d, is_pol=False, tag=None):
         key = r.get("src") or r.get("h")
-        if not key or key in have:
+        if not key:
+            return
+        if key in have:
+            if key in ent:
+                tag_paper(ent[key], tag)
             return
         have.add(key)
         x = {"real": True, "day": d}
+        tag_paper(x, tag)
         for k in ("h", "h2", "ans", "alt", "vec", "place", "src", "published", "clue", "hint"):
             if r.get(k):
                 x[k] = r[k]
@@ -2602,11 +2615,18 @@ def main():
             x["cat"] = "pol"
         if x.get("h") or (x.get("h2") and x.get("ans")):
             arch["real"].append(x)
+            ent[key] = x
 
-    def add_fake(f, d):
-        if f.get("h") and f["h"] not in have:
+    def add_fake(f, d, tag=None):
+        if f.get("h") and f["h"] in have:
+            if f["h"] in ent_fake:
+                tag_paper(ent_fake[f["h"]], tag)
+        elif f.get("h"):
             have.add(f["h"])
-            arch["fake"].append(dict(f, day=d))
+            x = dict(f, day=d)
+            tag_paper(x, tag)
+            arch["fake"].append(x)
+            ent_fake[f["h"]] = x
 
     # Back-fill from every earlier edition on file, stamped with that edition's own day (never today's).
     ed_day = {}
@@ -2624,10 +2644,11 @@ def main():
             for r in d.get(key) or []:
                 if r.get("src"):
                     ed_day.setdefault(r["src"], m.group(1))
+                tag = f"{m.group(1)}:{'pol' if pol else key}"
                 if r.get("real"):
-                    add_real(r, m.group(1), pol)
+                    add_real(r, m.group(1), pol, tag)
                 elif key != "blank":
-                    add_fake(r, m.group(1))
+                    add_fake(r, m.group(1), tag)
     for r in spill_real:
         add_real(r, r.pop("_day"))
     for r in unlimited_extra:
