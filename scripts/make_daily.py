@@ -20,7 +20,7 @@ Env:
   FF_MODEL            Claude model for picking/writing/fact-checking (default claude-sonnet-5-5)
   FF_SCREEN_MODEL     cheap model that scores every candidate (default claude-haiku-5-5)
 """
-import argparse, base64, concurrent.futures, datetime as dt, email.utils, gzip, hashlib, html, json, math, os, random, re, sys, time
+import argparse, base64, concurrent.futures, datetime as dt, email.utils, glob, gzip, hashlib, html, json, math, os, random, re, sys, time
 import urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 
@@ -1583,8 +1583,43 @@ Today's true stories:
 
 def write_fakes(reals, model):
     """A dedicated call for fakes (the main call writes 8 while also picking 16 stories; quality is better when it is the only job)."""
-    res = call_claude(FAKE_WRITER_PROMPT.replace("{guide}", FAKE_GUIDE).replace("{calib}", fake_calibration()) + json.dumps([r.get("h", "") for r in reals], ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["fake"])
-    return [f for f in (res or {}).get("fake", []) if isinstance(f, dict) and f.get("h") and valid_fake(f)]
+    recent = recent_fake_headlines()
+    recent_note = ("RECENT FAKES (the last two weeks): do NOT reuse the object, the theme or the kind of trick of any of these, and vary the kind from day to day "
+                   "(anachronism, health or animal myth, physics, astronomy, biology of a species, geography, a cultural fact). The tell must take one small step of deduction, "
+                   "never a contradiction visible inside the headline itself:\n" + "\n".join("- " + h for h in recent) + "\n\n") if recent else ""
+    res = call_claude(FAKE_WRITER_PROMPT.replace("{guide}", FAKE_GUIDE).replace("{calib}", fake_calibration()) + recent_note + "TODAY'S TRUE HEADLINES:\n" + json.dumps([r.get("h", "") for r in reals], ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["fake"])
+    out = []
+    for f in (res or {}).get("fake", []):
+        if not (isinstance(f, dict) and f.get("h") and valid_fake(f)):
+            continue
+        if repeats_recent_fake(f["h"], recent):
+            print(f"  drop fake (repeats a recent fake's theme): {f['h']}", file=sys.stderr)
+            continue
+        out.append(f)
+    return out
+
+
+_FAKE_STOP = {"about", "after", "their", "which", "while", "there", "where", "other", "found", "first", "years", "metres", "hours", "week", "weeks", "again", "being", "could", "since", "three", "under", "village", "villagers", "woman", "women", "police", "arrested", "arrests", "report", "reports", "claims", "claim", "finds", "find"}
+
+
+def recent_fake_headlines(n_days=14):
+    """Headlines of the fakes printed in the last two weeks (from the dated papers), newest first."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(FEEDBACK_PATH)), "20??-??-??.json")), reverse=True)[:n_days]:
+        try:
+            for x in json.load(open(path, encoding="utf-8")).get("call", []):
+                if not x.get("real") and x.get("h"):
+                    out.append(x["h"])
+        except Exception:
+            pass
+    return out
+
+
+def repeats_recent_fake(h, recent):
+    """A new fake that shares two distinctive words with a recent fake (fortune + cookie) is the same joke again."""
+    words = lambda t: {w for w in re.findall(r"[a-z]{5,}", t.lower()) if w not in _FAKE_STOP}
+    mine = words(h)
+    return any(len(mine & words(r)) >= 2 for r in recent)
 
 
 GENERIC_THEMES = {"", "odd news", "odd", "weird", "weird news", "news", "strange", "misc", "other", "general", "oddity"}
