@@ -910,6 +910,20 @@
    "before": "Fisherman in {} lands a 214-centimetre male sturgeon and finds 3.7 kilograms of caviar inside it",
    "after": "Couple in {} sue their neighbour over a garden shed that blocks the sunrise from their west-facing balcony",
    "why": "owner (Nov 28): a fish catch does not fit the game; fakes must be absurd, funny human incidents like the real stories"
+  },
+  {
+   "kind": "hint",
+   "place": "Deeg",
+   "before": "a district in the east of the Pink City's state",
+   "after": "a fountain-palace town in the Thar Desert's state",
+   "why": "owner (Nov 29): better clue; a recognisable regional cue (the Thar Desert's state) plus a place type, not a position relative to another city"
+  },
+  {
+   "kind": "hint",
+   "place": "Mannheim",
+   "before": "where Bertha Benz began her famous first long car trip",
+   "after": "the city where Karl Benz built his first car",
+   "why": "owner (Nov 29): better clue; a household name (Karl Benz, Mercedes-Benz) instead of a trip few players know"
   }
  ]
 }
