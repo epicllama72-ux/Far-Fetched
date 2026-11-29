@@ -1,180 +1,184 @@
 {
- "date": "2026-11-29",
- "generated": "2026-11-28T08:22:24+00:00",
+ "date": "2026-11-30",
+ "generated": "2026-11-29T07:54:36+00:00",
  "call": [
   {
    "real": true,
-   "h": "Woman in {} files three nominations for the same council seat, each time in a different outfit, then wins unopposed",
-   "hint": "a fountain-palace town in the Thar Desert's state",
-   "lat": 27.4773,
-   "lng": 77.3257,
-   "place": "Deeg, Rajasthan",
-   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUFNJTkoxeXVHeTBxa3lzWm43QnNCeDdmTnRBWEVUSGo4ekZvZm5vaWt5al9Rdm9rbmdOeU9DaFl2bzVyNlRFOWVYZk9GMjJnMlgzZkRzMndGNUpiU25mUDJDMWZoSUduamxRcXFpQ2NXN1RiUXdYdzAyOEZKSVA2SlgzMjNFOG9TczMwYXZTelRaS29KMmVSMmliTGxuS1JJNC15Nm0tM0lsX1NiY3dvaW9rR2VqckE?oc=5",
-   "published": "2026-11-27",
-   "clue": "panchayat election + sari and salwar suit + Thar Desert state = Rajasthan, India"
-  },
-  {
-   "real": true,
-   "h": "Pet turkey turns on the hot tap in a flat in {}, flooding the block while the cat shelters on a dry mattress",
-   "hint": "the city where Karl Benz built his first car",
-   "lat": 49.4893,
-   "lng": 8.4673,
-   "place": "Mannheim, Germany",
-   "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WXlvUTY2ZXoxUWNITC1SUlVzeXRfcFcwSi1fdGJKVnJSWjIxVVlpY2FGSkNodjI4VTlFejNfaU16aEdTdlAwWkpxUUREM3ZHbGMxWmV4ZG5hcE1jX003MnNjMWF2ZF94YUJLc0YwMFF3cF9td2c?oc=5",
+   "h": "Tourists cycling in {} meet a Russian who hid in the jungle for 19 years; he climbs down a palm and offers coconuts",
+   "hint": "the mainland gateway to the Full Moon Party islands",
+   "lat": 9.4675,
+   "lng": 98.83,
+   "place": "Surat Thani, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJvSEZEbEpjTGNMVGN0UHNKZUVTbzItSU9sM3BlZTg2Y2ZtREt5WmlmRm5GOFBUckxjdE03VWtHZlRSLS1PWU9jWEQ5WENBR0ExUmYyeDhscWJibEFVZjB3VV9vdDV5UGhSZEllRi1YOUdyWll5dFpaWlRQa1JkZnhXbGdpbFI1dS1VRVlQdW5nSkVRbEVoMThGT1Z1QzRwdk1ld0tVTU9xREZxaTdZ0gG0AUFVX3lxTE5ZX1NTWVRXbFZ4T0hUbkxUTGR1a19tQjl0RUJIZWJEQTV1aVZpaXN1RmtqTWh1eEd5aURRYTllWWhrOWxUZU5nMWlsQlZ2RnJGcEVBQzhDdjhJZnVYSXd0ODFMaTNwMDFpNUJvUjVJa1VrNFoxLVJRQWllRGRUMXB6V2xoV01QeHRnYXhFLWNiWkdBR3J2RjdGM3RWWV9SdmNON1ZmQV84LTl0V0EtVGtfRkhieQ?oc=5",
    "published": "2026-11-25",
-   "clue": "hot tap in a flat + the city of Karl Benz's first car = Mannheim, Germany"
-  },
-  {
-   "real": true,
-   "h": "Both teams say the referee is drunk after he books a goalkeeper for a midfield foul at a continental match in {}",
-   "hint": "host of the Formula 1 season finale at Yas Marina",
-   "lat": 24.4538,
-   "lng": 54.3774,
-   "place": "Abu Dhabi, United Arab Emirates",
-   "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMENibTVNSXNSUjJWT3VDT0p0ZTUyZzlNNHVSS084RUdTUzhrQ3U3ODZJdUtJOWpjZzJGWEtVTTBzcDcxTTEwMExqQ2dFcjBZM2QtRmM2ekZfODVhR1BlN3diZVY1MldTSVNreW11aURnRFpDTjNwTkVkUkdZUkFRSjVmbnZFV0VKUnVDOFJrR0JUeUdTREZ4QWFXeF9KZEJFVHU5eWx5VS13MURmeWYtYVNndzZiMGEyc3ZUNGcxOHdiMXlKNXFhSU5Vc191dUZq?oc=5",
-   "published": "2026-11-26",
-   "clue": "Continental club match + Gulf club + Formula 1 finale = Abu Dhabi"
+   "clue": "palms, coconuts and a jungle beach + Koh Samui ferries = southern Thailand"
   },
   {
    "real": false,
-   "h": "Villagers in {} sit through a total solar eclipse that lasts 38 minutes and turn the darkness into a street party",
-   "tell": "A total solar eclipse never lasts longer than about seven and a half minutes at any one spot."
+   "h": "Pizzeria in {} unveils a statue of the Hawaiian fisherman who invented Hawaiian pizza in 1962",
+   "tell": "Hawaiian pizza was invented in Canada by a Greek-born restaurateur, not by a Hawaiian fisherman."
   },
   {
    "real": true,
-   "h": "Man abandons his tyre-biting dog at an industrial estate in {}; it bursts a stranger's tyre and he has to pay for it",
-   "hint": "the Mediterranean town where Roman emperor Trajan died",
-   "lat": 36.2683,
-   "lng": 32.3175,
-   "place": "Gazipaşa, Antalya, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRG5iM1Ftblp4U25jcWpjZG56LVFNWHRtOEs3MFFrLS16T09lQkw5N1R0WFViOVlBQXlBZ1lkZldfS1FaMElJQ1VjWUhIN2JFX0VhQmZyY1plUU1HVlRBVFZ0VzUwaUNWdzR5NmFKc1MzVDlWR3dmMXN3aGhrbUdMRld2RUxMdGpYd3pORzh4RDFhcVdBTjBJdEtmVFZpSVhfWDl5T0hoc05IQXY4bWVwUElJdUR0QnN0cVJRUEJsWllIbDBOeWlEOHRoclB3LTBGZ2F1cA?oc=5",
-   "published": "2026-11-20",
-   "clue": "Gendarmerie + emergency 112 + stray dog = Mediterranean coast town"
+   "h": "Professional cornhole player, a quadruple amputee, is arrested for murder after a shooting in a car in {}",
+   "hint": "a town in the state of The Wire's Baltimore",
+   "lat": 38.5293,
+   "lng": -76.9753,
+   "place": "La Plata, Maryland",
+   "src": "https://www.npr.org/2026/03/24/nx-s1-5759259/cornhole-amputee-dayton-webber-murder-arrest",
+   "published": "2026-03-24",
+   "clue": "Dayton Webber, 27, charged after a fatal shooting on 22 March 2026"
   },
   {
    "real": true,
-   "h": "Woman wearing a 'Retired Drug Dealer' shirt is arrested for dealing drugs in {}",
-   "hint": "a Gulf-coast county where visitors swim with manatees",
-   "lat": 28.8497,
-   "lng": -82.4573,
-   "place": "Citrus County, Florida, USA",
-   "src": "https://www.wfla.com/news/local-news/citrus-county/woman-wearing-retired-drug-dealer-shirt-arrested-for-dealing-drugs-sheriff/",
-   "published": "",
-   "clue": "sheriff's deputies = US; swim-with-manatees Gulf county = Citrus, Florida"
+   "h": "Man releases a swarm of bees at a petrol station in {} and drives off; police investigate",
+   "hint": "a Bohemian glass-jewellery town",
+   "lat": 50.7241,
+   "lng": 15.1711,
+   "place": "Jablonec nad Nisou, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTBQTVdwVW1wWlMtMU41R3dtcFhabUM5WkQ0UElXc0EzWkVtcE4zWFBfRnJIN3U4QWNhdWkxZjNCMVJzS1YtRnViZUtMdUlHaVpZRHNyTGEweDk4TmZTTHJKbzh1MlpwU0tzT1BGNl84UkM4bzdZaGNDRVVrbXR3aDhVazc5MjB5UkNSTWUwaTA5anh5Qk1xdDh4emwtQTBJR0VYczBQNXZ1VEJaTjlidWhPbHI?oc=5",
+   "published": "2026-08-04",
+   "clue": "Bohemian glass-bead town = Czech lands"
+  },
+  {
+   "real": true,
+   "h": "Monkey snatches a man's bank deposit at a district office in {}, climbs a tree and showers the crowd with notes",
+   "hint": "",
+   "lat": 31.104,
+   "lng": 77.1708,
+   "place": "Shimla, Himachal Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQTZKUDV6bmxBeUZjbWNsMmF5NG5NNVhXMjBsLXFoUTdodHhsSjR5ODhFSmppVURpT0x0QlU0dzc3NlVwcjhQYXNvWGg1MkI1ejZlamk2NWVpQjZmWjZCV0ExRzUxV1JLTGlYYUctRzZpNVBpLVRWNkxqeFNjR1lxaUQ4UkpXUFJHQkVuSVI2WGktTEVnUzdsdjRINHMyaDJUWC0zS0w4WlhfNl93YWtaSHlYbFc4SVNHNjJZaGtDelRWbG81cGhlOFFn?oc=5",
+   "published": "2026-11-22",
+   "clue": "monkey raiding hill-town office + Raj summer capital = Himalayan India"
   },
   {
    "real": false,
-   "h": "Couple in {} sue their neighbour over a garden shed that blocks the sunrise from their west-facing balcony",
-   "tell": "The sun rises in the east, so a west-facing balcony looks toward the sunset, not the sunrise."
+   "h": "Moon rock scooped up by Apollo 10 astronauts in 1969 sells for €1.37 million in {}",
+   "tell": "Apollo 10 only orbited the Moon and never landed, so it brought back no rocks."
+  },
+  {
+   "real": true,
+   "h": "Man, 52, and partner, 28, steal two portable toilets in {}: one eyed on a family visit, the second grabbed on the way",
+   "hint": "a village in Chopin's home region",
+   "lat": 51.2482,
+   "lng": 21.5741,
+   "place": "Ciepielów, Masovian Voivodeship",
+   "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhlaUxHeFNkSGRJLXJWRGlqS1M5QXNGaXhjR0JRYUZLdUU5Wnh6bzE5dEtKemM2eHppbUthQzlNTEViX2Z6WnljRVYzdk1aZFdiR210bjhCWHVNS0swNUVXN21uRWVDb28yb3haNjE3WkJ5R1NaYTJ0ZXpCdEc3RkpPQzIzTVY4dVB4S1hWVmtZSDF5bHpLY1Z3?oc=5",
+   "published": "2026-11-28",
+   "clue": "portable-toilet thieves + Chopin's home region = central Poland"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Short of riders, a team [] starts the 273-kilometre men's world road race and is pulled after about 100 km in Montreal, Canada",
+   "h2": "Teen in Florida, USA earns more than $22,000 for college by selling brands ad space on her family's living room [] ",
    "ans": [
-    "masseur",
-    "masseuse",
-    "cyclist",
-    "doctor"
+    "walls",
+    "wall"
    ],
    "alt": [
-    "physio",
-    "mechanic",
-    "coach",
+    "windows",
+    "ceilings",
+    "fences",
+    "doors",
+    "floors",
+    "furniture"
+   ],
+   "place": "Florida",
+   "src": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT2dNbEZHaS1ZcklxLVRSNmExWF9TMWx3S01NcEt6UUlJRkF5d3FvdHhOcV9QQjkwd0k0aXZINldQRnVOQ2hsLVpPcEhaVENEV0sxMUYyUmF6Q1pINUpsVF9WS0pIeE1ST3llVVlvenFqbEZuYWk2cURNUDhNUUl0TmtleTFGZ0xtOFdsdi1qaGdDdm4yWjhDVmpBT0YyUmJQaEhGUzFCbUV6blV5aGlCS0dFR0ZQT1gzY2FoQjhLQ24ta0c1WEZfOWg1cGNmX0NfdUpVUTEwa0ZublBVVEpsR0lVamQ1dXJJV0FqbTc3OXFoWG4wSGfSAfsBQVVfeXFMT1ZObXpIbUR2bm1YelNienVYQzloY2Z1bjNhcVZWeEtLMnlELVpQNlVlbGNfVDUwbmhldXNoenRKNEh1UUFSRWlYSzgtUlN4X1IxVVlieWRkTGpTaXhfbzZjelg2R0FjSGNGd05SM0JSUmwwZ0pYRnRISTM1a3BkbDRhUHQ5VEJMMmtFZ3ZQdklUd25rUEZLYzVfRGtCRjZ2a04zNFdGcTNOajlydjBuRnZXd0pzTmU2bkd4MGIydWJqNzNCek1sSmtPMkdfSVJPTU81UGtQSGxIcjFxdlhwYmVkMEttQ2ZlVTBxcmt0T3pOc1E3WlM2M3RiY3M?oc=5",
+   "published": "2026-11-20",
+   "vec": "GyIS1gnzBuXO3tzr+AnjKgrgCtUC+uXX8vDnSyHRf9Mj5t1JIAYQCA/7FhMYEASm9bU="
+  },
+  {
+   "real": true,
+   "h2": "[] in South Korea blames his Tesla for speeding, but police tell him he is the one responsible",
+   "ans": [
     "driver",
-    "chef"
+    "motorist",
+    "owner",
+    "motorcyclist"
    ],
-   "place": "Montreal, Quebec",
-   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2ZDRXFKWHRuWFlsbzhGSmZSWXdUNWxxSURqbzB2a3BISXZtTUtaRVJlVW9la0N4clFLbXFjd0ZWMWhHZU9UZVo3andOVGtlLTN1WHFpNk1saXpSb2NfQ1dEWlRCYVFORFBid2w2cDNEcjFwR3NMSXZYUXJMcmFDaUJ3akpmY1kyZWhtUUxERnBGX25nclVmMW9jZEl1OFZzVURYVEJtd0h1ZzNTSnNPVGx5MzhRZ2ZuYmtablVuc0Z6VEFYVk9ucENQNm5lWjAySUE?oc=5",
-   "published": "2026-09-28",
-   "vec": "FQ7wEQEfAiD2MEI93X/a3/5D3ynPPPj05vMGFObvtgr1FAccC/o1EP/mBTPv2uAzINw="
+   "alt": [
+    "man",
+    "woman",
+    "passenger",
+    "teacher"
+   ],
+   "place": "South Korea",
+   "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QTU9ITXBrVUFDRjl4VDgtMDJLU3hCbGhWbFc5Wnd4X3MwQmhFdFA4bjZxQnFEUFhONEcxVHh1Slh0dTZUVnpURkpRV1dUdHhPTjhxdUNCN1B5SDh6NHY2UWNSMGtDVHc?oc=5",
+   "published": "2026-08-14",
+   "vec": "5QJTDiQosCcg3kDukgou2N8o7pTcMLpNNZAG+igbf/XaD2YEKAwDHgkk8e4UsQzpcfc="
   },
   {
    "real": true,
-   "h2": "Woman in Raleigh, North Carolina is evicted after her apartment complex's AI assistant, named Olivia, agreed to a late [] payment",
+   "h2": "Runaway [] zigzags past security at an NFL game in Charlotte, North Carolina and nearly reaches the end zone as fans roar",
    "ans": [
-    "rent",
-    "fee",
-    "bill",
-    "charge"
+    "corgi",
+    "corgis",
+    "dog",
+    "dogs",
+    "puppy",
+    "pup",
+    "hound"
    ],
    "alt": [
-    "mortgage",
-    "tax",
-    "loan"
+    "terrier",
+    "pug",
+    "spaniel",
+    "pet",
+    "beagle"
    ],
-   "place": "Raleigh, North Carolina",
-   "src": "https://www.hindustantimes.com/trending/woman-evicted-from-north-carolina-home-after-apartments-ai-assistant-approves-rent-extension-101795711715829.html",
+   "place": "Charlotte, North Carolina",
+   "src": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlg3ZDdLc2o5OTliLUdYWkdpak15aFpCSEZCVkRJY3FMNktSNXhSN0YtWk82eFpOUEUyNlRVQzhJSWVDTHRWYzVzVFRfUkhVMHlXS0hBYmRmMDViQW13bm1Nd1FlbzgzTFBWNzhJSW15dzVPX1pGZFFiWldGNmhBcNIBhgFBVV95cUxObkQtWnFPczQ2R2RxX0k0eUNtbHRFVlp3ckFfWFNXYllYak50OFZ4cEdfSXFCaTFKRDVpLTRTbHltdGxZbFR4WkhmMERDVHk1NUN0Ql9UVnRQU0ZpZXNkbHNiRU9SVW5OR1NIVnk0dVlwTDV6YXBsOVc3UnI5R040Yl91WGtVZw?oc=5",
+   "published": "2026-11-09",
+   "vec": "tZXCqdMvt4sT9iRCM7P3Eelw6tkcSA4gMC6OyIL74O8Lc3RdDdIH2Szy5hs6Pi0aGIE="
+  },
+  {
+   "real": true,
+   "h2": "Man, 41, in Bursa, Turkey fills his heart-covered [] with the names of nearly 800 young women",
+   "ans": [
+    "car",
+    "cars",
+    "automobile",
+    "auto",
+    "vehicle",
+    "motor"
+   ],
+   "alt": [
+    "van",
+    "truck",
+    "bus",
+    "taxi",
+    "tractor"
+   ],
+   "place": "Bursa, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVBhZzFpMUZjWXo3QUQxbC1JeGRQbllCelNVUnB1OWotVWdOVHViNmd6NzNVZl9IVXdzYlVzVzBGOGp3cVI3dTFvVjFVLUxzQnFtMmx1eXA5X1E1QjRBMURVVk9HWU9sa3o0NUFzNFpCeTdJUEdDTnkyR1NOc291eFRNeGlaTF9DcEg1SmFPZ3JMdEFGVGVhSUlHUzk?oc=5",
+   "published": "2026-11-24",
+   "vec": "GPxJAgcZw/UK8Qrcrgkl/d9F3qgdDcMpBazgIDgIfwzzEEEMH/n5DvoHBOEX8fXkOO4="
+  },
+  {
+   "real": true,
+   "h2": "Sanitation worker in Badaun, India signs off tenders worth millions on his own authority and buys twice as many [] as poles",
+   "ans": [
+    "lights",
+    "light",
+    "lamps",
+    "lamp",
+    "bulbs",
+    "streetlights",
+    "bulb",
+    "lamppost"
+   ],
+   "alt": [
+    "cables",
+    "bins",
+    "brooms",
+    "wires"
+   ],
+   "place": "Alapur, Badaun, Uttar Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQ1ljYUJhZmhoa09nWER6YlNJeHlJVm11QWVCcVZvOGhtNUpJWEFJOHhIQlNHZm5oaFE4Nnh3T0hadnEtZWluSFF0a1lpTklMTWVoTVhUd2gyc0RYNlJXcm5vU3lCNmJmWmtBR25FQ0xwNThBUldXSExYN0dSTUlWa1lHQUZISjI4Z1RxLWJFYTZKWWRWTzgtZGI2cVhLNGh1aURkSUtndEFsTDVBa2tSVmQtOXhFLU9ZRUZyaUJiUHEyUFBqTDdDWGJKY2REU0E0MFJMNGdwZnBVTUpMU3hWN0ZXZnB5bk40UW1POE1aX2Y2TUxlWWd1Mi1xTmRlR1MwWFVjeFZoQ3Z1OGtLZXNsUW15SHAxQ1dkS25wdHR0bHRGTGxQ?oc=5",
    "published": "2026-11-26",
-   "vec": "Hgonw+7z0+f4GeQLI+9PJBsWM8pE6bccwOn3/T0Ffxn6LhkXJeYi8vgWE0Ots+HR9yc="
-  },
-  {
-   "real": true,
-   "h2": "Rickshaw driver, 53, swallows a whole 19-centimetre [] cleaning his tongue; doctors at a hospital in Navi Mumbai, India fish it out",
-   "ans": [
-    "toothbrush",
-    "toothbrushes",
-    "brush"
-   ],
-   "alt": [
-    "spoon",
-    "scraper",
-    "comb",
-    "toothpick",
-    "razor"
-   ],
-   "place": "Navi Mumbai, Maharashtra",
-   "src": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCSXBYSHExVGE5WVJXT2hRTUp1LUwyYWNuOEZ1a0lCb0lWc0pwcFp0dHc1bi1JY2o4X3piSVJ2ZjNFUlVqUWgwNWY2dGZqRFB5N2lMNE5pZGxneFMxWXZEcw?oc=5",
-   "published": "2026-11-05",
-   "vec": "5gYlI9ZfNtwOFhdKL+/4MZB/No4d7vnPL6raPSbM2DvjYgEy/EQ62kUTwHQa1jPpF8k="
-  },
-  {
-   "real": true,
-   "h2": "Customs officers at an airport in Shenzhen, China stop a woman with a stiff walk and find 21 live [] strapped to her legs",
-   "ans": [
-    "snakes",
-    "snake",
-    "serpents",
-    "reptiles",
-    "vipers",
-    "cobras",
-    "pythons",
-    "lizards"
-   ],
-   "alt": [
-    "spiders",
-    "turtles",
-    "eels",
-    "tortoises"
-   ],
-   "place": "Shenzhen, Guangdong, China",
-   "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSS1kNnVIUnRrWk9MRGwwdVFsR204aFRIeEtKbW1wM3pycVJrQ29GaTZTLUV4emF4cjlSZG9XSlFpTG5vNy1KZVJPOFFIQUE4bUFBOE1wdjVOdS1wZlZNaXE0SnJIbmVlSE1fN1N6OHN4WnByV0hKRmE3MUY5LVFoRkNYalRGNTNTSzdZZndLTEM?oc=5",
-   "published": "2026-11-25",
-   "vec": "T73nAP0W/ckrA/dERhP6CTk7itS26X8TG+3qJhqtQP8TBQMW06fyAb3rFXVVDQuY/Lo="
-  },
-  {
-   "real": true,
-   "h2": "Thief hits 40 flats at a housing society in Howrah, West Bengal, India, skips cash and jewellery, and takes only branded [] worth a small fortune",
-   "ans": [
-    "shoes",
-    "shoe",
-    "sneakers",
-    "trainers",
-    "sandals",
-    "slippers",
-    "boots",
-    "footwear"
-   ],
-   "alt": [
-    "watches",
-    "clothes",
-    "bags"
-   ],
-   "place": "Howrah, West Bengal",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvUVFGU1BYYXc0Z1U1a2RIQ3YzR1M2WHVYOWhNRnZWZ29ZZ05mQng4SDdYekE5UXJXaE9NenNWYXdxanNBQVJCTl8tSkdwb1NCR3NCN3Zn?oc=5",
-   "published": "2026-11-25",
-   "vec": "uQ327A8H1pkZ5xYFz/A2NM0zHIH9Puzd2a/PXTqacEz3ShRCFT/p9REYMh5HzO+t794="
+   "vec": "AiYdAvPe5+D9CQP/Cyr3LNERy4Ea/+/zH+jYSjbRbTf2xw0eOtnuGPAn4PP6IBehDNc="
   }
  ]
 }

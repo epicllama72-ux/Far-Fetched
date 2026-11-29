@@ -1,64 +1,6 @@
 {
  "real": [
   {
-   "id": 34,
-   "h": "Man, 41, in {} fills his heart-covered car with the names of nearly 800 young women",
-   "h2": "Man, 41, in Bursa, Turkey fills his heart-covered [] with the names of nearly 800 young women",
-   "ans": [
-    "car",
-    "cars",
-    "automobile",
-    "auto"
-   ],
-   "alt": [
-    "vehicle",
-    "van",
-    "truck",
-    "bus",
-    "taxi",
-    "tractor"
-   ],
-   "place": "Bursa, Turkey",
-   "geocode": "Bursa, Turkey",
-   "lat": 40.1825734,
-   "lng": 29.0675039,
-   "country": "Turkey",
-   "cc": "TR",
-   "hint": "the birthplace of the Iskender kebab",
-   "clue": "Village fun + hundreds of names + heart stickers = Turkish countryside",
-   "clue_strength": 3,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "car-decor",
-   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVBhZzFpMUZjWXo3QUQxbC1JeGRQbllCelNVUnB1OWotVWdOVHViNmd6NzNVZl9IVXdzYlVzVzBGOGp3cVI3dTFvVjFVLUxzQnFtMmx1eXA5X1E1QjRBMURVVk9HWU9sa3o0NUFzNFpCeTdJUEdDTnkyR1NOc291eFRNeGlaTF9DcEg1SmFPZ3JMdEFGVGVhSUlHUzk?oc=5",
-   "published": "2026-11-24",
-   "banked": "2026-11-29",
-   "rules": 2,
-   "taste": 5.0
-  },
-  {
-   "h": "Professional cornhole player, a quadruple amputee, is arrested for murder after a shooting in a car in {}",
-   "hint": "a town in Chesapeake blue-crab country",
-   "lat": 38.5293,
-   "lng": -76.9753,
-   "place": "La Plata, Maryland",
-   "src": "https://www.npr.org/2026/03/24/nx-s1-5759259/cornhole-amputee-dayton-webber-murder-arrest",
-   "published": "2026-03-24",
-   "clue": "Dayton Webber, 27, charged after a fatal shooting on 22 March 2026; arrested in Virginia (violent: held, not auto-picked)",
-   "banked": "2026-11-17",
-   "rules": 2,
-   "unbelievable": 4,
-   "theme": "crime",
-   "cc": "US",
-   "country": "United States",
-   "geocode": "La Plata, Maryland, USA",
-   "daily_only": true,
-   "mappable": 3,
-   "clue_strength": 2,
-   "jargon_only": false
-  },
-  {
    "h": "About 83,000 workers ask for time off to play GTA 6 on release day, a payroll firm says, in {}",
    "hint": "the homeland of the Beatles",
    "lat": 54.0,
@@ -314,6 +256,206 @@
  ],
  "fake": [
   {
+   "h": "Two collectors in {} bid a bottle of Coca-Cola 'drunk by Napoleon's army' up to $8,300",
+   "tell": "Coca-Cola was invented in 1886, decades after Napoleon's armies were gone.",
+   "obvious": 3,
+   "theme": "collecting",
+   "taste": 4.0,
+   "pred": 22.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Chef in {} burns down his own kitchen trying to flambé crêpes with alcohol-free lager",
+   "tell": "Alcohol-free beer contains almost no alcohol, so it will not ignite for a flambé.",
+   "obvious": 3,
+   "theme": "kitchen",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Pensioner, 82, rides a mobility scooter 180 km in 4 hours to a rival bakery in {}",
+   "tell": "That is 45 km/h; mobility scooters top out around 8 to 15 km/h.",
+   "obvious": 3,
+   "theme": "scooter",
+   "taste": 3.0,
+   "pred": 20.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Couple in {} sell rooftop tickets to watch a full moon rise at 11 a.m. and 230 people turn up",
+   "tell": "A full moon rises around sunset, not in the morning.",
+   "obvious": 3,
+   "theme": "moon",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Farmer in {} sells 'fresh bull milk' at a market for a year before inspectors find he has no cows",
+   "tell": "Bulls are male and do not produce milk, so nobody could have milked them.",
+   "obvious": 3,
+   "theme": "dairy",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Thief in {} steals 31 aquarium goldfish, saying they would forget their old tank in 3 seconds",
+   "tell": "The three-second goldfish memory is a myth; they remember for months.",
+   "obvious": 2,
+   "theme": "fish",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Burglars in {} take a museum's 1,130-year-old Viking horned helmet and hide it in a sauna",
+   "tell": "Vikings did not wear horned helmets; that image is a later invention.",
+   "obvious": 3,
+   "theme": "museum",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Squatter in {} lives 11 months in a vacant flat by showing a lease dated 29 February 2023",
+   "tell": "2023 was not a leap year, so 29 February 2023 does not exist.",
+   "obvious": 3,
+   "theme": "squatting",
+   "taste": 3.0,
+   "pred": 20.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Widower, 84, in {} frames the text message his late wife sent from a car phone in 1979",
+   "tell": "The first SMS was sent in 1992, so no text message existed in 1979.",
+   "obvious": 3,
+   "theme": "texting",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Farmers in {} harvest 3.2 tonnes of cocoa from outdoor orchards above the Arctic Circle",
+   "tell": "Cocoa trees need hot, humid tropical weather and would die in the open air above the Arctic Circle.",
+   "obvious": 3,
+   "theme": "cocoa",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Chef in {} serves a rare blue lobster that stayed bright blue after 12 minutes of boiling",
+   "tell": "Cooking turns the pigment in any lobster shell red, even a blue one.",
+   "obvious": 4,
+   "theme": "lobster",
+   "taste": 5.0,
+   "pred": 38.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Lighthouse keeper in {} says his hair turned white overnight after a storm trapped him up top",
+   "tell": "Hair already grown cannot change colour overnight; pigment is fixed as it grows.",
+   "obvious": 3,
+   "theme": "hair",
+   "taste": 3.0,
+   "pred": 35.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Retired plumber in {} photographs the far side of the Moon through a 23 cm garden telescope",
+   "tell": "The Moon is tidally locked, so the far side never faces Earth and cannot be seen from a garden.",
+   "obvious": 3,
+   "theme": "moon",
+   "taste": 3.0,
+   "pred": 12.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Student wins a city marathon in {} in 1 hour 51 minutes on a downhill course with a tailwind",
+   "tell": "The marathon world record is just over two hours, so 1:51 is beyond any human.",
+   "obvious": 3,
+   "theme": "marathon",
+   "taste": 2.0,
+   "pred": 5.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Metal detectorist in {} digs up a Viking warrior's horned helmet from a 9th-century grave",
+   "tell": "Vikings did not wear horned helmets; that image comes from 19th-century opera costumes.",
+   "obvious": 3,
+   "theme": "vikings",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Orchestra in {} wins a 1650 Stradivarius violin for €3.1 million after a 4-hour bidding war",
+   "tell": "Antonio Stradivari was a child in 1650 and made his first violins decades later.",
+   "obvious": 2,
+   "theme": "violin",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Hiker in {} is swallowed whole by quicksand and dug out alive five hours later",
+   "tell": "Quicksand is denser than a human body, so a person floats and cannot be fully submerged.",
+   "obvious": 3,
+   "theme": "quicksand",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Mathematician, 31, wins the Nobel Prize in Mathematics in {} and plans to buy a goat farm",
+   "tell": "There is no Nobel Prize in Mathematics; the field's top award is the Fields Medal.",
+   "obvious": 3,
+   "theme": "nobel",
+   "taste": 2.0,
+   "pred": 8.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Heir in {} opens a 1968 safe-deposit box and finds 40 euro banknotes beside a gold watch",
+   "tell": "Euro banknotes were not issued until 2002, so they cannot be in a box sealed in 1968.",
+   "obvious": 3,
+   "theme": "currency",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
+   "h": "Auction in {} sells the maths exam Einstein failed at 16 for €84,000",
+   "tell": "Einstein excelled at mathematics as a teenager; the idea that he failed maths is a myth.",
+   "obvious": 3,
+   "theme": "einstein",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-11-30",
+   "rules": 2
+  },
+  {
    "h": "Art thief in {} is caught after listing a painting stolen in 1989 on eBay the next day",
    "tell": "eBay did not exist until 1995, so nobody could list a painting there in 1989.",
    "unbelievable": 3,
@@ -396,16 +538,6 @@
    "obvious": 3,
    "theme": "history",
    "taste": 3.0,
-   "pred": 35.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Moon rock scooped up by Apollo 10 astronauts in 1969 sells for €1.37 million in {}",
-   "tell": "Apollo 10 only orbited the Moon and never landed, so it brought back no rocks.",
-   "obvious": 3,
-   "theme": "space",
-   "taste": 5.0,
    "pred": 35.0,
    "banked": "2026-11-29",
    "rules": 2
@@ -587,210 +719,20 @@
    "pred": 15.0,
    "banked": "2026-11-28",
    "rules": 2
-  },
-  {
-   "h": "Farmer digging a drain near {} unearths a Viking chieftain's helmet with two curved horns",
-   "tell": "Vikings didn't wear horned helmets; that image is a 19th-century stage invention.",
-   "obvious": 3,
-   "theme": "history",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Collectors in {} pay $4,100 a bottle for whisky that aged 40 years in glass since 1985",
-   "tell": "Whisky stops maturing once bottled, and 1985 to now is not 40 years of ageing in glass.",
-   "obvious": 3,
-   "theme": "drink",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Lost Mozart concerto dated 1794 is premiered in {} after turning up in a butcher's shop",
-   "tell": "Mozart died in 1791, so he could not have written a piece dated 1794.",
-   "obvious": 3,
-   "theme": "music",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Historians in {} cook a 1340 monastery stew recipe with potatoes and serve it to 60 guests",
-   "tell": "Potatoes came from the Americas and reached Europe only in the 1500s.",
-   "obvious": 3,
-   "theme": "food",
-   "taste": 5.0,
-   "pred": 25.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "212 tins of ham, labels still legible, are hauled from a 1790 shipwreck off {}",
-   "tell": "Canning wasn't invented until about 1810, so no tins existed in 1790.",
-   "obvious": 3,
-   "theme": "anachronism",
-   "taste": 5.0,
-   "pred": 25.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "George Washington's oak dentures sell for $41,000 at a house-clearance auction in {}",
-   "tell": "Washington's dentures were made of ivory, metal and human teeth, never wood.",
-   "obvious": 3,
-   "theme": "myth",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Lighthouse keeper in {} retires at 61 after 58 years on the same rock, hired at 15",
-   "tell": "Hired at 15 and retiring at 61 makes 46 years of service, not 58.",
-   "obvious": 3,
-   "theme": "arithmetic",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Restaurant in {} serves Caesar salad from a recipe it says Julius Caesar's cook wrote in 44 BC",
-   "tell": "Caesar salad was created in the 1920s by restaurateur Caesar Cardini, not by a Roman cook.",
-   "obvious": 3,
-   "theme": "cuisine",
-   "taste": 5.0,
-   "pred": 15.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Sixty retired postmen in {} re-run the 1896 Olympic marathon over its 42.195 km in boots",
-   "tell": "The 42.195 km distance wasn't standardised until 1921; the 1896 race was about 40 km.",
-   "obvious": 3,
-   "theme": "sport",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Hotel in {} sells out 340 rooms for the 2041 return of Halley's comet, booked 16 years ahead",
-   "tell": "Halley's comet returns every 76 years, next in 2061, not 2041.",
-   "obvious": 3,
-   "theme": "astronomy",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Einstein's report card, showing a failing maths mark at 14, is bought for $52,000 in {}",
-   "tell": "Einstein excelled at maths in school; the failing-student story is a myth.",
-   "obvious": 3,
-   "theme": "science",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Intact horned Viking helmet from 940 is dug out of a bog in {}, a first for archaeologists",
-   "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage invention.",
-   "obvious": 3,
-   "theme": "vikings",
-   "taste": 5.0,
-   "pred": 45.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "Warehouse clearance in {} turns up a crated Pac-Man arcade cabinet stamped with the year 1976",
-   "tell": "Pac-Man was not released until 1980.",
-   "obvious": 3,
-   "theme": "arcade",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "Brothers, 71 and 74, in {} open a time capsule they buried as schoolboys in 1938",
-   "tell": "Men aged 71 and 74 today were born in the 1950s, long after 1938.",
-   "obvious": 3,
-   "theme": "age",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "Gravedigger in {} exhumes a coffin after 3 years and finds the occupant's nails curled to 40 cm",
-   "tell": "Hair and nails do not keep growing after death; skin just retracts as it dries.",
-   "obvious": 3,
-   "theme": "death",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "A photo taken on the Moon in 1971 shows the Great Wall of China, a museum in {} says",
-   "tell": "The Great Wall is not visible to the naked eye even from low orbit, let alone from the Moon.",
-   "obvious": 3,
-   "theme": "space",
-   "taste": 3.0,
-   "pred": 30.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "Monks in {} restore an abbey clock from 1150, its minute hand accurate to 2 seconds a day",
-   "tell": "Medieval clocks had no minute hands, and 12th-century mechanisms were nowhere near that accurate.",
-   "obvious": 3,
-   "theme": "clock",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "Woman, 33, in {} meets the pilot who delivered her mid-flight over the Atlantic in 1978",
-   "tell": "A 33-year-old today was born in the 1990s, not in 1978.",
-   "obvious": 3,
-   "theme": "birth",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-11-27",
-   "rules": 2
-  },
-  {
-   "h": "Museum in {} buys the guillotine that beheaded Anne Boleyn in 1536 for 638,000 pounds",
-   "tell": "The guillotine was not used until the 1790s; Boleyn was beheaded with a sword.",
-   "obvious": 2,
-   "theme": "museum",
-   "taste": 4.0,
-   "pred": 12.0,
-   "banked": "2026-11-27",
-   "rules": 2
   }
  ],
  "pol": [
   {
-   "id": 11,
-   "h": "City council in {} appoints a mayor after the mayoral election ends in a tie",
-   "place": "Obion, Tennessee, USA",
-   "geocode": "Obion, Obion County, Tennessee, USA",
-   "lat": 36.2592944,
-   "lng": -89.1897879,
-   "clue": "tied mayoral vote + council appoints = a small southern river-delta town; home of Elvis's neighbour state",
-   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb0FER0ZROHZEYmVhYzZhZUpZcEc2d3RxX09XV1JEOHhsR2J4ek1rUFZkWUU4TkNXanY4RHg0R1FCZmJZdUxxa2Y1clJNWUxybXZTNzBYYUZCZUZOTlJOeG5pT0dHWXJoMnRnX0JtbFppeGJmN3F6bTczaF8xNG5ydjZxWThpZEp4dzZEWWRVVTlheUZ6TmxpU3VXNk5aLXQtUWJhY0RFWVFaWllLNTJFSDJRS1RLdms4VElHVVAzY3VDXzVUakl6Tg?oc=5",
-   "published": "2026-11-19",
-   "banked": "2026-11-29"
+   "id": 22,
+   "h": "Mayoral election ends in a tie in {}, and the city council steps in to appoint the mayor",
+   "place": "Obion, Obion County, Tennessee, USA",
+   "geocode": "Obion, Tennessee, USA",
+   "lat": 36.3556031,
+   "lng": -89.1748819,
+   "clue": "tied mayoral vote + council appoints a mayor = a small town in the Volunteer State",
+   "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXpQOHYxLXRjbmZrdThsbTBPdEJJOFctemhYR1NTWTFhejVsQTZHZWk3dVhQMGFrZWlSeDZlU2VKSEZmcFFVdjRVQ3h6LVc5YWxJUVh2V3NOclZsUlE4VzFOSHN0NU9Tb0VMN1hYbjQtODFqZldkU3o3UDZjRjVEVHlWZzUxMGtnb0FhbjU3M2w0SjVTVDZ4a0xtRW1NMk9KODFZVmxZcF9BLUVOSGQtZHNiZXpiTktIQml0WHIxVzgzeHJSbExKYmZVTUVxTm1WbXdfZXd5UkpGcWRISHpBRUR3?oc=5",
+   "published": "2026-11-16",
+   "banked": "2026-11-30"
   },
   {
    "id": 59,
@@ -818,6 +760,26 @@
   }
  ],
  "polfake": [
+  {
+   "h": "Election in {} is postponed by a day after the sun rose in the west and the clerk suspected tampered clocks",
+   "banked": "2026-11-30"
+  },
+  {
+   "h": "Mayor in {} signs an order adding a 30th day to February so her daughter can have a birthday",
+   "banked": "2026-11-30"
+  },
+  {
+   "h": "Man in {} is arrested for milking a neighbour's bull for 14 months to sell cheese at a town hall market",
+   "banked": "2026-11-30"
+  },
+  {
+   "h": "Town's only clerk in {} is sacked after an electric typewriter fails to connect to the council's Wi-Fi",
+   "banked": "2026-11-30"
+  },
+  {
+   "h": "Candidate in {} visits every village in a hot-air balloon, covering 1,340 kilometres in one afternoon, and wins by a landslide",
+   "banked": "2026-11-30"
+  },
   {
    "h": "Bowling team in {} melts a bronze town statue into gold medals for its members",
    "banked": "2026-11-27"
@@ -877,26 +839,6 @@
   {
    "h": "Mayor of {} wins re-election with 212% of the vote, and the council certifies the result",
    "banked": "2026-11-27"
-  },
-  {
-   "h": "Two candidates in {} settle a tied vote by comparing shadows at midnight beside the town hall",
-   "banked": "2026-11-27"
-  },
-  {
-   "h": "A man in {} is arrested for filling a fountain with dry ice to keep the water warm",
-   "banked": "2026-11-26"
-  },
-  {
-   "h": "Election officials in {} certify 1,204 ballots cast in a village of 387 residents",
-   "banked": "2026-11-26"
-  },
-  {
-   "h": "Thief in {} melts a stolen church bell in his kitchen microwave and sells the bronze by the kilo",
-   "banked": "2026-11-26"
-  },
-  {
-   "h": "Retired baker, 140, wins a seat on the village board in {} on a promise of cheaper bread",
-   "banked": "2026-11-26"
   }
  ]
 }

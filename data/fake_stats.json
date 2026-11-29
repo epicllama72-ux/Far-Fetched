@@ -489,17 +489,17 @@
    "day": "2026-11-28",
    "i": 2,
    "h": "Man in {} is arrested for melting down 40 stolen church bells to cast a solid gold statue of himself",
-   "tell": "Hair and nails don't keep growing after death; the skin just retracts.",
-   "n": 146,
-   "pct": 22.6
+   "tell": "Church bells are cast from bronze, a copper-tin alloy, so melting them can't produce a solid gold statue.",
+   "n": 1224,
+   "pct": 30.6
   },
   {
    "day": "2026-11-28",
    "i": 5,
    "h": "Archaeologists in {} find fortune-cookie moulds in a Tang dynasty kitchen dated to 870",
    "tell": "Fortune cookies are a 20th-century Japanese-American invention, not Chinese or medieval.",
-   "n": 146,
-   "pct": 25.3
+   "n": 1224,
+   "pct": 30.1
   }
  ]
 }
