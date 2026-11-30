@@ -4,7 +4,7 @@
  "call": [
   {
    "real": true,
-   "h": "Six accused of stealing pickups in {} are exposed after one asked Meta's AI how to steal a Toyota Hilux",
+   "h": "Six people accused of stealing pickups in {} are caught after one asks Meta's AI how to steal a Toyota Hilux",
    "hint": "where Evita addressed crowds from a palace balcony",
    "lat": -34.6096,
    "lng": -58.3888,
@@ -43,13 +43,13 @@
   {
    "real": true,
    "h": "Couple tell a court in {} that 270,000 hits on an army golf booking site were fast fingers, not a bot",
-   "hint": "the city that hosted the 1988 Summer Olympics",
+   "hint": "the capital of K-pop and Gangnam Style",
    "lat": 37.5667,
    "lng": 126.9783,
    "place": "Seoul, South Korea",
    "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01ZWtYUEYyTWVCcW9pUUI5bGl6SXNlZHphZlAzeDZXY3VTbmJjV1dVWXdDZktTV1BSek5GU3JaTGJMYkRmVVNHcFBSWW9mYllp?oc=5",
    "published": "2026-11-30",
-   "clue": "military golf club + administrative court + 1988 Olympics = Seoul"
+   "clue": "military golf club + administrative court + K-pop capital = Seoul"
   },
   {
    "real": true,
@@ -96,9 +96,7 @@
     "toy",
     "miniature",
     "model",
-    "replica",
-    "car",
-    "vehicle"
+    "replica"
    ],
    "alt": [
     "plastic",
