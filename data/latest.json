@@ -1,184 +1,244 @@
 {
- "date": "2026-11-30",
- "generated": "2026-11-29T07:54:36+00:00",
+ "date": "2026-12-01",
+ "generated": "2026-11-30T08:56:11+00:00",
  "call": [
   {
    "real": true,
-   "h": "Tourists cycling through a jungle in {} meet a Russian who hid there for 19 years; he climbs down a palm to offer coconuts",
-   "hint": "the mainland gateway to the Full Moon Party islands",
-   "lat": 9.4675,
-   "lng": 98.83,
-   "place": "Surat Thani, Thailand",
-   "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJvSEZEbEpjTGNMVGN0UHNKZUVTbzItSU9sM3BlZTg2Y2ZtREt5WmlmRm5GOFBUckxjdE03VWtHZlRSLS1PWU9jWEQ5WENBR0ExUmYyeDhscWJibEFVZjB3VV9vdDV5UGhSZEllRi1YOUdyWll5dFpaWlRQa1JkZnhXbGdpbFI1dS1VRVlQdW5nSkVRbEVoMThGT1Z1QzRwdk1ld0tVTU9xREZxaTdZ0gG0AUFVX3lxTE5ZX1NTWVRXbFZ4T0hUbkxUTGR1a19tQjl0RUJIZWJEQTV1aVZpaXN1RmtqTWh1eEd5aURRYTllWWhrOWxUZU5nMWlsQlZ2RnJGcEVBQzhDdjhJZnVYSXd0ODFMaTNwMDFpNUJvUjVJa1VrNFoxLVJRQWllRGRUMXB6V2xoV01QeHRnYXhFLWNiWkdBR3J2RjdGM3RWWV9SdmNON1ZmQV84LTl0V0EtVGtfRkhieQ?oc=5",
-   "published": "2026-11-25",
-   "clue": "palms, coconuts and a jungle beach + Koh Samui ferries = southern Thailand"
-  },
-  {
-   "real": false,
-   "h": "Pizzeria in {} unveils a statue of the Hawaiian fisherman who invented Hawaiian pizza in 1962",
-   "tell": "Hawaiian pizza was invented in Canada by a Greek-born restaurateur, not by a Hawaiian fisherman."
-  },
-  {
-   "real": true,
-   "h": "Professional cornhole player, a quadruple amputee, is arrested for murder after a shooting in a car in {}",
-   "hint": "a town in the state of The Wire's Baltimore",
-   "lat": 38.5293,
-   "lng": -76.9753,
-   "place": "La Plata, Maryland",
-   "src": "https://www.npr.org/2026/03/24/nx-s1-5759259/cornhole-amputee-dayton-webber-murder-arrest",
-   "published": "2026-03-24",
-   "clue": "Dayton Webber, 27, charged after a fatal shooting on 22 March 2026"
-  },
-  {
-   "real": true,
-   "h": "Man releases a swarm of bees at a petrol station in {} and drives off; police investigate",
-   "hint": "a Bohemian glass-jewellery town",
-   "lat": 50.7241,
-   "lng": 15.1711,
-   "place": "Jablonec nad Nisou, Czechia",
-   "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTBQTVdwVW1wWlMtMU41R3dtcFhabUM5WkQ0UElXc0EzWkVtcE4zWFBfRnJIN3U4QWNhdWkxZjNCMVJzS1YtRnViZUtMdUlHaVpZRHNyTGEweDk4TmZTTHJKbzh1MlpwU0tzT1BGNl84UkM4bzdZaGNDRVVrbXR3aDhVazc5MjB5UkNSTWUwaTA5anh5Qk1xdDh4emwtQTBJR0VYczBQNXZ1VEJaTjlidWhPbHI?oc=5",
-   "published": "2026-08-04",
-   "clue": "Bohemian glass-bead town = Czech lands"
-  },
-  {
-   "real": true,
-   "h": "Monkey snatches a man's bank deposit at a district office in {}, climbs a tree and showers the crowd with notes",
-   "hint": "the hill station that was the Raj's summer capital",
-   "lat": 31.104,
-   "lng": 77.1708,
-   "place": "Shimla, Himachal Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQTZKUDV6bmxBeUZjbWNsMmF5NG5NNVhXMjBsLXFoUTdodHhsSjR5ODhFSmppVURpT0x0QlU0dzc3NlVwcjhQYXNvWGg1MkI1ejZlamk2NWVpQjZmWjZCV0ExRzUxV1JLTGlYYUctRzZpNVBpLVRWNkxqeFNjR1lxaUQ4UkpXUFJHQkVuSVI2WGktTEVnUzdsdjRINHMyaDJUWC0zS0w4WlhfNl93YWtaSHlYbFc4SVNHNjJZaGtDelRWbG81cGhlOFFn?oc=5",
-   "published": "2026-11-22",
-   "clue": "monkey raiding hill-town office + Raj summer capital = Himalayan India"
-  },
-  {
-   "real": false,
-   "h": "Moon rock scooped up by Apollo 10 astronauts in 1969 sells for €1.37 million in {}",
-   "tell": "Apollo 10 only orbited the Moon and never landed, so it brought back no rocks."
-  },
-  {
-   "real": true,
-   "h": "Man, 52, and partner, 28, steal two portable toilets in {}, spotting one on a family visit and grabbing the other on the way",
-   "hint": "a village in Chopin's home region",
-   "lat": 51.2482,
-   "lng": 21.5741,
-   "place": "Ciepielów, Masovian Voivodeship",
-   "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhlaUxHeFNkSGRJLXJWRGlqS1M5QXNGaXhjR0JRYUZLdUU5Wnh6bzE5dEtKemM2eHppbUthQzlNTEViX2Z6WnljRVYzdk1aZFdiR210bjhCWHVNS0swNUVXN21uRWVDb28yb3haNjE3WkJ5R1NaYTJ0ZXpCdEc3RkpPQzIzTVY4dVB4S1hWVmtZSDF5bHpLY1Z3?oc=5",
+   "h": "Six accused of stealing pickups in {} are exposed after one asked Meta's AI how to steal a Toyota Hilux",
+   "hint": "where Evita addressed crowds from a palace balcony",
+   "lat": -34.6096,
+   "lng": -58.3888,
+   "place": "Buenos Aires, Argentina",
+   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMm1XRzJud3h0Zi15TTlYUF90X1JFZlBxemxMSTdnZktLLVl6X0psS0VodWQ1NUNPcFNORG9zTV9hSUJOaDViU213TkgyTTZRSmN2RFlFc2VXcmZLcnVTZTR2Q2dSdUxkWTFLNWRycVdOX1M3X0NaRmVORFRDN3lLQ2xKWWxvSllYUHNIQXdRejJub2R5eDR0bE9EQVdTYTBnQzJ6S2RHbkdVbkljeFN3RXQ4MjBWZ2hxU19yUjFJZU0xRFJieTB3UGxkaTl0NHA2REtfOFItVFdaQQ?oc=5",
    "published": "2026-11-28",
-   "clue": "portable-toilet thieves + Chopin's home region = central Poland"
+   "clue": "Spanish-speaking pickup gang + Evita's balcony = Buenos Aires"
+  },
+  {
+   "real": true,
+   "h": "Man, 41, steals a digger in {}, uses it that night to steal a soil sieve, then dumps it in a field",
+   "hint": "a Silesian coal-country village in the south of Chopin's homeland",
+   "lat": 50.4639,
+   "lng": 19.0428,
+   "place": "Ożarowice, Poland",
+   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0VZSGZCZmVyRmNDM2J1X0FmVHJYd2V5TUQ3WGxPdXhaRHJuS1ZLcWQwOExlWUU2aDhldjg5YUtTLXVaVnQtejJvWkpuakFrSkFGZGlhaE5iN0NQdTM2NENTWlhyWmF1Sk9kSkFRMGpaS3RCOE90WEMyTXBLU1phRUtHalpwSnFwOVN0TFZvVFI0SWRiUmFGR0c5ME1oWFU3Smdxcktsb0RXNDA?oc=5",
+   "published": "2026-11-27",
+   "clue": "zloty-priced kit + Pyrzowice airport area = southern Poland"
+  },
+  {
+   "real": true,
+   "h": "Mechanic, father and brother in {} accused of fitting stolen parts to customers' bikes brought in for repair",
+   "hint": "a town in the state where the Buddha attained enlightenment",
+   "lat": 26.8023,
+   "lng": 84.5074,
+   "place": "Bettiah, Bihar",
+   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTEExM3hyWUgtVFR4cFVkTXpSb1pmdE1lVE1DRUVJSGxVNmswV1ZZNGR5N1NWRENQdXkydGFFRkhOczBHUjE0Yld6YXZSNGlPbFpoc09uekY0NHhFcnBSR0dpNXVpMm1zSmFnaXJZNDBKVlA1Z3diNlFicUJCVXhLWVdtTExVTHlBS0JEODNTT1NqemdwMFVyVXVyUm1McG9DNVlqb0dOQ0drYnV5OHNFVGFYc3B6T3dLbTJXZ2Q4a0E0LThsb2tYa9IBzgFBVV95cUxOUUM1eHBMSzVkTTBwelQwaFZuMGFiNHJGZWZaNWtra3ZGUV9sVmpuMUliTkxhVEhNY1JOOGNfUkdiNUlHZzVWaUJOYWdISG1FYW5QZ0hRY3pzenFwaHJSc0RvcjFyLXFnWmNZYU1ONlBNUlFIRjZSUzhIcVJyRDJfNlVub2hsNkwtbEthSVg2MS1mSUpLVlQ2TkVRVWhkdEM0SUp0WlgxLWluY2FtZXkyUXBVWTJUaTd4b1NDSkFqUlFqR3lMQUJ1cUJDZ2hwdw?oc=5",
+   "published": "2026-11-30",
+   "clue": "Police chasing bike racket in a repair shop + Buddha's state = Bihar, India"
+  },
+  {
+   "real": false,
+   "h": "Dealer in {} sells a banker Napoleon's watch from his Waterloo victory, then flees on a barge",
+   "tell": "Napoleon lost at Waterloo, so there was no victory watch."
+  },
+  {
+   "real": true,
+   "h": "Couple tell a court in {} that 270,000 hits on an army golf booking site were fast fingers, not a bot",
+   "hint": "the city that hosted the 1988 Summer Olympics",
+   "lat": 37.5667,
+   "lng": 126.9783,
+   "place": "Seoul, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01ZWtYUEYyTWVCcW9pUUI5bGl6SXNlZHphZlAzeDZXY3VTbmJjV1dVWXdDZktTV1BSek5GU3JaTGJMYkRmVVNHcFBSWW9mYllp?oc=5",
+   "published": "2026-11-30",
+   "clue": "military golf club + administrative court + 1988 Olympics = Seoul"
+  },
+  {
+   "real": true,
+   "h": "Tourist locked out of his hotel in {} walks into a police station wearing only a shopping bag",
+   "hint": "the Hanseatic city of Thomas Mann's Buddenbrooks",
+   "lat": 53.8664,
+   "lng": 10.6847,
+   "place": "Lübeck, Germany",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2pUUGlPb0xwX0NFWFEyMnFhU3Q5cUl6MExzWjk0dlBMWTRRUkdVUUZiNlFLS0lpTzQyMjJhTGJheGpYeG83dER1V3NfcXFRczdqSFdBa1I1RjlOM0VUdUdfcUJDVlVjR3lQNGdLTk1jRUZDMFRJWkdxdzRmOWlEN1Jkb2FlQ0h3T3hyUHhCNWhNUkRrMFhfaVhONktLRHBQSklkU2M5VzkzYTJUYmNmMVJyOXhPZkE0UnYxT9IBxAFBVV95cUxOVTNGM3VEQ19xQ1l6dld6NVJlT1NyNElzX21pOTBwZWcxN1UyVlhBWDIydFZleU9SdXY2ODE3TE9NdUFHOUU4bkQ0WHN5d1RhLXBWZ05OU0ViSHNFQ19mR3lSMk1JOGxwTEJyMW4ybjdNcEFyTmcxT2F6VU9GWWhvY0VYODR2WTFwR1FoUTRTWjdDTmJkWFNLVUpjcVp6a0tySGxLNkVuYS1CLVhXVVltaENmdnV0X2tiaUJUYkEzQzNXN1Nk?oc=5",
+   "published": "2026-11-29",
+   "clue": "freezing night + Hanseatic city of Buddenbrooks = Lübeck"
+  },
+  {
+   "real": false,
+   "h": "Man in {} phones police to report a UFO over his garden at midnight; officers tell him it is Venus",
+   "tell": "Venus is an inner planet, visible only near dusk or dawn, so it is never up at midnight."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Teen in Florida, USA earns more than $22,000 for college by selling brands ad space on her family's living room [] ",
+   "h2": "4,290 people co-own a single 98-square-metre [] in Bogotá, Colombia",
    "ans": [
-    "walls",
-    "wall"
+    "apartment",
+    "flat",
+    "condo",
+    "unit"
    ],
    "alt": [
-    "windows",
-    "ceilings",
-    "fences",
-    "doors",
-    "floors",
-    "furniture"
+    "house",
+    "home",
+    "property",
+    "building"
    ],
-   "place": "Florida",
-   "src": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT2dNbEZHaS1ZcklxLVRSNmExWF9TMWx3S01NcEt6UUlJRkF5d3FvdHhOcV9QQjkwd0k0aXZINldQRnVOQ2hsLVpPcEhaVENEV0sxMUYyUmF6Q1pINUpsVF9WS0pIeE1ST3llVVlvenFqbEZuYWk2cURNUDhNUUl0TmtleTFGZ0xtOFdsdi1qaGdDdm4yWjhDVmpBT0YyUmJQaEhGUzFCbUV6blV5aGlCS0dFR0ZQT1gzY2FoQjhLQ24ta0c1WEZfOWg1cGNmX0NfdUpVUTEwa0ZublBVVEpsR0lVamQ1dXJJV0FqbTc3OXFoWG4wSGfSAfsBQVVfeXFMT1ZObXpIbUR2bm1YelNienVYQzloY2Z1bjNhcVZWeEtLMnlELVpQNlVlbGNfVDUwbmhldXNoenRKNEh1UUFSRWlYSzgtUlN4X1IxVVlieWRkTGpTaXhfbzZjelg2R0FjSGNGd05SM0JSUmwwZ0pYRnRISTM1a3BkbDRhUHQ5VEJMMmtFZ3ZQdklUd25rUEZLYzVfRGtCRjZ2a04zNFdGcTNOajlydjBuRnZXd0pzTmU2bkd4MGIydWJqNzNCek1sSmtPMkdfSVJPTU81UGtQSGxIcjFxdlhwYmVkMEttQ2ZlVTBxcmt0T3pOc1E3WlM2M3RiY3M?oc=5",
-   "published": "2026-11-20",
-   "vec": "GyIS1gnzBuXO3tzr+AnjKgrgCtUC+uXX8vDnSyHRf9Mj5t1JIAYQCA/7FhMYEASm9bU="
+   "place": "Bogotá, Colombia",
+   "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMGlCc3NRUVNZVU95SVpoOXpnSDg4a3p2RGNralRRaEFZWDVnSFRUU3otSWVCOEh2VlZvNFVRemtnUTZBZERMSC1HdVhGNEpQU3N6Y3NhaXo4YkUtVmtmRzg4RjROREZfUXJtalpBVmFKR0lpNGs0ZUhsRmp5NFMzOXBDcy1mWUpTdzFDM2dXZ3o2dG9yNko5UjVyNUNvYnA5bzFWU2xDbDJxem56Z1ZrTnhVbGpGRW5RdEw3elhUbm5rcFpULWVCNFJBcVdNMTBOSjE4WGJLbEtVV2JyYjFj0gHsAUFVX3lxTFB4TnhPUHg0N2R3T1RFQUNvb2tYWGN5OEdmblNPZXZ4YVV3R0JSVHNWclczMmhLcVdXNHRMazUtd1duTkJqVld5TDZoTl9vdFNPbFNONDk1OVlWRmxUdktWb2JkV3ROeHItZU00VkdDNXZYNnRucmZaRUY4eEZGREtEZHlPc2JyaldaR25CNDF1OV9wd01MeV80NDVpQ0hoV0EwdTRYbjcwZUV6WkMzWElNQ1NzYkZzMU5CYTBOMmJ6ZFZ6WEVHQkJURGpYaWw4VkJfYjZNT0ZfbjlnNGJ2MkxSWWFwd25UUkFCR01Q?oc=5",
+   "published": "2026-11-30",
+   "vec": "bik43EXutQjT/r+u9Bw1IdQeExFLQ58tyLYGPDXjf9Qn4TFCIhRI+OsXJBEG7OeLKP0="
   },
   {
    "real": true,
-   "h2": "[] in South Korea blames his Tesla for speeding, but police tell him he is the one responsible",
+   "h2": "Bride's father in Meerut, Uttar Pradesh, India hands the groom's family a [] SUV after they demand a real one as dowry",
    "ans": [
-    "driver",
-    "motorist",
-    "owner",
-    "motorcyclist"
-   ],
-   "alt": [
-    "man",
-    "woman",
-    "passenger",
-    "teacher"
-   ],
-   "place": "South Korea",
-   "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QTU9ITXBrVUFDRjl4VDgtMDJLU3hCbGhWbFc5Wnd4X3MwQmhFdFA4bjZxQnFEUFhONEcxVHh1Slh0dTZUVnpURkpRV1dUdHhPTjhxdUNCN1B5SDh6NHY2UWNSMGtDVHc?oc=5",
-   "published": "2026-08-14",
-   "vec": "5QJTDiQosCcg3kDukgou2N8o7pTcMLpNNZAG+igbf/XaD2YEKAwDHgkk8e4UsQzpcfc="
-  },
-  {
-   "real": true,
-   "h2": "Runaway [] zigzags past security at an NFL game in Charlotte, North Carolina and nearly reaches the end zone as fans roar",
-   "ans": [
-    "corgi",
-    "corgis",
-    "dog",
-    "dogs",
-    "puppy",
-    "pup",
-    "hound"
-   ],
-   "alt": [
-    "terrier",
-    "pug",
-    "spaniel",
-    "pet",
-    "beagle"
-   ],
-   "place": "Charlotte, North Carolina",
-   "src": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlg3ZDdLc2o5OTliLUdYWkdpak15aFpCSEZCVkRJY3FMNktSNXhSN0YtWk82eFpOUEUyNlRVQzhJSWVDTHRWYzVzVFRfUkhVMHlXS0hBYmRmMDViQW13bm1Nd1FlbzgzTFBWNzhJSW15dzVPX1pGZFFiWldGNmhBcNIBhgFBVV95cUxObkQtWnFPczQ2R2RxX0k0eUNtbHRFVlp3ckFfWFNXYllYak50OFZ4cEdfSXFCaTFKRDVpLTRTbHltdGxZbFR4WkhmMERDVHk1NUN0Ql9UVnRQU0ZpZXNkbHNiRU9SVW5OR1NIVnk0dVlwTDV6YXBsOVc3UnI5R040Yl91WGtVZw?oc=5",
-   "published": "2026-11-09",
-   "vec": "tZXCqdMvt4sT9iRCM7P3Eelw6tkcSA4gMC6OyIL74O8Lc3RdDdIH2Szy5hs6Pi0aGIE="
-  },
-  {
-   "real": true,
-   "h2": "Man, 41, in Bursa, Turkey fills his heart-covered [] with the names of nearly 800 young women",
-   "ans": [
+    "toy",
+    "miniature",
+    "model",
+    "replica",
     "car",
-    "cars",
-    "automobile",
-    "auto",
-    "vehicle",
-    "motor"
+    "vehicle"
    ],
    "alt": [
-    "van",
-    "truck",
-    "bus",
-    "taxi",
-    "tractor"
+    "plastic",
+    "tiny",
+    "mini",
+    "small",
+    "cardboard"
    ],
-   "place": "Bursa, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVBhZzFpMUZjWXo3QUQxbC1JeGRQbllCelNVUnB1OWotVWdOVHViNmd6NzNVZl9IVXdzYlVzVzBGOGp3cVI3dTFvVjFVLUxzQnFtMmx1eXA5X1E1QjRBMURVVk9HWU9sa3o0NUFzNFpCeTdJUEdDTnkyR1NOc291eFRNeGlaTF9DcEg1SmFPZ3JMdEFGVGVhSUlHUzk?oc=5",
-   "published": "2026-11-24",
-   "vec": "GPxJAgcZw/UK8Qrcrgkl/d9F3qgdDcMpBazgIDgIfwzzEEEMH/n5DvoHBOEX8fXkOO4="
+   "place": "Meerut, Uttar Pradesh",
+   "src": "https://www.hindustantimes.com/trending/grooms-family-demands-thar-as-dowry-bride-s-family-gives-them-toy-car-in-up-101796021981629.html",
+   "published": "2026-11-30",
+   "vec": "9LUIEjgvrI0tCxETAiorD9lm3LpX8cERA7eBARmpWhonOxUzDPP+4PEJ6O1mLQ3sCBU="
   },
   {
    "real": true,
-   "h2": "Sanitation worker in Badaun, India signs off tenders worth millions on his own authority and buys twice as many [] as poles",
+   "h2": "Soldiers rehearsing a December national-day parade in Bucharest, Romania march with [] wrapped in black bin bags",
    "ans": [
-    "lights",
-    "light",
-    "lamps",
-    "lamp",
-    "bulbs",
-    "streetlights",
-    "bulb",
-    "lamppost"
+    "flags",
+    "flag",
+    "banners",
+    "colours",
+    "colors",
+    "pennants",
+    "ensigns",
+    "standards",
+    "streamers"
    ],
    "alt": [
-    "cables",
-    "bins",
-    "brooms",
-    "wires"
+    "rifles",
+    "weapons",
+    "guns",
+    "drums"
    ],
-   "place": "Alapur, Badaun, Uttar Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQ1ljYUJhZmhoa09nWER6YlNJeHlJVm11QWVCcVZvOGhtNUpJWEFJOHhIQlNHZm5oaFE4Nnh3T0hadnEtZWluSFF0a1lpTklMTWVoTVhUd2gyc0RYNlJXcm5vU3lCNmJmWmtBR25FQ0xwNThBUldXSExYN0dSTUlWa1lHQUZISjI4Z1RxLWJFYTZKWWRWTzgtZGI2cVhLNGh1aURkSUtndEFsTDVBa2tSVmQtOXhFLU9ZRUZyaUJiUHEyUFBqTDdDWGJKY2REU0E0MFJMNGdwZnBVTUpMU3hWN0ZXZnB5bk40UW1POE1aX2Y2TUxlWWd1Mi1xTmRlR1MwWFVjeFZoQ3Z1OGtLZXNsUW15SHAxQ1dkS25wdHR0bHRGTGxQ?oc=5",
-   "published": "2026-11-26",
-   "vec": "AiYdAvPe5+D9CQP/Cyr3LNERy4Ea/+/zH+jYSjbRbTf2xw0eOtnuGPAn4PP6IBehDNc="
+   "place": "Bucharest, Romania",
+   "src": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQU3FuY3ZxRHN3eHZYZFM4WTEtUHdnb0NSQmd0TF9KY3VnbDBkbmNjTlEzd0xZTkk3M0FES2dXUmduUFFhcUZ3NjZNM1BValNoY0FnYWFLeFZGcHRhUzJrUE9Ia3Q5WmdfTjZKcmFvMXRBVlNkTlZnNGpwTWRnZmdLN1U2aHktaFc1bzlHc3RtNlczTWpUZHZrN0Nabjh3SjNjQ0ZhcGFNQmtCVXhmY0g1d2Z6dDI3R0hXcDFTUXY3c3k5UjRMOE1ISzVqOXJQdlg2MzhoSnJHOVVCbkc3ZEJzSEQ3T2Vsa0dvM3Q5ejdJNXFaaDdwUGVXSG1VaFRIMDZoWVA1Q0t1Q0Nic0Q2bS14bzM4aExtdEJzdF9IVHEzS2lHR0RDY01mUA?oc=5",
+   "published": "2026-11-29",
+   "vec": "1iQB6CPUy97a0wfhJBHp29n42pXxA+nZ78zVOAG/ZD/aBNEHIKKzNA0BBOgn/7fk74E="
+  },
+  {
+   "real": true,
+   "h2": "[] lets Jaguares play with 12 men for a few minutes after substitution against Millonarios in Bogotá, Colombia",
+   "ans": [
+    "referee",
+    "ref",
+    "umpire"
+   ],
+   "alt": [],
+   "place": "Bogotá, Colombia",
+   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2xyNlJjcEV6TWo1MTFkY0pEOVBWbUNrZlZtRFZWa0NrOGE5eVJtMTVmRUJabzRFb0wxWkxmRXhrMHdpV2JQQmxyb2JrVFNLbXB4RDBadThINnpEN3phVk9zYjZaUEI3bVd0aWt5SmpRSVNHR2hWV1h4U1hDbmdoMkxRc1JyY3hjMWtTOFJOUGhHVDBYWm8xY3dYTDNWMllrNmZrQnd6UWExM0nSAbABQVVfeXFMUEo3MFlDcFVIcjhzclhKNDZ2UGlPTElXcUF6SHM3Q3JRN0ZId2FJRzhkT2lUQ2x3emVnNVdGVUh6dXhKV0RWT3lUQmphdEVycGIwcGZKRko1YTFMSHZNWURtTi01VXFyOWtBREdyYWxwLXE2eWQzNEwzMmNDMkpydEZGQmZKNzZwdEV0YmVTT1R6M3JXVTd4a1VJNVR3VDZmNGs5TFQtekpTUllfUXBmS1U?oc=5",
+   "published": "2026-10-19",
+   "vec": "hJzAOfTlAkTuyxc/pflrwzi6qKrZ/iodK6BRAcLmSPr7+cglNwjwDkB/zRz41wAfLfI="
+  },
+  {
+   "real": true,
+   "h2": "Comedian trapped 80 minutes in the [] of a luxury shop in Berlin, Germany folds tissue origami while staff pry the door with a crowbar",
+   "ans": [
+    "toilet",
+    "bathroom",
+    "restroom",
+    "loo",
+    "lavatory",
+    "wc",
+    "washroom",
+    "john",
+    "lav",
+    "privy",
+    "can"
+   ],
+   "alt": [
+    "lift",
+    "elevator",
+    "changing",
+    "room",
+    "cubicle",
+    "vault"
+   ],
+   "place": "Berlin, Germany",
+   "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkhESFVhMXJRT05WM2lwbFo1UTUtS1A4dWV2SkJkb1VXYlcyc3F6dlo1YzNXalJJSUZOUnI5SWdQQUpadVphbXJ6WEF6RjNzLUN6Y3hnYTZQRHozSzNPSHQyd01xNkJEbmo2S0hycjJiZlVfcGZLTlcwQk92SFFjRmg2V2JKS0EwOXo4OWMyUVVReEEteG9hQkJtR282ZTRaeGxLclE5QjZDWFVYbllQQlVn?oc=5",
+   "published": "2026-08-24",
+   "vec": "+goY0u3zKeUx6dr6IzENN9tiDOFGKRMDBLbpSj8BWRrnJth/Uzg75knu9nQtL+zVLN0="
+  }
+ ],
+ "politics": [
+  {
+   "real": false,
+   "h": "Town in {} swaps its mayor's gold chain for a lead copy to ease the weight on his neck",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Mayoral election ends in a tie in {}, and the city council steps in to appoint the mayor",
+   "hint": "",
+   "lat": 36.3556,
+   "lng": -89.1749,
+   "place": "Obion, Obion County, Tennessee, USA",
+   "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXpQOHYxLXRjbmZrdThsbTBPdEJJOFctemhYR1NTWTFhejVsQTZHZWk3dVhQMGFrZWlSeDZlU2VKSEZmcFFVdjRVQ3h6LVc5YWxJUVh2V3NOclZsUlE4VzFOSHN0NU9Tb0VMN1hYbjQtODFqZldkU3o3UDZjRjVEVHlWZzUxMGtnb0FhbjU3M2w0SjVTVDZ4a0xtRW1NMk9KODFZVmxZcF9BLUVOSGQtZHNiZXpiTktIQml0WHIxVzgzeHJSbExKYmZVTUVxTm1WbXdfZXd5UkpGcWRISHpBRUR3?oc=5",
+   "published": "2026-11-16",
+   "clue": "tied mayoral vote + council appoints a mayor",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Speaker election in {} is postponed after the candidates tie",
+   "hint": "",
+   "lat": -31.2185,
+   "lng": 18.3821,
+   "place": "Matzikama, Western Cape, South Africa",
+   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHhyQ1UyMzFXSG9uTkJYY2FQTzd2YTJCWlF0NjRFMnpWd1RHdV9wUllTVE1QS2pjaVo4Umh4M2toMmxoWlRkUTdoR1JYdmw4V29uamloZ3FYQU9kSnA4ek1jVGVVSWd4V18xRC0wTERLTlFLY3dIVHp5ZUM0TTB6MXBLLUM1YVFrd3lGVGhiVTVXOWFUOHlwUFZreHg0QzBfbXQ4dQ?oc=5",
+   "published": "2026-11-30",
+   "clue": "municipality + council speaker = Commonwealth-style local rule; Cape west coast",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Lawmaker in {} proposes that students sitting an exam should monitor each other",
+   "hint": "",
+   "lat": 37.5667,
+   "lng": 126.9783,
+   "place": "Seoul, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJcUJmRTVDU185UE5hOFQwazU0cC1Hb21zbFlVd3BFMGVXTklFWTRSbjFyckEyU21jR0NPeVdUemw5QVEyNVNJRkMyVkduNk91X29rd0U1NUNlUVpPQ1htTXhzaktUYmhlVnltUDNB0gFmQVVfeXFMT0VmQWVHa2VOV0pRaVR2MzBWb09RTjRGUTREQnZSTDdmQUpxSWNFdDFKSXJBRlZRVjZtaUFWZXRpR01MenFMZVpKQ0lyeXFXYy1UUjJoUGk5anFfMGdEMUUzWHRGQTZB?oc=5",
+   "published": "2026-11-18",
+   "clue": "national exam pressure + lawmaker = capital of K-pop and Gangnam",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Comedian in {} challenges a council over a 'bizarre' $204 fine",
+   "hint": "",
+   "lat": -37.8142,
+   "lng": 144.9632,
+   "place": "Melbourne, Victoria, Australia",
+   "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUhNeTJlMGgzSjZBT1JBaTJxdU9Ob2tWUHpMcURCbktDOS13VVNfTWVGLTEyXzVVWU9mWExEZzBWc0s3WngtUzdSSExsQjA0al9NNnZlcmFtQXAwcUV3em1vQllmeWV2Y1FfNE5rUmhNUGlYSWRvVEwwY0RCNlJJUUhDVHJ4QlA3SzJDUWpyNDFodkRuRXNiYkwycjZ2Y0cyNEsxeko5UVVWa0ZKMVUzZ3g2cDhSak4xYktlSGxXckl1VHl3TUxiMHAwLVBNeDlnM2MxTVd0TUoyWVU?oc=5",
+   "published": "2026-11-09",
+   "clue": "council fine + comedian = city famed for its April comedy festival and Ned Kelly",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Man in {} is fined for forging a 1962 building permit on a laser printer",
+   "cat": "pol"
   }
  ]
 }

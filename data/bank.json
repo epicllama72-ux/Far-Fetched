@@ -1,6 +1,43 @@
 {
  "real": [
   {
+   "id": 17,
+   "h": "Cat banned from a pharmacy after a complaint to head office is nominated for cat of the year in {}",
+   "h2": "[] banned from a pharmacy after a complaint to head office is nominated for cat of the year in King's Lynn, Norfolk, England",
+   "ans": [
+    "cat",
+    "cats",
+    "kitten",
+    "feline",
+    "tomcat"
+   ],
+   "alt": [
+    "dog",
+    "pet",
+    "tabby",
+    "kitty",
+    "animal"
+   ],
+   "place": "King's Lynn, Norfolk",
+   "geocode": "King's Lynn, Norfolk, England",
+   "lat": 52.7538673,
+   "lng": 0.3954774,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "a Hanseatic port, birthplace of the explorer Vancouver is named for",
+   "clue": "high-street pharmacy chain + Sandringham = Norfolk, England",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "cat",
+   "src": "https://metro.co.uk/2026/11/27/dave-trespassing-cat-banned-a-pharmacy-feline-year-29823757/",
+   "published": "2026-11-27",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "taste": 5.0
+  },
+  {
    "h": "About 83,000 workers ask for time off to play GTA 6 on release day, a payroll firm says, in {}",
    "hint": "the homeland of the Beatles",
    "lat": 54.0,
@@ -252,9 +289,317 @@
    "published": "2026-10-29",
    "daily_only": true,
    "hint": "where Napoleon's retreat began"
+  },
+  {
+   "id": 5,
+   "h": "Husband agrees at a police station in {} to spend four days with his first wife and three with his second",
+   "place": "Mahoba, Uttar Pradesh",
+   "geocode": "Mahoba, Uttar Pradesh, India",
+   "lat": 25.3615938,
+   "lng": 79.706011,
+   "country": "India",
+   "cc": "IN",
+   "hint": "a Bundelkhand town famed for its betel leaves",
+   "clue": "two wives + police station settlement = North India",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "marriage",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkFXSEY1VF9FZ2xGYjZrTklNR1VUUy1EOHZtZVBGbUlEUGhLRlBTRXo0SFZnT1dVV01RLVJqSUpxVUxPRUhPUXJYQ0xJaC1fYk1tSEM1QjRJUTBmTlJja1p2Z0ozdi1zdDdMUGdyc2w3VWFvSWVMZHpiMl9Yb1BTNGRfeWY4aU1BVUpzakN5WXFGQ2FReEpLMlFvbEpXMWdhRUJvckRJVGNjbEp0U2lfNmhxVXNwc1ROQ3JTYnBuU1I?oc=5",
+   "published": "2026-11-29",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 1,
+   "h": "Young man delivers app takeaway orders on horseback through the town centre of {}",
+   "place": "Cafayate, Salta",
+   "geocode": "Cafayate, Salta, Argentina",
+   "lat": -26.0729166,
+   "lng": -65.9760315,
+   "country": "Argentina",
+   "cc": "AR",
+   "hint": "a Torrontés wine town in the northwest of Messi's homeland",
+   "clue": "horse delivery + Torrontés wine = northwest Argentina",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "delivery",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWZDNVpYenlYMXlLZjN3dDYtNThTYzdpd0dqc3FITTF2NTRFcHd0cUtkNUpPa0ZUb3EwMlR4MGpFN1RyT0ptOC16TndYSmNXXzNKUzNIMDlHWGtTVXlhOUw1VTdKZnU1ZmJiRDhMX3FLdnVyV2lsT2Q1T1JhWG5uQ1otRUJEdU9XNzV2OW5SLTcyemJKMlVWVlUweFV4ckpZVUZVemlkM1lCSm8?oc=5",
+   "published": "2026-11-29",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 2,
+   "h": "Tenant sacked after the sale of Finnish-style cottages in {} faces court for stealing her own fence",
+   "place": "Ostrava, Czechia",
+   "geocode": "Ostrava, Czech Republic",
+   "lat": 49.8354045,
+   "lng": 18.292978,
+   "country": "Czechia",
+   "cc": "CZ",
+   "hint": "a Moravian coal-and-steel city",
+   "clue": "Moravian steel city + Finnish houses = eastern Czechia",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "fence",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR1Q0T3gyRG9qa1hwcEY2Mm5pU0pnbVpCWDJjU3FkRzZudU12cWF5SVk3dTMxcFhnSDI3ajRaZEZSQzRFbjBpNTVlZVQ0V2QtUEhrVkNRVkV3NmZ6azFMVWN1Y0FqQ21aQzBweENMcjdxZGstVE10VjFKN2NvMTZ6MUdJM1JKNFN6SVpBcURHclB0UnItRktwRWFtS3VEZXQwSDJqVFljSG1sX2RIWGpiM0lfQ25vNVV6Z3NjU0ZhUGY0LUFWTXQ3RFYwa2RVYnpPOGNZdEpSV1JsUHVfa3NEdEEwVVUzXzN1ODdCY3hEaFlyZks5Qm5venJOdVlndU1rSExwc3NJeFRHaXhfLVE?oc=5",
+   "published": "2026-11-29",
+   "jargon_only": false,
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 20,
+   "h": "Man who goes to a hospital in {} with an injured finger ends up fighting to prove he is alive",
+   "place": "Jaipur, Rajasthan",
+   "geocode": "Jaipur, Rajasthan, India",
+   "lat": 26.9154576,
+   "lng": 75.8189817,
+   "country": "India",
+   "cc": "IN",
+   "hint": "home of the Jantar Mantar observatory",
+   "clue": "bureaucratic death mix-up + Jantar Mantar = Rajasthan",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "bureaucracy",
+   "clue_strength": 1,
+   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnVlaEFpTXl6eG42UElRcW80Mk5uaDh5M0N1U3dNaGRqT3htRjVNUkRkSFdSMmlkMkhpMmY2WjUwOXJPazdSQTdrNlhEOXF5LV9PLVFnT2FCdHlZWXNBZDN1V0VYYWVjN1E5Nk80b200ZkFLMElhbFBxMTY3OE1iVWd2bkJiUkdMYmVUS1d4bFVHeWw1UUFnQlA4RjkzTlROQTBfUk5QdzRqZkRxZFpSNVFsaDk4Nzk5ejAyallGdzV2X1U3dzNIcnFKNzRDRnlLQmN0UXZRX3gzQlh1TnZ4ZlpMcVZCd03SAewBQVVfeXFMUE9tTUpjUzFJZE5ob0sxQm85Nl9PUDNOUlJBQ2JkckR3ZlFveWJPN2s4S1gxMWhabjc5d0tuUkZnbU5MSEhJVVprY2s3dWlUVzlVNHMxZnZkOWNwamtWOGt5MThETWhoSUlqSGpzYzAzMktjQ2hZc1d1dzZ2NFRKS0xCTlBtckZiMXlzYjJITmRBSXJuV2QtLXRaUDJ1dE9Eb0t4UV84a2VGcWh4ZEdhUy1FU2tRd2l4WTlDd3hHXzBycGd2c2hNNVR5TndtaUw0NUVQNzBpYWlRdEFIOWxreV82Wml1b0J6Z21CZ28?oc=5",
+   "published": "2026-11-29",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 31,
+   "h": "Billionaire in {} shows off strange gifts he was given: a donkey, a cow and an alpaca",
+   "place": "Volgograd, Russia",
+   "geocode": "Volgograd, Russia",
+   "lat": 48.7081906,
+   "lng": 44.5153353,
+   "country": "Russia",
+   "cc": "RU",
+   "hint": "the city where Paulus surrendered his Sixth Army",
+   "clue": "Volgograd billionaire + livestock gifts = Russia",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "gifts",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzUzSW04UGltcmEwZUNoLUw5blhOVEduT2h0RHI5ZU9lZnNHVlg5ek51ZzBXc1habktzc09JX1gwbGYydWh6X1ZtNlQzMlJDejF2Nk9KT2p2VEZhUkNLelc5dUZRYlBGeTVVRnpwSXdJQmc5ZWVGX1dELXRvald2Sl9ZdmxTcG51VlpQSlpsWmo5S242azIw?oc=5",
+   "published": "2026-11-28",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 13,
+   "h": "Photo of a Vespa 400 under an umbrella wins a contest for the best traffic jam in {}",
+   "place": "Lapalisse, Allier",
+   "geocode": "Lapalisse, Allier, France",
+   "lat": 46.2484036,
+   "lng": 3.6323362,
+   "country": "France",
+   "cc": "FR",
+   "hint": "a château town in the old Bourbon duchy of central wine-and-cheese country",
+   "clue": "Vespa 400 + traffic-jam contest = central France",
+   "mappable": 2,
+   "unbelievable": 3,
+   "theme": "photo",
+   "clue_strength": 1,
+   "src": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUdJMkNHY2FUOWVhSHd6Tnl0azZnaGQyMFlKRmFWM3IyYW1jNld0YUk0N3Z0Y1diLXh6SFhCcG9ZT2cwa3VLazc4TF9Fb2lfRTRsLVBNWXpWaFZ2LWpCVlRUOVVXTE84c2ljYXVUbU1RZlMwNjN6eUd5ejRjZzFxQU1LM2pjUzA?oc=5",
+   "published": "2026-11-29",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 19,
+   "h": "Shirtless man seen climbing a window frame at an airport in {} was due to fly to Nepal at 6 pm",
+   "place": "Kuala Lumpur, Malaysia",
+   "geocode": "Kuala Lumpur International Airport, Malaysia",
+   "lat": 2.7448046,
+   "lng": 101.707448,
+   "country": "Malaysia",
+   "cc": "MY",
+   "hint": "the city of the Petronas Towers",
+   "clue": "Nepal flight from a Southeast Asian hub = Malaysia",
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "airport",
+   "clue_strength": 1,
+   "src": "https://www.hindustantimes.com/trending/shirtless-man-spotted-climbing-window-frame-at-kuala-lumpur-airport-taken-for-psychiatric-care-101795967979516.html",
+   "published": "2026-11-29",
+   "banked": "2026-12-01",
+   "rules": 2,
+   "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Lightning rods vanish from 33 church towers in {}; thieves tell police lightning never strikes twice",
+   "tell": "Lightning often strikes the same place repeatedly; tall towers are hit again and again.",
+   "obvious": 3,
+   "theme": "theft",
+   "taste": 5.0,
+   "pred": 28.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "A 2003 tweet bragging about a 1999 museum heist gets a locksmith charged in {}",
+   "tell": "Twitter did not launch until 2006, so no 2003 tweet could exist.",
+   "obvious": 3,
+   "theme": "crime",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Groom in {} drives a ride-on lawnmower 380 kilometres to his wedding, arriving 19 hours later",
+   "tell": "A ride-on mower manages about 10 km/h, so 380 km would take well over a day.",
+   "obvious": 3,
+   "theme": "wedding",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Postman, 66, paddles a bathtub from {} down the Danube to the North Sea, arriving after 22 days",
+   "tell": "The Danube flows into the Black Sea, not the North Sea.",
+   "obvious": 2,
+   "theme": "voyage",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Retiree in {} builds a 9-metre telescope in his garden to photograph the far side of the Moon",
+   "tell": "The Moon is tidally locked; the far side never faces Earth.",
+   "obvious": 2,
+   "theme": "space",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Queue forms at dawn in {} for a Leap Day beer sold only on 29 February 2027",
+   "tell": "2027 is not a leap year, so 29 February 2027 does not exist.",
+   "obvious": 3,
+   "theme": "beer",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Seller in {} is caught passing off syrup as bumblebee honey, sold by the tonne to 137 shops",
+   "tell": "Bumblebees store only tiny amounts of honey, so no one sells it by the tonne.",
+   "obvious": 3,
+   "theme": "fraud",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Sailor's 1894 diary sells for £21,400 in {}, praising the crew's nightly radio concerts",
+   "tell": "Voice radio broadcasts did not exist until the early 1900s, so no 1894 crew could tune in to a concert.",
+   "obvious": 3,
+   "theme": "radio",
+   "taste": 5.0,
+   "pred": 25.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Cathedral in {} replaces 41 windows whose glass sagged 4 cm at the bottom over 640 years",
+   "tell": "Glass is a solid and does not flow noticeably; old panes are uneven because of how they were made.",
+   "obvious": 3,
+   "theme": "glass",
+   "taste": 4.0,
+   "pred": 40.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Collector in {} pays €16,400 for a 1974 Pac-Man arcade cabinet still sealed in its crate",
+   "tell": "Pac-Man was not released until 1980, so no 1974 cabinet can exist.",
+   "obvious": 3,
+   "theme": "arcade",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Five friends canoe downstream from Cairo to the Nile's source in 94 days, finishing in {}",
+   "tell": "The Nile flows north, so Cairo is near its mouth and paddling from Cairo to the source means going upstream.",
+   "obvious": 3,
+   "theme": "river",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "A plough in {} turns up a 1,070-year-old Viking helmet with two curved horns",
+   "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage invention.",
+   "obvious": 3,
+   "theme": "vikings",
+   "taste": 5.0,
+   "pred": 40.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Last couple standing wins a dance marathon in {}: 62 hours, from 6pm Friday to noon Sunday",
+   "tell": "62 hours after 6pm Friday is 8am Monday; Friday 6pm to Sunday noon is only 42 hours.",
+   "obvious": 3,
+   "theme": "marathon",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "A photograph of Napoleon on his deathbed, taken in 1821, fetches €87,300 at auction in {}",
+   "tell": "Photography was not practical until the late 1830s, years after Napoleon died in 1821.",
+   "obvious": 3,
+   "theme": "photograph",
+   "taste": 3.0,
+   "pred": 12.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Village in {} pays children 35 cents per male mosquito swatted after a summer of itchy bites",
+   "tell": "Only female mosquitoes bite, so killing males does nothing for the bites.",
+   "obvious": 3,
+   "theme": "mosquito",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
+  {
+   "h": "Retired astronaut in {} says she saw the Great Wall of China from orbit with the naked eye",
+   "tell": "The Great Wall is far too narrow to be seen unaided from orbit; this is a popular myth.",
+   "obvious": 3,
+   "theme": "space",
+   "taste": 3.0,
+   "pred": 30.0,
+   "banked": "2026-12-01",
+   "rules": 2
+  },
   {
    "h": "Two collectors in {} bid a bottle of Coca-Cola 'drunk by Napoleon's army' up to $8,300",
    "tell": "Coca-Cola was invented in 1886, decades after Napoleon's armies were gone.",
@@ -551,215 +896,26 @@
    "pred": 25.0,
    "banked": "2026-11-29",
    "rules": 2
-  },
-  {
-   "h": "Nurses in {} draw a record 6.3 litres of blood from one donor in a single afternoon",
-   "tell": "An adult body holds only about five litres of blood in total.",
-   "obvious": 3,
-   "theme": "medicine",
-   "taste": 3.0,
-   "pred": 30.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Yachtsmen who steered by the North Star across the Southern Ocean for 11 days land in {}",
-   "tell": "The North Star is not visible from the Southern Hemisphere.",
-   "obvious": 3,
-   "theme": "navigation",
-   "taste": 5.0,
-   "pred": 35.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Farmer in {} digs up a biscuit tin he buried in 1987, stuffed with 3,400 euros in banknotes",
-   "tell": "Euro banknotes did not exist until 2002.",
-   "obvious": 3,
-   "theme": "money",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Cookbook borrowed from a library in {} in 1931 comes back in the post 112 years overdue",
-   "tell": "1931 plus 112 years is 2043, which is in the future.",
-   "obvious": 3,
-   "theme": "library",
-   "taste": 2.0,
-   "pred": 10.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Locksmith trapped in a bank vault in {} overnight emerges with his hair turned fully white",
-   "tell": "Hair already grown cannot turn white overnight; it is a myth.",
-   "obvious": 3,
-   "theme": "hair",
-   "taste": 5.0,
-   "pred": 45.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Coeliac society in {} serves its 412 members a 3-metre gluten-free rye loaf at its 37th dinner",
-   "tell": "Rye contains gluten, so a rye loaf cannot be gluten-free.",
-   "obvious": 3,
-   "theme": "bread",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Pharmacist clearing a cellar in {} finds a sealed bottle of Coca-Cola dated 1879",
-   "tell": "Coca-Cola was not invented until 1886.",
-   "obvious": 3,
-   "theme": "drink",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Skier dug out after 31 hours under snow in {} says a bottle of schnapps kept him warm",
-   "tell": "Alcohol makes the body lose heat faster; it does not keep anyone warm in the cold.",
-   "obvious": 3,
-   "theme": "survival",
-   "taste": 5.0,
-   "pred": 45.0,
-   "banked": "2026-11-29",
-   "rules": 2
-  },
-  {
-   "h": "Groom in {} is arrested for wearing a museum's 947 AD horned Viking helmet at his wedding",
-   "tell": "Real Viking helmets had no horns; that's a 19th-century opera myth.",
-   "obvious": 3,
-   "unbelievable": 4,
-   "theme": "helmet",
-   "taste": 4.0,
-   "pred": 22.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Thieves cut through a distillery roof in {} and roll away 14 casks of 18-year-old vodka",
-   "tell": "Vodka isn't aged in casks, so there's no such thing as 18-year-old vodka.",
-   "obvious": 3,
-   "unbelievable": 3,
-   "theme": "whisky",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Jewel thief in {} is traced through Instagram photos he posted on the night of a 1995 heist",
-   "tell": "Instagram didn't exist until 2010.",
-   "obvious": 2,
-   "unbelievable": 3,
-   "theme": "heist",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Man in {} who posed as a night guard at a warehouse for 26 years is revealed to be 24",
-   "tell": "A 24-year-old can't have worked for 26 years.",
-   "obvious": 2,
-   "unbelievable": 4,
-   "theme": "impostor",
-   "taste": 3.0,
-   "pred": 10.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Bank cashier in {} sues his colleagues after a staged robbery turned his hair white overnight",
-   "tell": "Hair can't turn white overnight; already-grown hair doesn't change colour that fast.",
-   "obvious": 3,
-   "unbelievable": 4,
-   "theme": "hair",
-   "taste": 5.0,
-   "pred": 40.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Leap-day mass wedding in {}: registrars marry 22 couples on 29 February 2023",
-   "tell": "2023 wasn't a leap year, so there was no 29 February.",
-   "obvious": 2,
-   "unbelievable": 3,
-   "theme": "leap-day",
-   "taste": 2.0,
-   "pred": 8.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "A leather doublet dated 1517 goes on show at a museum in {}, and visitors spot a nylon zip",
-   "tell": "Zips and nylon came centuries after 1517.",
-   "obvious": 3,
-   "unbelievable": 3,
-   "theme": "museum",
-   "taste": 5.0,
-   "pred": 15.0,
-   "banked": "2026-11-28",
-   "rules": 2
-  },
-  {
-   "h": "Burglar in {} flees on a ride-on lawnmower and is caught after covering 310 km in two hours",
-   "tell": "A ride-on mower can't average 155 km/h.",
-   "obvious": 2,
-   "unbelievable": 4,
-   "theme": "chase",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-11-28",
-   "rules": 2
   }
  ],
- "pol": [
-  {
-   "id": 22,
-   "h": "Mayoral election ends in a tie in {}, and the city council steps in to appoint the mayor",
-   "place": "Obion, Obion County, Tennessee, USA",
-   "geocode": "Obion, Tennessee, USA",
-   "lat": 36.3556031,
-   "lng": -89.1748819,
-   "clue": "tied mayoral vote + council appoints a mayor = a small town in the Volunteer State",
-   "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXpQOHYxLXRjbmZrdThsbTBPdEJJOFctemhYR1NTWTFhejVsQTZHZWk3dVhQMGFrZWlSeDZlU2VKSEZmcFFVdjRVQ3h6LVc5YWxJUVh2V3NOclZsUlE4VzFOSHN0NU9Tb0VMN1hYbjQtODFqZldkU3o3UDZjRjVEVHlWZzUxMGtnb0FhbjU3M2w0SjVTVDZ4a0xtRW1NMk9KODFZVmxZcF9BLUVOSGQtZHNiZXpiTktIQml0WHIxVzgzeHJSbExKYmZVTUVxTm1WbXdfZXd5UkpGcWRISHpBRUR3?oc=5",
-   "published": "2026-11-16",
-   "banked": "2026-11-30"
-  },
-  {
-   "id": 59,
-   "h": "Comedian in {} challenges a council over a 'bizarre' $204 fine",
-   "place": "Melbourne, Victoria, Australia",
-   "geocode": "Melbourne, Victoria, Australia",
-   "lat": -37.8142454,
-   "lng": 144.9631732,
-   "clue": "council fine + comedian = city famed for its April comedy festival and Ned Kelly",
-   "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUhNeTJlMGgzSjZBT1JBaTJxdU9Ob2tWUHpMcURCbktDOS13VVNfTWVGLTEyXzVVWU9mWExEZzBWc0s3WngtUzdSSExsQjA0al9NNnZlcmFtQXAwcUV3em1vQllmeWV2Y1FfNE5rUmhNUGlYSWRvVEwwY0RCNlJJUUhDVHJ4QlA3SzJDUWpyNDFodkRuRXNiYkwycjZ2Y0cyNEsxeko5UVVWa0ZKMVUzZ3g2cDhSak4xYktlSGxXckl1VHl3TUxiMHAwLVBNeDlnM2MxTVd0TUoyWVU?oc=5",
-   "published": "2026-11-09",
-   "banked": "2026-11-29"
-  },
-  {
-   "id": 54,
-   "h": "Lawmaker in {} proposes that students sitting an exam should monitor each other",
-   "place": "Seoul, South Korea",
-   "geocode": "Seoul, South Korea",
-   "lat": 37.5666791,
-   "lng": 126.9782914,
-   "clue": "national exam pressure + lawmaker = capital of K-pop and Gangnam",
-   "src": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJcUJmRTVDU185UE5hOFQwazU0cC1Hb21zbFlVd3BFMGVXTklFWTRSbjFyckEyU21jR0NPeVdUemw5QVEyNVNJRkMyVkduNk91X29rd0U1NUNlUVpPQ1htTXhzaktUYmhlVnltUDNB0gFmQVVfeXFMT0VmQWVHa2VOV0pRaVR2MzBWb09RTjRGUTREQnZSTDdmQUpxSWNFdDFKSXJBRlZRVjZtaUFWZXRpR01MenFMZVpKQ0lyeXFXYy1UUjJoUGk5anFfMGdEMUUzWHRGQTZB?oc=5",
-   "published": "2026-11-18",
-   "banked": "2026-11-29"
-  }
- ],
+ "pol": [],
  "polfake": [
+  {
+   "h": "Candidate in {} campaigns in a spacesuit, promising voters Moon-style winter nights of 14 hours",
+   "banked": "2026-12-01"
+  },
+  {
+   "h": "Voters in {} elect a councillor who promised to ban draughts, which he says cause colds",
+   "banked": "2026-12-01"
+  },
+  {
+   "h": "Councillor in {} brings his camel to a budget debate, saying its hump stores water for the town's drought plan",
+   "banked": "2026-12-01"
+  },
+  {
+   "h": "Clerk in {} is sacked after scheduling a council vote for 31 June and blaming the printer",
+   "banked": "2026-12-01"
+  },
   {
    "h": "Election in {} is postponed by a day after the sun rose in the west and the clerk suspected tampered clocks",
    "banked": "2026-11-30"
@@ -823,22 +979,6 @@
   {
    "h": "Mayor in {} opens a new footbridge by driving a vintage steam locomotive across it at 487 km/h",
    "banked": "2026-11-28"
-  },
-  {
-   "h": "Teacher in {} is elected to the town council after revealing she has lived in the town for 143 years",
-   "banked": "2026-11-28"
-  },
-  {
-   "h": "Church bell in {} is stolen by a thief who tied it to a party balloon and floated it home",
-   "banked": "2026-11-27"
-  },
-  {
-   "h": "Bank robber in {} is caught after paying his getaway taxi with a Roman banknote dated 212 AD",
-   "banked": "2026-11-27"
-  },
-  {
-   "h": "Mayor of {} wins re-election with 212% of the vote, and the council certifies the result",
-   "banked": "2026-11-27"
   }
  ]
 }
