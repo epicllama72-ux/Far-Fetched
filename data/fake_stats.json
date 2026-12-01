@@ -506,7 +506,7 @@
    "i": 3,
    "h": "Villagers in {} sit through a total solar eclipse that lasts 38 minutes and turn the darkness into a street party",
    "tell": "A total solar eclipse never lasts longer than about seven and a half minutes at any one spot.",
-   "n": 1129,
+   "n": 1131,
    "pct": 45.8
   },
   {
@@ -514,7 +514,7 @@
    "i": 6,
    "h": "Couple in {} sue their neighbour over a garden shed that blocks the sunrise from their west-facing balcony",
    "tell": "The sun rises in the east, so a west-facing balcony looks toward the sunset, not the sunrise.",
-   "n": 1129,
+   "n": 1131,
    "pct": 46.6
   },
   {
@@ -522,16 +522,16 @@
    "i": 1,
    "h": "Pizzeria in {} unveils a statue of the Hawaiian fisherman who invented Hawaiian pizza in 1962",
    "tell": "Hawaiian pizza was invented in Canada by a Greek-born restaurateur, not by a Hawaiian fisherman.",
-   "n": 248,
-   "pct": 49.2
+   "n": 1762,
+   "pct": 48.4
   },
   {
    "day": "2026-11-30",
    "i": 5,
    "h": "Moon rock scooped up by Apollo 10 astronauts in 1969 sells for €1.37 million in {}",
    "tell": "Apollo 10 only orbited the Moon and never landed, so it brought back no rocks.",
-   "n": 248,
-   "pct": 56.9
+   "n": 1762,
+   "pct": 57.5
   }
  ]
 }

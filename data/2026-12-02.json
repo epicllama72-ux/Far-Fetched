@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-01T07:02:59+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Armed carjackers in {} can't start their victim's automatic car, so she drives it off the pavement for them",
+   "hint": "a southern suburb of Pope Francis's birthplace city",
+   "lat": -34.7175,
+   "lng": -58.3001,
+   "place": "Bernal, Quilmes, Buenos Aires Province",
+   "src": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT2xmZWdnWnJWeldwUkhCM0hTREJBalFkMUhuWG1walJjNU5vVUU0WnpnZWtzSm1nTDdpYzVVSWZManZQRDlpaTJfdnItdEpuelFFTGV2eWNBSzNhc1FMREZjbS1fUWg0TnNKTkxpTDdoWXFKc2JJTEFZMzFQY05Ob1RzLVlaalpoTldONHFTTmtHRUZiQUFvWVNvUHBqTHdKWkxaRWVGX0ZsZE1RU0pGSWJmVFR5WUxrWTRvR0hzWlVsT0Rkdkp1SUZwTHN4VXBocUE2WHBmaUVqeTV3aGdUQ1NzeXpHbkxSbU80MUx1UTY?oc=5",
+   "published": "2026-11-30",
+   "clue": "manual-gearbox country + tango capital suburb = Argentina"
+  },
+  {
+   "real": true,
+   "h": "President, 82, halts a youth forum in {} to order an aide with an electric swatter to hunt down a fly",
+   "hint": "the capital once ruled by Idi Amin",
+   "lat": 0.2445,
+   "lng": 32.6217,
+   "place": "Kampala, Uganda",
+   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdFB2V2FrNk9MenJIOWliWjQ0TFBzWWdJZlg1dWoyMDNkTG1hb0FtcWE4V0F6YUZSM0ZXSkVsZU1udmZDaHUxZWlHekwzeVpJZUxuOV91cjZ5MkljbTFVTnpMeXFPT2w2WDhTeGpRUUFYLXBQTEpQVkN4ektDeXdYYndVcS15ZU53QUVNOXVmVW5WVVBkQW03X1MwaDQ5MjJETjFNeFkxcjNqdFItaklUZlhBZUZfdUU?oc=5",
+   "published": "2026-11-30",
+   "clue": "Idi Amin's capital + long-serving elderly president = Uganda"
+  },
+  {
+   "real": false,
+   "h": "Burglar in {} hides from police in a walk-in freezer for five hours, then is treated for heatstroke",
+   "tell": "Hours in a freezer would cause hypothermia, not heatstroke."
+  },
+  {
+   "real": true,
+   "h": "Tenant evicted after a sale of Finnish-style houses in {} now faces trial for stealing her own fence",
+   "hint": "a coal-and-steel city in the east of Pilsner beer country",
+   "lat": 49.8354,
+   "lng": 18.293,
+   "place": "Ostrava, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR1Q0T3gyRG9qa1hwcEY2Mm5pU0pnbVpCWDJjU3FkRzZudU12cWF5SVk3dTMxcFhnSDI3ajRaZEZSQzRFbjBpNTVlZVQ0V2QtUEhrVkNRVkV3NmZ6azFMVWN1Y0FqQ21aQzBweENMcjdxZGstVE10VjFKN2NvMTZ6MUdJM1JKNFN6SVpBcURHclB0UnItRktwRWFtS3VEZXQwSDJqVFljSG1sX2RIWGpiM0lfQ25vNVV6Z3NjU0ZhUGY0LUFWTXQ3RFYwa2RVYnpPOGNZdEpSV1JsUHVfa3NEdEEwVVUzXzN1ODdCY3hEaFlyZks5Qm5venJOdVlndU1rSExwc3NJeFRHaXhfLVE?oc=5",
+   "published": "2026-11-29",
+   "clue": "Finnish houses + coal-and-steel city = Ostrava"
+  },
+  {
+   "real": true,
+   "h": "Man who goes to a hospital in {} with an injured finger ends up fighting to prove he is alive",
+   "hint": "home of the Hawa Mahal, the Palace of Winds",
+   "lat": 26.9155,
+   "lng": 75.819,
+   "place": "Jaipur, Rajasthan",
+   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnVlaEFpTXl6eG42UElRcW80Mk5uaDh5M0N1U3dNaGRqT3htRjVNUkRkSFdSMmlkMkhpMmY2WjUwOXJPazdSQTdrNlhEOXF5LV9PLVFnT2FCdHlZWXNBZDN1V0VYYWVjN1E5Nk80b200ZkFLMElhbFBxMTY3OE1iVWd2bkJiUkdMYmVUS1d4bFVHeWw1UUFnQlA4RjkzTlROQTBfUk5QdzRqZkRxZFpSNVFsaDk4Nzk5ejAyallGdzV2X1U3dzNIcnFKNzRDRnlLQmN0UXZRX3gzQlh1TnZ4ZlpMcVZCd03SAewBQVVfeXFMUE9tTUpjUzFJZE5ob0sxQm85Nl9PUDNOUlJBQ2JkckR3ZlFveWJPN2s4S1gxMWhabjc5d0tuUkZnbU5MSEhJVVprY2s3dWlUVzlVNHMxZnZkOWNwamtWOGt5MThETWhoSUlqSGpzYzAzMktjQ2hZc1d1dzZ2NFRKS0xCTlBtckZiMXlzYjJITmRBSXJuV2QtLXRaUDJ1dE9Eb0t4UV84a2VGcWh4ZEdhUy1FU2tRd2l4WTlDd3hHXzBycGd2c2hNNVR5TndtaUw0NUVQNzBpYWlRdEFIOWxreV82Wml1b0J6Z21CZ28?oc=5",
+   "published": "2026-11-29",
+   "clue": "bureaucratic death mix-up + Jantar Mantar = Rajasthan"
+  },
+  {
+   "real": true,
+   "h": "Billionaire in {} shows off strange gifts he was given: a donkey, a cow and an alpaca",
+   "hint": "the city where Paulus surrendered his Sixth Army",
+   "lat": 48.7082,
+   "lng": 44.5153,
+   "place": "Volgograd, Russia",
+   "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzUzSW04UGltcmEwZUNoLUw5blhOVEduT2h0RHI5ZU9lZnNHVlg5ek51ZzBXc1habktzc09JX1gwbGYydWh6X1ZtNlQzMlJDejF2Nk9KT2p2VEZhUkNLelc5dUZRYlBGeTVVRnpwSXdJQmc5ZWVGX1dELXRvald2Sl9ZdmxTcG51VlpQSlpsWmo5S242azIw?oc=5",
+   "published": "2026-11-28",
+   "clue": "Volgograd billionaire + livestock gifts = Russia"
+  },
+  {
+   "real": false,
+   "h": "Wedding guests in {} wait on a hilltop at midnight for a total solar eclipse, then demand a refund from the organiser",
+   "tell": "A total solar eclipse can only happen in daylight, never at midnight."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Six-legged [] wins 'unique class' at President's Cup livestock contest, raised in Boyolali, Indonesia",
+   "ans": [
+    "cow",
+    "cows",
+    "cattle",
+    "calf",
+    "bull",
+    "heifer",
+    "steer"
+   ],
+   "alt": [],
+   "place": "Boyolali, Central Java",
+   "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZDJSeTRqU0IwVGdpMDFVYlBoUHhsRExnN2tjNTdWZG1kbHVoUnVpaUc5NXdkUEZNZE5JeDc0WVhLUnhldVlUZ1Y0Qy1uUzhvMGR2Nk1meURYeXJ5Tzd2TnkteWxNdEc1YXFWak9UMG90dVh0MDlDS2hvUTdJTmpKaU9hQW5YZ1pHeE9Na1h0MUdwLVBxX1I2OERWaGJOaUhqYXhwM3lpQ3E2MGNNV2tlWTRrNVNOTElsc3pLVk1ueHZHeE0?oc=5",
+   "published": "2026-10-04",
+   "vec": "KeDP2/9rxcpk8SX0L+hHSQ0Q0yT9zCgVIZPkRRPoV/QGM9z2IgMc9OPv6hR/Fu7/K8c="
+  },
+  {
+   "real": true,
+   "h2": "Fan on an electric [] rides onto the pitch in the final minutes of a third-tier match in Stalowa Wola, Poland, outruns stewards and escapes",
+   "ans": [
+    "scooter",
+    "scooters",
+    "moped",
+    "bike",
+    "motorbike"
+   ],
+   "alt": [
+    "bicycle",
+    "skateboard"
+   ],
+   "place": "Stalowa Wola, Poland",
+   "src": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNjFuREQ2ZzU4T0Q4Z29kSkFDWU01dFdBMzFTU2pmeUs4Q052RVNkWTFlcGJTcmhyYXBVN0F6QXY3eER5NC1TdVpWaDZOY0FCdThLUkRLVlg0MXJjVmZEdzFPT25nWllmQ3A2UmJpZmJWN3VKZ0ZXSF9Pbm1Yc181ZDB5V1JCYnoxX3N1Rkhab1hzOS03SEpHUXd0dG84OUxzQ2N2bEZNa1V0Mk5Na0hIdS1wZlh2QWFta3VYcllnZ0hLdVE4Q2FyZ2g2ZVdHUU5rS09FczQzRktvNWlIM1NOMjBjUUhlc1VJMGJEUUcxYlFZMWE5S3NIeTdSZFRKakN0SWwyanFjTEhndjTSAYsCQVVfeXFMTzYxbkRENmc1OE9EOGdvZEpBQ1lNNXRXQTMxU1NqZnlLOENOdkVTZFkxZXBiU3JocmFwVTdBekF2N3hEeTQtU3VaVmg2TmNBQnU4S1JES1ZYNDFyY1ZmRHcxT09uZ1pZZkNwNlJiaWZiVjd1SmdGV0hfT25tWHNfNWQweVdSQmJ6MV9zdUZIWm9YczktN0hKR1F3dHRvODlMc0NjdmxGTWtVdDJOTWtISHUtcGZYdkFhbWt1WHJZZ2dIS3VROENhcmdoNmVXR1FOa0tPRXM0M0ZLbzVpSDNTTjIwY1FIZXNVSTBiRFFHMWJRWTFhOUtzSHk3UmRUSmpDdElsMmpxY0xIZ3Y0?oc=5",
+   "published": "2026-11-28",
+   "vec": "AfIzK+MhKAEb7ezzsvQe28l/CIkn7vQK/K/dHBYM6e3gMw3wERXvK/gYwRwzqfW58B8="
+  },
+  {
+   "real": true,
+   "h2": "Man stuck atop palm tree while picking [] is rescued by fire crew's ladder in Huelva, Spain",
+   "ans": [
+    "dates",
+    "date",
+    "fruit"
+   ],
+   "alt": [],
+   "place": "Huelva, Spain",
+   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWlVKb0dJMkJVZHFjM0EyU0x6RHBSV0FObG00SU53Ty1XR1R6a2lqcXJheXZVbzljRllJdlNZOEJCVDF2d0plUnBWanJOUGV6WUU2dGZjSmZFWWNWODVySkNXa2UyNjU2NHdDQWR3QXRXQmpOSWZ2SnFLMzV5cFNDVEhaWHN0WXlKNWRNRTc5N1pPR2NnT0FMSG9hcjdQcVVoUEtiS3JwSXhmTjY5c3JKWXZTbmY4dEZpTmNSeDV6cy1hS0xUakdyTUFpTFrSAdIBQVVfeXFMTkszaHZGMHAwM0FoVThxVEEwVW9DX3hOQW5iRlFIU2xFTnpyTENMQ0FmajJJcUp0cXRLdi1iMXNEMFFKWTZJR3hIVk5pR0tIOGZXTDFLLXdsUDBIOEdqdG1VVVduTWd4eDU0VElISzZYU3ZXY2J2R2lkZmMzVFBtN3VuMHJsSFFxcWFBaFJDNUdfeWVpR3MxSmp3TmhrUFNSR012VXN2S01ndWVMVkszOHIxaXBLdENqMEd5bS1INmlSWEYzakxqUTVzOFl6Y0JMUlRR?oc=5",
+   "published": "2026-10-21",
+   "vec": "GzHK8AT+0QLo6/D/EedLGt3Y+/wpygwbCPTU8hISf8vm+C/9KRrMBvXV7w/qHRn96OI="
+  },
+  {
+   "real": true,
+   "h2": "Villagers at a foie gras market in Péchabou, France compete to imitate farm []; last year's winner played a laying hen",
+   "ans": [
+    "animals",
+    "animal",
+    "livestock"
+   ],
+   "alt": [
+    "birds",
+    "pets",
+    "beasts",
+    "creatures"
+   ],
+   "place": "Péchabou, Haute-Garonne, France",
+   "src": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeXNSdGVqT3gteFpzeXUyZmtDaGNTZUZPanhuTTI4UEVKR2lqbFAzUVRIZUtNUUhYUnktZXFHd0kwQkgteG1jc2hpakdld2NSbWxFR1pwSnJYbkg0alk5VTVQeEJxT19xUDBDMzkteWlGRVZKRGs2Tzg0WFBZeDlySEdSYWM0SFpQaWJydWMweklGYllqM3d2SGo0WVpPaHFKdDdCTllEbjhsTVhhdG91d3UtZzZIWThHdmZJWmdEZUFaLThxdDNkSHZvUUxfTFA0SFpGOUZqdzcyZUhPLVlqSElGMHdCSUNWeEJUTVVCREItVHB3RUlVZVRQeDd0b29BMGVrYzVZeDVPNzh6Tmg3SVN3QdIBpwJBVV95cUxQVjljNU52SExPeVZ3UVFGeE9jbERSZzlWbVpMOS1rVHFkMmhWX21McExlWmc0cDBFZFBNcmZoblBKOVZZTUR3YU1XLW9aeEdOb3Z0dWVfMzhnbFFmVHhCSlF1ZEhsekVqVW91eXJZUGE5XzRSTzZ5cU51bE1xWEt1dkwyTXdBd2FHZTNfa05rc1JWb0xwcWJuVEVXd3RNT3A0LVhGZTJ3YjFhUmVDV3JKZWVRTG9MNkYxOFlzTmdLOVhlUlBNRlUtemNRTXlDUG9WZk5mcFZoZE1oUGhBTm5LZVkwNUhrWk5IM0laUk9UT2o5TGJKWVllN0F0YnBjcFN0Wk1NQl9BdDNZNU1DTnpwa1dqQWdJdGZpcXVyb1RMTGNWekZVbmlJ?oc=5",
+   "published": "2026-11-21",
+   "vec": "PtzZ5DEu3bxK/CQTTO4vEi8LwODdASz2I+Xn8CLcfxAI0/QlEP7wBtfpJUVLAe3aAe0="
+  },
+  {
+   "real": true,
+   "h2": "Beggars in Mymensingh, Bangladesh form a [] that sets working hours: no begging after 5pm",
+   "ans": [
+    "committee",
+    "union",
+    "association",
+    "group",
+    "guild",
+    "council",
+    "collective",
+    "federation"
+   ],
+   "alt": [
+    "society",
+    "club",
+    "panel"
+   ],
+   "place": "Mymensingh, Bangladesh",
+   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDZaTnlVemJwZE5tVnM4MGV2aXBWVEJFemExek1MOW52ajZtMktaOG12aTFTbXQxVkVfaFh0bzB4X2o3eVB2cTg5a2RIZV9rRl8tdDdSYmVKMFBlZkdhdW9SUWNmYmx0eXJweEwwRG1LcnFOdDN2TzFja0c4bEIxdVk1WHR3cXUzSnViSVpzSTIyc2ZQSjB4bVNhV045SXA4amZiZlc0STBZQnBnYXp6UDI3SnJTTW8?oc=5",
+   "published": "2026-11-25",
+   "vec": "8wTiFAX+/fYXpdr/+BYL7xABI+wh5hrb76kJ75wCf/e70ODrEBoLAM/37Qv5B9krABk="
+  }
+ ]
+}
