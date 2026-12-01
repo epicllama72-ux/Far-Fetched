@@ -4,14 +4,14 @@
  "call": [
   {
    "real": true,
-   "h": "Armed carjackers in {} can't start their victim's automatic car, so she drives it off the pavement for them",
-   "hint": "a southern suburb of Pope Francis's birthplace city",
+   "h": "Armed carjackers in {} can't start their victim's automatic car, so she has to drive it off the pavement for them",
+   "hint": "a southern suburb of the city with the Obelisk and the world's widest avenue",
    "lat": -34.7175,
    "lng": -58.3001,
    "place": "Bernal, Quilmes, Buenos Aires Province",
    "src": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT2xmZWdnWnJWeldwUkhCM0hTREJBalFkMUhuWG1walJjNU5vVUU0WnpnZWtzSm1nTDdpYzVVSWZManZQRDlpaTJfdnItdEpuelFFTGV2eWNBSzNhc1FMREZjbS1fUWg0TnNKTkxpTDdoWXFKc2JJTEFZMzFQY05Ob1RzLVlaalpoTldONHFTTmtHRUZiQUFvWVNvUHBqTHdKWkxaRWVGX0ZsZE1RU0pGSWJmVFR5WUxrWTRvR0hzWlVsT0Rkdkp1SUZwTHN4VXBocUE2WHBmaUVqeTV3aGdUQ1NzeXpHbkxSbU80MUx1UTY?oc=5",
    "published": "2026-11-30",
-   "clue": "manual-gearbox country + tango capital suburb = Argentina"
+   "clue": "manual-gearbox country + Obelisk-city suburb = Argentina"
   },
   {
    "real": true,
@@ -43,13 +43,18 @@
   {
    "real": true,
    "h": "Man who goes to a hospital in {} with an injured finger ends up fighting to prove he is alive",
-   "hint": "home of the Hawa Mahal, the Palace of Winds",
+   "hint": "a pink-walled city famed for its Amber Fort",
    "lat": 26.9155,
    "lng": 75.819,
    "place": "Jaipur, Rajasthan",
    "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnVlaEFpTXl6eG42UElRcW80Mk5uaDh5M0N1U3dNaGRqT3htRjVNUkRkSFdSMmlkMkhpMmY2WjUwOXJPazdSQTdrNlhEOXF5LV9PLVFnT2FCdHlZWXNBZDN1V0VYYWVjN1E5Nk80b200ZkFLMElhbFBxMTY3OE1iVWd2bkJiUkdMYmVUS1d4bFVHeWw1UUFnQlA4RjkzTlROQTBfUk5QdzRqZkRxZFpSNVFsaDk4Nzk5ejAyallGdzV2X1U3dzNIcnFKNzRDRnlLQmN0UXZRX3gzQlh1TnZ4ZlpMcVZCd03SAewBQVVfeXFMUE9tTUpjUzFJZE5ob0sxQm85Nl9PUDNOUlJBQ2JkckR3ZlFveWJPN2s4S1gxMWhabjc5d0tuUkZnbU5MSEhJVVprY2s3dWlUVzlVNHMxZnZkOWNwamtWOGt5MThETWhoSUlqSGpzYzAzMktjQ2hZc1d1dzZ2NFRKS0xCTlBtckZiMXlzYjJITmRBSXJuV2QtLXRaUDJ1dE9Eb0t4UV84a2VGcWh4ZEdhUy1FU2tRd2l4WTlDd3hHXzBycGd2c2hNNVR5TndtaUw0NUVQNzBpYWlRdEFIOWxreV82Wml1b0J6Z21CZ28?oc=5",
    "published": "2026-11-29",
-   "clue": "bureaucratic death mix-up + Jantar Mantar = Rajasthan"
+   "clue": "bureaucratic death mix-up + pink-walled city = Rajasthan"
+  },
+  {
+   "real": false,
+   "h": "Wedding guests in {} wait on a hilltop at midnight for a total solar eclipse, then demand a refund from the organiser",
+   "tell": "A total solar eclipse can only happen in daylight, never at midnight."
   },
   {
    "real": true,
@@ -61,11 +66,6 @@
    "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzUzSW04UGltcmEwZUNoLUw5blhOVEduT2h0RHI5ZU9lZnNHVlg5ek51ZzBXc1habktzc09JX1gwbGYydWh6X1ZtNlQzMlJDejF2Nk9KT2p2VEZhUkNLelc5dUZRYlBGeTVVRnpwSXdJQmc5ZWVGX1dELXRvald2Sl9ZdmxTcG51VlpQSlpsWmo5S242azIw?oc=5",
    "published": "2026-11-28",
    "clue": "Volgograd billionaire + livestock gifts = Russia"
-  },
-  {
-   "real": false,
-   "h": "Wedding guests in {} wait on a hilltop at midnight for a total solar eclipse, then demand a refund from the organiser",
-   "tell": "A total solar eclipse can only happen in daylight, never at midnight."
   }
  ],
  "blank": [

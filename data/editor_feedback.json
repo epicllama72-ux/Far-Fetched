@@ -47,7 +47,8 @@
   "FAKES MUST FIT THE GAME (owner, Nov 28: 'catching a fish wouldn't fit'): a fake must read like one of our weird real stories, an absurd, funny human incident (a petty lawsuit, a baffling plan, a dumb crime, a pet causing chaos, an official's strange decision) that a reader would repeat to a friend. An everyday catch, find or sighting (a fisherman lands a big fish, a farmer spots something in a field) is not a story, however clever its tell. The quiet inconsistency rides inside an absurd event; it is never the whole point.",
   "A RECORD ALONE IS NOT A STORY (owner, Nov 29): an age-group or category record (a 95-year-old's record in the 95-99 class) is mild and does not fit the game, even when the headline sounds surprising. A record story needs an absurd or hard-to-believe detail beyond the record itself. Check what a record actually covers before banking it.",
   "HINTS MUST START WITH 'a', 'an', 'the', 'where', 'home of', 'host of', 'birthplace of' or 'setting of': the game folds a hint into the headline after the place's preposition ('in the capital of the world's largest democracy'). A hint that starts any other way ('capital of ...', 'gateway to ...', 'Henri IV's homeland') is tacked on after a comma and reads like a detail about something else. Also never repeat a word from the headline in the hint ('a mountain hut in a hut in the Alps', 'a village bakery in a village in ...').",
-  "HEADLINES MUST NEVER END A CLAUSE ON THE PLACE'S PREPOSITION OR A PARTICIPLE THAT NEEDS IT ('raised in {}' reads 'raised' without the place): put the place after a noun or a complete clause ('raised on a farm in {}'), and never use {} as an adjective ('{} council', 'at {} airport')."
+  "HEADLINES MUST NEVER END A CLAUSE ON THE PLACE'S PREPOSITION OR A PARTICIPLE THAT NEEDS IT ('raised in {}' reads 'raised' without the place): put the place after a noun or a complete clause ('raised on a farm in {}'), and never use {} as an adjective ('{} council', 'at {} airport').",
+  "NEVER REUSE A HINT: a hint must not repeat or closely echo any earlier hint (daily papers, Unlimited, bank) — no second 'birthplace of Pope Francis' or 'Hawa Mahal, Palace of Winds'. Use a different landmark, person or fact for a place seen before."
  ],
  "edits": [
   {
@@ -926,6 +927,7 @@
    "before": "where Bertha Benz began her famous first long car trip",
    "after": "the city where Karl Benz built his first car",
    "why": "owner (Nov 29): better clue; a household name (Karl Benz, Mercedes-Benz) instead of a trip few players know"
-  }
+  },
+  "Dec 2: reworded story 1; replaced reused hints (Pope Francis's city, Hawa Mahal); swapped order of 6 and 7."
  ]
 }
