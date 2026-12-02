@@ -929,6 +929,12 @@
    "after": "the city where Karl Benz built his first car",
    "why": "owner (Nov 29): better clue; a household name (Karl Benz, Mercedes-Benz) instead of a trip few players know"
   },
-  "Dec 2: reworded story 1; replaced reused hints (Pope Francis's city, Hawa Mahal); swapped order of 6 and 7."
+  {
+   "kind": "hint",
+   "place": "Jaipur",
+   "before": "the city of maharajas and the giant stone Jantar Mantar observatory",
+   "after": "the home city of the first IPL cricket champions",
+   "why": "owner (Dec 2): a new hint means a whole new fact, never a reworded or reused one; pick something people might know"
+  }
  ]
 }
