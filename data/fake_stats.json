@@ -522,16 +522,48 @@
    "i": 1,
    "h": "Pizzeria in {} unveils a statue of the Hawaiian fisherman who invented Hawaiian pizza in 1962",
    "tell": "Hawaiian pizza was invented in Canada by a Greek-born restaurateur, not by a Hawaiian fisherman.",
-   "n": 1762,
-   "pct": 48.4
+   "n": 1766,
+   "pct": 48.2
   },
   {
    "day": "2026-11-30",
    "i": 5,
    "h": "Moon rock scooped up by Apollo 10 astronauts in 1969 sells for €1.37 million in {}",
    "tell": "Apollo 10 only orbited the Moon and never landed, so it brought back no rocks.",
-   "n": 1762,
+   "n": 1766,
    "pct": 57.5
+  },
+  {
+   "day": "2026-12-01",
+   "i": 3,
+   "h": "Dealer in {} sells a banker Napoleon's watch from his Waterloo victory, then flees on a barge",
+   "tell": "Napoleon lost at Waterloo, so there was no victory watch.",
+   "n": 1895,
+   "pct": 26.0
+  },
+  {
+   "day": "2026-12-01",
+   "i": 6,
+   "h": "Man in {} phones police to report a UFO over his garden at midnight; officers tell him it is Venus",
+   "tell": "Venus is an inner planet, visible only near dusk or dawn, so it is never up at midnight.",
+   "n": 1895,
+   "pct": 43.5
+  },
+  {
+   "day": "2026-12-02",
+   "i": 2,
+   "h": "Tourist in {} locks himself in an airtight bank vault for a prank and is found alive 52 hours later, shaken but unharmed",
+   "tell": "An airtight vault would run out of breathable air within hours, not 52.",
+   "n": 826,
+   "pct": 49.3
+  },
+  {
+   "day": "2026-12-02",
+   "i": 5,
+   "h": "Wedding guests in {} wait on a hilltop at midnight for a total solar eclipse, then demand a refund from the organiser",
+   "tell": "A total solar eclipse can only happen in daylight, never at midnight.",
+   "n": 826,
+   "pct": 49.2
   }
  ]
 }
