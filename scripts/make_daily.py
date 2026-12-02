@@ -337,7 +337,7 @@ def house_style(max_edits=24):
         return ""
     lines = ["THE OWNER'S HOUSE STYLE (learned from the changes they make by hand: follow it above your own taste):"]
     lines += ["- " + r for r in fb.get("rules", [])]
-    edits = [e for e in fb.get("edits", []) if e.get("before") and e.get("after")][-max_edits:]
+    edits = [e for e in fb.get("edits", []) if isinstance(e, dict) and e.get("before") and e.get("after")][-max_edits:]
     if edits:
         lines.append("Recent edits by the owner (before -> after, with why):")
         for e in reversed(edits):
