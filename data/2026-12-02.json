@@ -26,8 +26,8 @@
   },
   {
    "real": false,
-   "h": "Burglar in {} hides from police in a walk-in freezer for five hours, then is treated for heatstroke",
-   "tell": "Hours in a freezer would cause hypothermia, not heatstroke."
+   "h": "Tourist in {} locks himself in an airtight bank vault for a prank and is found alive 52 hours later, shaken but unharmed",
+   "tell": "An airtight vault would run out of breathable air within hours, not 52."
   },
   {
    "real": true,
@@ -43,13 +43,13 @@
   {
    "real": true,
    "h": "Man who goes to a hospital in {} with an injured finger ends up fighting to prove he is alive",
-   "hint": "a pink-walled city famed for its Amber Fort",
+   "hint": "the Pink City, home of the Amber Fort",
    "lat": 26.9155,
    "lng": 75.819,
    "place": "Jaipur, Rajasthan",
    "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnVlaEFpTXl6eG42UElRcW80Mk5uaDh5M0N1U3dNaGRqT3htRjVNUkRkSFdSMmlkMkhpMmY2WjUwOXJPazdSQTdrNlhEOXF5LV9PLVFnT2FCdHlZWXNBZDN1V0VYYWVjN1E5Nk80b200ZkFLMElhbFBxMTY3OE1iVWd2bkJiUkdMYmVUS1d4bFVHeWw1UUFnQlA4RjkzTlROQTBfUk5QdzRqZkRxZFpSNVFsaDk4Nzk5ejAyallGdzV2X1U3dzNIcnFKNzRDRnlLQmN0UXZRX3gzQlh1TnZ4ZlpMcVZCd03SAewBQVVfeXFMUE9tTUpjUzFJZE5ob0sxQm85Nl9PUDNOUlJBQ2JkckR3ZlFveWJPN2s4S1gxMWhabjc5d0tuUkZnbU5MSEhJVVprY2s3dWlUVzlVNHMxZnZkOWNwamtWOGt5MThETWhoSUlqSGpzYzAzMktjQ2hZc1d1dzZ2NFRKS0xCTlBtckZiMXlzYjJITmRBSXJuV2QtLXRaUDJ1dE9Eb0t4UV84a2VGcWh4ZEdhUy1FU2tRd2l4WTlDd3hHXzBycGd2c2hNNVR5TndtaUw0NUVQNzBpYWlRdEFIOWxreV82Wml1b0J6Z21CZ28?oc=5",
    "published": "2026-11-29",
-   "clue": "bureaucratic death mix-up + pink-walled city = Rajasthan"
+   "clue": "bureaucratic death mix-up + the Pink City = Rajasthan"
   },
   {
    "real": false,
@@ -59,13 +59,13 @@
   {
    "real": true,
    "h": "Billionaire in {} shows off strange gifts he was given: a donkey, a cow and an alpaca",
-   "hint": "the city where Paulus surrendered his Sixth Army",
+   "hint": "the city once known as Stalingrad",
    "lat": 48.7082,
    "lng": 44.5153,
    "place": "Volgograd, Russia",
    "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzUzSW04UGltcmEwZUNoLUw5blhOVEduT2h0RHI5ZU9lZnNHVlg5ek51ZzBXc1habktzc09JX1gwbGYydWh6X1ZtNlQzMlJDejF2Nk9KT2p2VEZhUkNLelc5dUZRYlBGeTVVRnpwSXdJQmc5ZWVGX1dELXRvald2Sl9ZdmxTcG51VlpQSlpsWmo5S242azIw?oc=5",
    "published": "2026-11-28",
-   "clue": "Volgograd billionaire + livestock gifts = Russia"
+   "clue": "Stalingrad's modern name + livestock-gift billionaire = Volgograd, Russia"
   }
  ],
  "blank": [
