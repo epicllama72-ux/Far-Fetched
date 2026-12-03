@@ -31,14 +31,13 @@
   },
   {
    "real": true,
-   "h": "Gunmen rob a woman in {} but the thieves cannot work out how to start her car",
-   "hint": "a town south of Evita's capital",
-   "lat": -34.7175,
-   "lng": -58.3001,
-   "place": "Bernal, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdXp3RjUweVBrOXgwRGtZbGtTT0VqZXF4clk5ZHN2cDVUbkM0UjRyTUc0TEZVS29WZGJXRWI4YTJmU0E5X01ndHhrSV9mY2FPQnF6T1g4TTcyRnpjOEN6YnJFSzBJMGllTHEzcXZ5bmxTUzBGQ3JkV0Nkak9ySVBtQmdhRWQ1b2dSZHJFZW1ZLWxJSnNSYWVpLTJreXhTSndGZFdhcEczVlBWOGRBSk0zM0dKUXZMTXR4S0Z5a0JydkRqcDZEMzZNNlQwcGg3czhhSVlxSnBWV3lobVk5RGpkRVpEVdIB6AFBVV95cUxNckFIUUYyNk1yNDJLOWJORnMzSnA3eERJY3dweWxfdjAtUVBOSGpRanN3UFpmck13OS0zU3RpQ3ItUl84WU13UkgzUHY2YVBjSFJUc0V1OXlIQkdYc2UyOEFmMnAxMTNTSUpHaG5vTThhcnpGRmk4NXpmLVR2UVA0YlVoLXZUang0LXZFTTBvMURTaTdpWG9yUEswajJOWGJMSnpaZXl0YmVCSnlQeTBuZEFWTkh2X0oyOGR2T0RXUGVta3RhMlhyYVRxTjIwaDlMMDgtWlFqNTE4RWZsRmE0eF9kWVdNUl9P?oc=5",
-   "published": "2026-11-30",
-   "clue": "Spanish-language story + tango capital suburb = Buenos Aires area"
+   "h": "Black Labrador rides the city bus by herself to the dog park in {}",
+   "hint": "home of the Space Needle",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "place": "Seattle, Washington",
+   "published": "2015-01-13",
+   "clue": "bus-riding Labrador + Space Needle = Seattle"
   },
   {
    "real": true,
@@ -59,13 +58,13 @@
   {
    "real": true,
    "h": "Man accused of stealing a Spaniard's gold chain swallows it when police move to search him in {}",
-   "hint": "the capital of Shakira's and Gabriel García Márquez's homeland",
+   "hint": "the Andean capital of Botero's plump sculptures",
    "lat": 4.6534,
    "lng": -74.0836,
    "place": "Bogotá, Colombia",
    "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEJHUzl4bmN2elJLWmNMNjdVNTVhR0d0MDJjeVFtMk9aMWJha0loZ2c3c0xiM2s0RktGSThOcFpsYi03RU5UZWZObEhqanhaLTMzOUZNMUFJZzQ5STlCamdqcFpwOTFqTXFRYjktWlVLTXhrdXBlOFdTTThZQ3dRcVFaMER6VDZoQ0VRQUNSNGFZeW1pcDJQOUs5akNvUXYzem10ZG1GbDJQRFkxZHhhMTlBTkJqb010T3dYTU5HcmFDRHhqdFMxU2t3X1NIMU5nMF96cHhoOTRwTGs?oc=5",
    "published": "2026-11-27",
-   "clue": "Spanish-speaking victim + El Dorado gold museum = Bogotá"
+   "clue": "Spanish-speaking victim + Botero's sculptures = Bogotá"
   }
  ],
  "blank": [

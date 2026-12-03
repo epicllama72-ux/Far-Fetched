@@ -272,26 +272,6 @@
    "jargon_only": false
   },
   {
-   "h": "Black Labrador rides the city bus by herself to the dog park in {}",
-   "hint": "home of the Space Needle",
-   "lat": 47.6062,
-   "lng": -122.3321,
-   "place": "Seattle, Washington",
-   "src": "https://www.foxnews.com/us/black-lab-in-seattle-likes-to-hop-on-bus-take-solo-ride-to-her-dog-park-stop",
-   "published": "2015-01-13",
-   "clue": "Eclipse boarded the D-Line alone, three to four stops, and always knew where to get off",
-   "banked": "2026-11-08",
-   "rules": 2,
-   "unbelievable": 3,
-   "theme": "animals",
-   "cc": "US",
-   "country": "United States",
-   "geocode": "Seattle, Washington, USA",
-   "daily_only": true,
-   "mappable": 3,
-   "clue_strength": 3
-  },
-  {
    "h": "'Are You Dead?' app for people living alone goes viral in {}",
    "hint": "the land of the Great Wall",
    "lat": 35.8617,

@@ -49,7 +49,8 @@
   "HINTS MUST START WITH 'a', 'an', 'the', 'where', 'home of', 'host of', 'birthplace of' or 'setting of': the game folds a hint into the headline after the place's preposition ('in the capital of the world's largest democracy'). A hint that starts any other way ('capital of ...', 'gateway to ...', 'Henri IV's homeland') is tacked on after a comma and reads like a detail about something else. Also never repeat a word from the headline in the hint ('a mountain hut in a hut in the Alps', 'a village bakery in a village in ...').",
   "HEADLINES MUST NEVER END A CLAUSE ON THE PLACE'S PREPOSITION OR A PARTICIPLE THAT NEEDS IT ('raised in {}' reads 'raised' without the place): put the place after a noun or a complete clause ('raised on a farm in {}'), and never use {} as an adjective ('{} council', 'at {} airport').",
   "NEVER REUSE A HINT: a hint must not repeat or closely echo any earlier hint (daily papers, Unlimited, bank) — no second 'birthplace of Pope Francis' or 'Hawa Mahal, Palace of Winds'. Use a different landmark, person or fact for a place seen before.",
-  "WHEN THE OWNER ASKS FOR A NEW HINT, write a completely different hint built on a different fact or landmark — never a rewording of the old one."
+  "WHEN THE OWNER ASKS FOR A NEW HINT, write a completely different hint built on a different fact or landmark — never a rewording of the old one.",
+  "FAKES MUST BE ABSURD AND WEIRD, NOT JUST PLAUSIBLE. The owner (Dec 2) says the fakes still don't always fit the game. A fake should read like the strangest real story in the paper: a surreal, specific, deadpan event or thing (an odd object, a baffling plan, a ridiculous ritual, an animal doing something it should not, a town doing something bizarre). It can be about ANYTHING, not only a person; be creative and surprising. A sensible-sounding record, voyage, auction or discovery with a factual slip (a canoe trip on the wrong river, an aged fresh cheese) is too dull: it reads like real news, not like Far-Fetched. Still keep one quiet tell a careful reader can catch."
  ],
  "edits": [
   {
@@ -935,6 +936,20 @@
    "before": "the city of maharajas and the giant stone Jantar Mantar observatory",
    "after": "the home city of the first IPL cricket champions",
    "why": "owner (Dec 2): a new hint means a whole new fact, never a reworded or reused one; pick something people might know"
+  },
+  {
+   "kind": "story",
+   "place": "Bernal",
+   "before": "Gunmen rob a woman in {} but the thieves cannot work out how to start her car",
+   "after": "Black Labrador rides the city bus by herself to the dog park in {}",
+   "why": "owner (Dec 2): the Bernal carjacking story had already run on Dec 2; never repeat a story used in the last few days"
+  },
+  {
+   "kind": "hint",
+   "place": "Bogotá",
+   "before": "the capital of Shakira's and Gabriel García Márquez's homeland",
+   "after": "the Andean capital of Botero's plump sculptures",
+   "why": "owner (Dec 2): new hint needed, a different fact from the old one"
   }
  ]
 }
