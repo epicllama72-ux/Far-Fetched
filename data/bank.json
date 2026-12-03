@@ -99,7 +99,8 @@
    "published": "2026-11-29",
    "banked": "2026-12-01",
    "rules": 2,
-   "daily_only": true
+   "daily_only": true,
+   "priority": true
   },
   {
    "id": 13,
