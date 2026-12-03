@@ -5,13 +5,13 @@
   {
    "real": true,
    "h": "Man, 51, tells a court in {} he stole a jacket from a shop on purpose to get arrested, as research for his book",
-   "hint": "the port city with the White Tower on its seafront",
+   "hint": "the Aegean port once called Salonica, where Atatürk was born",
    "lat": 40.6403,
    "lng": 22.9353,
    "place": "Thessaloniki, Greece",
    "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQb2hiX0xaQW1wOUR4MUNLNkhqVVh3blJJRVhfcVlUOE5HUGkybVJISklhY2pCbWtvSEpSeGZjMkpORkZMMS1lcTRsUzFzRW9hckdMcmZ3RnNQakhVc2FiNjMzRzFXbjRrMnFuUU82Vm1pUEFWVzJ2aUpDVWZkUjNRd3dSSktRcHZiZk16V2NQUmRBbzZqRWZxWHd4d2pzQWUwZzNHdnJoZEw2WHBqNU1tcGh1U0dJbmF3dUY2bERkdVAxemU3YWZ3Y1hVVC1OdFlCb2N1a3ZCeXZBX3R6Um16QzRHZWtVMVJkLXdaODZRaE12ZDVMRE5fN01JQlFUdlBJeVVIakJwazhyc0Yzdk54aF9WWG9PTHZsVDI4?oc=5",
    "published": "2026-12-01",
-   "clue": "euro-zone chain store + court + Atatürk's birthplace = Thessaloniki"
+   "clue": "euro-zone chain store + court + old Salonica = Thessaloniki"
   },
   {
    "real": false,
@@ -41,7 +41,7 @@
   },
   {
    "real": true,
-   "h": "Husband agrees at a police station in {} to spend four days with his first wife and three with his second",
+   "h": "Husband with two wives agrees at a police station in {} to split his week: four days with the first, three with the second",
    "hint": "a Bundelkhand town famed for its betel leaves",
    "lat": 25.3616,
    "lng": 79.706,
