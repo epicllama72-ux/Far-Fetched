@@ -1,28 +1,6 @@
 {
  "real": [
   {
-   "id": 4,
-   "h": "Provincial governor in {} turns up dressed as ancient judge Bao to open a rice-harvest festival and Chinese opera",
-   "place": "Roi Et, Thailand",
-   "geocode": "Roi Et, Thailand",
-   "lat": 15.7486448,
-   "lng": 103.7013017,
-   "country": "Thailand",
-   "cc": "TH",
-   "hint": "a town in the northeast of the Full Moon Party's country",
-   "clue": "Isan harvest festival + Chinese opera = northeast Thailand",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "costume",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQ2tnU0Z5TXJWbm5XWVZkdHBHWk5LeDlsSVV2djR6OUIxdl9KX2xjM09NNkllSzEzZFh5aEVTR1pyZnR2ZVJKdElhMEJGUnA1Rm5mbEl3?oc=5",
-   "published": "2026-12-01",
-   "jargon_only": false,
-   "banked": "2026-12-02",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
    "id": 26,
    "h": "Woman in {} finishes a 160 km overnight race in a ball gown",
    "place": "Lyon, France",
@@ -79,28 +57,6 @@
    "banked": "2026-12-01",
    "rules": 2,
    "taste": 5.0
-  },
-  {
-   "id": 1,
-   "h": "Young man delivers app takeaway orders on horseback through the town centre of {}",
-   "place": "Cafayate, Salta",
-   "geocode": "Cafayate, Salta, Argentina",
-   "lat": -26.0729166,
-   "lng": -65.9760315,
-   "country": "Argentina",
-   "cc": "AR",
-   "hint": "a Torrontés wine town in the northwest of Messi's homeland",
-   "clue": "horse delivery + Torrontés wine = northwest Argentina",
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "delivery",
-   "clue_strength": 2,
-   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWZDNVpYenlYMXlLZjN3dDYtNThTYzdpd0dqc3FITTF2NTRFcHd0cUtkNUpPa0ZUb3EwMlR4MGpFN1RyT0ptOC16TndYSmNXXzNKUzNIMDlHWGtTVXlhOUw1VTdKZnU1ZmJiRDhMX3FLdnVyV2lsT2Q1T1JhWG5uQ1otRUJEdU9XNzV2OW5SLTcyemJKMlVWVlUweFV4ckpZVUZVemlkM1lCSm8?oc=5",
-   "published": "2026-11-29",
-   "banked": "2026-12-01",
-   "rules": 2,
-   "daily_only": true,
-   "priority": true
   },
   {
    "id": 13,
@@ -380,50 +336,137 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 25,
-   "h": "Man steals a jacket in {} on purpose to get arrested, saying he is writing a book and wanted to spend a day in a police cell",
-   "place": "Thessaloniki, Greece",
-   "geocode": "Thessaloniki, Greece",
-   "lat": 40.6403167,
-   "lng": 22.9352716,
-   "country": "Greece",
-   "cc": "GR",
-   "hint": "the home of the White Tower on the Aegean waterfront",
-   "clue": "Alexander's half-sister + northern port = Thessaloniki",
+   "id": 1,
+   "h": "Inmate 'escapes' from a prison in {} by simply following a released cellmate out through the gates",
+   "place": "Cheonan, South Korea",
+   "geocode": "Cheonan, South Chungcheong, South Korea",
+   "lat": 36.8150283,
+   "lng": 127.1140654,
+   "country": "South Korea",
+   "cc": "KR",
+   "hint": "the city that lent its name to a warship sunk in 2010",
+   "clue": "Hangul news + walnut-cake city = South Korea",
+   "clue_strength": 1,
    "mappable": 3,
-   "unbelievable": 5,
-   "theme": "book",
-   "clue_strength": 2,
-   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zV0Fhd0VLVTRhRERXZWtaSGgwSVBwY2R5SkJDZThjS2pFakswc0RTcTJINDlJZ2JPcnplU291dnMxcVJrd09INF85U1dRQ1RvR2hqeVJyZ29hSkhVZlZ1c05zZk5HZlhDTUlXN3cwNThZd1MzRHY0VV9TSQ?oc=5",
-   "published": "2026-12-01",
-   "banked": "2026-12-03",
+   "unbelievable": 4,
+   "theme": "prison-escape",
+   "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nWkI0aV8wc2R1b1lSU0thQW9KbXExeTVlbnhpMW9fWVdGS05lRE04dW41aTR5YVpmLUQtLTk4eDE1Z1lUQlczbDVkb3h4RGVlVHcxUE5IbFdWZzRnZERQUmF3OVU4bU1COVRtendpaWZLS1pIdVHSAWZBVV95cUxQd1JHWm5uRWt0NDJJaEtpUzczVk9BRU5rVGoxYm9mcEtrZkttQkZ5NjZ4c2ZRc292QnBDZTJIeldPQzlhVU1BUWZNR0pleGVrQlg0X0NadkZYUm11bE16WTFpR0xmTmc?oc=5",
+   "published": "2026-10-27",
+   "banked": "2026-12-04",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 7,
-   "h": "Supercar boss at a company site in {} chases down the thief who stole his car, then offers him a lift home",
+   "id": 0,
+   "h": "Supercar maker's boss chases down the thief who stole his car in {}, then offers him a lift home",
    "place": "Zagreb, Croatia",
    "geocode": "Zagreb, Croatia",
    "lat": 45.8130967,
    "lng": 15.9772795,
    "country": "Croatia",
    "cc": "HR",
-   "hint": "home of Rimac electric hypercars",
-   "clue": "cravat comes from 'Croat' = Zagreb",
-   "mappable": 3,
-   "unbelievable": 5,
-   "theme": "carthief",
+   "hint": "where Rimac builds its electric hypercars",
+   "clue": "Bugatti-linked electric supercar maker + cravat city = Zagreb",
    "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "car-theft",
    "src": "https://news.sky.com/story/bugattis-ceo-mate-rimac-chases-down-car-thief-then-offers-him-lift-home-13605756",
    "published": "2026-10-30",
    "jargon_only": false,
-   "banked": "2026-12-03",
+   "banked": "2026-12-04",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 13,
+   "h": "Restaurant in {} throws away 60 plates after an actress lets her dog lick one",
+   "place": "Hong Kong",
+   "geocode": "Hong Kong",
+   "lat": 22.3492361,
+   "lng": 114.1857778,
+   "country": "Hong Kong",
+   "cc": "HK",
+   "hint": "home of the Peak Tram and Star Ferry",
+   "clue": "Cantonese-born actress + film hint = Hong Kong",
+   "clue_strength": 1,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "restaurant",
+   "src": "https://www.hindustantimes.com/trending/hong-kong-restaurant-discards-60-plates-after-actress-lets-dog-lick-one-101796265109631.html",
+   "published": "2026-12-03",
+   "banked": "2026-12-04",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Dealer in {} sells a museum nine horned Viking helmets, saying he dug them from a burial mound",
+   "tell": "Vikings did not wear horned helmets; that image is a 19th-century myth.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "forgery",
+   "taste": 4.0,
+   "pred": 45.0,
+   "banked": "2026-12-04",
+   "rules": 2
+  },
+  {
+   "h": "Villagers in {} line a schoolyard with saucers of milk to coax a python off the roof",
+   "tell": "Snakes do not drink milk; they cannot digest it and are not lured by it.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "snake",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-12-04",
+   "rules": 2
+  },
+  {
+   "h": "Farmer in {} camps in the spot lightning hit on Tuesday, certain it cannot strike there twice",
+   "tell": "Lightning often strikes the same place repeatedly; the saying is a myth.",
+   "unbelievable": 3,
+   "obvious": 2,
+   "theme": "lightning",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-04",
+   "rules": 2
+  },
+  {
+   "h": "Pupils in {} open a 1983 time capsule and find a USB stick holding a class photo",
+   "tell": "USB flash drives did not exist until around 2000.",
+   "unbelievable": 3,
+   "obvious": 2,
+   "theme": "time-capsule",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-04",
+   "rules": 2
+  },
+  {
+   "h": "Actors at a medieval feast in {} walk out after organisers serve tomato soup and roast turkey",
+   "tell": "Tomatoes and turkeys came from the Americas, unknown in medieval Europe.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "feast",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-04",
+   "rules": 2
+  },
+  {
+   "h": "Neighbours in {} stay up on a hilltop in eclipse glasses for a total solar eclipse at full moon",
+   "tell": "Solar eclipses only happen at new moon, never at full moon.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "eclipse",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-04",
+   "rules": 2
+  },
   {
    "h": "Courier in {} rides a moped 1,350 km in 6 hours to deliver a groom's forgotten wedding ring",
    "tell": "1,350 km in 6 hours is 225 km/h, far beyond any moped.",
@@ -551,16 +594,6 @@
    "theme": "photograph",
    "taste": 4.0,
    "pred": 18.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Ex-swimmer in {} melts his 2004 Olympic gold medal and sells the solid gold for €18,460",
-   "tell": "Olympic gold medals are mostly silver with a thin gold plating, not solid gold.",
-   "obvious": 3,
-   "theme": "olympics",
-   "taste": 6.0,
-   "pred": 35.0,
    "banked": "2026-12-03",
    "rules": 2
   },
@@ -831,59 +864,21 @@
    "pred": 25.0,
    "banked": "2026-12-01",
    "rules": 2
-  },
-  {
-   "h": "Queue forms at dawn in {} for a Leap Day beer sold only on 29 February 2027",
-   "tell": "2027 is not a leap year, so 29 February 2027 does not exist.",
-   "obvious": 3,
-   "theme": "beer",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Seller in {} is caught passing off syrup as bumblebee honey, sold by the tonne to 137 shops",
-   "tell": "Bumblebees store only tiny amounts of honey, so no one sells it by the tonne.",
-   "obvious": 3,
-   "theme": "fraud",
-   "taste": 5.0,
-   "pred": 35.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Sailor's 1894 diary sells for £21,400 in {}, praising the crew's nightly radio concerts",
-   "tell": "Voice radio broadcasts did not exist until the early 1900s, so no 1894 crew could tune in to a concert.",
-   "obvious": 3,
-   "theme": "radio",
-   "taste": 5.0,
-   "pred": 25.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Cathedral in {} replaces 41 windows whose glass sagged 4 cm at the bottom over 640 years",
-   "tell": "Glass is a solid and does not flow noticeably; old panes are uneven because of how they were made.",
-   "obvious": 3,
-   "theme": "glass",
-   "taste": 4.0,
-   "pred": 40.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Collector in {} pays €16,400 for a 1974 Pac-Man arcade cabinet still sealed in its crate",
-   "tell": "Pac-Man was not released until 1980, so no 1974 cabinet can exist.",
-   "obvious": 3,
-   "theme": "arcade",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-01",
-   "rules": 2
   }
  ],
  "pol": [
+  {
+   "id": 40,
+   "h": "Council gets caught in an unusual dispute over who owns a Chinatown dragon in {}",
+   "place": "Melbourne, Victoria, Australia",
+   "geocode": "Melbourne, Victoria, Australia",
+   "lat": -37.8142454,
+   "lng": 144.9631732,
+   "clue": "Chinatown dragon + council = Commonwealth city, home of the MCG",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHhFdWF1bkhvODItUllqZHkydUlIT1RpN2pnOXMtNG52UmZCUWljNzc5NVRUZDBGeGdOZldFU0doR0pETVNhbGVlOWk5MmM4N2tzb3FzWjYwN0syeWJwN1lGWmRHMzZJcXFJbnhqVHVuUXQxUl9OWWtzQS0tRGdhblVTdnRRYnNmcjNtYjlLZWtQQUE?oc=5",
+   "published": "2026-11-26",
+   "banked": "2026-12-04"
+  },
   {
    "id": 58,
    "h": "Councillors in {} reject a plan to honour the mosquito blamed for killing a 17th-century English ruler",
@@ -894,18 +889,6 @@
    "clue": "Councillors + a famed old English ruler's mosquito + near the Blarney Stone = Cork",
    "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nVHRpNlJhRGJETkN4VG9vQUY2SUJPZE4zZVI4RFdrUVUzX3ZxSXNvTDkwcnpLb0d6aVh0azI2LUFWR2pmZ25vSncyLXpMQW84WFFOZTBRZXdTb28zSTJ0amhQQjZ3dkRiTHN5Z0dsUktvWnBESmQ5ZlF6OA?oc=5",
    "published": "2026-11-20",
-   "banked": "2026-12-02"
-  },
-  {
-   "id": 44,
-   "h": "Council in {} is caught in a dispute over who owns a Chinatown dragon",
-   "place": "Melbourne, Victoria, Australia",
-   "geocode": "Melbourne, Victoria, Australia",
-   "lat": -37.8142454,
-   "lng": 144.9631732,
-   "clue": "Council + Chinatown dragon + gold-rush city of the Ashes ground = Melbourne",
-   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHhFdWF1bkhvODItUllqZHkydUlIT1RpN2pnOXMtNG52UmZCUWljNzc5NVRUZDBGeGdOZldFU0doR0pETVNhbGVlOWk5MmM4N2tzb3FzWjYwN0syeWJwN1lGWmRHMzZJcXFJbnhqVHVuUXQxUl9OWWtzQS0tRGdhblVTdnRRYnNmcjNtYjlLZWtQQUE?oc=5",
-   "published": "2026-11-26",
    "banked": "2026-12-02"
   },
   {
@@ -925,6 +908,30 @@
   {
    "h": "Parish clerk in {} books the annual meeting for 31 June after a leap-year mix-up",
    "banked": "2026-12-03"
+  },
+  {
+   "h": "Man in {} sells tickets to a lunar eclipse he says will fall on the next new moon",
+   "banked": "2026-12-04"
+  },
+  {
+   "h": "Thief in {} is tracked by police through the chiming of a stolen 1390 pendulum clock in his rucksack",
+   "banked": "2026-12-04"
+  },
+  {
+   "h": "Mayoral candidate in {} gives every household a horned Viking helmet, calling it a faithful replica",
+   "banked": "2026-12-04"
+  },
+  {
+   "h": "Villagers in {} are fined for casting shadows on the main square's sundial at midnight",
+   "banked": "2026-12-04"
+  },
+  {
+   "h": "Man in {} tells the tax office his identical twin paid his bills for years, since they share fingerprints",
+   "banked": "2026-12-04"
+  },
+  {
+   "h": "Polling staff in {} light blue-flame gas burners during a blackout, saying blue is the coolest flame",
+   "banked": "2026-12-04"
   },
   {
    "h": "Candidate in {} turns up to a debate in a horned Viking helmet he says he dug up in his garden",
@@ -977,30 +984,6 @@
   {
    "h": "Voters in {} elect a councillor who promised to ban draughts, which he says cause colds",
    "banked": "2026-12-01"
-  },
-  {
-   "h": "Councillor in {} brings his camel to a budget debate, saying its hump stores water for the town's drought plan",
-   "banked": "2026-12-01"
-  },
-  {
-   "h": "Clerk in {} is sacked after scheduling a council vote for 31 June and blaming the printer",
-   "banked": "2026-12-01"
-  },
-  {
-   "h": "Election in {} is postponed by a day after the sun rose in the west and the clerk suspected tampered clocks",
-   "banked": "2026-11-30"
-  },
-  {
-   "h": "Mayor in {} signs an order adding a 30th day to February so her daughter can have a birthday",
-   "banked": "2026-11-30"
-  },
-  {
-   "h": "Man in {} is arrested for milking a neighbour's bull for 14 months to sell cheese at a town hall market",
-   "banked": "2026-11-30"
-  },
-  {
-   "h": "Town's only clerk in {} is sacked after an electric typewriter fails to connect to the council's Wi-Fi",
-   "banked": "2026-11-30"
   }
  ]
 }

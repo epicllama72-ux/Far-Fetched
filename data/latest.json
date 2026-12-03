@@ -1,178 +1,173 @@
 {
- "date": "2026-12-03",
- "generated": "2026-12-02T15:47:19+00:00",
+ "date": "2026-12-04",
+ "generated": "2026-12-03T05:24:24+00:00",
  "call": [
   {
    "real": true,
-   "h": "Man, 51, tells a court in {} he stole a jacket from a shop on purpose to get arrested, as research for his book",
-   "hint": "the Aegean port once called Salonica, where Atatürk was born",
-   "lat": 40.6403,
-   "lng": 22.9353,
-   "place": "Thessaloniki, Greece",
-   "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQb2hiX0xaQW1wOUR4MUNLNkhqVVh3blJJRVhfcVlUOE5HUGkybVJISklhY2pCbWtvSEpSeGZjMkpORkZMMS1lcTRsUzFzRW9hckdMcmZ3RnNQakhVc2FiNjMzRzFXbjRrMnFuUU82Vm1pUEFWVzJ2aUpDVWZkUjNRd3dSSktRcHZiZk16V2NQUmRBbzZqRWZxWHd4d2pzQWUwZzNHdnJoZEw2WHBqNU1tcGh1U0dJbmF3dUY2bERkdVAxemU3YWZ3Y1hVVC1OdFlCb2N1a3ZCeXZBX3R6Um16QzRHZWtVMVJkLXdaODZRaE12ZDVMRE5fN01JQlFUdlBJeVVIakJwazhyc0Yzdk54aF9WWG9PTHZsVDI4?oc=5",
+   "h": "Thief in {} swaps an optical shop's smart glasses for fakes, but films his own crime on them without knowing",
+   "hint": "a lakeside town north of the city with the CN Tower",
+   "lat": 44.3151,
+   "lng": -79.5461,
+   "place": "Innisfil, Ontario",
+   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZXBJMDhuQTRFRTA3RnpJWnh2b0RibVkyT2R1d2pwd2lkS3VPeEs0cjVGNmMxbEh1YUZ5dkZieFhGU1JsSTBHTzJsYTVqTWxJbmg2ZlFlRmpySTVxMUJBeFhYekU?oc=5",
+   "published": "2026-12-02",
+   "clue": "optical shop + police Facebook + CN Tower city = southern Ontario"
+  },
+  {
+   "real": true,
+   "h": "Caterer in {} who sells home-cooked meals from a vending machine fills empty slots with adult toys; now half his sales",
+   "hint": "a Breton village on a scallop-famed bay",
+   "lat": 48.5208,
+   "lng": -2.6082,
+   "place": "Morieux, Brittany",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2o2RFliUl8yVUdpY2dvM1ZnSlU0b1JLUjJJYmRraDZHNXZxU0dCalV3eTBHb2x2TzNPZUJXYnRlMG56cmR6U0RmdnBsQUphVFFzcXkzNTBqNXllT2VhODNZVmRRNmFoNU92TlpOZEFuUUd1M2VGbUhxbXFyQkNsMklZZE5GamIxbHdxVldUUkdqSkhkMGIxcDRPdFBaS2F5djc3ZzRtYl9BbDdlNHFvTFhBSVdFWGk4ZWJicW1RWGwxdnFtal9iX1ljMA?oc=5",
+   "published": "2026-11-20",
+   "clue": "duck parmentier and lasagne vending box = Breton caterer"
+  },
+  {
+   "real": true,
+   "h": "Provincial governor in {} turns up dressed as ancient judge Bao to open a rice-harvest festival and Chinese opera",
+   "hint": "a town in the northeast of the Full Moon Party's country",
+   "lat": 15.7486,
+   "lng": 103.7013,
+   "place": "Roi Et, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQ2tnU0Z5TXJWbm5XWVZkdHBHWk5LeDlsSVV2djR6OUIxdl9KX2xjM09NNkllSzEzZFh5aEVTR1pyZnR2ZVJKdElhMEJGUnA1Rm5mbEl3?oc=5",
    "published": "2026-12-01",
-   "clue": "euro-zone chain store + court + old Salonica = Thessaloniki"
+   "clue": "Isan harvest festival + Chinese opera = northeast Thailand"
   },
   {
    "real": false,
-   "h": "Couple, both 74, in {} paddle a canoe 2,740 km down the Rhine to the Black Sea in 71 days",
-   "tell": "The Rhine flows to the North Sea; the Danube is the river that reaches the Black Sea."
+   "h": "Forger in {} is arrested after selling the electric razor Napoleon used on his last morning",
+   "tell": "Electric razors were not invented until over a century after Napoleon died in 1821."
   },
   {
    "real": true,
-   "h": "Drug suspect found with his legs chained in a hammock in {} says it was a sacred vow to avoid prison",
-   "hint": "a rice-farming province northwest of the Land of Smiles' capital",
-   "lat": 14.6777,
-   "lng": 100.0351,
-   "place": "Suphan Buri, Thailand",
-   "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEw0TWNpY3RtWTltbVBwbjhHbVNqdlpxSEtVZ0N0bVhINDlXYUMzWnBKLVhnRGp0SGh0a2dfME0xVWI1LW5DTWc3YWszcXd1REV5cDJLMW9PSFZfYTBMVnI4Y3J0WHI0UkV1clJ2UUlhVGEzRU9ScklqUWNlb3FjS0ZvdEg4eW1abURFWThxb3RJOUh5?oc=5",
-   "published": "2026-11-30",
-   "clue": "vow to a sacred being + Full Moon Party land = Thailand's central plains"
+   "h": "Supercar boss at a company site in {} chases down the thief who stole his car, then offers him a lift home",
+   "hint": "the capital of the 2018 World Cup runners-up",
+   "lat": 45.8131,
+   "lng": 15.9773,
+   "place": "Zagreb, Croatia",
+   "src": "https://news.sky.com/story/bugattis-ceo-mate-rimac-chases-down-car-thief-then-offers-him-lift-home-13605756",
+   "published": "2026-10-30",
+   "clue": "cravat comes from 'Croat' = Zagreb"
   },
   {
    "real": true,
-   "h": "Black Labrador rides the city bus by herself to the dog park in {}",
-   "hint": "home of the Space Needle",
-   "lat": 47.6062,
-   "lng": -122.3321,
-   "place": "Seattle, Washington",
-   "published": "2015-01-13",
-   "clue": "bus-riding Labrador + Space Needle = Seattle"
-  },
-  {
-   "real": true,
-   "h": "Husband with two wives agrees at a police station in {} to split his week: four days with the first, three with the second",
-   "hint": "a Bundelkhand town famed for its betel leaves",
-   "lat": 25.3616,
-   "lng": 79.706,
-   "place": "Mahoba, Uttar Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkFXSEY1VF9FZ2xGYjZrTklNR1VUUy1EOHZtZVBGbUlEUGhLRlBTRXo0SFZnT1dVV01RLVJqSUpxVUxPRUhPUXJYQ0xJaC1fYk1tSEM1QjRJUTBmTlJja1p2Z0ozdi1zdDdMUGdyc2w3VWFvSWVMZHpiMl9Yb1BTNGRfeWY4aU1BVUpzakN5WXFGQ2FReEpLMlFvbEpXMWdhRUJvckRJVGNjbEp0U2lfNmhxVXNwc1ROQ3JTYnBuU1I?oc=5",
+   "h": "Young man delivers app takeaway orders on horseback through the town centre of {}",
+   "hint": "a Torrontés wine hub in the northwest of Messi's homeland",
+   "lat": -26.0729,
+   "lng": -65.976,
+   "place": "Cafayate, Salta",
+   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWZDNVpYenlYMXlLZjN3dDYtNThTYzdpd0dqc3FITTF2NTRFcHd0cUtkNUpPa0ZUb3EwMlR4MGpFN1RyT0ptOC16TndYSmNXXzNKUzNIMDlHWGtTVXlhOUw1VTdKZnU1ZmJiRDhMX3FLdnVyV2lsT2Q1T1JhWG5uQ1otRUJEdU9XNzV2OW5SLTcyemJKMlVWVlUweFV4ckpZVUZVemlkM1lCSm8?oc=5",
    "published": "2026-11-29",
-   "clue": "two wives + police station settlement = North India"
+   "clue": "horse delivery + Torrontés wine = northwest Argentina"
   },
   {
    "real": false,
-   "h": "Cheesemaker in {} seals a 48-kilo mozzarella in a cave for 6 years, then auctions slices for charity",
-   "tell": "Mozzarella is a fresh cheese eaten within days; it cannot be aged for years."
-  },
-  {
-   "real": true,
-   "h": "Man accused of stealing a Spaniard's gold chain swallows it when police move to search him in {}",
-   "hint": "the Andean capital of Botero's plump sculptures",
-   "lat": 4.6534,
-   "lng": -74.0836,
-   "place": "Bogotá, Colombia",
-   "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEJHUzl4bmN2elJLWmNMNjdVNTVhR0d0MDJjeVFtMk9aMWJha0loZ2c3c0xiM2s0RktGSThOcFpsYi03RU5UZWZObEhqanhaLTMzOUZNMUFJZzQ5STlCamdqcFpwOTFqTXFRYjktWlVLTXhrdXBlOFdTTThZQ3dRcVFaMER6VDZoQ0VRQUNSNGFZeW1pcDJQOUs5akNvUXYzem10ZG1GbDJQRFkxZHhhMTlBTkJqb010T3dYTU5HcmFDRHhqdFMxU2t3X1NIMU5nMF96cHhoOTRwTGs?oc=5",
-   "published": "2026-11-27",
-   "clue": "Spanish-speaking victim + Botero's sculptures = Bogotá"
+   "h": "Ex-swimmer in {} melts his 2004 Olympic gold medal and sells the solid gold for €18,460",
+   "tell": "Olympic gold medals are mostly silver with a thin gold plating, not solid gold."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Sikh shrine in Patna Sahib, Bihar, India orders 1,000 glass marbles and 50 slingshots to fend off [] before a festival",
+   "h2": "Japan's Maruzen Junkudo lets lucky [] camp overnight in its aisles",
    "ans": [
-    "monkeys",
-    "monkey",
-    "macaques",
-    "langurs",
-    "apes",
-    "baboons"
+    "bookworms",
+    "bookworm",
+    "readers",
+    "reader",
+    "bibliophiles"
    ],
    "alt": [
-    "dogs",
-    "bulls",
-    "birds",
-    "pigeons"
+    "customers",
+    "fans",
+    "tourists",
+    "campers",
+    "kids"
    ],
-   "place": "Patna Sahib, Bihar",
-   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYVlNdGE1WTlTX3hEUVp4bVpncW5ETWJMODQwNGpuUHkyZ1JmNk4zd2R4cWE1WWZoQjAycjN0djJaS0VmbHRYOTk2czZhOEZiMmE1UjVSVGRpaFJKaUJIeGw0bFVyZExHUjBrTUJzbmFkQlNOaXQ4SHdpMUVjT2VuTjJZQ2xFcWpsY0ZweDc4MkZqeVFhaWVxcGFaOXlGWDRVUkg3Tk51UGpsVGhXdG5xWQ?oc=5",
-   "published": "2026-12-02",
-   "vec": "Q6ruyTgb3o4xHUIOdT8PDw8ogQCaC2/wKvff/tGRPBnM6SgF/7sB4pLpJBpyFknp4tA="
+   "place": "Tokyo, Japan",
+   "src": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbUdZUVdRNFh6Q2c5WFpvWWNrMDNBS19iNkpweEZ6RXhkcjRqM3RmcFVTMXpiWlpjajVpM0hZVkpBRjFuMWhsTmc4NUdCVzJIRGRtUmZvdDAyZ2dKUDVvdldpTnk0eDlUWUpBdTk3eFU2SXdNcWo4QkE4bGVPcFpZQXh0Q1Jtdm1MU29PZE5ZNndRUXluOUoySGl0ZDZJUHlQUG5Dd1BTLWdmODgxQ1JCZ0MxTUdiQkdXdUhBR3FEM2F5VG5nQ3o3SnY3eUg4bWhORnU0VC1Ccml3Yy1yeDFaMTVWZWFOZFFHYmhNZzU3MkN5RGRDdjhv?oc=5",
+   "published": "2026-11-28",
+   "vec": "3MYMrN25AgYpNuIqXzT+2gQoXeT6BEVHI3UN6RLlgU3rERA44Q3t2AHA8G4R+SwkAOk="
   },
   {
    "real": true,
-   "h2": "Woman in China asks online gamers to kill her []'s character in a game to stop him staying up late",
+   "h2": "[] in Spain paves every street in the village except his ex-wife's, over her alleged cheating",
    "ans": [
-    "husband",
-    "hubby",
-    "spouse",
-    "partner",
-    "wife",
-    "fiance"
+    "mayor",
+    "mayors",
+    "mayoress"
    ],
    "alt": [
-    "boyfriend",
-    "son",
-    "man"
+    "councillor",
+    "governor",
+    "alderman",
+    "president",
+    "chief"
+   ],
+   "place": "Spain",
+   "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaVFDdkJnWGN3WTliRXYtMmJ3WE9SZjR6b3dxWWNWWVNZbDlqWVRNTnJYRkhFTGd6cUxtejJ6RUhEbHZYNnlLb0t5RjNzYXZGcFJRUENJeHp6bDREaFZYRDNXZFIxWC1DQTZGcjEzaEVJaDRYbmxZZlRlSThiTlloZVV6SzIzVDdya3ZHNHpCMzlfTHQyckdtX2poZFA2WU9CMVEwT2c1RmF4aW1IeVh0eHJEOXRlQlV5LUpZanFwRHpIMWdsZ0lORnVpU0ZMcklaUTJSOGJPVGRhMEh2bmgwYnkxX3UxdF9GWXJncXFNYXJZcngwa3FXc2JZcGR6UQ?oc=5",
+   "published": "2026-12-02",
+   "vec": "Cy77DhD25RWY9NbS+N4S9Q0TBg8G/tMA5IEkHN36Vh7InfTjHxogI85UvsXf75LdTUU="
+  },
+  {
+   "real": true,
+   "h2": "Boy, 7, builds tiny [] and wreaths and stages mock funerals with his dad as the deceased in China",
+   "ans": [
+    "coffins",
+    "coffin",
+    "caskets",
+    "casket"
+   ],
+   "alt": [
+    "graves",
+    "tombs",
+    "urns"
    ],
    "place": "China",
-   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORERUakhzR2xjU2huajNzU3dCekRPNXMzUDBpRnlfVXNFNXBuaGx2ZXdmUkdKU0ZDRXlXMUR4bHJQb0hpNWRCdm5vLWZkZEV6QVVKdFNXWC1uMk9fckJGVWV3aEEzX1kzT0g4YVlwWjc0eF96Q29qNnYwWEd4S0txWW0tZms1eU9KdmphTjhSaW0zek9wX0Z0SWR3R2hLcHBXSmdrT0RiU1kyTkZZblk2aWNaWU16Z1p0QlVQVVJnVktoMDFhaEFsNVdINFIxMGNnZXpaQtIB3AFBVV95cUxPVHRlVVVkcXZjVUh4Z2Z4SU53UW9XMUdmV09TTmc5cXhMcnhGcmZzYkw2R2NCZU5UZlloV1ZXWUVpTmdSUFc2SURtTVYxbzBhWm92YVhHTHJuQWIzZUxiOHY5M3phUXpyaGFzRm9qanBtNE1YLXozNFhtdDN6UFdoRkQwaHIwNE1pVFJ2LS1hdjIzclNiMHZKYU9XSnZUTUxBWEV0amJlT3B4MUZETm8zSVRkSF9FcHFkdm1CQ1g0UG1jZlhFWVZld0NDMllPbUlfY1FJM3VDVUNZQmQz?oc=5",
-   "published": "2026-11-29",
-   "vec": "GigH4lVquQ3YAfsZ7+JSBNQEFBkJdvvuOYEF6xkBbwr1+hEC+BQu5fU69er3v8afFBA="
+   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjhISERlemhDOVlkdzhaWkZsX3IwZW5ibWNDSlhUMzRuME9KeUotR05LcTJmdXVLc21jdTdOaXlGSzI0UjZmZGVPNnhnVmEyamFPaVdYVHVrZnFsWDZLYjBJdDZqOTVfUU1nUTN1bUZGb0Y5T05EcXRwemdLN0Rub21DSnpzZERNaktaU3R6MnhGTUg3aVM3QXdKaXRwc21iWnBTQWtPdUdkY1JTWW1tZzhoMFUwODJYejBvd2hDdTI4NGxGMHlGUjRadlpPYmNxSnNCN0lMSDNEMVJMSy15Y3FrZUZlVkxrTnhydy12bF9wbVnSAfMBQVVfeXFMTk8zdmhGX0dnUmJRZVZ2M2JFd21WdW9PZ2Z6VlJ4WlU1V1d6aVdqZWVnN0xWbF9ldlo2dE9VRzZPOWtHTEE4TUJEN29FM2NlRzdHQmVrNWd3LVFkZXJ1V0RPNGlOT19zaXBIbWpwUFVQbDNEQy1JcC1FZ29pQTNpdE1tay1fdHllN2dPVV81TjNvVGFnV2trRmQwcEY0MExya1VCTUZUeGtSZVFfU0h6MjRLSGJkUHdjYTJETGZZcDV1dEloaW9nV2I3b1R4N3duaFlkSVJ3VkY2TlBVRk1sYUNEd2hIRlkxbVFuT3VXZWNQajlv?oc=5",
+   "published": "2026-11-17",
+   "vec": "KCkTvln53wkPw+neITMC8tHqA7YJFBDU6P/XTSHLDRDyJCMtNPDkMADZMAEmEc7v6YE="
   },
   {
    "real": true,
-   "h2": "Worshippers, mostly women, beat the ground with [] in a forest, shouting at their enemies, in Kenya",
+   "h2": "[] sprints after a wedding convoy that drove off without him in Taiwan, shouting he has not boarded yet",
    "ans": [
-    "sticks",
-    "canes",
-    "rods",
-    "branches",
-    "stick",
-    "twigs",
-    "switches"
+    "groom",
+    "bridegroom"
    ],
    "alt": [
-    "stones",
-    "whips",
-    "hammers",
-    "clubs",
-    "fists",
-    "shovels"
+    "husband",
+    "man",
+    "boy",
+    "bride",
+    "guest"
    ],
-   "place": "Nairobi, Kenya",
-   "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVY4T2RJTTFFNy1ROHZYOWhCczRJaGVudkNuWlV2cXdDQmlOYXB3Yk9MVURpS2RKRThFTVRyTEktM0NHanZDQ1VzZDdpRGZ2bFFIWTN5czhRVnhkazVkdzRjR3hscFlac0dBUVhtU25TM2ZDR2hPNDByOWVxNTVhN1NOVGl6TXIyTGRaVXQyQ2N0akVEbVhkX2JxaGxiQ2NWbmpXd3N5a1VFektrc0pqNzhXd0E5bU1uVm5mM2NPdzhEcTg?oc=5",
+   "place": "Taiwan",
+   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DM3dSTkZ1UEhfNXZESVkxMHlHb21aME84SXZUcm82alVZbWF2VnpLOWdmNDBKVlQzNFJYczdFdHdKc3Ewb25WN0l5c3RGYVBtWUlVbXNpX2p5LTFkeWVLajJ0Qlc?oc=5",
    "published": "2026-11-26",
-   "vec": "ut4U6DtFJNez6vD1+SXuERZM9qcXA0b8A8Y7UDWJfxfcQOIz/e0LEB3p7/10IRH+2aE="
+   "vec": "FUnW339Dzjf+xOk7LBUvCwL5DMUIGvorEtTv2B3gEVDHMlMkAfTk7OYovi4kofuWCwg="
   },
   {
    "real": true,
-   "h2": "Police in Moradabad, Uttar Pradesh, India arrest two [] who gatecrash weddings to eat, then steal vehicles parked outside the halls",
+   "h2": "Thieves in Heraklion, Crete, Greece take the bells off 13 [] to steal them, but reckon without the hotel owner",
    "ans": [
-    "men",
-    "thieves",
-    "crooks",
-    "youths",
-    "guys",
-    "fellows",
-    "lads"
+    "sheep",
+    "lambs",
+    "ewes",
+    "rams"
    ],
    "alt": [
-    "robbers",
-    "burglars",
-    "guests",
-    "gangsters",
-    "brothers",
-    "friends"
+    "goats",
+    "animals",
+    "cows",
+    "donkeys"
    ],
-   "place": "Moradabad, Uttar Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbTNyRTBWcFJnTXBvS2w5UUhaZ1Zwakh1REV1ZWhTeWxQOGxoQWhEU0JLRXJXMm42bmhBNHVKc1RnLWVPNnZid3dOUmIyRTUyY2EtZDdTRW45Qms3dVZ6N3ZPazRrMG1pUWJxV0dIMEd4OHBSNXFtVWpYUURjLTM4ejBROExXVGFJR1FWaG9memVESFhVMnJtRnE1ZUtlOGZnZHpKZmtuTHQxeG40RnZfaGRrX3A1dTBUVnE0a1ZENl9iMi1VNEwzcFRFNklTU29pak1HU29FeGRzU1UyakhGcnJGUk9FUHgxUU5odTJwdXdaaG8?oc=5",
-   "published": "2026-12-01",
-   "vec": "7BYH9zAH/xLu1gfU2+8o6gYPzd/fMiYa7Kzj5Pfofybu8xUOAxHi/PT0MRwx3u3T8tw="
-  },
-  {
-   "real": true,
-   "h2": "Thieves open lorry trailer and make off with 30 sacks of [] weighing 1.5 tonnes in Aksaray, Turkey",
-   "ans": [
-    "sugar",
-    "sucrose"
-   ],
-   "alt": [],
-   "place": "Aksaray, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1BpNXlELVQtMXhNdnc1Q0FQU1U2SUN1YlpvXzNFUWRSZnlxbDNZZmU3N0tDSWhEdU81WXBwbEtnMXllZktyV3Bwc3FadnZDZ3JjUUJvRFlqTHBUQk1tS0lMVHhIZHpvR2VVRE9pa3Z6WWNhcXRSSHZuUmRhZ3IzVDZZQjFMTWZhcWdjWWpOb3JwanVhM3JoRGx3ZjZxSk45TnFrTjd6NEdvc0U?oc=5",
-   "published": "2026-10-21",
-   "vec": "wvTkFgsi8/ofIBsVNd0OHhIXCMIZ1FT50OwPEkkaf/DYNRv80hxT8P79+e4dT+PV9PM="
+   "place": "Heraklion, Crete",
+   "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGFYTkgzMThyY0VQY0JuTUtCSDR3MUJqNEZRUlFsODZBS2xYMDdjNnlpTlpFRXQwUUY0UnJjbGtJMS1NSXRLMjVZRHUwVUhHOUxRNUNYRlV4M29wSXVxOWRtei1hcE5tYVlPQ3IycUs3c1lzbWlSR0J3am9HUU9fSTQzVjF2WFVPWmZwc0hMc2FiS0U0eENURTgwZzVFbDlkX0d0aUpKaEZwY2xPRFFqdTgzVzJESnptZUFWQVJDZUTSAcYBQVVfeXFMTUtCSlRyWG4tRlBqTktBeF85LXIyeDZ4dHZGZTlVYVktUV9lTDRwZjkyalJtZFpRVERmOWJiS29RQnUtc0JuRmZhb1M3amNTanBQVHZHb3l4VXJWZGVPNlBRRHpEVjB4d1ZjbFBwd093eFdZb2NJYnFCMzlNOTRsakMxbTFRMWtZT3cybXBjRlduX0JKOVN2dnc3RHI5d1hId2ZOQkJvVmxINTc1UjU5MkVQcHNvMFBVYXlsNVFveUpMbXlPZHFn?oc=5",
+   "published": "2026-12-02",
+   "vec": "HavctCJtjrdx1DPQf6QmM0soqPzg2yAeONjnCSPcYgsHUfEL+g0JCugD3Shw793X68c="
   }
  ]
 }

@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-03T05:24:24+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Thief in {} swaps an optical shop's smart glasses for fakes, but films his own crime on them without knowing",
+   "hint": "a lakeside town north of the city with the CN Tower",
+   "lat": 44.3151,
+   "lng": -79.5461,
+   "place": "Innisfil, Ontario",
+   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZXBJMDhuQTRFRTA3RnpJWnh2b0RibVkyT2R1d2pwd2lkS3VPeEs0cjVGNmMxbEh1YUZ5dkZieFhGU1JsSTBHTzJsYTVqTWxJbmg2ZlFlRmpySTVxMUJBeFhYekU?oc=5",
+   "published": "2026-12-02",
+   "clue": "optical shop + police Facebook + CN Tower city = southern Ontario"
+  },
+  {
+   "real": true,
+   "h": "Caterer in {} who sells home-cooked meals from a vending machine fills empty slots with adult toys; now half his sales",
+   "hint": "a Breton village on a scallop-famed bay",
+   "lat": 48.5208,
+   "lng": -2.6082,
+   "place": "Morieux, Brittany",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2o2RFliUl8yVUdpY2dvM1ZnSlU0b1JLUjJJYmRraDZHNXZxU0dCalV3eTBHb2x2TzNPZUJXYnRlMG56cmR6U0RmdnBsQUphVFFzcXkzNTBqNXllT2VhODNZVmRRNmFoNU92TlpOZEFuUUd1M2VGbUhxbXFyQkNsMklZZE5GamIxbHdxVldUUkdqSkhkMGIxcDRPdFBaS2F5djc3ZzRtYl9BbDdlNHFvTFhBSVdFWGk4ZWJicW1RWGwxdnFtal9iX1ljMA?oc=5",
+   "published": "2026-11-20",
+   "clue": "duck parmentier and lasagne vending box = Breton caterer"
+  },
+  {
+   "real": true,
+   "h": "Provincial governor in {} turns up dressed as ancient judge Bao to open a rice-harvest festival and Chinese opera",
+   "hint": "a town in the northeast of the Full Moon Party's country",
+   "lat": 15.7486,
+   "lng": 103.7013,
+   "place": "Roi Et, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQ2tnU0Z5TXJWbm5XWVZkdHBHWk5LeDlsSVV2djR6OUIxdl9KX2xjM09NNkllSzEzZFh5aEVTR1pyZnR2ZVJKdElhMEJGUnA1Rm5mbEl3?oc=5",
+   "published": "2026-12-01",
+   "clue": "Isan harvest festival + Chinese opera = northeast Thailand"
+  },
+  {
+   "real": false,
+   "h": "Forger in {} is arrested after selling the electric razor Napoleon used on his last morning",
+   "tell": "Electric razors were not invented until over a century after Napoleon died in 1821."
+  },
+  {
+   "real": true,
+   "h": "Supercar boss at a company site in {} chases down the thief who stole his car, then offers him a lift home",
+   "hint": "the capital of the 2018 World Cup runners-up",
+   "lat": 45.8131,
+   "lng": 15.9773,
+   "place": "Zagreb, Croatia",
+   "src": "https://news.sky.com/story/bugattis-ceo-mate-rimac-chases-down-car-thief-then-offers-him-lift-home-13605756",
+   "published": "2026-10-30",
+   "clue": "cravat comes from 'Croat' = Zagreb"
+  },
+  {
+   "real": true,
+   "h": "Young man delivers app takeaway orders on horseback through the town centre of {}",
+   "hint": "a Torrontés wine hub in the northwest of Messi's homeland",
+   "lat": -26.0729,
+   "lng": -65.976,
+   "place": "Cafayate, Salta",
+   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWZDNVpYenlYMXlLZjN3dDYtNThTYzdpd0dqc3FITTF2NTRFcHd0cUtkNUpPa0ZUb3EwMlR4MGpFN1RyT0ptOC16TndYSmNXXzNKUzNIMDlHWGtTVXlhOUw1VTdKZnU1ZmJiRDhMX3FLdnVyV2lsT2Q1T1JhWG5uQ1otRUJEdU9XNzV2OW5SLTcyemJKMlVWVlUweFV4ckpZVUZVemlkM1lCSm8?oc=5",
+   "published": "2026-11-29",
+   "clue": "horse delivery + Torrontés wine = northwest Argentina"
+  },
+  {
+   "real": false,
+   "h": "Ex-swimmer in {} melts his 2004 Olympic gold medal and sells the solid gold for €18,460",
+   "tell": "Olympic gold medals are mostly silver with a thin gold plating, not solid gold."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Japan's Maruzen Junkudo lets lucky [] camp overnight in its aisles",
+   "ans": [
+    "bookworms",
+    "bookworm",
+    "readers",
+    "reader",
+    "bibliophiles"
+   ],
+   "alt": [
+    "customers",
+    "fans",
+    "tourists",
+    "campers",
+    "kids"
+   ],
+   "place": "Tokyo, Japan",
+   "src": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbUdZUVdRNFh6Q2c5WFpvWWNrMDNBS19iNkpweEZ6RXhkcjRqM3RmcFVTMXpiWlpjajVpM0hZVkpBRjFuMWhsTmc4NUdCVzJIRGRtUmZvdDAyZ2dKUDVvdldpTnk0eDlUWUpBdTk3eFU2SXdNcWo4QkE4bGVPcFpZQXh0Q1Jtdm1MU29PZE5ZNndRUXluOUoySGl0ZDZJUHlQUG5Dd1BTLWdmODgxQ1JCZ0MxTUdiQkdXdUhBR3FEM2F5VG5nQ3o3SnY3eUg4bWhORnU0VC1Ccml3Yy1yeDFaMTVWZWFOZFFHYmhNZzU3MkN5RGRDdjhv?oc=5",
+   "published": "2026-11-28",
+   "vec": "3MYMrN25AgYpNuIqXzT+2gQoXeT6BEVHI3UN6RLlgU3rERA44Q3t2AHA8G4R+SwkAOk="
+  },
+  {
+   "real": true,
+   "h2": "[] in Spain paves every street in the village except his ex-wife's, over her alleged cheating",
+   "ans": [
+    "mayor",
+    "mayors",
+    "mayoress"
+   ],
+   "alt": [
+    "councillor",
+    "governor",
+    "alderman",
+    "president",
+    "chief"
+   ],
+   "place": "Spain",
+   "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaVFDdkJnWGN3WTliRXYtMmJ3WE9SZjR6b3dxWWNWWVNZbDlqWVRNTnJYRkhFTGd6cUxtejJ6RUhEbHZYNnlLb0t5RjNzYXZGcFJRUENJeHp6bDREaFZYRDNXZFIxWC1DQTZGcjEzaEVJaDRYbmxZZlRlSThiTlloZVV6SzIzVDdya3ZHNHpCMzlfTHQyckdtX2poZFA2WU9CMVEwT2c1RmF4aW1IeVh0eHJEOXRlQlV5LUpZanFwRHpIMWdsZ0lORnVpU0ZMcklaUTJSOGJPVGRhMEh2bmgwYnkxX3UxdF9GWXJncXFNYXJZcngwa3FXc2JZcGR6UQ?oc=5",
+   "published": "2026-12-02",
+   "vec": "Cy77DhD25RWY9NbS+N4S9Q0TBg8G/tMA5IEkHN36Vh7InfTjHxogI85UvsXf75LdTUU="
+  },
+  {
+   "real": true,
+   "h2": "Boy, 7, builds tiny [] and wreaths and stages mock funerals with his dad as the deceased in China",
+   "ans": [
+    "coffins",
+    "coffin",
+    "caskets",
+    "casket"
+   ],
+   "alt": [
+    "graves",
+    "tombs",
+    "urns"
+   ],
+   "place": "China",
+   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjhISERlemhDOVlkdzhaWkZsX3IwZW5ibWNDSlhUMzRuME9KeUotR05LcTJmdXVLc21jdTdOaXlGSzI0UjZmZGVPNnhnVmEyamFPaVdYVHVrZnFsWDZLYjBJdDZqOTVfUU1nUTN1bUZGb0Y5T05EcXRwemdLN0Rub21DSnpzZERNaktaU3R6MnhGTUg3aVM3QXdKaXRwc21iWnBTQWtPdUdkY1JTWW1tZzhoMFUwODJYejBvd2hDdTI4NGxGMHlGUjRadlpPYmNxSnNCN0lMSDNEMVJMSy15Y3FrZUZlVkxrTnhydy12bF9wbVnSAfMBQVVfeXFMTk8zdmhGX0dnUmJRZVZ2M2JFd21WdW9PZ2Z6VlJ4WlU1V1d6aVdqZWVnN0xWbF9ldlo2dE9VRzZPOWtHTEE4TUJEN29FM2NlRzdHQmVrNWd3LVFkZXJ1V0RPNGlOT19zaXBIbWpwUFVQbDNEQy1JcC1FZ29pQTNpdE1tay1fdHllN2dPVV81TjNvVGFnV2trRmQwcEY0MExya1VCTUZUeGtSZVFfU0h6MjRLSGJkUHdjYTJETGZZcDV1dEloaW9nV2I3b1R4N3duaFlkSVJ3VkY2TlBVRk1sYUNEd2hIRlkxbVFuT3VXZWNQajlv?oc=5",
+   "published": "2026-11-17",
+   "vec": "KCkTvln53wkPw+neITMC8tHqA7YJFBDU6P/XTSHLDRDyJCMtNPDkMADZMAEmEc7v6YE="
+  },
+  {
+   "real": true,
+   "h2": "[] sprints after a wedding convoy that drove off without him in Taiwan, shouting he has not boarded yet",
+   "ans": [
+    "groom",
+    "bridegroom"
+   ],
+   "alt": [
+    "husband",
+    "man",
+    "boy",
+    "bride",
+    "guest"
+   ],
+   "place": "Taiwan",
+   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DM3dSTkZ1UEhfNXZESVkxMHlHb21aME84SXZUcm82alVZbWF2VnpLOWdmNDBKVlQzNFJYczdFdHdKc3Ewb25WN0l5c3RGYVBtWUlVbXNpX2p5LTFkeWVLajJ0Qlc?oc=5",
+   "published": "2026-11-26",
+   "vec": "FUnW339Dzjf+xOk7LBUvCwL5DMUIGvorEtTv2B3gEVDHMlMkAfTk7OYovi4kofuWCwg="
+  },
+  {
+   "real": true,
+   "h2": "Thieves in Heraklion, Crete, Greece take the bells off 13 [] to steal them, but reckon without the hotel owner",
+   "ans": [
+    "sheep",
+    "lambs",
+    "ewes",
+    "rams"
+   ],
+   "alt": [
+    "goats",
+    "animals",
+    "cows",
+    "donkeys"
+   ],
+   "place": "Heraklion, Crete",
+   "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGFYTkgzMThyY0VQY0JuTUtCSDR3MUJqNEZRUlFsODZBS2xYMDdjNnlpTlpFRXQwUUY0UnJjbGtJMS1NSXRLMjVZRHUwVUhHOUxRNUNYRlV4M29wSXVxOWRtei1hcE5tYVlPQ3IycUs3c1lzbWlSR0J3am9HUU9fSTQzVjF2WFVPWmZwc0hMc2FiS0U0eENURTgwZzVFbDlkX0d0aUpKaEZwY2xPRFFqdTgzVzJESnptZUFWQVJDZUTSAcYBQVVfeXFMTUtCSlRyWG4tRlBqTktBeF85LXIyeDZ4dHZGZTlVYVktUV9lTDRwZjkyalJtZFpRVERmOWJiS29RQnUtc0JuRmZhb1M3amNTanBQVHZHb3l4VXJWZGVPNlBRRHpEVjB4d1ZjbFBwd093eFdZb2NJYnFCMzlNOTRsakMxbTFRMWtZT3cybXBjRlduX0JKOVN2dnc3RHI5d1hId2ZOQkJvVmxINTc1UjU5MkVQcHNvMFBVYXlsNVFveUpMbXlPZHFn?oc=5",
+   "published": "2026-12-02",
+   "vec": "HavctCJtjrdx1DPQf6QmM0soqPzg2yAeONjnCSPcYgsHUfEL+g0JCugD3Shw793X68c="
+  }
+ ]
+}

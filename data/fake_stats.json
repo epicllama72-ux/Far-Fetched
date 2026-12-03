@@ -538,7 +538,7 @@
    "i": 3,
    "h": "Dealer in {} sells a banker Napoleon's watch from his Waterloo victory, then flees on a barge",
    "tell": "Napoleon lost at Waterloo, so there was no victory watch.",
-   "n": 1895,
+   "n": 1896,
    "pct": 26.0
   },
   {
@@ -546,7 +546,7 @@
    "i": 6,
    "h": "Man in {} phones police to report a UFO over his garden at midnight; officers tell him it is Venus",
    "tell": "Venus is an inner planet, visible only near dusk or dawn, so it is never up at midnight.",
-   "n": 1895,
+   "n": 1896,
    "pct": 43.5
   },
   {
@@ -554,16 +554,16 @@
    "i": 2,
    "h": "Tourist in {} locks himself in an airtight bank vault for a prank and is found alive 52 hours later, shaken but unharmed",
    "tell": "An airtight vault would run out of breathable air within hours, not 52.",
-   "n": 826,
-   "pct": 49.3
+   "n": 1656,
+   "pct": 51.0
   },
   {
    "day": "2026-12-02",
    "i": 5,
    "h": "Wedding guests in {} wait on a hilltop at midnight for a total solar eclipse, then demand a refund from the organiser",
    "tell": "A total solar eclipse can only happen in daylight, never at midnight.",
-   "n": 826,
-   "pct": 49.2
+   "n": 1656,
+   "pct": 49.9
   }
  ]
 }
