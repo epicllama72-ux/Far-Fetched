@@ -1,43 +1,6 @@
 {
  "real": [
   {
-   "id": 22,
-   "h": "Two grandmothers in {} gift their grandson a magenta Lamborghini to match their favourite saree",
-   "h2": "Two Indian grandmothers in Dubai gift their grandson a magenta Lamborghini to match their favourite []",
-   "ans": [
-    "saree",
-    "sari",
-    "sarees",
-    "saris"
-   ],
-   "alt": [
-    "dress",
-    "shawl",
-    "kurta",
-    "dupatta",
-    "scarf",
-    "sarong"
-   ],
-   "place": "Dubai, United Arab Emirates",
-   "geocode": "Dubai, United Arab Emirates",
-   "lat": 25.0742823,
-   "lng": 55.1885624,
-   "country": "United Arab Emirates",
-   "cc": "AE",
-   "hint": "home of the world's tallest tower",
-   "clue": "supercar showroom + sarees + tallest tower = Dubai",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 2,
-   "unbelievable": 3,
-   "theme": "gift",
-   "src": "https://www.hindustantimes.com/trending/2-indian-grandmothers-in-dubai-gift-grandson-lamborghini-aventador-svj-in-their-favourite-saree-colour-watch-101796215444971.html",
-   "published": "2026-12-02",
-   "banked": "2026-12-05",
-   "rules": 2,
-   "taste": 5.0
-  },
-  {
    "id": 26,
    "h": "Woman in {} finishes a 160 km overnight race in a ball gown",
    "place": "Lyon, France",

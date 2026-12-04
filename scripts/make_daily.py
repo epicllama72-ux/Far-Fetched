@@ -1671,6 +1671,44 @@ def load_stock(day, used, prior):
                 "blank": [r for r in st.get("blank", []) if ok(r) and r.get("h2")]}
 
 
+# Words that put a story in a recognisable setting. Three stories in one paper from the same setting (three jail breaks) or a fake that
+# repeats a setting two real stories already use makes the set feel samey: paper_warnings() reports it so the owner can swap a story.
+SETTING_WORDS = {
+    "jail or prison": r"jail|prison|inmate|cellmate|lifer|convict|escap",
+    "airport or flight": r"airport|airline|flight|plane|pilot|passenger",
+    "police": r"police|cops?|officers?|arrest",
+    "wedding": r"wedding|bride|groom|marri",
+    "bank or money": r"\bbank|vault|banknote|lottery|jackpot",
+    "restaurant or food": r"restaurant|cafe|caterer|chef|pizzeria|bakery|takeaway|vending",
+    "school or university": r"school|university|student|teacher|pupil",
+    "hospital or doctor": r"hospital|doctor|nurse|clinic",
+    "museum or archaeology": r"museum|archaeolog|excavat|unearth|ancient",
+    "car or road": r"\bcars?\b|driver|motorway|highway|lamborghini|supercar|bus\b",
+}
+MOTION_VERB_NO_PREP = re.compile(r"\b(drives|drove|walks|walked|runs|ran|roams|roamed|tours|toured|crosses|crossed|patrols|patrolled)\s+(?:[A-Z][\w'’.-]+)")
+
+def paper_warnings(result):
+    """Soft checks on a finished paper. Returns a list of messages (never blocks the build)."""
+    out = []
+    call = result.get("call") or []
+    for name, pat in SETTING_WORDS.items():
+        hits = [c for c in call if re.search(pat, c.get("h", ""), re.I)]
+        reals = [c for c in hits if c.get("real")]
+        fakes = [c for c in hits if not c.get("real")]
+        if len(hits) >= 3:
+            out.append(f"{len(hits)} of {len(call)} Daily Dig stories are about the same setting ({name}): swap one for variety.")
+        elif fakes and len(reals) >= 2:
+            out.append(f"a fake and {len(reals)} real stories share a setting ({name}): move the fake to a different setting.")
+    for b in result.get("blank") or []:
+        h2 = b.get("h2", "")
+        m = MOTION_VERB_NO_PREP.search(h2)
+        if m:
+            out.append(f"Fill the Blank headline may be missing a word after '{m.group(0)}' (through/around/into?): {h2}")
+        if "  " in h2 or re.search(r"(?<![-\w])(\w+) \1\b", h2, re.I):
+            out.append(f"Fill the Blank headline has a doubled space or repeated word: {h2}")
+    return out
+
+
 def valid_blank(r):
     if r.get("daily_only"):                 # stories banked by hand are for the Daily Dig alone (never Fill the Blank or Politics)
         return False
@@ -2515,6 +2553,9 @@ def main():
     keep_pol = [r for r in keep_pol if r.get("src") not in stock_pol_src]        # stock stories stay in data/stock.json, not the bank
     keep_polfake = [f for f in keep_polfake if f.get("h") not in stock_pf]
 
+    for w in paper_warnings(result):
+        print(f"::warning::paper check: {w}")
+        print(f"  paper check: {w}", file=sys.stderr)
     for name in (f"{day}.json", "latest.json"):
         with open(os.path.join(DATA, name), "w") as f:
             json.dump(result, f, ensure_ascii=False, indent=1)
