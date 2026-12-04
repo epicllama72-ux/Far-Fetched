@@ -1,6 +1,43 @@
 {
  "real": [
   {
+   "id": 22,
+   "h": "Two grandmothers in {} gift their grandson a magenta Lamborghini to match their favourite saree",
+   "h2": "Two Indian grandmothers in Dubai gift their grandson a magenta Lamborghini to match their favourite []",
+   "ans": [
+    "saree",
+    "sari",
+    "sarees",
+    "saris"
+   ],
+   "alt": [
+    "dress",
+    "shawl",
+    "kurta",
+    "dupatta",
+    "scarf",
+    "sarong"
+   ],
+   "place": "Dubai, United Arab Emirates",
+   "geocode": "Dubai, United Arab Emirates",
+   "lat": 25.0742823,
+   "lng": 55.1885624,
+   "country": "United Arab Emirates",
+   "cc": "AE",
+   "hint": "home of the world's tallest tower",
+   "clue": "supercar showroom + sarees + tallest tower = Dubai",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 2,
+   "unbelievable": 3,
+   "theme": "gift",
+   "src": "https://www.hindustantimes.com/trending/2-indian-grandmothers-in-dubai-gift-grandson-lamborghini-aventador-svj-in-their-favourite-saree-colour-watch-101796215444971.html",
+   "published": "2026-12-02",
+   "banked": "2026-12-05",
+   "rules": 2,
+   "taste": 5.0
+  },
+  {
    "id": 26,
    "h": "Woman in {} finishes a 160 km overnight race in a ball gown",
    "place": "Lyon, France",
@@ -74,28 +111,6 @@
    "theme": "photo",
    "clue_strength": 2,
    "src": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUdJMkNHY2FUOWVhSHd6Tnl0azZnaGQyMFlKRmFWM3IyYW1jNld0YUk0N3Z0Y1diLXh6SFhCcG9ZT2cwa3VLazc4TF9Fb2lfRTRsLVBNWXpWaFZ2LWpCVlRUOVVXTE84c2ljYXVUbU1RZlMwNjN6eUd5ejRjZzFxQU1LM2pjUzA?oc=5",
-   "published": "2026-11-29",
-   "banked": "2026-12-01",
-   "rules": 2,
-   "daily_only": true,
-   "jargon_only": false
-  },
-  {
-   "id": 19,
-   "h": "Shirtless man seen climbing a window frame at an airport in {} was due to fly to Nepal at 6 pm",
-   "place": "Kuala Lumpur, Malaysia",
-   "geocode": "Kuala Lumpur International Airport, Malaysia",
-   "lat": 2.7448046,
-   "lng": 101.707448,
-   "country": "Malaysia",
-   "cc": "MY",
-   "hint": "the city of the Petronas Towers",
-   "clue": "Nepal flight from a Southeast Asian hub = Malaysia",
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "airport",
-   "clue_strength": 3,
-   "src": "https://www.hindustantimes.com/trending/shirtless-man-spotted-climbing-window-frame-at-kuala-lumpur-airport-taken-for-psychiatric-care-101795967979516.html",
    "published": "2026-11-29",
    "banked": "2026-12-01",
    "rules": 2,
@@ -336,71 +351,286 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 1,
-   "h": "Inmate 'escapes' from a prison in {} by simply following a released cellmate out through the gates",
-   "place": "Cheonan, South Korea",
-   "geocode": "Cheonan, South Chungcheong, South Korea",
-   "lat": 36.8150283,
-   "lng": 127.1140654,
-   "country": "South Korea",
-   "cc": "KR",
-   "hint": "the city that lent its name to a warship sunk in 2010",
-   "clue": "Hangul news + walnut-cake city = South Korea",
-   "clue_strength": 1,
+   "id": 5,
+   "h": "Man comes home in {} and finds a naked stranger cracking sunflower seeds in his bed",
+   "place": "Ramat Gan, Israel",
+   "geocode": "Ramat Gan, Israel",
+   "lat": 32.0686867,
+   "lng": 34.8246812,
+   "country": "Israel",
+   "cc": "IL",
+   "hint": "a diamond-trading city in the Holy Land",
+   "clue": "sunflower seeds snack + diamond bourse = Levant",
    "mappable": 3,
    "unbelievable": 4,
-   "theme": "prison-escape",
-   "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nWkI0aV8wc2R1b1lSU0thQW9KbXExeTVlbnhpMW9fWVdGS05lRE04dW41aTR5YVpmLUQtLTk4eDE1Z1lUQlczbDVkb3h4RGVlVHcxUE5IbFdWZzRnZERQUmF3OVU4bU1COVRtendpaWZLS1pIdVHSAWZBVV95cUxQd1JHWm5uRWt0NDJJaEtpUzczVk9BRU5rVGoxYm9mcEtrZkttQkZ5NjZ4c2ZRc292QnBDZTJIeldPQzlhVU1BUWZNR0pleGVrQlg0X0NadkZYUm11bE16WTFpR0xmTmc?oc=5",
-   "published": "2026-10-27",
-   "banked": "2026-12-04",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 0,
-   "h": "Supercar maker's boss chases down the thief who stole his car in {}, then offers him a lift home",
-   "place": "Zagreb, Croatia",
-   "geocode": "Zagreb, Croatia",
-   "lat": 45.8130967,
-   "lng": 15.9772795,
-   "country": "Croatia",
-   "cc": "HR",
-   "hint": "where Rimac builds its electric hypercars",
-   "clue": "Bugatti-linked electric supercar maker + cravat city = Zagreb",
+   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZi0wWllUVE52ejVySjZRT0h3WXFEemgyZFRsRWpWZTlCQ19GMTZTSTlkRGZEc1NFaWV6Sk5uWU5xaTAtcTNOWDBlbHkyNHlCRF9mR1JYdmJta2xEd2c0U1A3REFiTmhQeWxMVnVoUTR6aHNRTHBqMGhDZw?oc=5",
+   "published": "2026-07-20",
    "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "car-theft",
-   "src": "https://news.sky.com/story/bugattis-ceo-mate-rimac-chases-down-car-thief-then-offers-him-lift-home-13605756",
-   "published": "2026-10-30",
    "jargon_only": false,
-   "banked": "2026-12-04",
+   "banked": "2026-12-05",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 13,
-   "h": "Restaurant in {} throws away 60 plates after an actress lets her dog lick one",
-   "place": "Hong Kong",
-   "geocode": "Hong Kong",
-   "lat": 22.3492361,
-   "lng": 114.1857778,
-   "country": "Hong Kong",
-   "cc": "HK",
-   "hint": "home of the Peak Tram and Star Ferry",
-   "clue": "Cantonese-born actress + film hint = Hong Kong",
-   "clue_strength": 1,
+   "id": 25,
+   "h": "Police in {} start a strange car chase when a man leaps out of the boot",
+   "place": "Hajdúböszörmény, Hungary",
+   "geocode": "Hajdúböszörmény, Hungary",
+   "lat": 47.6716617,
+   "lng": 21.5078944,
+   "country": "Hungary",
+   "cc": "HU",
+   "hint": "a town in the east of Rubik's Cube country",
+   "clue": "goulash country + east = Hungarian plain",
    "mappable": 3,
    "unbelievable": 3,
-   "theme": "restaurant",
-   "src": "https://www.hindustantimes.com/trending/hong-kong-restaurant-discards-60-plates-after-actress-lets-dog-lick-one-101796265109631.html",
+   "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkVxbW8zZHQxVVJtTDNydFluakt6Rlo5cDRibVREUGp3eVlxMjBpQjRYRnlpMUZaZ2MzXzhBOEwzdXJnRk5PQ3VKUFJ5aV91RmJNLUlfWHpDaU82b0VZRmU0ZlFtX2dvY2tRcldYenpwRmNqNGZlcGMtTDlvSFNnU2lCWFRyQWw2ZE5xcjViLUY?oc=5",
    "published": "2026-12-03",
-   "banked": "2026-12-04",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "banked": "2026-12-05",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 24,
+   "h": "Man tries to sell a BMW X6 that isn't his, right from a mall car park in {}",
+   "place": "Târgu Jiu, Romania",
+   "geocode": "Târgu Jiu, Romania",
+   "lat": 45.0422947,
+   "lng": 23.2728118,
+   "country": "Romania",
+   "cc": "RO",
+   "hint": "home of Brâncuși's Endless Column",
+   "clue": "Endless Column sculpture = Târgu Jiu",
+   "mappable": 3,
+   "unbelievable": 3,
+   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1lQVEVWc1prVUJOSEczZkE5UFdkRjJhMkNWbmFIMGJiRG81ZV9TZ2JyWTd2dk9TaG53eVVsWTAzQ1BOcnMwR1JDam41LVdRLVJURW95Sm90bExaOVFCb2FDbW9RQ19TWDhCY2g4Uy1fTzBrLW9uVVdmeS1hSTJ0eWV0bmExSnFLZU9XQnZxdWtSV3AtZ0dEbTlMbXNBRVNhQ2c3LUJBOUZfTTJFWGxqOFRZaUlFbkxOLWFad1ZVQmw5NHBfbElBdw?oc=5",
+   "published": "2026-12-03",
+   "banked": "2026-12-05",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 26,
+   "h": "Twin brothers take their pre-marriage check at the religious affairs office in {} together with their brides",
+   "place": "Rawalo, Indonesia",
+   "geocode": "Rawalo, Banyumas, Central Java, Indonesia",
+   "lat": -7.5371206,
+   "lng": 109.176224,
+   "country": "Indonesia",
+   "cc": "ID",
+   "hint": "a town west of Java's Borobudur temple",
+   "clue": "religious affairs office + Javanese tempeh = Java",
+   "mappable": 3,
+   "unbelievable": 3,
+   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTHgyUlRqY09lUi1TZy1EdmVDTEZTUHVoYXZhTVJoeEJDY3g0cDF2UjlqeHpzclBtbGU4SmRyZm03c3VBRndQc3ljNVYxS2FkdjlHalA0N3lIRXk0YkFKOE1NbXNCSHYwUFlDaEEyWlVDLWJMQldRQTBHLUU0RzltR1FBX2w4cVV1dGJyZzRUdmJRNWlrZVJVNS11ZXFZSlZIMndacDNQMlAxWXVMYXFNaFJEVGlVWFNpTUZiU2xsMzNqWkYtWXc0WUtMTkFkNjdDc1E?oc=5",
+   "published": "2026-12-03",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "banked": "2026-12-05",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Couple in {} stage a 212-guest hilltop wedding for a total solar eclipse under a full moon",
+   "tell": "A solar eclipse happens only at new moon, never under a full moon.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "wedding",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Thieves raid a toy museum in {} for its 48 Barbie dolls from 1952 and ignore a safe of cash",
+   "tell": "Barbie was not launched until 1959, so no doll can date from 1952.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "toys",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Tourist in {} brings home a wild haggis netted on a guided night hunt, and keeps it in his freezer",
+   "tell": "Haggis is a cooked sausage-like dish, not an animal you can hunt.",
+   "unbelievable": 4,
+   "obvious": 3,
+   "theme": "haggis",
+   "taste": 6.0,
+   "pred": 15.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Gnome stolen every Christmas since 1993 is returned gift-wrapped by a thief, 31, in {}",
+   "tell": "A 31-year-old was born around 1995, so he could not have stolen since 1993.",
+   "unbelievable": 3,
+   "obvious": 2,
+   "theme": "gnome",
+   "taste": 6.0,
+   "pred": 20.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Retired electrician in {} picnics under the same oak in every thunderstorm, sure lightning never strikes twice",
+   "tell": "Lightning often strikes the same spot repeatedly, especially tall trees.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "lightning",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Free head shaves for 212 men in {}: a barber says hair grows back twice as thick",
+   "tell": "Shaving does not change how thick hair grows back, and it cannot cure baldness.",
+   "unbelievable": 3,
+   "obvious": 2,
+   "theme": "barber",
+   "taste": 3.0,
+   "pred": 30.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "A faithful 1215 banquet for 190 guests in {} features roast turkey and potato stew",
+   "tell": "Turkeys and potatoes reached Europe from the Americas only after 1492.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "banquet",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Gravediggers in {} open a coffin after nine years and find the corpse's beard grown 37 cm",
+   "tell": "Hair and nails do not keep growing after death; the skin just retracts and makes them look longer.",
+   "obvious": 3,
+   "theme": "hair",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Skip-diver in {} finds the typewriter Dickens used for Oliver Twist and sells it for €8,470",
+   "tell": "Oliver Twist was written in 1837-39, decades before practical typewriters existed in the 1870s.",
+   "obvious": 3,
+   "theme": "typewriter",
+   "taste": 5.0,
+   "pred": 10.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "The far side of the Moon is photographed by a retired plumber in {} using a 17 cm telescope",
+   "tell": "The Moon is tidally locked, so the far side never faces Earth and can't be photographed from the ground.",
+   "obvious": 3,
+   "theme": "moon",
+   "taste": 3.0,
+   "pred": 10.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Pharaoh's 4,380-year-old beer, revived with hops, sells out 3,140 bottles in a day in {}",
+   "tell": "Ancient Egyptian beer contained no hops; hopped beer came to Europe in the Middle Ages.",
+   "obvious": 3,
+   "theme": "beer",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Bog in {} gives up a 1,130-year-old Viking skull still wearing a helmet with two bull horns",
+   "tell": "Vikings did not wear horned helmets; that image comes from 19th-century opera costumes.",
+   "obvious": 2,
+   "theme": "helmet",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Town in {} holds its 112th annual bathtub regatta, a tradition begun in 1938",
+   "tell": "An annual event begun in 1938 can have had at most about 87 editions, not 112.",
+   "obvious": 3,
+   "theme": "regatta",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Hotel in {} sells out all 212 rooms for the return of Halley's Comet in 2031",
+   "tell": "Halley's Comet returns every 76 years; it last passed in 1986 and is due in 2061.",
+   "obvious": 3,
+   "theme": "comet",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Grandmother in {} throws a party for 118 to mark her 17th birthday, born on 29 February 1958",
+   "tell": "1958 was not a leap year, so there was no 29 February that year.",
+   "obvious": 3,
+   "theme": "birthday",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Museum in {} mounts a Stegosaurus and a T. rex mid-fight, and 4,270 visitors queue on day one",
+   "tell": "Stegosaurus died out about 80 million years before T. rex appeared, so they never met.",
+   "obvious": 3,
+   "theme": "dinosaurs",
+   "taste": 4.0,
+   "pred": 12.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Beachcomber in {} finds 13.6 kg of blue-whale vomit and sells it to a perfumer for €236,500",
+   "tell": "Ambergris, the valuable whale vomit used in perfume, comes from sperm whales, not blue whales.",
+   "obvious": 4,
+   "theme": "ambergris",
+   "taste": 6.0,
+   "pred": 35.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Choir of 38 in {} sings Handel's Messiah on the summit of Kilimanjaro, Kenya's highest peak",
+   "tell": "Kilimanjaro is in Tanzania, and Mount Kenya is Kenya's highest peak.",
+   "obvious": 3,
+   "theme": "mountain",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
+  {
+   "h": "Auction in {} sells Albert Einstein's failed maths exam, sat at age 14, for €63,200",
+   "tell": "Einstein excelled at maths as a boy; the story that he failed it is a myth.",
+   "obvious": 3,
+   "theme": "einstein",
+   "taste": 4.0,
+   "pred": 40.0,
+   "banked": "2026-12-05",
+   "rules": 2
+  },
   {
    "h": "Dealer in {} sells a museum nine horned Viking helmets, saying he dug them from a burial mound",
    "tell": "Vikings did not wear horned helmets; that image is a 19th-century myth.",
@@ -671,240 +901,26 @@
    "pred": 15.0,
    "banked": "2026-12-02",
    "rules": 2
-  },
-  {
-   "h": "Couple in {} sue a window maker because their 1998 panes have flowed thicker at the bottom",
-   "tell": "Glass does not flow at room temperature; the old 'slow liquid' idea is a myth.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "lawsuit",
-   "taste": 5.0,
-   "pred": 35.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Tour operator in {} sells 140 December midnight-sun cruises above the Arctic Circle",
-   "tell": "The midnight sun happens in summer; December north of the Arctic Circle is polar night.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "tourism",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Barber in {} promises thicker hair by spring to 287 men who accept a free head shave",
-   "tell": "Shaving doesn't change how thick hair grows back; that's a myth.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "barber",
-   "taste": 3.0,
-   "pred": 35.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "A horned Viking helmet from 940 turns up under a farmer's plough in {}, the best preserved ever found",
-   "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage invention.",
-   "obvious": 3,
-   "theme": "vikings",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Monk's 1340 recipe for fried potatoes in beef dripping surfaces in a library in {}",
-   "tell": "Potatoes reached Europe from the Americas only in the 1500s, so no medieval monk could cook them.",
-   "obvious": 3,
-   "theme": "potatoes",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "A Beethoven symphony he finished in 1830 gets its premiere in {} after turning up in an attic",
-   "tell": "Beethoven died in 1827, so he could not have finished anything in 1830.",
-   "obvious": 2,
-   "theme": "music",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Truffle hunters in {} pick a 3.4 kg white truffle from the high branches of an oak",
-   "tell": "Truffles grow underground on tree roots, not on branches.",
-   "obvious": 3,
-   "theme": "truffle",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "School in {} displays the maths exam Einstein failed at 16, found stuffed behind a radiator",
-   "tell": "Einstein excelled at maths as a teenager; the failed-maths story is a myth.",
-   "obvious": 3,
-   "theme": "einstein",
-   "taste": 4.0,
-   "pred": 40.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Bus driver in {} wins the Nobel Prize in Mathematics for a puzzle he solved on his breaks",
-   "tell": "There is no Nobel Prize in Mathematics; the field's top honour is the Fields Medal.",
-   "obvious": 3,
-   "theme": "nobel",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Hut cook at 3,812 m in {} serves pasta in four minutes, as water boils hotter at altitude",
-   "tell": "Water boils at a lower temperature at altitude, which makes pasta slower to cook, not faster.",
-   "obvious": 3,
-   "theme": "boiling",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Pensioner cycles 1,870 km from {} to deliver a petition in Sydney, Australia's capital",
-   "tell": "Australia's capital is Canberra, not Sydney.",
-   "obvious": 3,
-   "theme": "capital",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Astronaut back in {} says she picked out the Great Wall with her naked eye from 408 km up",
-   "tell": "The Great Wall is too narrow to be seen with the naked eye from orbit; that is a popular myth.",
-   "obvious": 3,
-   "theme": "space",
-   "taste": 3.0,
-   "pred": 40.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Gutenberg Bible dated 1423 turns up in a flour merchant's cellar in {}",
-   "tell": "Gutenberg printed his Bible around 1455, decades after 1423.",
-   "obvious": 3,
-   "theme": "printing",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Pupils in {} hear the boom of an exploding star, recorded by a probe's microphone in space",
-   "tell": "Sound cannot travel through the vacuum of space, so a microphone there would record nothing.",
-   "obvious": 3,
-   "theme": "sound",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Lightning rods vanish from 33 church towers in {}; thieves tell police lightning never strikes twice",
-   "tell": "Lightning often strikes the same place repeatedly; tall towers are hit again and again.",
-   "obvious": 3,
-   "theme": "theft",
-   "taste": 5.0,
-   "pred": 28.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "A 2003 tweet bragging about a 1999 museum heist gets a locksmith charged in {}",
-   "tell": "Twitter did not launch until 2006, so no 2003 tweet could exist.",
-   "obvious": 3,
-   "theme": "crime",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Groom in {} drives a ride-on lawnmower 380 kilometres to his wedding, arriving 19 hours later",
-   "tell": "A ride-on mower manages about 10 km/h, so 380 km would take well over a day.",
-   "obvious": 3,
-   "theme": "wedding",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Postman, 66, paddles a bathtub from {} down the Danube to the North Sea, arriving after 22 days",
-   "tell": "The Danube flows into the Black Sea, not the North Sea.",
-   "obvious": 2,
-   "theme": "voyage",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-01",
-   "rules": 2
-  },
-  {
-   "h": "Retiree in {} builds a 9-metre telescope in his garden to photograph the far side of the Moon",
-   "tell": "The Moon is tidally locked; the far side never faces Earth.",
-   "obvious": 2,
-   "theme": "space",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-01",
-   "rules": 2
   }
  ],
- "pol": [
-  {
-   "id": 40,
-   "h": "Council gets caught in an unusual dispute over who owns a Chinatown dragon in {}",
-   "place": "Melbourne, Victoria, Australia",
-   "geocode": "Melbourne, Victoria, Australia",
-   "lat": -37.8142454,
-   "lng": 144.9631732,
-   "clue": "Chinatown dragon + council = Commonwealth city, home of the MCG",
-   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHhFdWF1bkhvODItUllqZHkydUlIT1RpN2pnOXMtNG52UmZCUWljNzc5NVRUZDBGeGdOZldFU0doR0pETVNhbGVlOWk5MmM4N2tzb3FzWjYwN0syeWJwN1lGWmRHMzZJcXFJbnhqVHVuUXQxUl9OWWtzQS0tRGdhblVTdnRRYnNmcjNtYjlLZWtQQUE?oc=5",
-   "published": "2026-11-26",
-   "banked": "2026-12-04"
-  },
-  {
-   "id": 58,
-   "h": "Councillors in {} reject a plan to honour the mosquito blamed for killing a 17th-century English ruler",
-   "place": "Cork, Ireland",
-   "geocode": "Cork, Ireland",
-   "lat": 51.8985136,
-   "lng": -8.4726423,
-   "clue": "Councillors + a famed old English ruler's mosquito + near the Blarney Stone = Cork",
-   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nVHRpNlJhRGJETkN4VG9vQUY2SUJPZE4zZVI4RFdrUVUzX3ZxSXNvTDkwcnpLb0d6aVh0azI2LUFWR2pmZ25vSncyLXpMQW84WFFOZTBRZXdTb28zSTJ0amhQQjZ3dkRiTHN5Z0dsUktvWnBESmQ5ZlF6OA?oc=5",
-   "published": "2026-11-20",
-   "banked": "2026-12-02"
-  },
-  {
-   "id": 34,
-   "h": "City Hall in {} is being turned into a mini golf course",
-   "place": "Newton, Massachusetts, USA",
-   "geocode": "Newton, Massachusetts, USA",
-   "lat": 42.3300435,
-   "lng": -71.194862,
-   "clue": "City Hall + mini golf + suburb on the Boston Marathon route = Newton",
-   "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUxyZF8tTTFEd1dWalVJdlBMN1dnVFpjN092WUhxanNHZ2dEa3M1Uk05QWJNbDVWaVRzRXBodEs5MGxlUzY5X2Y2WVZCOVpzOWw1RGZzbURibk55TTRZcFdXUWtvdTFvb2NMNUJxMmFSX0xKV0Z6VU9YZms0alFrT0RnSzc0QW1kYmw40gGqAUFVX3lxTFBFWHZJSVFxVERLT09LMmdyZDltbEZSclR3ckhuLW14ZXNKX2dsV1gwamxWcm1FUjFQWVA0bTd4QkdDc0FpVjc1OVBEV0c3SFdvMEZkUldTY1N4UjRMOGczbVFRVFR1dG5LMXBRSDRpUURzYW5ESE5penlCakJJTm9LNWIxSHVzSFJaeHpLWC1sbnhNc1ZpZGFGS09aZnRsMU1CZGNxUVBMMENB?oc=5",
-   "published": "2026-12-01",
-   "banked": "2026-12-02"
-  }
- ],
+ "pol": [],
  "polfake": [
+  {
+   "h": "Councillors in {} vote to restore the typewriter a clerk used to record meetings in 1743",
+   "banked": "2026-12-05"
+  },
+  {
+   "h": "Lawmakers in {} schedule a new leap-day holiday for 29 February in each of the next three years",
+   "banked": "2026-12-05"
+  },
+  {
+   "h": "Man in {} is arrested for filling a council chamber with helium so his speech carries further",
+   "banked": "2026-12-05"
+  },
+  {
+   "h": "Candidate in {} dresses as a bee and hands out jars of honey made by male bees at rallies",
+   "banked": "2026-12-05"
+  },
   {
    "h": "Parish clerk in {} books the annual meeting for 31 June after a leap-year mix-up",
    "banked": "2026-12-03"
@@ -968,22 +984,6 @@
   {
    "h": "Man in {} is jailed for forging ballot papers in lemon-juice invisible ink that clerks revealed by chilling them in a freezer",
    "banked": "2026-12-02"
-  },
-  {
-   "h": "Residents of {} keep an ice statue of their town founder warm overnight with heaters to stop it cracking",
-   "banked": "2026-12-02"
-  },
-  {
-   "h": "Candidate in {} wins a council seat after claiming nightly carrots gave him night vision",
-   "banked": "2026-12-02"
-  },
-  {
-   "h": "Candidate in {} campaigns in a spacesuit, promising voters Moon-style winter nights of 14 hours",
-   "banked": "2026-12-01"
-  },
-  {
-   "h": "Voters in {} elect a councillor who promised to ban draughts, which he says cause colds",
-   "banked": "2026-12-01"
   }
  ]
 }

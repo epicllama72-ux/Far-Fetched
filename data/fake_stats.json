@@ -554,7 +554,7 @@
    "i": 2,
    "h": "Tourist in {} locks himself in an airtight bank vault for a prank and is found alive 52 hours later, shaken but unharmed",
    "tell": "An airtight vault would run out of breathable air within hours, not 52.",
-   "n": 1656,
+   "n": 1658,
    "pct": 51.0
   },
   {
@@ -562,8 +562,24 @@
    "i": 5,
    "h": "Wedding guests in {} wait on a hilltop at midnight for a total solar eclipse, then demand a refund from the organiser",
    "tell": "A total solar eclipse can only happen in daylight, never at midnight.",
-   "n": 1656,
+   "n": 1658,
    "pct": 49.9
+  },
+  {
+   "day": "2026-12-03",
+   "i": 1,
+   "h": "Couple, both 74, in {} paddle a canoe 2,740 km down the Rhine to the Black Sea in 71 days",
+   "tell": "The Rhine flows to the North Sea; the Danube is the river that reaches the Black Sea.",
+   "n": 1735,
+   "pct": 56.5
+  },
+  {
+   "day": "2026-12-03",
+   "i": 5,
+   "h": "Cheesemaker in {} seals a 48-kilo mozzarella in a cave for 6 years, then auctions slices for charity",
+   "tell": "Mozzarella is a fresh cheese eaten within days; it cannot be aged for years.",
+   "n": 1735,
+   "pct": 51.8
   }
  ]
 }

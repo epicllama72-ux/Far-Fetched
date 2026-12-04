@@ -1,173 +1,249 @@
 {
- "date": "2026-12-04",
- "generated": "2026-12-03T05:24:24+00:00",
+ "date": "2026-12-05",
+ "generated": "2026-12-04T05:30:14+00:00",
  "call": [
   {
    "real": true,
-   "h": "Thief in {} swaps an optical shop's smart glasses for fakes, but films his own crime on them without knowing",
-   "hint": "a lakeside town north of the city with the CN Tower",
-   "lat": 44.3151,
-   "lng": -79.5461,
-   "place": "Innisfil, Ontario",
-   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZXBJMDhuQTRFRTA3RnpJWnh2b0RibVkyT2R1d2pwd2lkS3VPeEs0cjVGNmMxbEh1YUZ5dkZieFhGU1JsSTBHTzJsYTVqTWxJbmg2ZlFlRmpySTVxMUJBeFhYekU?oc=5",
+   "h": "Darts legend, 80, auctions for charity a toe kept in a vodka jar behind the bar of his mansion in {}",
+   "hint": "a county northeast of Big Ben",
+   "lat": 51.7705,
+   "lng": 0.4647,
+   "place": "Essex, England",
+   "src": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNZzZza1BYWVlXVXc5Zl9Mek1ZUmVFLU1GX3JaWHRCRkpyRnBMck1Oc3pZQzd6TWM0YUFMNHp3UGZpdlRaSzJhV2I1MVAxOXl1c3k5RDVlZUZtc3FoenhCcE1IN0pyNVl0WEJIU3dZZ3VmbWVKWkRGN1VpTWFFM0VleGtVRGdlSVRTTkR2V2Z4SVFudTlHZVpFMng1akNmT0k4ZENZOFBlZ1JEUGdsd2tnZHMzeXVkZ2hwa3QzMzZCM08xc3FuMzUzTmF4WU1PMnhtZF9FbHBKdm12clVFQjlEQTVTZXlLVEV4cHhvRkhOVndKVmcwcnhYVlBhdnlLVHZyQ0VGbWFXZGpTbGc1SHdXMzZGQmZlV2trVUJRZzBNQ2F6UQ?oc=5",
    "published": "2026-12-02",
-   "clue": "optical shop + police Facebook + CN Tower city = southern Ontario"
+   "clue": "darts icon + charity auction in pounds = England, county east of London"
   },
   {
    "real": true,
-   "h": "Caterer in {} fills the empty slots in his home-cooked meal vending machine with adult toys, and they now make up half his sales",
-   "hint": "a Breton village on a scallop-famed bay",
-   "lat": 48.5208,
-   "lng": -2.6082,
-   "place": "Morieux, Brittany",
-   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2o2RFliUl8yVUdpY2dvM1ZnSlU0b1JLUjJJYmRraDZHNXZxU0dCalV3eTBHb2x2TzNPZUJXYnRlMG56cmR6U0RmdnBsQUphVFFzcXkzNTBqNXllT2VhODNZVmRRNmFoNU92TlpOZEFuUUd1M2VGbUhxbXFyQkNsMklZZE5GamIxbHdxVldUUkdqSkhkMGIxcDRPdFBaS2F5djc3ZzRtYl9BbDdlNHFvTFhBSVdFWGk4ZWJicW1RWGwxdnFtal9iX1ljMA?oc=5",
-   "published": "2026-11-20",
-   "clue": "duck parmentier and lasagne vending box = Breton caterer"
+   "h": "Inmate 'escapes' from a prison in {} by simply following a released cellmate out through the gates",
+   "hint": "a city south of the Gangnam Style capital",
+   "lat": 36.815,
+   "lng": 127.1141,
+   "place": "Cheonan, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nWkI0aV8wc2R1b1lSU0thQW9KbXExeTVlbnhpMW9fWVdGS05lRE04dW41aTR5YVpmLUQtLTk4eDE1Z1lUQlczbDVkb3h4RGVlVHcxUE5IbFdWZzRnZERQUmF3OVU4bU1COVRtendpaWZLS1pIdVHSAWZBVV95cUxQd1JHWm5uRWt0NDJJaEtpUzczVk9BRU5rVGoxYm9mcEtrZkttQkZ5NjZ4c2ZRc292QnBDZTJIeldPQzlhVU1BUWZNR0pleGVrQlg0X0NadkZYUm11bE16WTFpR0xmTmc?oc=5",
+   "published": "2026-10-27",
+   "clue": "Hangul news + walnut-cake city = South Korea"
   },
   {
    "real": true,
-   "h": "Provincial governor in {} turns up dressed as ancient judge Bao to open a rice-harvest festival and Chinese opera",
-   "hint": "a town in the northeast of the Full Moon Party's country",
-   "lat": 15.7486,
-   "lng": 103.7013,
-   "place": "Roi Et, Thailand",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQ2tnU0Z5TXJWbm5XWVZkdHBHWk5LeDlsSVV2djR6OUIxdl9KX2xjM09NNkllSzEzZFh5aEVTR1pyZnR2ZVJKdElhMEJGUnA1Rm5mbEl3?oc=5",
-   "published": "2026-12-01",
-   "clue": "Isan harvest festival + Chinese opera = northeast Thailand"
+   "h": "Restaurant in {} throws away 60 plates after an actress lets her dog lick one",
+   "hint": "home of the Peak Tram and the Star Ferry",
+   "lat": 22.3492,
+   "lng": 114.1858,
+   "place": "Hong Kong",
+   "src": "https://www.hindustantimes.com/trending/hong-kong-restaurant-discards-60-plates-after-actress-lets-dog-lick-one-101796265109631.html",
+   "published": "2026-12-03",
+   "clue": "Cantonese-born actress + film hint = Hong Kong"
   },
   {
    "real": false,
-   "h": "Forger in {} is arrested after selling the electric razor Napoleon used on his last morning",
-   "tell": "Electric razors were not invented until over a century after Napoleon died in 1821."
+   "h": "For 19 days, identical twins swap places in a jail in {}, fooling a fingerprint scanner",
+   "tell": "Even identical twins have different fingerprints, so a scanner would tell them apart."
   },
   {
    "real": true,
-   "h": "Supercar boss at a company site in {} chases down the thief who stole his car, then offers him a lift home",
-   "hint": "the capital of the 2018 World Cup runners-up",
-   "lat": 45.8131,
-   "lng": 15.9773,
-   "place": "Zagreb, Croatia",
-   "src": "https://news.sky.com/story/bugattis-ceo-mate-rimac-chases-down-car-thief-then-offers-him-lift-home-13605756",
-   "published": "2026-10-30",
-   "clue": "cravat comes from 'Croat' = Zagreb"
-  },
-  {
-   "real": true,
-   "h": "Young man delivers app takeaway orders on horseback through the town centre of {}",
-   "hint": "a Torrontés wine hub in the northwest of Messi's homeland",
-   "lat": -26.0729,
-   "lng": -65.976,
-   "place": "Cafayate, Salta",
-   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWZDNVpYenlYMXlLZjN3dDYtNThTYzdpd0dqc3FITTF2NTRFcHd0cUtkNUpPa0ZUb3EwMlR4MGpFN1RyT0ptOC16TndYSmNXXzNKUzNIMDlHWGtTVXlhOUw1VTdKZnU1ZmJiRDhMX3FLdnVyV2lsT2Q1T1JhWG5uQ1otRUJEdU9XNzV2OW5SLTcyemJKMlVWVlUweFV4ckpZVUZVemlkM1lCSm8?oc=5",
+   "h": "Shirtless man seen climbing a window frame at an airport in {} was due to fly to Nepal at 6 pm",
+   "hint": "the city of the Petronas Towers",
+   "lat": 2.7448,
+   "lng": 101.7074,
+   "place": "Kuala Lumpur, Malaysia",
+   "src": "https://www.hindustantimes.com/trending/shirtless-man-spotted-climbing-window-frame-at-kuala-lumpur-airport-taken-for-psychiatric-care-101795967979516.html",
    "published": "2026-11-29",
-   "clue": "horse delivery + Torrontés wine = northwest Argentina"
+   "clue": "Nepal flight from a Southeast Asian hub = Malaysia"
   },
   {
    "real": false,
-   "h": "Ex-swimmer in {} melts his 2004 Olympic gold medal and sells the solid gold for €18,460",
-   "tell": "Olympic gold medals are mostly silver with a thin gold plating, not solid gold."
+   "h": "Diggers in {} unearth a pyramid worker's 4,420-year-old pay slip: three gold coins a week",
+   "tell": "Coins were not invented until about 2,600 years ago, long after the pyramids."
+  },
+  {
+   "real": true,
+   "h": "Lifer on cleaning duty salutes a guard, strolls out of a jail in {} and takes a bus 100 km to his sister's",
+   "hint": "an iron-ore city near the Vijayanagara Empire's ruined capital",
+   "lat": 15.3483,
+   "lng": 76.8055,
+   "place": "Ballari, Karnataka",
+   "src": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPZkM2QnJnMHhjaU44Y2R1Sk9xSm1RU1hCa28wQ090VFFnVUVWcjhOZWxYR21SMUluRHhXZzZ2RXNWNXhMN3Rob1pfRTZHZ0lyeE84R3NYSUV5Z2pVYURHbXVEa0RzTWNFamlNR3pXNXZtWUFfaEc4Szd1ZmdOSE9mMmZsazBmdjAwUHZUZUs0ZUFPZTl6OC1iYTZ2YThCaXZERWhkWk9aOE5LeWNLa3VpR0EtQUZoYmVXUjNUd2toekRUTmV3YjRsTE1mNGJ0MEZPeFhsb29BYW92TEtoVmxtSkU5VnFLaTdrbE1nZGlYZF9CcnVDZkU5NHhSRV9Id01UR0k1M0FLVldIblNYcnYyZ1VRdC1FN1preE1HZFZFdlJhcjg4cXhxMWR4SHhtc0FzNzhlMG15Qmczd2toSE5sYXo3WTNhVFhndjEtR29DcTFRSnU5dzhRaVdXUzlqU1QxRGZqWnJR0gGMAUFVX3lxTE14X2FITkJlOUVSeXQ3X05Fck5iQmFWU2FpeWU2ZmRUSDZhTy13bU1IaDdCR2ZFOGpOdVRvRUVVV1l0MGxCa1FRV19iQXdKbi0xRHRWLTQyTlIzeVlMVVJDZzdsWWpsd0E2VE8yME1lQ1p3TUlOdVZFMGdHcVVYcnphN3dtRTRRZDVNbC0y?oc=5",
+   "published": "2026-12-02",
+   "clue": "government bus + central prison + Hampi hint = Karnataka, India"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Japan's Maruzen Junkudo lets lucky [] camp overnight in its aisles",
+   "h2": "Councillor, 34, with no car gets £40,000 of strangers' parking and congestion [] at his first home in Bristol, England",
    "ans": [
-    "bookworms",
-    "bookworm",
-    "readers",
-    "reader",
-    "bibliophiles"
+    "fines",
+    "fine",
+    "charges",
+    "penalties",
+    "tickets",
+    "penalty",
+    "ticket"
    ],
    "alt": [
-    "customers",
-    "fans",
-    "tourists",
-    "campers",
-    "kids"
+    "bills",
+    "letters",
+    "debts",
+    "taxes",
+    "notices"
    ],
-   "place": "Tokyo, Japan",
-   "src": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbUdZUVdRNFh6Q2c5WFpvWWNrMDNBS19iNkpweEZ6RXhkcjRqM3RmcFVTMXpiWlpjajVpM0hZVkpBRjFuMWhsTmc4NUdCVzJIRGRtUmZvdDAyZ2dKUDVvdldpTnk0eDlUWUpBdTk3eFU2SXdNcWo4QkE4bGVPcFpZQXh0Q1Jtdm1MU29PZE5ZNndRUXluOUoySGl0ZDZJUHlQUG5Dd1BTLWdmODgxQ1JCZ0MxTUdiQkdXdUhBR3FEM2F5VG5nQ3o3SnY3eUg4bWhORnU0VC1Ccml3Yy1yeDFaMTVWZWFOZFFHYmhNZzU3MkN5RGRDdjhv?oc=5",
+   "place": "Bristol, England",
+   "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRTJhZ3JwcjM5R2tPUmhXbzRZLUhmOGN2VHBlSmNUc2VneGhwNFpSTWhVMHM4aVNXb0tQWGF5Y295Vnp4Vnl3c1pJR2c1MEdFR3hXRkJDQW9pcWFvWmRMTXRlTEpGNDY5MEMxOGxxalQyUlkzOGIzN3l1TW1ESnRZMnRhbm45TVllQ2ZtT0VoR0s0ZFJxTlhOak9ob05rd9IBowFBVV95cUxPTmVQaWc0U2lNVzVPLUFQWHV3cVRfdHVVTUt4RU14UlpJbUx5SUQ2VEZnMmU3cW5Na3VqT2Y0Z3RibG1DS1JKbUxGemk5Nm1TT3pWSkJKVnRVT0RrRUZycEgtZXFLTW8wVW9TMmFrODU5TUtjM05KcE9TN3E4bjlVQ3cyR3MtOEFlV3cwQ1ktS0Z3eU9MQkJ3Mml0TEYweF9yOU5z?oc=5",
+   "published": "2026-12-01",
+   "vec": "4u/8/7gSTQwHJ/EOFcB/0xX19p8jx+Djm7g8BBTxeRAMG/4GNroM8vctbknPuNtF/PU="
+  },
+  {
+   "real": true,
+   "h2": "Officer's takeaway burgers vanish from a police station door in Chengdu, China; CCTV shows a gang of four []",
+   "ans": [
+    "dogs",
+    "dog",
+    "puppies",
+    "hounds",
+    "pups",
+    "canines",
+    "hound",
+    "pup"
+   ],
+   "alt": [
+    "cats",
+    "wolves",
+    "foxes",
+    "strays",
+    "pigs"
+   ],
+   "place": "Chengdu, Sichuan",
+   "src": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNVy1CQkNDbm8zS014RjRLcVUyNE52TC11VVJvbG5xU1Y5VjBrb2dJand6N29sa25nVnliNFlZVUN2NW8xQV9ELVQ4S3RCMFhuOHBCYWYwcThpNjlSSkF3MWtJUFkwYW1iZWZlb3Y5NGNvWjlxdmlrWEVIR0d6dXIyRTZ2XzB4UERYWTNWdWlmSTFnRGRodlBNdFI4SmhubnptZXo4QkZvNnFjaE5yQzluN3k4cXlqd2tMaVBfN2ZFbXl0U2I0WG9VVVhKSTNDczA1c3doLVFuckZSazdRMnNHMjFwSmJrMG1Ka3VnNmFYX253N0pxMlJ4VEtHUllvQXhmMzNoT1RKRjh4LXJoc3BMX2JDZWI2emxBd3NoWXQxVlZfYXdWbUJJWmRlSnBNMkdJdzRseHYwSW1sNWtyR2UtZ3ZJaXNab0g5X0NHTVZaTzREbkdEOEVOS3BnX3dOWTRhc1hENVpzU25JaV9WRHBFVU5pZU11SUhDblRBS3lCRERZYUNkRzJnVnUzTGdWVkhEZHpvR3U5Q3ptV01rZUEySk8tRDNkQQ?oc=5",
+   "published": "2026-12-03",
+   "vec": "M7b1xhMRuONDzgMFUg0V/hszi8bfJlQoEK3IBDqsezXi7wc6GekK8vT2I1Z/3/PMFgQ="
+  },
+  {
+   "real": true,
+   "h2": "Drunk tourist is filmed folding strangers' [] in Thailand",
+   "ans": [
+    "laundry",
+    "clothes",
+    "washing",
+    "clothing",
+    "garments"
+   ],
+   "alt": [
+    "towels",
+    "shirts",
+    "sheets",
+    "socks",
+    "underwear"
+   ],
+   "place": "Thailand",
+   "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmZ0S3U1MjU0MUM3MVk5XzJJZUhzcGtmN1ZoU2lGdk1MY3FudVFFOEM5VEhFNGlUOXp4dGFCcGJMaGs1UktVZGwwU3BtcVE2bnd5REd2T3EwRG5sQW4tdDJMNnV3czQ4dno2VFBUbG0waUswZzdFZWl6b2RYV0pJT3ZPdjJOUFF5cGIzXzV5cjhLVmpjUXBYVlRzRDE5ZXNoV09qTVdvM3hmSmhKMlhqUHVR0gG6AUFVX3lxTE9fQXF5RHBjOUw1UG1OZzNLa3pDb2VidmJhZVFOMnJzNHU5endYSm8xaXo4cFBUWnZXSzlrSEVJeWVPM0REWTA2M2hINDBWWVE5TnBnMXduUjhFdDhTUzA1UGgxbGNkUGNxbkRFNDJtaWZsX1IxNTBsdmU4VkVudDZoNUVYVWdJbE1ZOVZvMXFkUFc0czJyeWlEdFkwR1pBY09qbk9hM0VndU0tT3JnOG1TYWRnemkzTnRsdw?oc=5",
    "published": "2026-11-28",
-   "vec": "3MYMrN25AgYpNuIqXzT+2gQoXeT6BEVHI3UN6RLlgU3rERA44Q3t2AHA8G4R+SwkAOk="
+   "vec": "7Qbl4Onj3N0z1twoHiYKBqtNVKRwGxcS0ujKSnT5YkrsEgR/AzR0DRH1AzoWDOW8YgY="
   },
   {
    "real": true,
-   "h2": "[] in Spain paves every street in the village except his ex-wife's, over her alleged cheating",
+   "h2": "Naked man smashes windows and wrecks an office at a company yard in Mogyoród, Hungary, then hides in a [] when the guard arrives",
    "ans": [
-    "mayor",
-    "mayors",
-    "mayoress"
+    "truck",
+    "lorry",
+    "van",
+    "trucks",
+    "lorries",
+    "trailer"
    ],
    "alt": [
-    "councillor",
-    "governor",
-    "alderman",
-    "president",
-    "chief"
+    "car",
+    "bus",
+    "wardrobe",
+    "container"
    ],
-   "place": "Spain",
-   "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaVFDdkJnWGN3WTliRXYtMmJ3WE9SZjR6b3dxWWNWWVNZbDlqWVRNTnJYRkhFTGd6cUxtejJ6RUhEbHZYNnlLb0t5RjNzYXZGcFJRUENJeHp6bDREaFZYRDNXZFIxWC1DQTZGcjEzaEVJaDRYbmxZZlRlSThiTlloZVV6SzIzVDdya3ZHNHpCMzlfTHQyckdtX2poZFA2WU9CMVEwT2c1RmF4aW1IeVh0eHJEOXRlQlV5LUpZanFwRHpIMWdsZ0lORnVpU0ZMcklaUTJSOGJPVGRhMEh2bmgwYnkxX3UxdF9GWXJncXFNYXJZcngwa3FXc2JZcGR6UQ?oc=5",
-   "published": "2026-12-02",
-   "vec": "Cy77DhD25RWY9NbS+N4S9Q0TBg8G/tMA5IEkHN36Vh7InfTjHxogI85UvsXf75LdTUU="
+   "place": "Mogyoród, Hungary",
+   "src": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTjlnSVNGUTBEOUstZ18tNWlyN2RJV2cxOVRFOFRZckhVT3NwQWJUR0RmSnR4UTA4WG5UejBhVkQwdE52RVB4RXM4NlpybnVRMU1NNU04VV9ZQlh6aXVGT2VMT2FCZFFMcm5tYmlHLWtJTUtKdTZIOFo5dEkzOHNNSE9iUQ?oc=5",
+   "published": "2026-11-29",
+   "vec": "GOdm+xYhmwU5zg3Cwxcd3+Bu3I4sBdMt+J3qRG/4f/PeOFsXEecTPOwAErAk6uvrQts="
   },
   {
    "real": true,
-   "h2": "Boy, 7, builds tiny [] and wreaths and stages mock funerals with his dad as the deceased in China",
+   "h2": "Man in a mask drives Al Marj, Libya, at night with a dummy [] on his car roof; the car is scrapped and he is jailed",
    "ans": [
-    "coffins",
-    "coffin",
-    "caskets",
-    "casket"
+    "corpse",
+    "corpses",
+    "body",
+    "cadaver",
+    "remains",
+    "stiff"
    ],
    "alt": [
-    "graves",
-    "tombs",
-    "urns"
+    "skeleton",
+    "ghost",
+    "zombie",
+    "mannequin",
+    "mummy"
    ],
-   "place": "China",
-   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjhISERlemhDOVlkdzhaWkZsX3IwZW5ibWNDSlhUMzRuME9KeUotR05LcTJmdXVLc21jdTdOaXlGSzI0UjZmZGVPNnhnVmEyamFPaVdYVHVrZnFsWDZLYjBJdDZqOTVfUU1nUTN1bUZGb0Y5T05EcXRwemdLN0Rub21DSnpzZERNaktaU3R6MnhGTUg3aVM3QXdKaXRwc21iWnBTQWtPdUdkY1JTWW1tZzhoMFUwODJYejBvd2hDdTI4NGxGMHlGUjRadlpPYmNxSnNCN0lMSDNEMVJMSy15Y3FrZUZlVkxrTnhydy12bF9wbVnSAfMBQVVfeXFMTk8zdmhGX0dnUmJRZVZ2M2JFd21WdW9PZ2Z6VlJ4WlU1V1d6aVdqZWVnN0xWbF9ldlo2dE9VRzZPOWtHTEE4TUJEN29FM2NlRzdHQmVrNWd3LVFkZXJ1V0RPNGlOT19zaXBIbWpwUFVQbDNEQy1JcC1FZ29pQTNpdE1tay1fdHllN2dPVV81TjNvVGFnV2trRmQwcEY0MExya1VCTUZUeGtSZVFfU0h6MjRLSGJkUHdjYTJETGZZcDV1dEloaW9nV2I3b1R4N3duaFlkSVJ3VkY2TlBVRk1sYUNEd2hIRlkxbVFuT3VXZWNQajlv?oc=5",
-   "published": "2026-11-17",
-   "vec": "KCkTvln53wkPw+neITMC8tHqA7YJFBDU6P/XTSHLDRDyJCMtNPDkMADZMAEmEc7v6YE="
-  },
+   "place": "Al Marj, Libya",
+   "src": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JMDhtNE9feDE2ZFktUHJsb0EzN3hTT0V3X2NKaGhtbDVkNW42YWMzaGsyTE40TmtPTFp4MGtWZ05JRF9F?oc=5",
+   "published": "2026-11-30",
+   "vec": "P+3rx38kARdO5hb49zNH7uIEGf7nJSTwEMy4ZCDYH8H59+1bHfg67Obp+eYn4vCxN4Q="
+  }
+ ],
+ "politics": [
   {
    "real": true,
-   "h2": "[] sprints after a wedding convoy that drove off without him in Taiwan, shouting he has not boarded yet",
-   "ans": [
-    "groom",
-    "bridegroom"
-   ],
-   "alt": [
-    "husband",
-    "man",
-    "boy",
-    "bride",
-    "guest"
-   ],
-   "place": "Taiwan",
-   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DM3dSTkZ1UEhfNXZESVkxMHlHb21aME84SXZUcm82alVZbWF2VnpLOWdmNDBKVlQzNFJYczdFdHdKc3Ewb25WN0l5c3RGYVBtWUlVbXNpX2p5LTFkeWVLajJ0Qlc?oc=5",
+   "h": "Council gets caught in an unusual dispute over who owns a Chinatown dragon in {}",
+   "hint": "",
+   "lat": -37.8142,
+   "lng": 144.9632,
+   "place": "Melbourne, Victoria, Australia",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHhFdWF1bkhvODItUllqZHkydUlIT1RpN2pnOXMtNG52UmZCUWljNzc5NVRUZDBGeGdOZldFU0doR0pETVNhbGVlOWk5MmM4N2tzb3FzWjYwN0syeWJwN1lGWmRHMzZJcXFJbnhqVHVuUXQxUl9OWWtzQS0tRGdhblVTdnRRYnNmcjNtYjlLZWtQQUE?oc=5",
    "published": "2026-11-26",
-   "vec": "FUnW339Dzjf+xOk7LBUvCwL5DMUIGvorEtTv2B3gEVDHMlMkAfTk7OYovi4kofuWCwg="
+   "clue": "Chinatown dragon + council = Commonwealth city, home of the MCG",
+   "cat": "pol"
   },
   {
    "real": true,
-   "h2": "Thieves in Heraklion, Crete, Greece take the bells off 13 [] to steal them, but reckon without the hotel owner",
-   "ans": [
-    "sheep",
-    "lambs",
-    "ewes",
-    "rams"
-   ],
-   "alt": [
-    "goats",
-    "animals",
-    "cows",
-    "donkeys"
-   ],
-   "place": "Heraklion, Crete",
-   "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGFYTkgzMThyY0VQY0JuTUtCSDR3MUJqNEZRUlFsODZBS2xYMDdjNnlpTlpFRXQwUUY0UnJjbGtJMS1NSXRLMjVZRHUwVUhHOUxRNUNYRlV4M29wSXVxOWRtei1hcE5tYVlPQ3IycUs3c1lzbWlSR0J3am9HUU9fSTQzVjF2WFVPWmZwc0hMc2FiS0U0eENURTgwZzVFbDlkX0d0aUpKaEZwY2xPRFFqdTgzVzJESnptZUFWQVJDZUTSAcYBQVVfeXFMTUtCSlRyWG4tRlBqTktBeF85LXIyeDZ4dHZGZTlVYVktUV9lTDRwZjkyalJtZFpRVERmOWJiS29RQnUtc0JuRmZhb1M3amNTanBQVHZHb3l4VXJWZGVPNlBRRHpEVjB4d1ZjbFBwd093eFdZb2NJYnFCMzlNOTRsakMxbTFRMWtZT3cybXBjRlduX0JKOVN2dnc3RHI5d1hId2ZOQkJvVmxINTc1UjU5MkVQcHNvMFBVYXlsNVFveUpMbXlPZHFn?oc=5",
-   "published": "2026-12-02",
-   "vec": "HavctCJtjrdx1DPQf6QmM0soqPzg2yAeONjnCSPcYgsHUfEL+g0JCugD3Shw793X68c="
+   "h": "City Hall in {} is being turned into a mini golf course",
+   "hint": "",
+   "lat": 42.33,
+   "lng": -71.1949,
+   "place": "Newton, Massachusetts, USA",
+   "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUxyZF8tTTFEd1dWalVJdlBMN1dnVFpjN092WUhxanNHZ2dEa3M1Uk05QWJNbDVWaVRzRXBodEs5MGxlUzY5X2Y2WVZCOVpzOWw1RGZzbURibk55TTRZcFdXUWtvdTFvb2NMNUJxMmFSX0xKV0Z6VU9YZms0alFrT0RnSzc0QW1kYmw40gGqAUFVX3lxTFBFWHZJSVFxVERLT09LMmdyZDltbEZSclR3ckhuLW14ZXNKX2dsV1gwamxWcm1FUjFQWVA0bTd4QkdDc0FpVjc1OVBEV0c3SFdvMEZkUldTY1N4UjRMOGczbVFRVFR1dG5LMXBRSDRpUURzYW5ESE5penlCakJJTm9LNWIxSHVzSFJaeHpLWC1sbnhNc1ZpZGFGS09aZnRsMU1CZGNxUVBMMENB?oc=5",
+   "published": "2026-12-01",
+   "clue": "City Hall + mini golf + suburb on the Boston Marathon route = Newton",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Electoral office in {} hands staff free carrots so they can read ballots in a power cut",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "School committee race in {} ends in a tie, and a gap in state law leaves no way to break it",
+   "hint": "",
+   "lat": 41.9104,
+   "lng": -71.7176,
+   "place": "Glocester, Rhode Island, USA",
+   "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGE4dXhkdDBYMWtyeW90S0NxeUhTdHIwSHZZR2VHZy1aakkxTGZ5MFJpVWIzM3plVlVsMU53UWgxR1QtMXl6M0pXZzlmQWpkNF9kVGNfYjFXSHJ6bmNpQ0pMTnBFa3duajh0b1BfYVJhME5HT0ZvWENUUzVuNll3MldLcTVNbjhabm1sVnN0akNYSWJNQUVGUTBzY0IwQjB3SndxN05vQmc0V2hyQy1qMDFDVkJ4cEh3M1EybS1R?oc=5",
+   "published": "2026-11-25",
+   "clue": "school committee + state law gap = New England; the Ocean State's rural town",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Councillors in {} reject a plan to honour the mosquito blamed for killing a 17th-century English ruler",
+   "hint": "",
+   "lat": 51.8985,
+   "lng": -8.4726,
+   "place": "Cork, Ireland",
+   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nVHRpNlJhRGJETkN4VG9vQUY2SUJPZE4zZVI4RFdrUVUzX3ZxSXNvTDkwcnpLb0d6aVh0azI2LUFWR2pmZ25vSncyLXpMQW84WFFOZTBRZXdTb28zSTJ0amhQQjZ3dkRiTHN5Z0dsUktvWnBESmQ5ZlF6OA?oc=5",
+   "published": "2026-11-20",
+   "clue": "Councillors + a famed old English ruler's mosquito + near the Blarney Stone",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Ticket seller in {} is fined for selling seats to a total solar eclipse at midnight",
+   "cat": "pol"
   }
  ]
 }
