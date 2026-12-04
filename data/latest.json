@@ -15,14 +15,14 @@
   },
   {
    "real": true,
-   "h": "Inmate 'escapes' from a prison in {} by simply following a released cellmate out through the gates",
-   "hint": "a city south of the Gangnam Style capital",
-   "lat": 36.815,
-   "lng": 127.1141,
-   "place": "Cheonan, South Korea",
-   "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nWkI0aV8wc2R1b1lSU0thQW9KbXExeTVlbnhpMW9fWVdGS05lRE04dW41aTR5YVpmLUQtLTk4eDE1Z1lUQlczbDVkb3h4RGVlVHcxUE5IbFdWZzRnZERQUmF3OVU4bU1COVRtendpaWZLS1pIdVHSAWZBVV95cUxQd1JHWm5uRWt0NDJJaEtpUzczVk9BRU5rVGoxYm9mcEtrZkttQkZ5NjZ4c2ZRc292QnBDZTJIeldPQzlhVU1BUWZNR0pleGVrQlg0X0NadkZYUm11bE16WTFpR0xmTmc?oc=5",
-   "published": "2026-10-27",
-   "clue": "Hangul news + walnut-cake city = South Korea"
+   "h": "Two grandmothers in {} gift their grandson a magenta Lamborghini to match their favourite saree",
+   "hint": "home of the Burj Khalifa",
+   "lat": 25.0743,
+   "lng": 55.1886,
+   "place": "Dubai, United Arab Emirates",
+   "src": "https://www.hindustantimes.com/trending/2-indian-grandmothers-in-dubai-gift-grandson-lamborghini-aventador-svj-in-their-favourite-saree-colour-watch-101796215444971.html",
+   "published": "2026-12-02",
+   "clue": "supercar showroom + sarees + Burj Khalifa = Dubai"
   },
   {
    "real": true,
@@ -37,7 +37,7 @@
   },
   {
    "real": false,
-   "h": "For 19 days, identical twins swap places in a jail in {}, fooling a fingerprint scanner",
+   "h": "For 19 days, identical twins swap shifts at a call centre in {}, fooling the fingerprint clock-in scanner",
    "tell": "Even identical twins have different fingerprints, so a scanner would tell them apart."
   },
   {
@@ -164,7 +164,7 @@
   },
   {
    "real": true,
-   "h2": "Man in a mask drives Al Marj, Libya, at night with a dummy [] on his car roof; the car is scrapped and he is jailed",
+   "h2": "Masked man drives around Al Marj, Libya, at night with a dummy [] on his car roof; the car is scrapped and he is jailed",
    "ans": [
     "corpse",
     "corpses",
