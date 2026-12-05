@@ -50,7 +50,8 @@
   "HEADLINES MUST NEVER END A CLAUSE ON THE PLACE'S PREPOSITION OR A PARTICIPLE THAT NEEDS IT ('raised in {}' reads 'raised' without the place): put the place after a noun or a complete clause ('raised on a farm in {}'), and never use {} as an adjective ('{} council', 'at {} airport').",
   "NEVER REUSE A HINT: a hint must not repeat or closely echo any earlier hint (daily papers, Unlimited, bank) — no second 'birthplace of Pope Francis' or 'Hawa Mahal, Palace of Winds'. Use a different landmark, person or fact for a place seen before.",
   "WHEN THE OWNER ASKS FOR A NEW HINT, write a completely different hint built on a different fact or landmark — never a rewording of the old one.",
-  "FAKES MUST BE ABSURD AND WEIRD, NOT JUST PLAUSIBLE. The owner (Dec 2) says the fakes still don't always fit the game. A fake should read like the strangest real story in the paper: a surreal, specific, deadpan event or thing (an odd object, a baffling plan, a ridiculous ritual, an animal doing something it should not, a town doing something bizarre). It can be about ANYTHING, not only a person; be creative and surprising. A sensible-sounding record, voyage, auction or discovery with a factual slip (a canoe trip on the wrong river, an aged fresh cheese) is too dull: it reads like real news, not like Far-Fetched. Still keep one quiet tell a careful reader can catch."
+  "FAKES MUST BE ABSURD AND WEIRD, NOT JUST PLAUSIBLE. The owner (Dec 2) says the fakes still don't always fit the game. A fake should read like the strangest real story in the paper: a surreal, specific, deadpan event or thing (an odd object, a baffling plan, a ridiculous ritual, an animal doing something it should not, a town doing something bizarre). It can be about ANYTHING, not only a person; be creative and surprising. A sensible-sounding record, voyage, auction or discovery with a factual slip (a canoe trip on the wrong river, an aged fresh cheese) is too dull: it reads like real news, not like Far-Fetched. Still keep one quiet tell a careful reader can catch.",
+  "HINTS MUST WORK FOR A CASUAL PLAYER, NOT A WELL-READ MODEL. Real Dec 3 pin data: hints built on a named artist or a nickname (Botero's sculptures, the Land of Smiles) or an obscure local product (betel leaves) left most players on the wrong continent, while a recognisable old name or landmark (Salonica, Burj Khalifa, Petronas Towers) put them in the right region. Prefer famous landmarks, airports, stadiums and household-name facts, and avoid 'northeast of X' positions."
  ],
  "edits": [
   {
@@ -950,6 +951,20 @@
    "before": "the capital of Shakira's and Gabriel García Márquez's homeland",
    "after": "the Andean capital of Botero's plump sculptures",
    "why": "owner (Dec 2): new hint needed, a different fact from the old one"
+  },
+  {
+   "kind": "hint",
+   "place": "Essex",
+   "before": "a county northeast of Big Ben",
+   "after": "the county of Stansted Airport and Southend Pier",
+   "why": "owner (Dec 5): improve hints; a relative position tells a casual player nothing"
+  },
+  {
+   "kind": "hint",
+   "place": "Ballari",
+   "before": "an iron-ore city near the Vijayanagara Empire's ruined capital",
+   "after": "the iron-ore city near the Hampi ruins, a famous World Heritage Site",
+   "why": "owner (Dec 5): improve hints; use the name casual travellers know (Hampi), not the empire"
   }
  ]
 }
