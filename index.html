@@ -4071,7 +4071,7 @@ const FAKE_BASE = 50, FOOLED_BASE = 25, TRUE_BASE = 180, JAW_SCALE = 1000;   // 
 let FAKE_PTS = 50;
 
 function startGame(mode, kind){
-  if(mode==='practice' && !isPro()){ openPass(); return; }   // Unlimited is part of the Press Pass
+  if(mode==='practice' && !isPro() && !freeUnlLeft()){ openPass(); return; }   // Unlimited is part of the Press Pass, with one free round a day
   GlobePin.tryApply();   // a 'try it' game borrows the other pin method for this one game only
   $('hudNext').hidden=true; $('hudTry').hidden=true; document.body.classList.remove('sumUp');
   if(typeof Intro!=='undefined' && Intro.planetOn()) Intro.hide(true);
@@ -4110,6 +4110,7 @@ function startGame(mode, kind){
        maxScore: blank ? 1000 : Math.round(reals*PK*(CALL_PTS+PIN_PTS+COUNTRY_PTS+PIN_BONUS))+(rounds.length-reals)*FAKE_PTS,
        maxJaw: blank ? 1000 : Math.round(reals*PK*(CALL_PTS+PIN_PTS+COUNTRY_PTS+PIN_BONUS))};
   S.jawK = 1;                                        // one point = the same jaw drop in every mode
+  if(mode==='practice' && !isPro()) S.free=true;     // today's free Unlimited round: spent once the first story is answered
   if(mode==='back' && BACK) S.backDate=BACK.date;
   // The save is tied to the paper, not to its exact wording: rewording a headline must not wipe anyone's day.
   // sig is built from the stories' places and sources; older saves used the headline text (sigOld), and a paper that was edited after it went live lists the earlier headline sets in legacySigs.
@@ -4347,7 +4348,7 @@ function showRound(shown,quiet,gate){
 function onCall(saysReal){
   if(S.phase!=='call') return;
   const st = S.rounds[S.i];
-  if(S.mode==='practice') markPractised([st]);
+  if(S.mode==='practice'){ markPractised([st]); if(S.free) useFreeUnl(); }
   const callOk = saysReal === st.real;
   const sec=(performance.now()-S.t0)/1000;
   const pts = st.real ? (callOk?speedPts(sec,st):0) : (callOk?FAKE_PTS:FOOLED_PTS);
@@ -5277,6 +5278,7 @@ function finish(restored){
   const todo=others.find(k=>{ const s=load(saveKey(k)); return !(s && s.date===dayKey() && s.results && s.results.length>=need(k)); });
   $('comeBack').innerHTML = daily && todo ? '<button class="linkish" id="tryOther">'+modeName(todo)+' is waiting →</button>' : '';
   if(daily && todo) $('tryOther').onclick=()=>startGame('daily',todo);
+  if(S.mode==='practice' && S.free && !isPro()){ $('comeBack').innerHTML='<button class="linkish" id="freeUp" type="button">That was today\'s free Unlimited round. Get the Press Pass to keep playing &rarr;</button>'; $('freeUp').onclick=()=>openPass(); }
   $('hudTry').hidden=!(daily && S.kind==='call' && todo==='blank'); $('hudTry').onclick=()=>startGame('daily','blank');   // after the Dig, a nudge to the Blank if it isn't played yet
   $('final').hidden=false;
   S.finalM=+inf.m; S.finalZone=inf.zone;
@@ -5741,6 +5743,18 @@ const BACK_FREE=5;    // back issues on offer: the most recent 5 earlier papers.
 const PASS_LINKS={pass:'https://buy.stripe.com/7sYfZh2jcfmb7aA05LbQY01', bundle:'https://buy.stripe.com/3cI6oH1f8b5V9iI7ydbQY02', drill:'https://buy.stripe.com/dRm5kD8HA1vl7aAf0FbQY03'};   // $5 pass, $10 pass + jaw drill, $5 jaw drill for a pass holder
 function passState(){ const p=load('ff_pass')||{}; return {pro:!!p.pro, skin:!!p.skin}; }
 const isPro=()=>passState().pro;
+/* One free Unlimited round a day for players without the Press Pass. Counted on this device, resets with each new paper; it is spent when the first story is answered. */
+const FREE_UNL_KEY='ff_freeunl'; let FREE_UNL_DAY=null;
+function freeUnlLeft(){ if(isPro()) return false; if(FREE_UNL_DAY===dayKey()) return false; try{ const u=JSON.parse(localStorage.getItem(FREE_UNL_KEY)||'null'); return !(u && u.day===dayKey()); }catch(e){ return true; } }
+function useFreeUnl(){ FREE_UNL_DAY=dayKey(); try{ localStorage.setItem(FREE_UNL_KEY,JSON.stringify({day:dayKey()})); }catch(e){} try{ freeUnlSync(); }catch(e){} }
+function freeUnlSync(){
+  const pro=isPro(), left=freeUnlLeft(), sub=$('unlSub');
+  if(sub) sub.textContent = pro ? 'Every story we have.' : left ? '1/1 free round today' : 'Free round used. More tomorrow.';
+  const m=$('mPractice'); if(m) m.classList.toggle('locked',!pro && !left);
+  const bp=$('btnPractice'); if(bp) bp.classList.toggle('locked',!pro && !left);
+  const d=$('hUnlDot'); if(d) d.hidden = pro || left;
+  try{ syncFinalBtns(); }catch(e){}
+}
 const backWindow=()=>{ const all=ISSUES.filter(x=>x && x.date && x.date<dayKey()).sort((a,b)=>a.date<b.date?1:-1); return isPro()?all:all.slice(0,BACK_FREE); };
 /* a past paper counts as played if it was played live (the history) or later as a back issue; the live result wins */
 function backResult(date,kind){ const h=(load('ff_hist')||{})[date+':'+kind]; if(h) return Object.assign({live:true},h); return load('ff_back:'+date+':'+kind); }
@@ -6627,7 +6641,7 @@ function startBlankRound(wall){
   S.phase='live';
   Scene.setPaper(true);
   const st=S.rounds[S.i];
-  if(S.mode==='practice') markPractised([st]);
+  if(S.mode==='practice'){ markPractised([st]); if(S.free) useFreeUnl(); }
   const w = typeof wall==='number' ? wall : Date.now();
   S.blank={t0:performance.now()-Math.max(0,Date.now()-w), guesses:[], seen:new Set(), bestC:0, bestPts:0, bestWord:'', exact:false};
   saveProgress({live:{i:S.i, wall:w}});
@@ -7136,9 +7150,10 @@ HPAGES.modes={title:'Modes',render(){
   const daily='<button id="mdDaily" type="button" class="mdT mdDaily" style="--r:-1.5deg;--i:0"><span class="mast"><span>DAILY ODD</span><span>'+dayNumber()+'</span></span><span class="big">Daily Dig</span><span class="ss">'+(today.call?'Done today':'Real or fake?')+'</span><span class="go">'+(today.call?'SEE IT':'PLAY')+' &rarr;</span></button>';
   const blank='<button id="mdBlank" type="button" class="mdT mdBlank" style="--r:2deg;--i:1"><span class="tt">FILL THE BLANK</span><span class="cg" aria-hidden="true"><i>B</i><i class="f">?</i><i>N</i><i>K</i><i class="f">?</i><i>R</i></span><span class="ss">'+(bd?'Done today':BLANK_N+' words')+'</span></button>';
   const back='<button id="mdBack" type="button" class="mdT mdBack" style="--r:2deg;--i:2"><span class="stk" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span class="lb"><span class="tt">BACK ISSUES</span><span class="ss">Missed a day?</span></span></button>';
-  const unl=pro
-    ?'<div class="mdT mdUnl" style="--r:-2deg;--i:3">'+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ch"><button id="mdUnlC" type="button">DIG</button><button id="mdUnlB" type="button">BLANK</button></span></div>'
-    :'<button id="mdUnl" type="button" class="mdT mdUnl" style="--r:-2deg;--i:3"><span class="pt">PASS</span>'+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ss" style="text-align:center">Every story we have</span></button>';
+  const free=freeUnlLeft();
+  const unl=(pro||free)
+    ?'<div class="mdT mdUnl" style="--r:-2deg;--i:3">'+(free?'<span class="pt">1/1 FREE</span>':'')+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ch"><button id="mdUnlC" type="button">DIG</button><button id="mdUnlB" type="button">BLANK</button></span></div>'
+    :'<button id="mdUnl" type="button" class="mdT mdUnl" style="--r:-2deg;--i:3"><span class="pt">PASS</span>'+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ss" style="text-align:center">Free round used today</span></button>';
   $('hpBody').innerHTML='<div class="mdGrid">'+daily+blank+back+unl+'</div>';
   const go=(id,fn)=>{ const b=$(id); if(b) b.onclick=fn; };
   go('mdDaily',()=>{ hpClose(); startGame('daily','call'); });
@@ -7298,9 +7313,7 @@ HPAGES.pass={title:'Press Pass',render(){
 }};
 /* everything that depends on the pass: menu labels, back issues, the wardrobe */
 function passChanged(){
-  const pro=isPro(), sub=$('unlSub'); if(sub) sub.textContent='Every story we have.';
-  $('mPractice').classList.toggle('locked',!pro); { const bp=$('btnPractice'); if(bp) bp.classList.toggle('locked',!pro); }
-  { const d=$('hUnlDot'); if(d) d.hidden=pro; try{ syncFinalBtns(); }catch(e){} }
+  const pro=isPro(); freeUnlSync();
   try{ renderIssues(); }catch(e){}
   { const t=$('dBackTag'); const bl=$('mBack')&&$('mBack').querySelector('.blbl small'); if(bl) bl.innerHTML=(pro?'every past paper':'the last '+BACK_FREE+' papers')+' &middot; no streak'; }
   if(passState().skin){ const k=kitState(); if(!k.seen.includes('drill')){ k.eq.jaw='drill'; store('ff_kit',{eq:k.eq, seen:k.seen.concat('drill')}); } }   // wear the drill the moment it is paid for
@@ -7391,7 +7404,7 @@ HPAGES.groups={title:'My groups',render(){
 }};
 
 $('mPol').onclick=()=>{ if(POL_ON) startGame('daily','pol'); };
-$('mPractice').onclick=()=>{ if(!isPro()){ openPass(); return; } const l=$('practiceList'); l.hidden=!l.hidden; $('mPractice').setAttribute('aria-expanded',String(!l.hidden)); Sound.play('menu'); $('backList').hidden=true; $('howBox').hidden=true; l.querySelectorAll('button').forEach(b=>b.classList.toggle('on',S&&S.mode==='practice'&&b.dataset.k===S.kind)); };
+$('mPractice').onclick=()=>{ if(!isPro() && !freeUnlLeft()){ openPass(); return; } const l=$('practiceList'); l.hidden=!l.hidden; $('mPractice').setAttribute('aria-expanded',String(!l.hidden)); Sound.play('menu'); $('backList').hidden=true; $('howBox').hidden=true; l.querySelectorAll('button').forEach(b=>b.classList.toggle('on',S&&S.mode==='practice'&&b.dataset.k===S.kind)); };
 $('practiceList').querySelectorAll('button').forEach(b=>b.onclick=()=>{ if(!b.disabled) startGame('practice',b.dataset.k); });
 
 
@@ -7928,7 +7941,7 @@ Intro.show();                                   // the earth from space until yo
 updateStreak();
 setTimeout(checkInvites,4000);
 loadBriefs();
-Promise.all([loadDaily(),loadPractice()]).finally(()=>{ startGame('daily',VS&&(POL_ON||VS.kind!=='pol')?VS.kind:KIND); loadIssues(); setTimeout(Intro.check,60); try{ passChanged(); }catch(e){} setTimeout(checkPassReturn,1500); setTimeout(()=>{ checkGroupInvite(); syncName(false); },1200); });
+Promise.all([loadDaily(),loadPractice()]).finally(()=>{ try{ freeUnlSync(); }catch(e){} startGame('daily',VS&&(POL_ON||VS.kind!=='pol')?VS.kind:KIND); loadIssues(); setTimeout(Intro.check,60); try{ passChanged(); }catch(e){} setTimeout(checkPassReturn,1500); setTimeout(()=>{ checkGroupInvite(); syncName(false); },1200); });
 window.addEventListener('resize',()=>{ clearTimeout(window._aimT); window._aimT=setTimeout(()=>aim(),200); });
 
 
