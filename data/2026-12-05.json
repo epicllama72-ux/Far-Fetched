@@ -27,13 +27,13 @@
   {
    "real": true,
    "h": "Restaurant in {} throws away 60 plates after an actress lets her dog lick one",
-   "hint": "home of the Peak Tram and the Star Ferry",
+   "hint": "the harbour city handed back in 1997, famed for dim sum",
    "lat": 22.3492,
    "lng": 114.1858,
    "place": "Hong Kong",
    "src": "https://www.hindustantimes.com/trending/hong-kong-restaurant-discards-60-plates-after-actress-lets-dog-lick-one-101796265109631.html",
    "published": "2026-12-03",
-   "clue": "Cantonese-born actress + film hint = Hong Kong"
+   "clue": "Cantonese-born actress + 1997 handover + dim sum = Hong Kong"
   },
   {
    "real": false,
@@ -43,13 +43,13 @@
   {
    "real": true,
    "h": "Shirtless man climbing a window frame at an airport in {} turns out to have a 6 pm flight to Nepal",
-   "hint": "the city of the Petronas Towers",
+   "hint": "the capital that is the home hub of budget airline AirAsia",
    "lat": 2.7448,
    "lng": 101.7074,
    "place": "Kuala Lumpur, Malaysia",
    "src": "https://www.hindustantimes.com/trending/shirtless-man-spotted-climbing-window-frame-at-kuala-lumpur-airport-taken-for-psychiatric-care-101795967979516.html",
    "published": "2026-11-29",
-   "clue": "Nepal flight from a Southeast Asian hub = Malaysia"
+   "clue": "Nepal flight + AirAsia hub + Petronas Towers = Kuala Lumpur"
   },
   {
    "real": false,

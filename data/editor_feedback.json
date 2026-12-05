@@ -965,6 +965,20 @@
    "before": "an iron-ore city near the Vijayanagara Empire's ruined capital",
    "after": "the iron-ore city near the Hampi ruins, a famous World Heritage Site",
    "why": "owner (Dec 5): improve hints; use the name casual travellers know (Hampi), not the empire"
+  },
+  {
+   "kind": "hint",
+   "place": "Hong Kong",
+   "before": "home of the Peak Tram and the Star Ferry",
+   "after": "the harbour city handed back in 1997, famed for dim sum",
+   "why": "owner (Dec 5): harder hints made easier; early pin data put most players in Europe and the US, so the old landmarks meant nothing to them; use a fact every adult knows"
+  },
+  {
+   "kind": "hint",
+   "place": "Kuala Lumpur",
+   "before": "the city of the Petronas Towers",
+   "after": "the capital that is the home hub of budget airline AirAsia",
+   "why": "owner (Dec 5): harder hints made easier; most early players pinned Europe, and the airline ties in with the airport story"
   }
  ]
 }
