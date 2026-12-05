@@ -1,27 +1,6 @@
 {
  "real": [
   {
-   "id": 26,
-   "h": "Woman in {} finishes a 160 km overnight race in a ball gown",
-   "place": "Lyon, France",
-   "geocode": "Lyon, France",
-   "lat": 45.7578137,
-   "lng": 4.8320114,
-   "country": "France",
-   "cc": "FR",
-   "hint": "where the Lumière brothers invented cinema",
-   "clue": "kilometres + Lumière brothers = Lyon, France",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "running",
-   "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0N1Z0VmMkpnRHRDeDZFVXBwQmEyXzdtdVQ5cHk1Rmt3aFVGQVkwM3hDVDFyVFJTTVBqLVJaLTJaVURLYmxVOGRkcF9EZFdwVVVMTnROeWIyT05UbExveEtnem1YLTBhRnBPejdjbEs0aW9wdUxGUXFJY3ViUEg3WE9mamRiUG1GbjIzMW1jNktSU1hRMFE4WjN3cVFSRHZ1Yms0TDh5UU9Uc3RWOG1F?oc=5",
-   "published": "2026-11-30",
-   "banked": "2026-12-02",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
    "id": 17,
    "h": "Cat banned from a pharmacy after a complaint to head office is nominated for cat of the year in {}",
    "h2": "[] banned from a pharmacy after a complaint to head office is nominated for cat of the year in King's Lynn, Norfolk, England",
@@ -314,89 +293,194 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 5,
-   "h": "Man comes home in {} and finds a naked stranger cracking sunflower seeds in his bed",
-   "place": "Ramat Gan, Israel",
-   "geocode": "Ramat Gan, Israel",
-   "lat": 32.0686867,
-   "lng": 34.8246812,
-   "country": "Israel",
-   "cc": "IL",
-   "hint": "a diamond-trading city in the Holy Land",
-   "clue": "sunflower seeds snack + diamond bourse = Levant",
+   "id": 17,
+   "h": "Well-paid man with cash in his pocket shoplifts a jacket in {} to spend a day in a police cell for the book he is writing",
+   "place": "Thessaloniki, Greece",
+   "geocode": "Thessaloniki, Greece",
+   "lat": 40.6403167,
+   "lng": 22.9352716,
+   "country": "Greece",
+   "cc": "GR",
+   "hint": "the Aegean port once known as Salonica",
+   "clue": "jacket theft for a book; court in Greece's second city",
+   "clue_strength": 2,
    "mappable": 3,
    "unbelievable": 4,
-   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZi0wWllUVE52ejVySjZRT0h3WXFEemgyZFRsRWpWZTlCQ19GMTZTSTlkRGZEc1NFaWV6Sk5uWU5xaTAtcTNOWDBlbHkyNHlCRF9mR1JYdmJta2xEd2c0U1A3REFiTmhQeWxMVnVoUTR6aHNRTHBqMGhDZw?oc=5",
-   "published": "2026-07-20",
-   "clue_strength": 2,
+   "theme": "arrest",
+   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zV0Fhd0VLVTRhRERXZWtaSGgwSVBwY2R5SkJDZThjS2pFakswc0RTcTJINDlJZ2JPcnplU291dnMxcVJrd09INF85U1dRQ1RvR2hqeVJyZ29hSkhVZlZ1c05zZk5HZlhDTUlXN3cwNThZd1MzRHY0VV9TSQ?oc=5",
+   "published": "2026-12-01",
    "jargon_only": false,
-   "banked": "2026-12-05",
+   "banked": "2026-12-06",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 25,
-   "h": "Police in {} start a strange car chase when a man leaps out of the boot",
-   "place": "Hajdúböszörmény, Hungary",
-   "geocode": "Hajdúböszörmény, Hungary",
-   "lat": 47.6716617,
-   "lng": 21.5078944,
-   "country": "Hungary",
-   "cc": "HU",
-   "hint": "a town in the east of Rubik's Cube country",
-   "clue": "goulash country + east = Hungarian plain",
+   "id": 0,
+   "h": "Two men held at a checkpoint in {} after a car boot rigged with a fake phone mast sends gambling texts to four police officers",
+   "place": "Bang Sue, Bangkok, Thailand",
+   "geocode": "Bang Sue, Bangkok, Thailand",
+   "lat": 13.8097113,
+   "lng": 100.5374364,
+   "country": "Thailand",
+   "cc": "TH",
+   "hint": "a northern district of the city of the Grand Palace and Khao San Road",
+   "clue": "fake mobile mast + gambling spam on police phones; Southeast Asian capital",
+   "clue_strength": 1,
    "mappable": 3,
-   "unbelievable": 3,
-   "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkVxbW8zZHQxVVJtTDNydFluakt6Rlo5cDRibVREUGp3eVlxMjBpQjRYRnlpMUZaZ2MzXzhBOEwzdXJnRk5PQ3VKUFJ5aV91RmJNLUlfWHpDaU82b0VZRmU0ZlFtX2dvY2tRcldYenpwRmNqNGZlcGMtTDlvSFNnU2lCWFRyQWw2ZE5xcjViLUY?oc=5",
-   "published": "2026-12-03",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "banked": "2026-12-05",
+   "unbelievable": 4,
+   "theme": "scam",
+   "src": "https://thethaiger.com/news/bangkok/chinese-men-held-bangkok-fake-signal-gambling-sms",
+   "published": "2026-12-05",
+   "banked": "2026-12-06",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 24,
-   "h": "Man tries to sell a BMW X6 that isn't his, right from a mall car park in {}",
-   "place": "Târgu Jiu, Romania",
-   "geocode": "Târgu Jiu, Romania",
-   "lat": 45.0422947,
-   "lng": 23.2728118,
-   "country": "Romania",
-   "cc": "RO",
-   "hint": "home of Brâncuși's Endless Column",
-   "clue": "Endless Column sculpture = Târgu Jiu",
+   "id": 15,
+   "h": "Masked thieves tow an ATM down a street in {} behind a Land Cruiser, dump it in fields, and police must drag it back",
+   "place": "Rehovot, Israel",
+   "geocode": "Rehovot, Israel",
+   "lat": 31.8952532,
+   "lng": 34.8105616,
+   "country": "Israel",
+   "cc": "IL",
+   "hint": "a city named after a well dug by Isaac in Genesis",
+   "clue": "shekel ATM raids + Land Cruiser = Middle East",
+   "clue_strength": 1,
    "mappable": 3,
-   "unbelievable": 3,
-   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1lQVEVWc1prVUJOSEczZkE5UFdkRjJhMkNWbmFIMGJiRG81ZV9TZ2JyWTd2dk9TaG53eVVsWTAzQ1BOcnMwR1JDam41LVdRLVJURW95Sm90bExaOVFCb2FDbW9RQ19TWDhCY2g4Uy1fTzBrLW9uVVdmeS1hSTJ0eWV0bmExSnFLZU9XQnZxdWtSV3AtZ0dEbTlMbXNBRVNhQ2c3LUJBOUZfTTJFWGxqOFRZaUlFbkxOLWFad1ZVQmw5NHBfbElBdw?oc=5",
-   "published": "2026-12-03",
-   "banked": "2026-12-05",
+   "unbelievable": 4,
+   "theme": "atm",
+   "src": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05bWllV0Y2Vm1qQ3hGSU5ZTDRoblRHSnp4M1lveUNXN2p2d1R1RWZMOHZ6MWJqeUF3LVNZRFZwS3dxUUd5TmpWMVkxbW5uNzJDZ3NhQVhDTXd2Z1dra1hWV19KZEtDTGtOY3Z2dFhMZE42eTFH?oc=5",
+   "published": "2026-12-02",
+   "banked": "2026-12-06",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 26,
-   "h": "Twin brothers take their pre-marriage check at the religious affairs office in {} together with their brides",
-   "place": "Rawalo, Indonesia",
-   "geocode": "Rawalo, Banyumas, Central Java, Indonesia",
-   "lat": -7.5371206,
-   "lng": 109.176224,
-   "country": "Indonesia",
-   "cc": "ID",
-   "hint": "a town west of Java's Borobudur temple",
-   "clue": "religious affairs office + Javanese tempeh = Java",
+   "id": 32,
+   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
+   "place": "Kyiv, Ukraine",
+   "geocode": "Kyiv, Ukraine",
+   "lat": 50.4500336,
+   "lng": 30.5241361,
+   "country": "Ukraine",
+   "cc": "UA",
+   "hint": "the capital of the Orange Revolution",
+   "clue": "Cyrillic-language police report from the Dniprovskyi district",
+   "clue_strength": 1,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "burglary",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
+   "published": "2026-11-09",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 7,
+   "h": "Boutique owner in {} threatens to deliver stock by horse and cart after a council parking fine for stopping 38 seconds",
+   "place": "Halifax, West Yorkshire, England",
+   "geocode": "Halifax, West Yorkshire, England",
+   "lat": 53.7229229,
+   "lng": -1.8604874,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "home of the Piece Hall, a Georgian cloth market",
+   "clue": "council parking fines + pounds + Manchester wholesalers = northern England",
+   "clue_strength": 2,
    "mappable": 3,
    "unbelievable": 3,
-   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTHgyUlRqY09lUi1TZy1EdmVDTEZTUHVoYXZhTVJoeEJDY3g0cDF2UjlqeHpzclBtbGU4SmRyZm03c3VBRndQc3ljNVYxS2FkdjlHalA0N3lIRXk0YkFKOE1NbXNCSHYwUFlDaEEyWlVDLWJMQldRQTBHLUU0RzltR1FBX2w4cVV1dGJyZzRUdmJRNWlrZVJVNS11ZXFZSlZIMndacDNQMlAxWXVMYXFNaFJEVGlVWFNpTUZiU2xsMzNqWkYtWXc0WUtMTkFkNjdDc1E?oc=5",
-   "published": "2026-12-03",
-   "clue_strength": 2,
+   "theme": "parking",
+   "src": "https://www.hindustantimes.com/trending/uk-businessman-raja-hussain-uses-horse-and-cart-after-getting-parking-fine-for-38-second-stop-101796375124061.html",
+   "published": "2026-12-04",
    "jargon_only": false,
-   "banked": "2026-12-05",
+   "banked": "2026-12-06",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Nine couples in {} marry on 29 February 2023 so they only owe an anniversary every four years",
+   "tell": "2023 was not a leap year, so there was no 29 February.",
+   "obvious": 3,
+   "theme": "calendar",
+   "taste": 3.0,
+   "pred": 12.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Newly found 1786 Mozart concerto, with a solo for saxophone, premieres in {}",
+   "tell": "The saxophone was not invented until the 1840s.",
+   "obvious": 2,
+   "theme": "music",
+   "taste": 5.0,
+   "pred": 10.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Chefs in {} cook through a 1342 monastery cookbook, and nine of its dishes feature potatoes",
+   "tell": "Potatoes came from the Americas and reached Europe after 1500.",
+   "obvious": 3,
+   "theme": "potatoes",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Thirty-six years late, a letter posted in 1988 reaches {} thanking an aunt for a Tamagotchi",
+   "tell": "The Tamagotchi was not released until 1996, so it could not be in a 1988 letter.",
+   "obvious": 3,
+   "theme": "letter",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Seven years after a boy swallowed gum, surgeons in {} remove it, along with a Lego head",
+   "tell": "Swallowed gum passes through the body in days; it does not sit in the stomach for years.",
+   "obvious": 3,
+   "theme": "gum",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Santa sleigh in {} is hauled by eight bull reindeer in full antlers on 24 December",
+   "tell": "Bull reindeer shed their antlers by early winter; only females still have them at Christmas.",
+   "obvious": 4,
+   "theme": "reindeer",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Einstein failed maths at 15, says an 1894 report card found by a teacher in {}",
+   "tell": "Einstein excelled at mathematics; the failed-maths story is a myth.",
+   "obvious": 3,
+   "theme": "einstein",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "h": "Family in {} digs up century eggs buried in 1924 and serves them at a centenary dinner",
+   "tell": "Century eggs are cured for weeks or months, not a century, and a hundred-year-old egg would not be edible.",
+   "obvious": 4,
+   "theme": "eggs",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-06",
+   "rules": 2
+  },
   {
    "h": "Couple in {} stage a 212-guest hilltop wedding for a total solar eclipse under a full moon",
    "tell": "A solar eclipse happens only at new moon, never under a full moon.",
@@ -779,95 +863,47 @@
    "pred": 25.0,
    "banked": "2026-12-03",
    "rules": 2
-  },
-  {
-   "h": "Museum in {} displays a self-portrait photograph taken in 1812 by a baker's apprentice",
-   "tell": "Photography was not invented until the 1820s, so no photo could exist in 1812.",
-   "obvious": 3,
-   "theme": "photograph",
-   "taste": 4.0,
-   "pred": 18.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "163 photographers camp on a cliff in {} at dawn to film a full Moon rising over the sea",
-   "tell": "A full Moon rises around sunset and sets at dawn, so it cannot rise at dawn.",
-   "obvious": 3,
-   "theme": "moon",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "A Mozart piano concerto dated 1802 turns up in a violin case at a flea market in {}",
-   "tell": "Mozart died in 1791, so he could not have dated a manuscript 1802.",
-   "obvious": 3,
-   "theme": "manuscript",
-   "taste": 5.0,
-   "pred": 25.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Scammer in {} sells 212 rooftop tickets to watch Halley's Comet return next spring",
-   "tell": "Halley's Comet only returns every 76 years; the next visit is due in 2061.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "astronomy",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Thieves empty a mountain cellar in {} of 38 wheels of cow's-milk Roquefort",
-   "tell": "Roquefort is made from sheep's milk, never cow's milk.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "cheese",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Medieval fair in {} serves 380 guests a strictly 14th-century feast of roast turkey and potatoes",
-   "tell": "Turkeys and potatoes came from the Americas after 1492, so no 14th-century feast had them.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "feast",
-   "taste": 5.0,
-   "pred": 22.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Night guard in {} orders a pizza from 410 km away; the moped courier arrives 4 hours later",
-   "tell": "410 km in 4 hours is over 100 km/h, far beyond a moped's top speed.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "delivery",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-02",
-   "rules": 2
-  },
-  {
-   "h": "Nine couples marry in one leap-day ceremony on 29 February 2025 at a town hall in {}",
-   "tell": "2025 is not a leap year, so 29 February 2025 does not exist.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "calendar",
-   "taste": 2.0,
-   "pred": 15.0,
-   "banked": "2026-12-02",
-   "rules": 2
   }
  ],
- "pol": [],
+ "pol": [
+  {
+   "id": 19,
+   "h": "Town board race ends 61-61 in {}, and the high card drawn decides the winner",
+   "place": "Crescent Valley, Eureka County, Nevada",
+   "geocode": "Crescent Valley, Eureka County, Nevada, USA",
+   "lat": 40.4220637,
+   "lng": -116.5692899,
+   "clue": "Town board + playing-card tiebreak = tiny Great Basin gold-mining community",
+   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOG04NWp0QmRRTFBTeVZGM21SN0JiR3FGNmYtU0lWZW1OTE5JYkFkRUNKMU1jNGk3dDFvRmgtczFlWkpUUlAzN2NBZ1Z6d2NoZU1fcjdwU2lxdFZqZl9kNXh0VGxHbUZabUlrVjN1WWZYRnA0Znh0d0FnZ1l3MlFnQndIQ24xY0dKSWQ2TDQyRkZucUM4cXlXaFpfMUNZX1N2Y0lLUXk5RTY?oc=5",
+   "published": "2026-12-04",
+   "banked": "2026-12-06"
+  }
+ ],
  "polfake": [
+  {
+   "h": "Town clerk in {} delivers 912 postal ballots to voters by carrier pigeon, and all arrive before lunch",
+   "banked": "2026-12-06"
+  },
+  {
+   "h": "Ice sculptures from the winter fair are hauled into a council chamber in {} to heat it on a freezing night",
+   "banked": "2026-12-06"
+  },
+  {
+   "h": "Lawmakers in {} vote to move their assembly to a village on the equator to escape the polar night",
+   "banked": "2026-12-06"
+  },
+  {
+   "h": "Councillors in {} adopt a town crest based on a smartphone photo of the 1890 flood, taken by the mayor's grandfather",
+   "banked": "2026-12-06"
+  },
+  {
+   "h": "Pirate-costumed man in {} steals a mayor's gold chain of office and tries to melt it down in a kitchen kettle",
+   "banked": "2026-12-06"
+  },
+  {
+   "h": "A town in {} opens an inquiry into why its sundial has shown the wrong time every night this winter",
+   "banked": "2026-12-06"
+  },
   {
    "h": "Councillors in {} vote to restore the typewriter a clerk used to record meetings in 1743",
    "banked": "2026-12-05"
@@ -923,30 +959,6 @@
   {
    "h": "Councillors in {} adjourn a midnight meeting to step outside and watch a total solar eclipse",
    "banked": "2026-12-03"
-  },
-  {
-   "h": "Campaign volunteer in {} is held for paying a printer with a counterfeit $3 bill",
-   "banked": "2026-12-03"
-  },
-  {
-   "h": "Archivist in {} finds the town's 1352 charter in a cellar, typed, beside the typewriter",
-   "banked": "2026-12-03"
-  },
-  {
-   "h": "Mayor in {} switches off every streetlight for a midnight viewing of a total solar eclipse",
-   "banked": "2026-12-02"
-  },
-  {
-   "h": "Clerk in {} reads out the results of an 1832 mayoral vote over a live radio broadcast",
-   "banked": "2026-12-02"
-  },
-  {
-   "h": "Town hall in {} serves new councillors a medieval banquet with 14th-century potato gratin as the main course",
-   "banked": "2026-12-02"
-  },
-  {
-   "h": "Man in {} is jailed for forging ballot papers in lemon-juice invisible ink that clerks revealed by chilling them in a freezer",
-   "banked": "2026-12-02"
   }
  ]
 }

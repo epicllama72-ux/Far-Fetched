@@ -570,7 +570,7 @@
    "i": 1,
    "h": "Couple, both 74, in {} paddle a canoe 2,740 km down the Rhine to the Black Sea in 71 days",
    "tell": "The Rhine flows to the North Sea; the Danube is the river that reaches the Black Sea.",
-   "n": 1735,
+   "n": 1738,
    "pct": 56.5
   },
   {
@@ -578,8 +578,40 @@
    "i": 5,
    "h": "Cheesemaker in {} seals a 48-kilo mozzarella in a cave for 6 years, then auctions slices for charity",
    "tell": "Mozzarella is a fresh cheese eaten within days; it cannot be aged for years.",
-   "n": 1735,
+   "n": 1738,
    "pct": 51.8
+  },
+  {
+   "day": "2026-12-04",
+   "i": 3,
+   "h": "Forger in {} is arrested after selling the electric razor Napoleon used on his last morning",
+   "tell": "Electric razors were not invented until over a century after Napoleon died in 1821.",
+   "n": 1516,
+   "pct": 15.2
+  },
+  {
+   "day": "2026-12-04",
+   "i": 6,
+   "h": "Ex-swimmer in {} melts his 2004 Olympic gold medal and sells the solid gold for €18,460",
+   "tell": "Olympic gold medals are mostly silver with a thin gold plating, not solid gold.",
+   "n": 1516,
+   "pct": 47.8
+  },
+  {
+   "day": "2026-12-05",
+   "i": 3,
+   "h": "For 19 days, identical twins swap shifts at a call centre in {}, fooling the fingerprint clock-in scanner",
+   "tell": "Even identical twins have different fingerprints, so a scanner would tell them apart.",
+   "n": 106,
+   "pct": 46.2
+  },
+  {
+   "day": "2026-12-05",
+   "i": 5,
+   "h": "Dairy in {} bottles milk from its prize bull, 9 litres a day, and sells out at 18 euros a litre",
+   "tell": "Bulls are male and cannot produce milk.",
+   "n": 106,
+   "pct": 43.4
   }
  ]
 }
