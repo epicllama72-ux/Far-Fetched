@@ -5,7 +5,7 @@
   {
    "real": true,
    "h": "Man comes home in {} and finds a naked stranger cracking sunflower seeds in his bed",
-   "hint": "a diamond-trading city in the Holy Land",
+   "hint": "a city in the home country of the Western Wall",
    "lat": 32.0687,
    "lng": 34.8247,
    "place": "Ramat Gan, Israel",
@@ -15,7 +15,7 @@
   },
   {
    "real": true,
-   "h": "Police in {} start a strange car chase when a man leaps out of the boot",
+   "h": "Man leaps out of a car boot in {}, sparking a strange police chase",
    "hint": "a town near the Hortobágy puszta, land of horse-riding csikós cowboys",
    "lat": 47.6717,
    "lng": 21.5079,
@@ -37,8 +37,8 @@
   },
   {
    "real": false,
-   "h": "Orchardist in {} grafts 43 apple varieties onto an oak, which now bears fruit every autumn",
-   "tell": "Grafting only works between close relatives; an oak cannot grow apples."
+   "h": "Farmer in {} drives his tractor 140 km to market on a single tank of homemade apple juice",
+   "tell": "Engines can't run on plain apple juice; only distilled alcohol from fermented fruit works as fuel."
   },
   {
    "real": true,
@@ -54,7 +54,7 @@
   {
    "real": true,
    "h": "Twin brothers take their pre-marriage check at the religious affairs office in {} together with their brides",
-   "hint": "a town in the Banyumas region, home of mendoan fried tempeh",
+   "hint": "a town west of Java's Borobudur temple",
    "lat": -7.5371,
    "lng": 109.1762,
    "place": "Rawalo, Indonesia",
@@ -64,19 +64,18 @@
   },
   {
    "real": false,
-   "h": "Gravediggers in {} exhume a mayor buried in 1991 and find his beard has grown to 1.3 metres",
-   "tell": "Hair and nails do not grow after death; the skin just retracts."
+   "h": "Chef in {} wins a medal for a faithful 1300s stew of potatoes, tomatoes and chillies",
+   "tell": "Potatoes, tomatoes and chillies came from the Americas, which Europeans only reached in 1492."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Dozens of runners finish 21.1km half marathon from San Ysidro, San Diego, to Tijuana to find [] towed",
+   "h2": "Dozens of runners finish a 21.1km half marathon from San Ysidro, San Diego, to Tijuana to find their [] towed",
    "ans": [
     "cars",
     "car",
-    "vehicles",
-    "impounded"
+    "vehicles"
    ],
    "alt": [],
    "place": "San Ysidro, San Diego, California",
@@ -86,7 +85,7 @@
   },
   {
    "real": true,
-   "h2": "Ujjain, India officer's viral video eating [] on Thailand holiday exposes missing travel permission",
+   "h2": "Ujjain, India: an officer's viral video eating [] on a Thailand holiday exposes his missing travel permission",
    "ans": [
     "crocodile",
     "crocodiles",
@@ -102,7 +101,7 @@
   },
   {
    "real": true,
-   "h2": "Bogotá, Colombia: [] kneels to pray in neighbourhood chapel, then pockets a gold item and flees on camera",
+   "h2": "Bogotá, Colombia: a [] kneels to pray in a neighbourhood chapel, then pockets a gold item and flees on camera",
    "ans": [
     "thief",
     "thieves",
@@ -119,7 +118,7 @@
   },
   {
    "real": true,
-   "h2": "Asunción, Paraguay: [] sets 'sport elegante' press dress code after photographer's outfit; president apologises",
+   "h2": "Asunción, Paraguay: [] sets a 'sport elegante' press dress code after a photographer's outfit; its president apologises",
    "ans": [
     "club",
     "clubs",
