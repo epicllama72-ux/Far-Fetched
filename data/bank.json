@@ -376,28 +376,6 @@
    "banked": "2026-12-06",
    "rules": 2,
    "daily_only": true
-  },
-  {
-   "id": 7,
-   "h": "Boutique owner in {} threatens to deliver stock by horse and cart after a council parking fine for stopping 38 seconds",
-   "place": "Halifax, West Yorkshire, England",
-   "geocode": "Halifax, West Yorkshire, England",
-   "lat": 53.7229229,
-   "lng": -1.8604874,
-   "country": "United Kingdom",
-   "cc": "GB",
-   "hint": "home of the Piece Hall, a Georgian cloth market",
-   "clue": "council parking fines + pounds + Manchester wholesalers = northern England",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "parking",
-   "src": "https://www.hindustantimes.com/trending/uk-businessman-raja-hussain-uses-horse-and-cart-after-getting-parking-fine-for-38-second-stop-101796375124061.html",
-   "published": "2026-12-04",
-   "jargon_only": false,
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
   }
  ],
  "fake": [
