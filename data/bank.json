@@ -1,6 +1,377 @@
 {
  "real": [
   {
+   "id": 12,
+   "h": "Couple demolish their £1 million home in {}, built on land approved for a horse semen laboratory",
+   "h2": "Couple demolish their £1 million home in Great Abington, Cambridgeshire, built on land approved for a [] semen laboratory",
+   "ans": [
+    "horse",
+    "horses",
+    "stallion",
+    "stallions"
+   ],
+   "alt": [
+    "bull",
+    "cattle",
+    "dog",
+    "pig",
+    "sheep",
+    "camel",
+    "cow"
+   ],
+   "place": "Great Abington, Cambridgeshire, England",
+   "geocode": "Great Abington, Cambridgeshire, UK",
+   "lat": 52.1152817,
+   "lng": 0.2367961,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "a village near the light-blue Boat Race crew's university",
+   "clue": "pounds + district council planning rules = England",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "planning",
+   "src": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNT09ONXJ5OC1hT1lQdGRyTktaVHVBdWZOTThRczhvOEoyMGhoWldVZTdPVDFYOHNrRTkxTW5wNEk5RWprNlZDRUVsUGJmbW9XdmRVWDg0eVpDVnFpZkZILWdsYUFZWExSclJIRE5xWE41TWlQSEpfelJQOXp6Qk1hRkI0ZzhyQmpSelBEWEcyS25WSUlXRHNYUGJpT0o1MXM0ZVR5VzI2SzJiSHVOeVZBWVpzOEwzM2loa0IzMEpzczhXeVZ3amxOVnY0dXd3SzhzR19rYW80cXRmYWhRZjg5cmxTbDBxXzlpNjBycnZMU0UxM2xRdVVRTE5YWHdReHVPSHdNLXpjWEdodmI2OExIYVItX2ozanY4TUFUUkNCZmNxOEo0QS1ZV1F3VnB4dVpLUnl2YTZ0ZFVsaFJyeDhubXBlM1ZndXh0TVJSQlNIc09zeXVqOVREdUY3WlRQQ1NWb3JKQlhrZ1g0MWdudFh2dHAyekZmb2hRVzdLVnRR0gH-AkFVX3lxTE1PT041cnk4LWFPWVB0ZHJOS1pUdUF1Zk5NOFFzOG84SjIwaGhaV1VlN09UMVg4c2tFOTFNbnA0STlFams2VkNFRWxQYmZtb1d2ZFVYODR5WkNWcWlmRkgtZ2xhQVlYTFJyUkhETnFYTjVNaVBISl96UlA5enpCTWFGQjRnOHJCalJ6UERYRzJLblZJSVdEc1hQYmlPSjUxczRlVHlXMjZLMmJIdU55VkFZWnM4TDMzaWhrQjMwSnNzOFd5VndqbE5WdjR1d3dLOHNHX2thbzRxdGZhaFFmODlybFNsMHFfOWk2MHJydkxTRTEzbFF1VVFMTlhYd1F4dU9Id00temNYR2h2YjY4TEhhUi1fajNqdjhNQVRSQ0JmY3E4SjRBLVlXUXdWcHh1WktSeXZhNnRkVWxoUnJ4OG5tcGUzVmd1eHRNUlJCU0hzT3N5dWo5VER1RjdaVFBDU1ZvckpCWGtnWDQxZ250WHZ0cDJ6RmZvaFFXN0tWdFE?oc=5",
+   "published": "2026-12-04",
+   "banked": "2026-12-07",
+   "rules": 2,
+   "taste": 7.0
+  },
+  {
+   "id": 45,
+   "h": "Villagers lie on the ground after a five-day fast while a whole herd of cows walks over them in {}",
+   "h2": "Villagers lie on the ground after a five-day fast while a whole herd of [] walks over them in Bhidawad, Madhya Pradesh, India",
+   "ans": [
+    "cows",
+    "cow",
+    "cattle"
+   ],
+   "alt": [
+    "oxen",
+    "buffaloes",
+    "bulls",
+    "calves",
+    "buffalo",
+    "elephants",
+    "horses"
+   ],
+   "place": "Bhidawad, Badnagar, Madhya Pradesh",
+   "geocode": "Badnagar, Madhya Pradesh, India",
+   "lat": 23.1351955,
+   "lng": 77.1256406,
+   "country": "India",
+   "cc": "IN",
+   "hint": "a farming area in the heart of Jungle Book country",
+   "clue": "sacred cows + wish-fulfilling ritual after a festival fast = rural India",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "cow-ritual",
+   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVROOTZjZ3NJcHJCOG1VcWU4LTJEOFIzRG02bUpSWGYyaDVvMkNPNlRfak5XSGQxWDJUSTF1VDh4MUlWUUVLSDhGT1VjS1ZjMXdjZEw1WHBqRW9aZ3pjbzRCbTYzTmlSWkJmS3otbFhNVURMSzdtTU1DeWJiX0gwTnY5OHpYcml1azF5NmhWaWQtRy1OWkIyNzRWQl9ZU3VPdWNpdXZjcnFSVG5zdUtPLV90dTNkaEXSAcQBQVVfeXFMTkJTTTFtNUpLenhPd2VUYjJSb3Foa0JQQjRVenB5YUx1bGZZZURoR1ZvQ1gzTFEzUmh5TE9PX2FGa29NSC1jVUxqd3VjZVBpNy1CZTNlRGViX3AtdXVFdXlWQkJnN3lpaENldW9MQ2JOMzNUQVpxVFR0aDlyT0RZSFhUajhtVTJORmg3SDVrMnBGUGcyUXZUbmNqeUs3NUhuclJEY1liSlYwVFU1UE9sdlU3TkZlUjc3VW5XN1J5QnNhMUNEWQ?oc=5",
+   "published": "2026-11-09",
+   "banked": "2026-12-07",
+   "rules": 2,
+   "taste": 6.0
+  },
+  {
+   "id": 21,
+   "h": "A team passes the ball around for 27 minutes with no opposition and both clubs avoid relegation in {}",
+   "h2": "A team passes the [] around for 27 minutes with no opposition as Grêmio and Mirassol both avoid relegation in Porto Alegre, Brazil",
+   "ans": [
+    "ball",
+    "balls"
+   ],
+   "alt": [
+    "pass",
+    "game",
+    "match",
+    "football",
+    "goal"
+   ],
+   "place": "Porto Alegre, Brazil",
+   "geocode": "Porto Alegre, Rio Grande do Sul, Brazil",
+   "lat": -30.1009166,
+   "lng": -51.1887882,
+   "country": "Brazil",
+   "cc": "BR",
+   "hint": "the birthplace of the World Social Forum",
+   "clue": "last-round relegation fight + forum hint = southern Brazil",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "football",
+   "src": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXlvdG1feU1kTWF1U2tJZmJ0Q2QxU2RwbHFITzdrOXF4cVk4ZTBubEZBNU1ycWxXQ3AzRlhHWFE4cnBtVE5HaE1USTBvMlAzemdETG56MnhGRnZvYUtDODQ1ZDlQSTJPd25GUUJWTTI3NEZyTlZ2cnZyRlVPNFo3R3l2akljNDN6a3lhN2d1Y3Zxd3k4dHp5M19zTDcxNS0wa3hzcHdVUVBZczJEdkQ1LW1XdHUtdTVYaWE2ZWFHLThUQVExQmUxXzVVcTg4OHM?oc=5",
+   "published": "2026-12-03",
+   "banked": "2026-12-07",
+   "rules": 2,
+   "taste": 6.0
+  },
+  {
+   "id": 3,
+   "h": "Woman dumps soil outside a bank after a fortune vanishes from her locker in {}",
+   "h2": "Woman in Andhra Pradesh, India dumps [] outside a bank after 35 lakh rupees vanish from her locker",
+   "ans": [
+    "soil",
+    "dirt",
+    "earth"
+   ],
+   "alt": [
+    "mud",
+    "sand",
+    "rubbish",
+    "garbage",
+    "manure",
+    "gravel",
+    "clay"
+   ],
+   "place": "Andhra Pradesh, India",
+   "geocode": "Andhra Pradesh, India",
+   "lat": 15.9240905,
+   "lng": 80.1863809,
+   "country": "India",
+   "cc": "IN",
+   "hint": "home of the famous Tirupati laddu temple",
+   "clue": "bank locker loss and protest = South Asia",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 1,
+   "unbelievable": 3,
+   "theme": "bank",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWhmdUJFajc2RTRTNVRhTDU5ZTBoUV9JNlVCaFRYUWo4UTNNb1VHUW5pVE9PeFV1bEFacFBzX3Q0X0VNNFFLV3gzSEpWQlRrekRzU0hTNTJpNFhwSHZYRmVCWkIwal9YcG9sMWppbE9RRHlEQllZTEtaMWlmdmNMcWU5ZkZsUUlTeGJtZ3pWYm1sNUtQcWg0NVVTSkhNbzROY2N5SGw3U0ZiZ1hRYjJqN1F4VDRxQlZBZGtJTWJ4elhqY0pORHZKb1BUb9IBywFBVV95cUxNWWhmdUJFajc2RTRTNVRhTDU5ZTBoUV9JNlVCaFRYUWo4UTNNb1VHUW5pVE9PeFV1bEFacFBzX3Q0X0VNNFFLV3gzSEpWQlRrekRzU0hTNTJpNFhwSHZYRmVCWkIwal9YcG9sMWppbE9RRHlEQllZTEtaMWlmdmNMcWU5ZkZsUUlTeGJtZ3pWYm1sNUtQcWg0NVVTSkhNbzROY2N5SGw3U0ZiZ1hRYjJqN1F4VDRxQlZBZGtJTWJ4elhqY0pORHZKb1BUbw?oc=5",
+   "published": "2026-12-03",
+   "banked": "2026-12-07",
+   "rules": 2,
+   "taste": 6.0
+  },
+  {
+   "id": 17,
+   "h": "Well-paid man with cash in his pocket shoplifts a jacket in {} to spend a day in a police cell for the book he is writing",
+   "place": "Thessaloniki, Greece",
+   "geocode": "Thessaloniki, Greece",
+   "lat": 40.6403167,
+   "lng": 22.9352716,
+   "country": "Greece",
+   "cc": "GR",
+   "hint": "the Aegean port once known as Salonica",
+   "clue": "jacket theft for a book; court in Greece's second city",
+   "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "arrest",
+   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zV0Fhd0VLVTRhRERXZWtaSGgwSVBwY2R5SkJDZThjS2pFakswc0RTcTJINDlJZ2JPcnplU291dnMxcVJrd09INF85U1dRQ1RvR2hqeVJyZ29hSkhVZlZ1c05zZk5HZlhDTUlXN3cwNThZd1MzRHY0VV9TSQ?oc=5",
+   "published": "2026-12-01",
+   "jargon_only": false,
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 32,
+   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
+   "place": "Kyiv, Ukraine",
+   "geocode": "Kyiv, Ukraine",
+   "lat": 50.4500336,
+   "lng": 30.5241361,
+   "country": "Ukraine",
+   "cc": "UA",
+   "hint": "host of the 2018 Champions League final",
+   "clue": "Cyrillic-language police report from the Dniprovskyi district",
+   "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "burglary",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
+   "published": "2026-11-09",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true,
+   "jargon_only": false
+  },
+  {
+   "id": 65,
+   "h": "Christmas elf on roller skis is removed from the city centre of {} by police after he says he lost a bet",
+   "h2": "Christmas [] on roller skis is removed from the city centre of Trondheim, Norway by police after he says he lost a bet",
+   "ans": [
+    "elf",
+    "nisse"
+   ],
+   "alt": [
+    "gnome",
+    "santa",
+    "reindeer"
+   ],
+   "place": "Trondheim",
+   "geocode": "Trondheim, Norway",
+   "lat": 63.4305,
+   "lng": 10.3951,
+   "country": "Norway",
+   "cc": "NO",
+   "hint": "the medieval Viking capital with the Nidaros Cathedral",
+   "clue": "Christmas nisse + roller skis + Nidaros = Norway",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "elf",
+   "src": "https://www.nidaros.no/politiet-stanset-nisse-pa-rulleski/s/30-113-27323",
+   "published": "2026-12-06",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 68,
+   "h": "Trains stopped and police called to a station in {} after a man is seen holding what turns out to be a backscratcher",
+   "h2": "Trains stopped and police called to a station in Osaka, Japan after a man is seen holding what turns out to be a []",
+   "ans": [
+    "backscratcher"
+   ],
+   "alt": [
+    "crowbar",
+    "scratcher"
+   ],
+   "place": "Osaka",
+   "geocode": "Osaka, Japan",
+   "lat": 34.6937,
+   "lng": 135.5023,
+   "country": "Japan",
+   "cc": "JP",
+   "hint": "the city of takoyaki and the Glico running man",
+   "clue": "backscratcher 'grandchild's hand' + trains halted = Japan",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "backscratcher",
+   "src": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/",
+   "published": "2026-12-05",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 69,
+   "h": "Officers in {} use a special net to catch a runaway pot-bellied pig after a morning chase",
+   "h2": "Officers in Krakow, Poland use a special net to catch a runaway pot-bellied [] after a morning chase",
+   "ans": [
+    "pig",
+    "hog"
+   ],
+   "alt": [
+    "boar",
+    "pony"
+   ],
+   "place": "Krakow",
+   "geocode": "Krakow, Poland",
+   "lat": 50.0647,
+   "lng": 19.945,
+   "country": "Poland",
+   "cc": "PL",
+   "hint": "the city under Wawel Castle and its legendary dragon",
+   "clue": "Animal Patrol + pot-bellied pig = southern Poland",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "pig",
+   "src": "https://tvpworld.com/96894936/poland-runaway-vietnamese-pot-bellied-pig-captured-in-krakow",
+   "published": "2026-12-05",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 70,
+   "h": "Love-struck mouflon ram repeatedly charges a sheep stable at night in {} until police chase him away",
+   "h2": "Love-struck mouflon [] repeatedly charges a sheep stable at night in Monschau, Germany until police chase him away",
+   "ans": [
+    "ram"
+   ],
+   "alt": [
+    "goat"
+   ],
+   "place": "Monschau",
+   "geocode": "Monschau, Germany",
+   "lat": 50.5547,
+   "lng": 6.2433,
+   "country": "Germany",
+   "cc": "DE",
+   "hint": "the half-timbered Eifel town famous for mustard",
+   "clue": "mouflon + sheep stable + police = western Germany",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "ram",
+   "src": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-mufflon-in-monschau-liebestoller-widder-loest-polizeieinsatz-aus-100.html",
+   "published": "2026-12-04",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 72,
+   "h": "Burglary suspect in {} tells a victim he is a character from GTA 6",
+   "h2": "Burglary suspect in Washington, D.C., USA tells a victim he is a character from [] 6",
+   "ans": [
+    "gta",
+    "gta 6",
+    "gta vi"
+   ],
+   "alt": [
+    "fortnite",
+    "mario"
+   ],
+   "place": "Washington, D.C.",
+   "geocode": "Washington, D.C., USA",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "country": "United States",
+   "cc": "US",
+   "hint": "the capital with the Lincoln Memorial and the White House",
+   "clue": "GTA 6 + burglaries + police = the US capital",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "gta",
+   "src": "https://www.usatoday.com/story/news/crime/2026/12/02/accused-burglar-identified-himself-gta-6-character/93055096007/",
+   "published": "2026-12-02",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 73,
+   "h": "Defendant drops his trousers in court in {} to prove they are too big for him",
+   "h2": "Defendant drops his [] in court in Charleville-Mézières, Ardennes, France to prove they are too big for him",
+   "ans": [
+    "trousers",
+    "pants"
+   ],
+   "alt": [
+    "jeans",
+    "shorts"
+   ],
+   "place": "Charleville-Mézières",
+   "geocode": "Charleville-Mézières, Ardennes, France",
+   "lat": 49.7731,
+   "lng": 4.7203,
+   "country": "France",
+   "cc": "FR",
+   "hint": "the puppet-festival town where Rimbaud was born",
+   "clue": "trousers dropped in court + puppets = Ardennes, France",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "trousers",
+   "src": "https://www.closermag.fr/faits_divers/il-baisse-son-pantalon-devant-les-magistrats-pour-prouver-quil-tombe-tout-seul-sa-defense-lui-coute-cher-3672825",
+   "published": "2026-12-03",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
    "id": 17,
    "h": "Cat banned from a pharmacy after a complaint to head office is nominated for cat of the year in {}",
    "h2": "[] banned from a pharmacy after a complaint to head office is nominated for cat of the year in King's Lynn, Norfolk, England",
@@ -293,366 +664,219 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 17,
-   "h": "Well-paid man with cash in his pocket shoplifts a jacket in {} to spend a day in a police cell for the book he is writing",
-   "place": "Thessaloniki, Greece",
-   "geocode": "Thessaloniki, Greece",
-   "lat": 40.6403167,
-   "lng": 22.9352716,
-   "country": "Greece",
-   "cc": "GR",
-   "hint": "the Aegean port once known as Salonica",
-   "clue": "jacket theft for a book; court in Greece's second city",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "arrest",
-   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zV0Fhd0VLVTRhRERXZWtaSGgwSVBwY2R5SkJDZThjS2pFakswc0RTcTJINDlJZ2JPcnplU291dnMxcVJrd09INF85U1dRQ1RvR2hqeVJyZ29hSkhVZlZ1c05zZk5HZlhDTUlXN3cwNThZd1MzRHY0VV9TSQ?oc=5",
-   "published": "2026-12-01",
-   "jargon_only": false,
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 0,
-   "h": "Two men held at a checkpoint in {} after a car boot rigged with a fake phone mast sends gambling texts to four police officers",
-   "place": "Bang Sue, Bangkok, Thailand",
-   "geocode": "Bang Sue, Bangkok, Thailand",
-   "lat": 13.8097113,
-   "lng": 100.5374364,
-   "country": "Thailand",
-   "cc": "TH",
-   "hint": "a northern district of the city of the Grand Palace and Khao San Road",
-   "clue": "fake mobile mast + gambling spam on police phones; Southeast Asian capital",
-   "clue_strength": 1,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "scam",
-   "src": "https://thethaiger.com/news/bangkok/chinese-men-held-bangkok-fake-signal-gambling-sms",
-   "published": "2026-12-05",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 15,
-   "h": "Masked thieves tow an ATM down a street in {} behind a Land Cruiser, dump it in fields, and police must drag it back",
-   "place": "Rehovot, Israel",
-   "geocode": "Rehovot, Israel",
-   "lat": 31.8952532,
-   "lng": 34.8105616,
-   "country": "Israel",
-   "cc": "IL",
-   "hint": "a city named after a well dug by Isaac in Genesis",
-   "clue": "shekel ATM raids + Land Cruiser = Middle East",
-   "clue_strength": 1,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "atm",
-   "src": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05bWllV0Y2Vm1qQ3hGSU5ZTDRoblRHSnp4M1lveUNXN2p2d1R1RWZMOHZ6MWJqeUF3LVNZRFZwS3dxUUd5TmpWMVkxbW5uNzJDZ3NhQVhDTXd2Z1dra1hWV19KZEtDTGtOY3Z2dFhMZE42eTFH?oc=5",
-   "published": "2026-12-02",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 32,
-   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
-   "place": "Kyiv, Ukraine",
-   "geocode": "Kyiv, Ukraine",
-   "lat": 50.4500336,
-   "lng": 30.5241361,
-   "country": "Ukraine",
-   "cc": "UA",
-   "hint": "the capital of the Orange Revolution",
-   "clue": "Cyrillic-language police report from the Dniprovskyi district",
-   "clue_strength": 1,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "burglary",
-   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
-   "published": "2026-11-09",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 65,
-   "h": "Christmas elf on roller skis is removed from the city centre of {} by police after he says he lost a bet",
-   "h2": "Christmas [] on roller skis is removed from the city centre of Trondheim, Norway by police after he says he lost a bet",
-   "ans": [
-    "elf",
-    "nisse"
-   ],
-   "alt": [
-    "gnome",
-    "santa",
-    "reindeer"
-   ],
-   "place": "Trondheim",
-   "geocode": "Trondheim, Norway",
-   "lat": 63.4305,
-   "lng": 10.3951,
-   "country": "Norway",
-   "cc": "NO",
-   "hint": "the medieval Viking capital with the Nidaros Cathedral",
-   "clue": "Christmas nisse + roller skis + Nidaros = Norway",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "elf",
-   "src": "https://www.nidaros.no/politiet-stanset-nisse-pa-rulleski/s/30-113-27323",
-   "published": "2026-12-06",
-   "banked": "2026-12-06",
-   "rules": 2
-  },
-  {
-   "id": 66,
-   "h": "Man accused of stealing a fighter-jet parade float and crashing it into a parked car in {}",
-   "h2": "Man accused of stealing a fighter-jet parade [] and crashing it into a parked car in Dunedin, New Zealand",
-   "ans": [
-    "float"
-   ],
-   "alt": [
-    "plane",
-    "jet",
-    "truck"
-   ],
-   "place": "Dunedin",
-   "geocode": "Dunedin, New Zealand",
-   "lat": -45.8788,
-   "lng": 170.5028,
-   "country": "New Zealand",
-   "cc": "NZ",
-   "hint": "the city with Baldwin Street, the world's steepest",
-   "clue": "stolen parade float + police NZ = southern New Zealand",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "float",
-   "src": "https://www.police.govt.nz/news/release/stolen-parade-float-lands-man-court",
-   "published": "2026-12-06",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "priority": true
-  },
-  {
-   "id": 67,
-   "h": "Llama named Smokey survives more than 90 days in the mountains near {} after a grizzly encounter",
-   "h2": "[] named Smokey survives more than 90 days in the mountains near Cody, Wyoming, USA after a grizzly encounter",
-   "ans": [
-    "llama"
-   ],
-   "alt": [
-    "alpaca",
-    "mule",
-    "horse"
-   ],
-   "place": "Cody, Wyoming",
-   "geocode": "Cody, Wyoming, USA",
-   "lat": 44.5263,
-   "lng": -109.0565,
-   "country": "United States",
-   "cc": "US",
-   "hint": "the town founded by Buffalo Bill, gateway to Yellowstone",
-   "clue": "pack llama + grizzly + 90 days = Wyoming",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "llama",
-   "src": "https://www.ktvq.com/news/llama-survives-over-90-days-in-wyoming-wilderness-before-rescue-near-cody",
-   "published": "2026-12-04",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "priority": true
-  },
-  {
-   "id": 68,
-   "h": "Trains stopped and police called to a station in {} after a man is seen holding what turns out to be a backscratcher",
-   "h2": "Trains stopped and police called to a station in Osaka, Japan after a man is seen holding what turns out to be a []",
-   "ans": [
-    "backscratcher"
-   ],
-   "alt": [
-    "crowbar",
-    "scratcher"
-   ],
-   "place": "Osaka",
-   "geocode": "Osaka, Japan",
-   "lat": 34.6937,
-   "lng": 135.5023,
-   "country": "Japan",
-   "cc": "JP",
-   "hint": "the city of takoyaki and the Glico running man",
-   "clue": "backscratcher 'grandchild's hand' + trains halted = Japan",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "backscratcher",
-   "src": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/",
-   "published": "2026-12-05",
-   "banked": "2026-12-06",
-   "rules": 2
-  },
-  {
-   "id": 69,
-   "h": "Officers in {} use a special net to catch a runaway pot-bellied pig after a morning chase",
-   "h2": "Officers in Krakow, Poland use a special net to catch a runaway pot-bellied [] after a morning chase",
-   "ans": [
-    "pig"
-   ],
-   "alt": [
-    "boar",
-    "hog",
-    "pony"
-   ],
-   "place": "Krakow",
-   "geocode": "Krakow, Poland",
-   "lat": 50.0647,
-   "lng": 19.945,
-   "country": "Poland",
-   "cc": "PL",
-   "hint": "the city under Wawel Castle and its legendary dragon",
-   "clue": "Animal Patrol + pot-bellied pig = southern Poland",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "pig",
-   "src": "https://tvpworld.com/96894936/poland-runaway-vietnamese-pot-bellied-pig-captured-in-krakow",
-   "published": "2026-12-05",
-   "banked": "2026-12-06",
-   "rules": 2
-  },
-  {
-   "id": 70,
-   "h": "Love-struck mouflon ram repeatedly charges a sheep stable at night in {} until police chase him away",
-   "h2": "Love-struck mouflon [] repeatedly charges a sheep stable at night in Monschau, Germany until police chase him away",
-   "ans": [
-    "ram",
-    "mouflon"
-   ],
-   "alt": [
-    "sheep",
-    "goat"
-   ],
-   "place": "Monschau",
-   "geocode": "Monschau, Germany",
-   "lat": 50.5547,
-   "lng": 6.2433,
-   "country": "Germany",
-   "cc": "DE",
-   "hint": "the half-timbered Eifel town famous for mustard",
-   "clue": "mouflon + sheep stable + police = western Germany",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "ram",
-   "src": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-mufflon-in-monschau-liebestoller-widder-loest-polizeieinsatz-aus-100.html",
-   "published": "2026-12-04",
-   "banked": "2026-12-06",
-   "rules": 2
-  },
-  {
-   "id": 71,
-   "h": "Man who stuffed a £7,000 bronze hedgehog statue down his trousers at a gallery in {} is sentenced",
-   "h2": "Man who stuffed a £7,000 bronze [] statue down his trousers at a gallery in Stamford, Lincolnshire, England is sentenced",
-   "ans": [
-    "hedgehog"
-   ],
-   "alt": [
-    "statue"
-   ],
-   "place": "Stamford, Lincolnshire",
-   "geocode": "Stamford, Lincolnshire, England",
-   "lat": 52.6509,
-   "lng": -0.4817,
-   "country": "United Kingdom",
-   "cc": "GB",
-   "hint": "the Georgian stone town where Middlemarch was filmed",
-   "clue": "bronze hedgehog + gallery + pounds = eastern England",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "hedgehog",
-   "src": "https://www.bbc.com/news/articles/cm9q8ed82n2wo",
-   "published": "2026-12-02",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 72,
-   "h": "Burglary suspect in {} tells a victim he is a character from GTA 6",
-   "h2": "Burglary suspect in Washington, D.C., USA tells a victim he is a character from [] 6",
-   "ans": [
-    "gta",
-    "gta 6",
-    "gta vi"
-   ],
-   "alt": [
-    "fortnite",
-    "mario"
-   ],
-   "place": "Washington, D.C.",
-   "geocode": "Washington, D.C., USA",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "country": "United States",
-   "cc": "US",
-   "hint": "the capital with the Lincoln Memorial and the White House",
-   "clue": "GTA 6 + burglaries + police = the US capital",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "gta",
-   "src": "https://www.usatoday.com/story/news/crime/2026/12/02/accused-burglar-identified-himself-gta-6-character/93055096007/",
-   "published": "2026-12-02",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 73,
-   "h": "Defendant drops his trousers in court in {} to prove they are too big for him",
-   "h2": "Defendant drops his [] in court in Charleville-Mézières, Ardennes, France to prove they are too big for him",
-   "ans": [
-    "trousers",
-    "pants"
-   ],
-   "alt": [
-    "jeans",
-    "shorts"
-   ],
-   "place": "Charleville-Mézières",
-   "geocode": "Charleville-Mézières, Ardennes, France",
-   "lat": 49.7731,
-   "lng": 4.7203,
+   "id": 11,
+   "h": "Council election runoff in {} comes down to a duel between a candidate named Hittler and one named Zielenski",
+   "place": "Arcis-sur-Aube, France",
+   "geocode": "Arcis-sur-Aube, France",
+   "lat": 48.5362425,
+   "lng": 4.1421213,
    "country": "France",
    "cc": "FR",
-   "hint": "the puppet-festival town where Rimbaud was born",
-   "clue": "trousers dropped in court + puppets = Ardennes, France",
+   "hint": "the site of a Napoleon battle in his 1814 campaign",
+   "clue": "Champagne country + mairie-style municipal runoff = northern France",
    "clue_strength": 2,
    "jargon_only": false,
    "mappable": 3,
-   "unbelievable": 3,
-   "theme": "trousers",
-   "src": "https://www.closermag.fr/faits_divers/il-baisse-son-pantalon-devant-les-magistrats-pour-prouver-quil-tombe-tout-seul-sa-defense-lui-coute-cher-3672825",
-   "published": "2026-12-03",
-   "banked": "2026-12-06",
+   "unbelievable": 4,
+   "theme": "names",
+   "src": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVXlNTEplUnh0Ri1kdkV2d05LTVVNbkdkYThnSlJ2TU8wc2t4MkdZTjZ3NHcyRzF4NEQ4MzBPdnNsQnhUaTZDdzBmQkhiTnBYaXd1SjI1a2NlV2VFUEdoX2NGTW9xZEhucEdQakt5VTBucW9TQXJxSGRjV1czNjdWQjRrRjRYMkZmTDJ0a3BlU3QzZHhWT2xqNmpta2JuZlN3U2Z4bXR4Z252dENsMEV6ZjBGeV9Bakx0RnU3bFp4RXFBUmhSSEVzdXgwRFkzUXJBSVRPTE01V3Nrd1ZMQXk2MU92NUVMel9qVU1zaWpZUE9lTmVy?oc=5",
+   "published": "2026-03-20",
+   "banked": "2026-12-07",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Couple in {} sue their wedding planner after the full moon failed to rise at dawn as promised",
+   "tell": "A full moon rises at sunset and sets around dawn, so it cannot rise at dawn.",
+   "obvious": 3,
+   "theme": "wedding",
+   "taste": 6.0,
+   "pred": 25.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Burglars in {} are tracked through the GPS tag a collector hid in a painting's frame in 1968",
+   "tell": "GPS satellites were not operational for civilians until the 1990s, so no tag existed in 1968.",
+   "obvious": 3,
+   "theme": "burglary",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Trainee pilot in {} turns orange eating 9 kilos of carrots a week to gain night vision",
+   "tell": "Carrots do not give night vision; that was a wartime propaganda myth.",
+   "obvious": 2,
+   "theme": "carrots",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Man in {} carries a fridge 38 km on his back to return it to his ex, in under two hours",
+   "tell": "Walking 19 km/h with a fridge on your back is faster than elite race walkers manage unburdened.",
+   "obvious": 3,
+   "theme": "fridge",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Professor in {} loses his 1994 doctorate after examiners find 18 citations of Wikipedia",
+   "tell": "Wikipedia did not exist until 2001, so a 1994 thesis cannot cite it.",
+   "obvious": 2,
+   "theme": "academic",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Family in {} hold a four-day party for a boy born on 29 February 2018, turning 'two' at eight",
+   "tell": "2018 was not a leap year, so nobody was born on 29 February that year.",
+   "obvious": 2,
+   "theme": "birthday",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Racing camel's hump is insured for €2.4 million in {}, its owner calling it a water tank",
+   "tell": "A camel's hump stores fat, not water.",
+   "obvious": 3,
+   "theme": "camel",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Gravediggers in {} open a 1962 coffin and find fingernails that grew 38 cm after burial",
+   "tell": "Nails and hair do not keep growing after death; the skin just retracts.",
+   "obvious": 3,
+   "theme": "burial",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Medieval window in {} has flowed 8 cm down its frame in 680 years, and the cathedral props it up",
+   "tell": "Old glass does not flow at room temperature; uneven panes come from how it was made.",
+   "obvious": 3,
+   "theme": "glass",
+   "taste": 4.0,
+   "pred": 40.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Ploughing in {} turns up a Viking helmet with two curved horns, the ninth found in one field",
+   "tell": "Vikings did not wear horned helmets; that image is a 19th-century invention.",
+   "obvious": 3,
+   "theme": "viking",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Nuns bake 1,370 milk-chocolate biscuits a week in {} from a recipe their abbess wrote in 1470",
+   "tell": "Milk chocolate was invented in the 1870s, and Europe barely knew cocoa in 1470.",
+   "obvious": 3,
+   "theme": "chocolate",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Brewers in {} revive a 3,150-year-old ale, bittered with hops, and sell out 5,140 bottles",
+   "tell": "Hops were not used in brewing until the early Middle Ages, long after the Bronze Age.",
+   "obvious": 3,
+   "theme": "beer",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Tasting menu in {} serves each course on a long spoon to a set tongue zone, sweet at the tip",
+   "tell": "The tongue map is a myth; every taste is sensed across the whole tongue.",
+   "obvious": 3,
+   "theme": "taste",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Man walks 3,950 km to return a borrowed ladder in {}, arriving 22 days after he set off",
+   "tell": "That is about 180 km a day on foot, which is impossible for 22 days in a row.",
+   "obvious": 3,
+   "theme": "walk",
+   "taste": 4.0,
+   "pred": 10.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Apprentices at a dairy in {} drill the holes in every Emmental wheel by hand, 410 a day",
+   "tell": "Emmental's holes form from gas released by bacteria during ripening, not by drilling.",
+   "obvious": 3,
+   "theme": "cheese",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Letter posted in 1834 with a Penny Black stamp finally reaches its addressee's family in {}",
+   "tell": "The Penny Black was not issued until 1840, so it could not be on an 1834 letter.",
+   "obvious": 3,
+   "theme": "stamp",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Pupils drop 312 message bottles into the Danube at {} and one is found on a Portuguese beach",
+   "tell": "The Danube flows east into the Black Sea, not to the Atlantic coast of Portugal.",
+   "obvious": 3,
+   "theme": "river",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Doctors confirm a baker's hair turned fully white overnight after losing a cake contest in {}",
+   "tell": "Hair cannot turn white overnight; colour is fixed in each strand as it grows.",
+   "obvious": 3,
+   "theme": "hair",
+   "taste": 5.0,
+   "pred": 45.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
+  {
+   "h": "Postal club in {} sends 37 letters by homing pigeon to a town 316 km away; all arrive by dusk",
+   "tell": "Homing pigeons only fly back to their own loft; they cannot be sent to a new destination.",
+   "obvious": 3,
+   "theme": "pigeon",
+   "taste": 6.0,
+   "pred": 35.0,
+   "banked": "2026-12-07",
+   "rules": 2
+  },
   {
    "h": "Nine couples in {} marry on 29 February 2023 so they only owe an anniversary every four years",
    "tell": "2023 was not a leap year, so there was no 29 February.",
@@ -919,205 +1143,21 @@
    "pred": 20.0,
    "banked": "2026-12-05",
    "rules": 2
-  },
-  {
-   "h": "Auction in {} sells Albert Einstein's failed maths exam, sat at age 14, for €63,200",
-   "tell": "Einstein excelled at maths as a boy; the story that he failed it is a myth.",
-   "obvious": 3,
-   "theme": "einstein",
-   "taste": 4.0,
-   "pred": 40.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Dealer in {} sells a museum nine horned Viking helmets, saying he dug them from a burial mound",
-   "tell": "Vikings did not wear horned helmets; that image is a 19th-century myth.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "forgery",
-   "taste": 4.0,
-   "pred": 45.0,
-   "banked": "2026-12-04",
-   "rules": 2
-  },
-  {
-   "h": "Villagers in {} line a schoolyard with saucers of milk to coax a python off the roof",
-   "tell": "Snakes do not drink milk; they cannot digest it and are not lured by it.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "snake",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-12-04",
-   "rules": 2
-  },
-  {
-   "h": "Farmer in {} camps in the spot lightning hit on Tuesday, certain it cannot strike there twice",
-   "tell": "Lightning often strikes the same place repeatedly; the saying is a myth.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "lightning",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-04",
-   "rules": 2
-  },
-  {
-   "h": "Pupils in {} open a 1983 time capsule and find a USB stick holding a class photo",
-   "tell": "USB flash drives did not exist until around 2000.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "time-capsule",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-04",
-   "rules": 2
-  },
-  {
-   "h": "Actors at a medieval feast in {} walk out after organisers serve tomato soup and roast turkey",
-   "tell": "Tomatoes and turkeys came from the Americas, unknown in medieval Europe.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "feast",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-04",
-   "rules": 2
-  },
-  {
-   "h": "Neighbours in {} stay up on a hilltop in eclipse glasses for a total solar eclipse at full moon",
-   "tell": "Solar eclipses only happen at new moon, never at full moon.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "eclipse",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-04",
-   "rules": 2
-  },
-  {
-   "h": "Courier in {} rides a moped 1,350 km in 6 hours to deliver a groom's forgotten wedding ring",
-   "tell": "1,350 km in 6 hours is 225 km/h, far beyond any moped.",
-   "obvious": 3,
-   "theme": "delivery",
-   "taste": 3.0,
-   "pred": 20.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Burglar tells a judge in {} his hair went white overnight from fright, so he isn't on the CCTV",
-   "tell": "Hair cannot turn white overnight; the pigment is already fixed in each strand.",
-   "obvious": 3,
-   "theme": "excuse",
-   "taste": 5.0,
-   "pred": 40.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Thief swaps 14 church bells for plastic copies in {} on 29 February 2022, then sells the originals",
-   "tell": "2022 was not a leap year, so 29 February 2022 never existed.",
-   "obvious": 2,
-   "theme": "theft",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Couple in {} fly 19 hours to the southern hemisphere to film their toilet flushing the other way",
-   "tell": "Drain swirl depends on the basin's shape, not Earth's rotation; it is a myth.",
-   "obvious": 3,
-   "theme": "travel",
-   "taste": 6.0,
-   "pred": 35.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Conwoman, 58, in {} sells 14 moon rocks she says Apollo 8 astronauts brought back in 1968",
-   "tell": "Apollo 8 only orbited the Moon; the first landing, Apollo 11, came in 1969.",
-   "obvious": 3,
-   "theme": "scam",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Retired engineer, 63, tells a court in {} he hacked three banks in 1985 over his home Wi-Fi",
-   "tell": "Wi-Fi did not exist until the late 1990s.",
-   "obvious": 3,
-   "theme": "hacking",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Farmer ploughs up a 10th-century Viking helmet with two curved horns beside a grave in {}",
-   "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage invention.",
-   "obvious": 3,
-   "theme": "vikings",
-   "taste": 3.0,
-   "pred": 20.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Bakery in {} sells croissants from a 1683 recipe that Marie Antoinette carried from Vienna",
-   "tell": "Marie Antoinette was born in 1755, so she could not have carried a 1683 recipe.",
-   "obvious": 3,
-   "theme": "pastry",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Castle in {} serves a 1348 banquet recreated from monastery records: turkey, potatoes, maize",
-   "tell": "Turkey, potatoes and maize came from the Americas and were unknown in Europe in 1348.",
-   "obvious": 3,
-   "theme": "banquet",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Gravediggers in {} exhume a coffin and find the corpse's beard has grown 34 cm since burial",
-   "tell": "Hair and nails do not keep growing after death; the skin just shrinks back.",
-   "obvious": 3,
-   "theme": "graveyard",
-   "taste": 5.0,
-   "pred": 35.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "Climber, 31, in {} says his hair turned white overnight after a night trapped in a crevasse",
-   "tell": "Hair cannot turn white overnight; colour is fixed in the strand as it grows.",
-   "obvious": 3,
-   "theme": "hair",
-   "taste": 5.0,
-   "pred": 40.0,
-   "banked": "2026-12-03",
-   "rules": 2
-  },
-  {
-   "h": "A sawmill worker who lost 8 litres of blood walks 4 km to a clinic in {} and survives",
-   "tell": "An adult body holds only about 5 litres of blood, so 8 litres cannot be lost.",
-   "obvious": 3,
-   "theme": "blood",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-03",
-   "rules": 2
   }
  ],
  "pol": [
+  {
+   "id": 21,
+   "h": "Tie for a school committee seat in {} sends the decision to a convention",
+   "place": "Lanesborough, Massachusetts, USA",
+   "geocode": "US",
+   "lat": 42.52,
+   "lng": -73.23,
+   "clue": "school committee + convention tiebreak = a New England town in the Berkshires",
+   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVY3bGlUSS1rdTJMQTVDczA2LU92YjNtSDJVOWxKaXFCWlZSQ3hpRFZ6SU5FcHAxOEExRTRReVZJTE02NHlIUmRvTnk2R2hscFlZbXJrUURacDJIOFRnaldaOC1vM2IyYzh5a0p1c085Q3dfb3Zvb2hrdTd3cTd2cHJ4VlBUSEgxMWhCYXpwNzdud0ZUNGRqdFRVNTNjekRCVHJlc0ZxQjVqWDVRSWZyaXpVRkU0V0tzbGRGLXdRZEZfM3huOGtxY3RodTNuLTYwZW1OaXpkQ3h3UQ?oc=5",
+   "published": "2026-11-17",
+   "banked": "2026-12-07"
+  },
   {
    "id": 19,
    "h": "Town board race ends 61-61 in {}, and the high card drawn decides the winner",
@@ -1132,6 +1172,30 @@
   }
  ],
  "polfake": [
+  {
+   "h": "Man in {} is charged with bribing an election official with freshly minted Roman denarii",
+   "banked": "2026-12-07"
+  },
+  {
+   "h": "Villagers in {} choose a new mayor each year by whoever first spots Neptune with the naked eye",
+   "banked": "2026-12-07"
+  },
+  {
+   "h": "Councillors in {} are sworn in on a Bible printed in 1346, found by the mayor at a flea market",
+   "banked": "2026-12-07"
+  },
+  {
+   "h": "Balloon filled with cold air carries a man over a council meeting in {}; police cite him",
+   "banked": "2026-12-07"
+  },
+  {
+   "h": "Mayor in {} unveils an 11-metre cactus grown from seed last winter as the town's Christmas tree",
+   "banked": "2026-12-07"
+  },
+  {
+   "h": "Councillor in {} is rushed to hospital after swallowing his tongue mid-debate, then returns to vote",
+   "banked": "2026-12-07"
+  },
   {
    "h": "Town clerk in {} delivers 912 postal ballots to voters by carrier pigeon, and all arrive before lunch",
    "banked": "2026-12-06"
@@ -1187,30 +1251,6 @@
   {
    "h": "Mayoral candidate in {} gives every household a horned Viking helmet, calling it a faithful replica",
    "banked": "2026-12-04"
-  },
-  {
-   "h": "Villagers in {} are fined for casting shadows on the main square's sundial at midnight",
-   "banked": "2026-12-04"
-  },
-  {
-   "h": "Man in {} tells the tax office his identical twin paid his bills for years, since they share fingerprints",
-   "banked": "2026-12-04"
-  },
-  {
-   "h": "Polling staff in {} light blue-flame gas burners during a blackout, saying blue is the coolest flame",
-   "banked": "2026-12-04"
-  },
-  {
-   "h": "Candidate in {} turns up to a debate in a horned Viking helmet he says he dug up in his garden",
-   "banked": "2026-12-03"
-  },
-  {
-   "h": "Man in {} is charged with voting twice, once at a booth and once by text from a rotary phone",
-   "banked": "2026-12-03"
-  },
-  {
-   "h": "Councillors in {} adjourn a midnight meeting to step outside and watch a total solar eclipse",
-   "banked": "2026-12-03"
   }
  ]
 }

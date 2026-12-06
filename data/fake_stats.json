@@ -586,7 +586,7 @@
    "i": 3,
    "h": "Forger in {} is arrested after selling the electric razor Napoleon used on his last morning",
    "tell": "Electric razors were not invented until over a century after Napoleon died in 1821.",
-   "n": 1516,
+   "n": 1517,
    "pct": 15.2
   },
   {
@@ -594,7 +594,7 @@
    "i": 6,
    "h": "Ex-swimmer in {} melts his 2004 Olympic gold medal and sells the solid gold for €18,460",
    "tell": "Olympic gold medals are mostly silver with a thin gold plating, not solid gold.",
-   "n": 1516,
+   "n": 1517,
    "pct": 47.8
   },
   {
@@ -602,16 +602,16 @@
    "i": 3,
    "h": "For 19 days, identical twins swap shifts at a call centre in {}, fooling the fingerprint clock-in scanner",
    "tell": "Even identical twins have different fingerprints, so a scanner would tell them apart.",
-   "n": 106,
-   "pct": 46.2
+   "n": 992,
+   "pct": 38.5
   },
   {
    "day": "2026-12-05",
    "i": 5,
    "h": "Dairy in {} bottles milk from its prize bull, 9 litres a day, and sells out at 18 euros a litre",
    "tell": "Bulls are male and cannot produce milk.",
-   "n": 106,
-   "pct": 43.4
+   "n": 992,
+   "pct": 42.3
   }
  ]
 }

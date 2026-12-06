@@ -1,146 +1,182 @@
 {
- "date": "2026-12-06",
- "generated": "2026-12-05T08:21:02+00:00",
+ "date": "2026-12-07",
+ "generated": "2026-12-06T08:05:21+00:00",
  "call": [
   {
    "real": true,
-   "h": "Man comes home in {} and finds a naked stranger cracking sunflower seeds in his bed",
-   "hint": "a city in the home country of the Western Wall",
-   "lat": 32.0687,
-   "lng": 34.8247,
-   "place": "Ramat Gan, Israel",
-   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZi0wWllUVE52ejVySjZRT0h3WXFEemgyZFRsRWpWZTlCQ19GMTZTSTlkRGZEc1NFaWV6Sk5uWU5xaTAtcTNOWDBlbHkyNHlCRF9mR1JYdmJta2xEd2c0U1A3REFiTmhQeWxMVnVoUTR6aHNRTHBqMGhDZw?oc=5",
-   "published": "2026-07-20",
-   "clue": "sunflower seeds snack + diamond bourse = Levant"
-  },
-  {
-   "real": true,
-   "h": "Man leaps out of a car boot in {}, sparking a strange police chase",
-   "hint": "a town near the Hortobágy puszta, land of horse-riding csikós cowboys",
-   "lat": 47.6717,
-   "lng": 21.5079,
-   "place": "Hajdúböszörmény, Hungary",
-   "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkVxbW8zZHQxVVJtTDNydFluakt6Rlo5cDRibVREUGp3eVlxMjBpQjRYRnlpMUZaZ2MzXzhBOEwzdXJnRk5PQ3VKUFJ5aV91RmJNLUlfWHpDaU82b0VZRmU0ZlFtX2dvY2tRcldYenpwRmNqNGZlcGMtTDlvSFNnU2lCWFRyQWw2ZE5xcjViLUY?oc=5",
+   "h": "Man tells his ex-cellmate to wait in his car, keys inside; it is stolen and wrecked on a lawn in {}",
+   "hint": "the western Bohemian city where the world's first golden lager was bre",
+   "lat": 49.7477,
+   "lng": 13.3775,
+   "place": "Plzeň, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUG8tVmIweFRMNmVySENqMkdUekFsc3pKbUp6b1dMcnEwQkFLMlZnZFlNcGcyUlpTNXRxS0JKelljdXVFT3UtbElHZEVJVTRleEQ0eThSWG04LUtuTllkemtsNG1sQmpU?oc=5",
    "published": "2026-12-03",
-   "clue": "goulash country + east = Hungarian plain"
+   "clue": "mall garage car theft + lager hint = Czech city"
   },
   {
    "real": true,
-   "h": "Woman in {} finishes a 160 km overnight race in a ball gown",
-   "hint": "where the Lumière brothers invented cinema",
-   "lat": 45.7578,
-   "lng": 4.832,
-   "place": "Lyon, France",
-   "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0N1Z0VmMkpnRHRDeDZFVXBwQmEyXzdtdVQ5cHk1Rmt3aFVGQVkwM3hDVDFyVFJTTVBqLVJaLTJaVURLYmxVOGRkcF9EZFdwVVVMTnROeWIyT05UbExveEtnem1YLTBhRnBPejdjbEs0aW9wdUxGUXFJY3ViUEg3WE9mamRiUG1GbjIzMW1jNktSU1hRMFE4WjN3cVFSRHZ1Yms0TDh5UU9Uc3RWOG1F?oc=5",
-   "published": "2026-11-30",
-   "clue": "kilometres + Lumière brothers = Lyon, France"
-  },
-  {
-   "real": false,
-   "h": "Farmer in {} drives his tractor 140 km to market on a single tank of homemade apple juice",
-   "tell": "Engines can't run on plain apple juice; only distilled alcohol from fermented fruit works as fuel."
-  },
-  {
-   "real": true,
-   "h": "Man tries to sell a BMW X6 that isn't his, right from a mall car park in {}",
-   "hint": "home of Brâncuși's Endless Column",
-   "lat": 45.0423,
-   "lng": 23.2728,
-   "place": "Târgu Jiu, Romania",
-   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1lQVEVWc1prVUJOSEczZkE5UFdkRjJhMkNWbmFIMGJiRG81ZV9TZ2JyWTd2dk9TaG53eVVsWTAzQ1BOcnMwR1JDam41LVdRLVJURW95Sm90bExaOVFCb2FDbW9RQ19TWDhCY2g4Uy1fTzBrLW9uVVdmeS1hSTJ0eWV0bmExSnFLZU9XQnZxdWtSV3AtZ0dEbTlMbXNBRVNhQ2c3LUJBOUZfTTJFWGxqOFRZaUlFbkxOLWFad1ZVQmw5NHBfbElBdw?oc=5",
-   "published": "2026-12-03",
-   "clue": "Endless Column sculpture = Târgu Jiu"
-  },
-  {
-   "real": true,
-   "h": "Boutique owner in {} threatens to deliver stock by horse and cart after a council parking fine for stopping 38 seconds",
-   "hint": "the northern mill town where Quality Street was invented",
-   "lat": 53.7229229,
-   "lng": -1.8604874,
-   "place": "Halifax, West Yorkshire, England",
+   "h": "Llama named Smokey survives more than 90 days in the mountains near {} after a grizzly encounter",
+   "hint": "the Yellowstone gateway town founded by a famous Wild West showman",
+   "lat": 44.5263,
+   "lng": -109.0565,
+   "place": "Cody, Wyoming",
+   "src": "https://www.ktvq.com/news/llama-survives-over-90-days-in-wyoming-wilderness-before-rescue-near-cody",
    "published": "2026-12-04",
-   "clue": "council parking fines + pounds + Quality Street = northern England"
+   "clue": "pack llama + grizzly + 90 days = Wyoming"
   },
   {
    "real": false,
-   "h": "Chef in {} wins a medal for a faithful 1300s stew of potatoes, tomatoes and chillies",
-   "tell": "Potatoes, tomatoes and chillies came from the Americas, which Europeans only reached in 1492."
+   "h": "Wedding in {} serves a 4-metre gluten-free baguette baked from rye for a coeliac groom",
+   "tell": "Rye contains gluten, so it is unsafe for coeliacs."
+  },
+  {
+   "real": true,
+   "h": "Masked thieves tow an ATM behind a Land Cruiser in {}, dump it in fields, and police must haul it back",
+   "hint": "home of the Weizmann Institute of Science",
+   "lat": 31.8953,
+   "lng": 34.8106,
+   "place": "Rehovot, Israel",
+   "src": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05bWllV0Y2Vm1qQ3hGSU5ZTDRoblRHSnp4M1lveUNXN2p2d1R1RWZMOHZ6MWJqeUF3LVNZRFZwS3dxUUd5TmpWMVkxbW5uNzJDZ3NhQVhDTXd2Z1dra1hWV19KZEtDTGtOY3Z2dFhMZE42eTFH?oc=5",
+   "published": "2026-12-02",
+   "clue": "shekel ATM raids + Land Cruiser = Middle East"
+  },
+  {
+   "real": true,
+   "h": "Man accused of stealing a fighter-jet parade float and crashing it into a parked car in {}",
+   "hint": "a South Island city whose name is Gaelic for Edinburgh",
+   "lat": -45.8788,
+   "lng": 170.5028,
+   "place": "Dunedin",
+   "src": "https://www.police.govt.nz/news/release/stolen-parade-float-lands-man-court",
+   "published": "2026-12-06",
+   "clue": "stolen parade float + police NZ = southern New Zealand"
+  },
+  {
+   "real": false,
+   "h": "Pub in {} sells a single dram of whisky, advertised as matured in its glass bottle since 1961, for a month's rent",
+   "tell": "Whisky only matures in the cask. Once bottled it stops ageing, so 'matured in its glass bottle since 1961' is impossible."
+  },
+  {
+   "real": true,
+   "h": "Car-boot fake phone mast spams four police officers with gambling texts at a checkpoint in {}; two men held",
+   "hint": "a northern district of the city of the Grand Palace and Khao San Road",
+   "lat": 13.8097,
+   "lng": 100.5374,
+   "place": "Bang Sue, Bangkok, Thailand",
+   "src": "https://thethaiger.com/news/bangkok/chinese-men-held-bangkok-fake-signal-gambling-sms",
+   "published": "2026-12-05",
+   "clue": "fake mobile mast + gambling spam on police phones; Southeast Asian capital"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Dozens of runners finish a 21.1km half marathon from San Ysidro, San Diego, to Tijuana to find their [] towed",
+   "h2": "[] Ezequiel Bacher throws the ball straight into his own net in a promotion playoff in Buenos Aires, Argentina",
    "ans": [
-    "cars",
+    "goalkeeper",
+    "goalkeepers",
+    "keeper",
+    "keepers",
+    "goalie",
+    "goalies"
+   ],
+   "alt": [
+    "defender",
+    "player",
+    "striker",
+    "midfielder",
+    "captain",
+    "goal"
+   ],
+   "place": "Buenos Aires, Argentina",
+   "src": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVnMxVTVmZHIwRG5ONm90S0d4OEpwUUttb3lCT212aHdqbmZTSk40bnp6QzNiTDdzSUJPblVjMi1OVGlrSmJXcW0yZW5iT0E2Y3VpOHlpbUZaTFRDN2pZbG1vMGc5NGxhaEhpR3VKNTh5eG5HTXU2MElrcnJyWVRZU25qMGVtQ2pDV3I0RWpjYUVBSWEtbDJaVng1X0RPa0VrTnF5WHBJa1o3UFRMMm1GQzRyLWZuNjJrLUVDMUhPemZielV1NlNzbGhyM3VzOXZwLVNLRWZDaw?oc=5",
+   "published": "2026-11-18",
+   "vec": "rd8o7u22rS7u5hZTkxEKrmWdpiaI4M77N4E+J+bERA5PB9l/GnIGzXFdMNDe/vb1dqE="
+  },
+  {
+   "real": true,
+   "h2": "Juventus leave Andrea Cambiaso behind in Como, Italy as the team [] drives off",
+   "ans": [
+    "bus",
+    "coach",
+    "buses",
+    "coaches"
+   ],
+   "alt": [
+    "minibus",
+    "van",
     "car",
-    "vehicles"
+    "plane",
+    "train",
+    "driver"
    ],
-   "alt": [],
-   "place": "San Ysidro, San Diego, California",
-   "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zSEEwRVVNWVk5cDMweThmNVd1d0hCb3F5Y0NQNnp4WldCSy1rbmhqN3pWR2JBRkNoMnVXelpUM2s4MWtGLWlaUkxYWjFEendU?oc=5",
-   "published": "2026-10-28",
-   "vec": "GPRQ6uUIvdjz9g7j0/MrAe1L8IEj8dgfAODoHjz9dyIBBzUUGgHaIPbuJ+cN++PkFtg="
+   "place": "Como, Italy",
+   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUHhtR1BLVmFkYVJSeDYxRzdLa01RdEpNRkdSRlFJajB0SnhoeHR3QmhMYWtIV24tRURUQVQ1bUZJQUQxQnh1ZmRZeVVhYl9DeUttWHUwaEdHaXhXUFVoc1RfZkxVZ0N0M2VFWGlfLTJFQlRkUHlIeUJKaGtjMzVwTUx4ZXIzc0hkSjNPcHlPYmlWMHM3OEJQUmF6RkYxc21WcWZPTkJiUkRzV3FUalBiOWZ4VFRSNWt0eVE2eDNCVlVNMkN0YkxzTHBoQ04?oc=5",
+   "published": "2026-11-30",
+   "vec": "LQQz8uwRuwUg0P3U4BDq9M5A3eIoG9FQFrwYIyrefyH+FDUNOdb3TvMB/+n5AebiP+s="
   },
   {
    "real": true,
-   "h2": "Ujjain, India: an officer's viral video eating [] on a Thailand holiday exposes his missing travel permission",
+   "h2": "Railway officials in Lahore, Pakistan sacrifice black [] on a track after the same express derails three times at one spot",
    "ans": [
-    "crocodile",
-    "crocodiles",
-    "croc",
-    "alligator",
-    "gator"
+    "goats",
+    "goat",
+    "sheep"
    ],
-   "alt": [],
-   "place": "Ujjain, Madhya Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVDc0SFB3M0lhcjFKOXZOT2YxRDBOckQwNEYzaXhFWGtVZzh4NTUtZVRBdDhCWWxkYlh3TUNUN2tPSWs0eFA5MFZweEt6T1U2bEMzbTd0NlBJQkRVNERRWE5STmRBWXZiRXhpTTZpYndkdEVycWxsUEFZcUJ2MDNRclZGaGpqVjNQN2RDQ1hmZDluWHZ1ZlRJT2ZGMFJWYi14WW5sNG44RGNJTEMtVEVEY0ExNEg1dlY0MXhHSkE1cWc4Sk1IdElDeUU0T1ZzNmgtb2M3bHJ3M01FdloxZl9wcDRxenlyaG4xRHfSAe8BQVVfeXFMUGN6TlpwbzBNdWdFQnN6MGsxQU5yZjBYMU5mRnpfZVlpODByanFkU3BaU1NBYkpVU2V3dk9xNUtNNHpGVk1WQzYwVi1GSHJzbXREdnE0YTVJc18yWEhuSkJ1Mno5U1VGQlA4ZVItRzZkaUlfVlNrTWU4WE1QWWM4Zkc4TUl5LXBiTUVaaDZ1dXl2akFmY3NqWEdlS3lvZkNJZ0tOcF9PRjNuWEdKU19jRkZ3YWZkaFJMRThMb01kZnhQZDVIRHZuZHJ5b1BmRWg1a0VUTXh2SHZfRThKOTN6RHM1czVNQ1NOV2JVbXJfcEU?oc=5",
-   "published": "2026-10-25",
-   "vec": "GtmuF/chzMlo5w8uRfIZNVc1gUTKMxntD8rGRfrOMtM3f85OA7MXoyMMDkB8y+uzLMU="
+   "alt": [
+    "rams",
+    "lambs",
+    "cattle",
+    "cows",
+    "bulls",
+    "chickens",
+    "buffaloes"
+   ],
+   "place": "Lahore, Pakistan",
+   "src": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMHEzQ1JBY2Q3WmlvMlY4Z0ViNGNzSFRHRDZ6Zjg0ejcxSVdkcjFfcFVVamJ0azdIWmpLejdhOGZBWVc5UUVDRVJxN3Y2NlQzRFhtZlhmNjczWjlBUU1mRXI4MGNZeDUzU3hZaFVGSXNOc0R5blIzRnRXZ3lmRERpejlVQkZGeDJOdmlzd0tHQmhuYnRlRzF2MllEVms5TjZOX0J2SWljTEVPZkpxZGZXdS1rRWxvX3ZlemFzZ0tlVERPblkzUnNwdlVCUzBrZC1QY2V6Smd3SjRSNXQ3VnV0SjNINzdJVGFpYlV0ZjFkTWHSAfYBQVVfeXFMTWlDcTZvZ3NvYnZhQWRWWnE3aG5Qc3BUS09BbmtFbm9pY05nYVJMdGNsZU1yYWMwQ3ljX2lZZUN1VGdzT2R3RU9zc2M1dmdqdlZpaUVrRUZXdXFDODBBMTRVdDhfLXpRNkxIcWhxcm9neWNWNzFLR0gwOHI5SU5SVDlRUWdXcUg4cUhPSVRGaWJHSFhzVjRNOFBnM3hkalB6d1c4QmpGMllYbktWQUxxTFpENUtidkk5ZVhfa0JOc2dROVNkUEg3QzEtRUd3VHpGZGpkRXNLSlNLVVNCUXc2WjdWNlVIc2h6S09GSVR2NlQtTVdvQnNn?oc=5",
+   "published": "2026-12-05",
+   "vec": "LbXUlSFnkpZU1Svff4U9KF4nnOW43zguIw/qEji/O1gGYREe4+kHF9wR8Tx8zAbV770="
   },
   {
    "real": true,
-   "h2": "Bogotá, Colombia: a [] kneels to pray in a neighbourhood chapel, then pockets a gold item and flees on camera",
+   "h2": "Truck driver fulfils his dream of flying in 1982 by tying over 40 helium [] to a lawn chair in San Pedro, Los Angeles, California",
    "ans": [
-    "thief",
-    "thieves",
-    "robber",
-    "crook",
-    "burglar",
-    "bandit"
+    "balloons",
+    "balloon",
+    "tethered"
    ],
-   "alt": [],
-   "place": "Bogotá, Colombia",
-   "src": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYklwRU43ZndXV0VKYTlZTU95NEhPSnFyaTZVWVJncDMxYVNoYUJOMzBQS2tpQlpjY1l4VjRmTWw1amVCRVRPaU5Fa092SUZ4T3IyalE0SENoWWpsYzFRclpPM1g5TUdOVkFDRjZWT2lsT3hBcU1rU2FheGhYZVhfUld0dGZFck1nQ21mV1JnQnI5Rk5aeHJLVHRQUFl1T3Etbzl5SGFqemJGd08xYjJYS25CR0FYOGxKblYtNUZibVlBQ2ZBOFRrMUFWQzhuWXZTaUoxUUVWN1FSX1AxQ3hPWWdxeXQ2MnVSMTdpYzViZTZxSFNUYTdSUzZOUXFHbXN1ZGU5clRwOFZabzhNYi15TNIBlgJBVV95cUxNWjdDQlRkODlsZG5Ndmw0bXpMTXVEWGY5bmNYMzJydnp1ZnhzVjVBMnBJeXhISnVIQWthakpUdlBLelM2SzdZSEFvRFhDS3BuRTgyd01Lb0tUMkdSSE1wZEFNRmRTQkIzcjZDSlRqaEF5MXo0eE5Oei1KbTlXb2NtQk9waUsweUNXREhFT0U0VGxDYXZPWURkTm9YeXBpZ010b2UtREQyUzdyMTB1ODRVS2hDTnpTNkhwdWJYRjRMemFPaUI0NnFKeGpubWR0TlBSRFkwMzkybGpLcjdHanRlU0NFZFNlaGVwNDZJcVJfSmFRamhfcEIzSE1Xckk2czJxQktiRXdYMzZUZ0Y1cnVmV1VIUHNCQQ?oc=5",
-   "published": "2026-10-25",
-   "vec": "+fH+4UMO+xwZOQFP8Q9AtiNBv/cK8OdJBYHD8krSEcvfHiE09s4d0x8u/xIouBKzYNw="
+   "alt": [
+    "bags",
+    "blimps",
+    "kites",
+    "parachutes",
+    "rockets"
+   ],
+   "place": "San Pedro, Los Angeles, California",
+   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbllRZE1XN2V6X0N5NFRJWHIxOHEwU3dsMGJhcTA2TjJLNzlka0pHMXdwSXNEb0xnaTZGdkwwYmJUSkw2VmIxRmRkUUlGOWItU25IUFMzUzlGc2c0WmlMcU11NGVtb3UwaXEtd2F1VUl3b01TcWNpa0MzYUdvN1RHbEh6UjdLMzNoZlRnVGd4YnpoaFA2ZlFYblVNendyRm5PM2UxSGpQUQ?oc=5",
+   "published": "2026-11-30",
+   "vec": "LRkpwQgP3sAAJATyWmXX7tIDgZ8o+DeR8OLRaCS8MkbQCcr/KenBCxn6BBY/2+jq5bQ="
   },
   {
    "real": true,
-   "h2": "Asunción, Paraguay: [] sets a 'sport elegante' press dress code after a photographer's outfit; its president apologises",
+   "h2": "British ski [], 22, is found asleep inside a livestock health office with a smashed glass door in Kutchan, Hokkaido, Japan",
    "ans": [
-    "club",
-    "clubs",
-    "lounge"
+    "instructor",
+    "instructors",
+    "teacher",
+    "coach"
    ],
-   "alt": [],
-   "place": "Asunción, Paraguay",
-   "src": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc0pEX19Qalc1TGVMNGM1dVVvcmFRSWlZVFhNLWVZb0ExRk5iSGY1d2NLYTlxYzVGajJyOGF2aUVIb3NneUE5X2NKUTlQQWdsdXpfMGZGZ3ROVmFfSHNMYU50RDYxZV9JZ1BFZ21mZm0wTnJ0by1SbXhSQ29BN3cyc3lTTVZjTjN0MzN2MUZIVFJMbVJBTGNfOFFHVDJ3VHV2bGhwNk1EZ1hXYkFIYlNzZzk0SU9uTVJPQk1Qb292UzRyLVQ5SmhkTE9ueVNHdVVKcUVSWWE2Tl9TMUxZMU1JdWZvNA?oc=5",
-   "published": "2026-10-22",
-   "vec": "5CzDC+rjvRzWARoJ2OkV8x0yxAf+CPY9yskIDd/tfyj6BxASCRISwhbV6wv0CegBG+g="
-  },
-  {
-   "real": true,
-   "h2": "São Paulo, Brazil: two [] of graphics cards worth US$470,000 vanish at Guarulhos airport",
-   "ans": [
-    "pallets",
-    "pallet"
+   "alt": [
+    "skier",
+    "tourist",
+    "guide",
+    "student",
+    "worker"
    ],
-   "alt": [],
-   "place": "São Paulo, Brazil",
-   "src": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY0pibExxaDNvZkZpT1QwY285WjJGWkFtanI0X2pxTEF2aVZwRWUzS21JaC1LcUppbkZRbzRib2NzQWdfbUduRGN6RmpCU3pydFpQRFRPMHNFUkdTRnBGNWhIRkNQSEFxd3hteXFOQl95Y3BsdG9aNVQtSHcxUFluM0pR?oc=5",
-   "published": "2026-10-19",
-   "vec": "GsMatz3+Bc9dxw01ITXw7tr1DIE1xQPT1ytOS1Po7AkSSSxQNxcEVkDiSCcLJ/IA9JU="
+   "place": "Kutchan, Hokkaido, Japan",
+   "src": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40bllGcTdwWUg5THVKUE95SVpHX1YwcFFjMk1qR2VTZk1DQldnWkU5SnplMEtUaWRTUlI2X0pINUNMbXEzODJzLXQzcVdJYWhLajlvYm9EaXJ4SjdEV1lOU0NZbzBrQjdYZXRxVmxobFRrZzluQWRsdlVEZG1BWFE?oc=5",
+   "published": "2026-12-04",
+   "vec": "iB6w3vrOzxQVwEgu4k3TxMx/sfLzZdkQE5QAw/EPbO3L3EM/Dz4wMwMBBy4kp17l1Gg="
   }
  ]
 }
