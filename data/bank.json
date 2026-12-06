@@ -376,6 +376,280 @@
    "banked": "2026-12-06",
    "rules": 2,
    "daily_only": true
+  },
+  {
+   "id": 65,
+   "h": "Christmas elf on roller skis is removed from the city centre of {} by police after he says he lost a bet",
+   "h2": "Christmas [] on roller skis is removed from the city centre of Trondheim, Norway by police after he says he lost a bet",
+   "ans": [
+    "elf",
+    "nisse"
+   ],
+   "alt": [
+    "gnome",
+    "santa",
+    "reindeer"
+   ],
+   "place": "Trondheim",
+   "geocode": "Trondheim, Norway",
+   "lat": 63.4305,
+   "lng": 10.3951,
+   "country": "Norway",
+   "cc": "NO",
+   "hint": "the medieval Viking capital with the Nidaros Cathedral",
+   "clue": "Christmas nisse + roller skis + Nidaros = Norway",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "elf",
+   "src": "https://www.nidaros.no/politiet-stanset-nisse-pa-rulleski/s/30-113-27323",
+   "published": "2026-12-06",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 66,
+   "h": "Man accused of stealing a fighter-jet parade float and crashing it into a parked car in {}",
+   "h2": "Man accused of stealing a fighter-jet parade [] and crashing it into a parked car in Dunedin, New Zealand",
+   "ans": [
+    "float"
+   ],
+   "alt": [
+    "plane",
+    "jet",
+    "truck"
+   ],
+   "place": "Dunedin",
+   "geocode": "Dunedin, New Zealand",
+   "lat": -45.8788,
+   "lng": 170.5028,
+   "country": "New Zealand",
+   "cc": "NZ",
+   "hint": "the city with Baldwin Street, the world's steepest",
+   "clue": "stolen parade float + police NZ = southern New Zealand",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "float",
+   "src": "https://www.police.govt.nz/news/release/stolen-parade-float-lands-man-court",
+   "published": "2026-12-06",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "priority": true
+  },
+  {
+   "id": 67,
+   "h": "Llama named Smokey survives more than 90 days in the mountains near {} after a grizzly encounter",
+   "h2": "[] named Smokey survives more than 90 days in the mountains near Cody, Wyoming, USA after a grizzly encounter",
+   "ans": [
+    "llama"
+   ],
+   "alt": [
+    "alpaca",
+    "mule",
+    "horse"
+   ],
+   "place": "Cody, Wyoming",
+   "geocode": "Cody, Wyoming, USA",
+   "lat": 44.5263,
+   "lng": -109.0565,
+   "country": "United States",
+   "cc": "US",
+   "hint": "the town founded by Buffalo Bill, gateway to Yellowstone",
+   "clue": "pack llama + grizzly + 90 days = Wyoming",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "llama",
+   "src": "https://www.ktvq.com/news/llama-survives-over-90-days-in-wyoming-wilderness-before-rescue-near-cody",
+   "published": "2026-12-04",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "priority": true
+  },
+  {
+   "id": 68,
+   "h": "Trains stopped and police called to a station in {} after a man is seen holding what turns out to be a backscratcher",
+   "h2": "Trains stopped and police called to a station in Osaka, Japan after a man is seen holding what turns out to be a []",
+   "ans": [
+    "backscratcher"
+   ],
+   "alt": [
+    "crowbar",
+    "scratcher"
+   ],
+   "place": "Osaka",
+   "geocode": "Osaka, Japan",
+   "lat": 34.6937,
+   "lng": 135.5023,
+   "country": "Japan",
+   "cc": "JP",
+   "hint": "the city of takoyaki and the Glico running man",
+   "clue": "backscratcher 'grandchild's hand' + trains halted = Japan",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "backscratcher",
+   "src": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/",
+   "published": "2026-12-05",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 69,
+   "h": "Officers in {} use a special net to catch a runaway pot-bellied pig after a morning chase",
+   "h2": "Officers in Krakow, Poland use a special net to catch a runaway pot-bellied [] after a morning chase",
+   "ans": [
+    "pig"
+   ],
+   "alt": [
+    "boar",
+    "hog",
+    "pony"
+   ],
+   "place": "Krakow",
+   "geocode": "Krakow, Poland",
+   "lat": 50.0647,
+   "lng": 19.945,
+   "country": "Poland",
+   "cc": "PL",
+   "hint": "the city under Wawel Castle and its legendary dragon",
+   "clue": "Animal Patrol + pot-bellied pig = southern Poland",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "pig",
+   "src": "https://tvpworld.com/96894936/poland-runaway-vietnamese-pot-bellied-pig-captured-in-krakow",
+   "published": "2026-12-05",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 70,
+   "h": "Love-struck mouflon ram repeatedly charges a sheep stable at night in {} until police chase him away",
+   "h2": "Love-struck mouflon [] repeatedly charges a sheep stable at night in Monschau, Germany until police chase him away",
+   "ans": [
+    "ram",
+    "mouflon"
+   ],
+   "alt": [
+    "sheep",
+    "goat"
+   ],
+   "place": "Monschau",
+   "geocode": "Monschau, Germany",
+   "lat": 50.5547,
+   "lng": 6.2433,
+   "country": "Germany",
+   "cc": "DE",
+   "hint": "the half-timbered Eifel town famous for mustard",
+   "clue": "mouflon + sheep stable + police = western Germany",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "ram",
+   "src": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-mufflon-in-monschau-liebestoller-widder-loest-polizeieinsatz-aus-100.html",
+   "published": "2026-12-04",
+   "banked": "2026-12-06",
+   "rules": 2
+  },
+  {
+   "id": 71,
+   "h": "Man who stuffed a £7,000 bronze hedgehog statue down his trousers at a gallery in {} is sentenced",
+   "h2": "Man who stuffed a £7,000 bronze [] statue down his trousers at a gallery in Stamford, Lincolnshire, England is sentenced",
+   "ans": [
+    "hedgehog"
+   ],
+   "alt": [
+    "statue"
+   ],
+   "place": "Stamford, Lincolnshire",
+   "geocode": "Stamford, Lincolnshire, England",
+   "lat": 52.6509,
+   "lng": -0.4817,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "the Georgian stone town where Middlemarch was filmed",
+   "clue": "bronze hedgehog + gallery + pounds = eastern England",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "hedgehog",
+   "src": "https://www.bbc.com/news/articles/cm9q8ed82n2wo",
+   "published": "2026-12-02",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 72,
+   "h": "Burglary suspect in {} tells a victim he is a character from GTA 6",
+   "h2": "Burglary suspect in Washington, D.C., USA tells a victim he is a character from [] 6",
+   "ans": [
+    "gta",
+    "gta 6",
+    "gta vi"
+   ],
+   "alt": [
+    "fortnite",
+    "mario"
+   ],
+   "place": "Washington, D.C.",
+   "geocode": "Washington, D.C., USA",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "country": "United States",
+   "cc": "US",
+   "hint": "the capital with the Lincoln Memorial and the White House",
+   "clue": "GTA 6 + burglaries + police = the US capital",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "gta",
+   "src": "https://www.usatoday.com/story/news/crime/2026/12/02/accused-burglar-identified-himself-gta-6-character/93055096007/",
+   "published": "2026-12-02",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 73,
+   "h": "Defendant drops his trousers in court in {} to prove they are too big for him",
+   "h2": "Defendant drops his [] in court in Charleville-Mézières, Ardennes, France to prove they are too big for him",
+   "ans": [
+    "trousers",
+    "pants"
+   ],
+   "alt": [
+    "jeans",
+    "shorts"
+   ],
+   "place": "Charleville-Mézières",
+   "geocode": "Charleville-Mézières, Ardennes, France",
+   "lat": 49.7731,
+   "lng": 4.7203,
+   "country": "France",
+   "cc": "FR",
+   "hint": "the puppet-festival town where Rimbaud was born",
+   "clue": "trousers dropped in court + puppets = Ardennes, France",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "trousers",
+   "src": "https://www.closermag.fr/faits_divers/il-baisse-son-pantalon-devant-les-magistrats-pour-prouver-quil-tombe-tout-seul-sa-defense-lui-coute-cher-3672825",
+   "published": "2026-12-03",
+   "banked": "2026-12-06",
+   "rules": 2,
+   "daily_only": true
   }
  ],
  "fake": [
