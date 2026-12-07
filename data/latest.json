@@ -1,182 +1,169 @@
 {
- "date": "2026-12-07",
- "generated": "2026-12-06T08:05:21+00:00",
+ "date": "2026-12-08",
+ "generated": "2026-12-07T08:52:19+00:00",
  "call": [
   {
    "real": true,
-   "h": "Man leaves his ex-cellmate waiting in his car with the keys inside; the car is stolen and wrecked on a lawn in {}",
-   "hint": "the western Bohemian city where the world's first golden lager was brewed",
-   "lat": 49.7477,
-   "lng": 13.3775,
-   "place": "Plzeň, Czechia",
-   "src": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUG8tVmIweFRMNmVySENqMkdUekFsc3pKbUp6b1dMcnEwQkFLMlZnZFlNcGcyUlpTNXRxS0JKelljdXVFT3UtbElHZEVJVTRleEQ0eThSWG04LUtuTllkemtsNG1sQmpU?oc=5",
+   "h": "Woman in {} buys 150 grams of gold on an online investment tip, then has it hidden in a chilli sauce jar",
+   "hint": "a district with the Venice-style canal town of Zhujiajiao",
+   "lat": 31.152,
+   "lng": 121.1195,
+   "place": "Qingpu, Shanghai",
+   "src": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1RLY3RiWU53b0dhZXItbmJBOFFIX2hZcFVvMnpHVWJuT2dDd1RNYU9XNkE1dWpvZmpPemJ4VGVtV3luNVV4ekpjV1FOVnZ6MlgtM0FvcmxMMFd2b1hTZE94RUxLN2VxeGdxLS1NbGVyZ25vRF9JNEFybVVGQWh4MzF2OWpJLU16LThFVEU5REtFakRQV1RzZE85SWZiR1pLR1M4RnBHVUI4Zzh1czZQUzcxaEhwZU5TZWR0alhjNVVCVFdab2o1NVdvWkEwUGJCdUhlbHJwbktZWERDQkJZT29hYVZOcTdz?oc=5",
+   "published": "2026-12-07",
+   "clue": "online investment scam + grams of gold + chilli sauce = urban China"
+  },
+  {
+   "real": true,
+   "h": "Man dressed as a ghost protests blocked footpaths in {}, threatens to lie down in the officials' office",
+   "hint": "the town famed for GI-tagged kadalai mittai peanut candy",
+   "lat": 9.1756,
+   "lng": 77.8687,
+   "place": "Kovilpatti, Tamil Nadu",
+   "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1IxRnlfR0JXaEx6WUJ2NWhLMl9oM0VDbTZKcUdWVzNPTnNDQk9YOTZNZHJUU1B6aE1jNXNwOUYtYjFWMFBfZjV6OW5rSlFWUVFUdXdPbVViVGEtNVlXOHN6MU94UDdmaFN0NFEyMVZub05NNVFvQ2tuODhTTnFZRURLVzBvYXl1LU9kLW9yc0tRbjZQUFBjTUozTTQtZjFvU191ajUyaWR6R1JZZ0FDWjJOVU5Xd1E3bFRfYkU5aHNkR3k2NUpsaDNzNU5vLWdZ0gHWAUFVX3lxTE1GY0tvS0Rjb3hBbGY5bTFaNkc3ajdEQVNZREk0MkdQdkJUakw0N05MSUZPbF91ZmxFTDlfYmQxcUktMGNmQm84Y2JwWjNscHZIWjBlUnN3bDVxWjYzLXAtSGxQVXdKcmFfWHJkRVE2TXE3T3h2bUlqWm9YcW5hNHc4SEhITm43V1hpQzRaWG51TGQxNFctajFLUTlLaWFyTjVJQmNOOTNFZE5aRTg0N0YzWDdZd3BsOHR4VkNRTVNveUN5bEo0bWZEVEhocGhCVXdiWHpxUVE?oc=5",
    "published": "2026-12-03",
-   "clue": "mall garage car theft + lager hint = Czech city"
+   "clue": "'footpath' lingo + official-office protest = South Asia"
   },
   {
    "real": true,
-   "h": "Llama named Smokey survives more than 90 days in the mountains near {} after a grizzly encounter",
-   "hint": "the Yellowstone gateway town founded by a famous Wild West showman",
-   "lat": 44.5263,
-   "lng": -109.0565,
-   "place": "Cody, Wyoming",
-   "src": "https://www.ktvq.com/news/llama-survives-over-90-days-in-wyoming-wilderness-before-rescue-near-cody",
+   "h": "Well-paid man shoplifts a jacket in {} just to spend a day in a police cell for the book he is writing",
+   "hint": "the Aegean port once known as Salonica",
+   "lat": 40.6403,
+   "lng": 22.9353,
+   "place": "Thessaloniki, Greece",
+   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zV0Fhd0VLVTRhRERXZWtaSGgwSVBwY2R5SkJDZThjS2pFakswc0RTcTJINDlJZ2JPcnplU291dnMxcVJrd09INF85U1dRQ1RvR2hqeVJyZ29hSkhVZlZ1c05zZk5HZlhDTUlXN3cwNThZd1MzRHY0VV9TSQ?oc=5",
+   "published": "2026-12-01",
+   "clue": "jacket theft for a book; court in Greece's second city"
+  },
+  {
+   "real": false,
+   "h": "Vicar in {} turns 14 medieval church windows upside down so their glass can slowly flow back",
+   "tell": "Glass is a solid and doesn't flow; old panes are uneven from medieval manufacture."
+  },
+  {
+   "real": true,
+   "h": "Couple demolish their home in {}, built on land approved for a horse semen laboratory",
+   "hint": "a village near the university where Newton and Darwin studied",
+   "lat": 52.1153,
+   "lng": 0.2368,
+   "place": "Great Abington, Cambridgeshire, England",
+   "src": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNT09ONXJ5OC1hT1lQdGRyTktaVHVBdWZOTThRczhvOEoyMGhoWldVZTdPVDFYOHNrRTkxTW5wNEk5RWprNlZDRUVsUGJmbW9XdmRVWDg0eVpDVnFpZkZILWdsYUFZWExSclJIRE5xWE41TWlQSEpfelJQOXp6Qk1hRkI0ZzhyQmpSelBEWEcyS25WSUlXRHNYUGJpT0o1MXM0ZVR5VzI2SzJiSHVOeVZBWVpzOEwzM2loa0IzMEpzczhXeVZ3amxOVnY0dXd3SzhzR19rYW80cXRmYWhRZjg5cmxTbDBxXzlpNjBycnZMU0UxM2xRdVVRTE5YWHdReHVPSHdNLXpjWEdodmI2OExIYVItX2ozanY4TUFUUkNCZmNxOEo0QS1ZV1F3VnB4dVpLUnl2YTZ0ZFVsaFJyeDhubXBlM1ZndXh0TVJSQlNIc09zeXVqOVREdUY3WlRQQ1NWb3JKQlhrZ1g0MWdudFh2dHAyekZmb2hRVzdLVnRR0gH-AkFVX3lxTE1PT041cnk4LWFPWVB0ZHJOS1pUdUF1Zk5NOFFzOG84SjIwaGhaV1VlN09UMVg4c2tFOTFNbnA0STlFams2VkNFRWxQYmZtb1d2ZFVYODR5WkNWcWlmRkgtZ2xhQVlYTFJyUkhETnFYTjVNaVBISl96UlA5enpCTWFGQjRnOHJCalJ6UERYRzJLblZJSVdEc1hQYmlPSjUxczRlVHlXMjZLMmJIdU55VkFZWnM4TDMzaWhrQjMwSnNzOFd5VndqbE5WdjR1d3dLOHNHX2thbzRxdGZhaFFmODlybFNsMHFfOWk2MHJydkxTRTEzbFF1VVFMTlhYd1F4dU9Id00temNYR2h2YjY4TEhhUi1fajNqdjhNQVRSQ0JmY3E4SjRBLVlXUXdWcHh1WktSeXZhNnRkVWxoUnJ4OG5tcGUzVmd1eHRNUlJCU0hzT3N5dWo5VER1RjdaVFBDU1ZvckpCWGtnWDQxZ250WHZ0cDJ6RmZvaFFXN0tWdFE?oc=5",
    "published": "2026-12-04",
-   "clue": "pack llama + grizzly + 90 days = Wyoming"
+   "clue": "pounds + district council planning rules = England"
   },
   {
    "real": false,
-   "h": "Wedding in {} serves a 4-metre gluten-free baguette baked from rye for a coeliac groom",
-   "tell": "Rye contains gluten, so it is unsafe for coeliacs."
+   "h": "Brewers in {} revive a 1320 monk's recipe for potato beer, found hidden inside a church organ pipe",
+   "tell": "Potatoes came from the Americas and reached Europe only in the 1500s, so no 1320 recipe could use them."
   },
   {
    "real": true,
-   "h": "Masked thieves tow an ATM behind a Land Cruiser in {}, dump it in fields, and police must haul it back",
-   "hint": "home of the Weizmann Institute of Science",
-   "lat": 31.8953,
-   "lng": 34.8106,
-   "place": "Rehovot, Israel",
-   "src": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05bWllV0Y2Vm1qQ3hGSU5ZTDRoblRHSnp4M1lveUNXN2p2d1R1RWZMOHZ6MWJqeUF3LVNZRFZwS3dxUUd5TmpWMVkxbW5uNzJDZ3NhQVhDTXd2Z1dra1hWV19KZEtDTGtOY3Z2dFhMZE42eTFH?oc=5",
-   "published": "2026-12-02",
-   "clue": "shekel ATM raids + Land Cruiser = Middle East"
-  },
-  {
-   "real": true,
-   "h": "Man accused of stealing a fighter-jet parade float and crashing it into a parked car in {}",
-   "hint": "the city with Baldwin Street, the world's steepest",
-   "lat": -45.8788,
-   "lng": 170.5028,
-   "place": "Dunedin",
-   "src": "https://www.police.govt.nz/news/release/stolen-parade-float-lands-man-court",
-   "published": "2026-12-06",
-   "clue": "stolen parade float + police NZ = southern New Zealand"
-  },
-  {
-   "real": false,
-   "h": "Pub in {} sells a single dram of whisky, advertised as matured in its glass bottle since 1961, for a month's rent",
-   "tell": "Whisky only matures in the cask. Once bottled it stops ageing, so 'matured in its glass bottle since 1961' is impossible."
-  },
-  {
-   "real": true,
-   "h": "Four police officers at a checkpoint in {} all receive gambling spam texts, traced to a fake phone mast in a car boot; two men are held",
-   "hint": "a northern district of the city of the Grand Palace and Khao San Road",
-   "lat": 13.8097,
-   "lng": 100.5374,
-   "place": "Bang Sue, Bangkok, Thailand",
-   "src": "https://thethaiger.com/news/bangkok/chinese-men-held-bangkok-fake-signal-gambling-sms",
-   "published": "2026-12-05",
-   "clue": "fake mobile mast + gambling spam on police phones; Southeast Asian capital"
+   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
+   "hint": "the capital whose Maidan Square saw the Orange Revolution",
+   "lat": 50.45,
+   "lng": 30.5241,
+   "place": "Kyiv, Ukraine",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
+   "published": "2026-11-09",
+   "clue": "Cyrillic-language police report from the Dniprovskyi district"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "[] Ezequiel Bacher throws the ball straight into his own net in a promotion playoff in Buenos Aires, Argentina",
+   "h2": "Love-struck mouflon [] repeatedly charges a sheep stable at night in Monschau, Germany until police chase him away",
    "ans": [
-    "goalkeeper",
-    "goalkeepers",
-    "keeper",
-    "keepers",
-    "goalie",
-    "goalies"
+    "ram",
+    "tup"
    ],
    "alt": [
-    "defender",
-    "player",
-    "striker",
-    "midfielder",
-    "captain",
-    "goal"
+    "goat"
    ],
-   "place": "Buenos Aires, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVnMxVTVmZHIwRG5ONm90S0d4OEpwUUttb3lCT212aHdqbmZTSk40bnp6QzNiTDdzSUJPblVjMi1OVGlrSmJXcW0yZW5iT0E2Y3VpOHlpbUZaTFRDN2pZbG1vMGc5NGxhaEhpR3VKNTh5eG5HTXU2MElrcnJyWVRZU25qMGVtQ2pDV3I0RWpjYUVBSWEtbDJaVng1X0RPa0VrTnF5WHBJa1o3UFRMMm1GQzRyLWZuNjJrLUVDMUhPemZielV1NlNzbGhyM3VzOXZwLVNLRWZDaw?oc=5",
-   "published": "2026-11-18",
-   "vec": "rd8o7u22rS7u5hZTkxEKrmWdpiaI4M77N4E+J+bERA5PB9l/GnIGzXFdMNDe/vb1dqE="
-  },
-  {
-   "real": true,
-   "h2": "Juventus leave Andrea Cambiaso behind in Como, Italy as the team [] drives off",
-   "ans": [
-    "bus",
-    "coach",
-    "buses",
-    "coaches"
-   ],
-   "alt": [
-    "minibus",
-    "van",
-    "car",
-    "plane",
-    "train",
-    "driver"
-   ],
-   "place": "Como, Italy",
-   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUHhtR1BLVmFkYVJSeDYxRzdLa01RdEpNRkdSRlFJajB0SnhoeHR3QmhMYWtIV24tRURUQVQ1bUZJQUQxQnh1ZmRZeVVhYl9DeUttWHUwaEdHaXhXUFVoc1RfZkxVZ0N0M2VFWGlfLTJFQlRkUHlIeUJKaGtjMzVwTUx4ZXIzc0hkSjNPcHlPYmlWMHM3OEJQUmF6RkYxc21WcWZPTkJiUkRzV3FUalBiOWZ4VFRSNWt0eVE2eDNCVlVNMkN0YkxzTHBoQ04?oc=5",
-   "published": "2026-11-30",
-   "vec": "LQQz8uwRuwUg0P3U4BDq9M5A3eIoG9FQFrwYIyrefyH+FDUNOdb3TvMB/+n5AebiP+s="
-  },
-  {
-   "real": true,
-   "h2": "Railway officials in Lahore, Pakistan sacrifice black [] on a track after the same express derails three times at one spot",
-   "ans": [
-    "goats",
-    "goat",
-    "sheep"
-   ],
-   "alt": [
-    "rams",
-    "lambs",
-    "cattle",
-    "cows",
-    "bulls",
-    "chickens",
-    "buffaloes"
-   ],
-   "place": "Lahore, Pakistan",
-   "src": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMHEzQ1JBY2Q3WmlvMlY4Z0ViNGNzSFRHRDZ6Zjg0ejcxSVdkcjFfcFVVamJ0azdIWmpLejdhOGZBWVc5UUVDRVJxN3Y2NlQzRFhtZlhmNjczWjlBUU1mRXI4MGNZeDUzU3hZaFVGSXNOc0R5blIzRnRXZ3lmRERpejlVQkZGeDJOdmlzd0tHQmhuYnRlRzF2MllEVms5TjZOX0J2SWljTEVPZkpxZGZXdS1rRWxvX3ZlemFzZ0tlVERPblkzUnNwdlVCUzBrZC1QY2V6Smd3SjRSNXQ3VnV0SjNINzdJVGFpYlV0ZjFkTWHSAfYBQVVfeXFMTWlDcTZvZ3NvYnZhQWRWWnE3aG5Qc3BUS09BbmtFbm9pY05nYVJMdGNsZU1yYWMwQ3ljX2lZZUN1VGdzT2R3RU9zc2M1dmdqdlZpaUVrRUZXdXFDODBBMTRVdDhfLXpRNkxIcWhxcm9neWNWNzFLR0gwOHI5SU5SVDlRUWdXcUg4cUhPSVRGaWJHSFhzVjRNOFBnM3hkalB6d1c4QmpGMllYbktWQUxxTFpENUtidkk5ZVhfa0JOc2dROVNkUEg3QzEtRUd3VHpGZGpkRXNLSlNLVVNCUXc2WjdWNlVIc2h6S09GSVR2NlQtTVdvQnNn?oc=5",
-   "published": "2026-12-05",
-   "vec": "LbXUlSFnkpZU1Svff4U9KF4nnOW43zguIw/qEji/O1gGYREe4+kHF9wR8Tx8zAbV770="
-  },
-  {
-   "real": true,
-   "h2": "Truck driver fulfils his dream of flying in 1982 by tying over 40 helium [] to a lawn chair in San Pedro, Los Angeles, California",
-   "ans": [
-    "balloons",
-    "balloon",
-    "tethered"
-   ],
-   "alt": [
-    "bags",
-    "blimps",
-    "kites",
-    "parachutes",
-    "rockets"
-   ],
-   "place": "San Pedro, Los Angeles, California",
-   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbllRZE1XN2V6X0N5NFRJWHIxOHEwU3dsMGJhcTA2TjJLNzlka0pHMXdwSXNEb0xnaTZGdkwwYmJUSkw2VmIxRmRkUUlGOWItU25IUFMzUzlGc2c0WmlMcU11NGVtb3UwaXEtd2F1VUl3b01TcWNpa0MzYUdvN1RHbEh6UjdLMzNoZlRnVGd4YnpoaFA2ZlFYblVNendyRm5PM2UxSGpQUQ?oc=5",
-   "published": "2026-11-30",
-   "vec": "LRkpwQgP3sAAJATyWmXX7tIDgZ8o+DeR8OLRaCS8MkbQCcr/KenBCxn6BBY/2+jq5bQ="
-  },
-  {
-   "real": true,
-   "h2": "British ski [], 22, is found asleep inside a livestock health office with a smashed glass door in Kutchan, Hokkaido, Japan",
-   "ans": [
-    "instructor",
-    "instructors",
-    "teacher",
-    "coach"
-   ],
-   "alt": [
-    "skier",
-    "tourist",
-    "guide",
-    "student",
-    "worker"
-   ],
-   "place": "Kutchan, Hokkaido, Japan",
-   "src": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40bllGcTdwWUg5THVKUE95SVpHX1YwcFFjMk1qR2VTZk1DQldnWkU5SnplMEtUaWRTUlI2X0pINUNMbXEzODJzLXQzcVdJYWhLajlvYm9EaXJ4SjdEV1lOU0NZbzBrQjdYZXRxVmxobFRrZzluQWRsdlVEZG1BWFE?oc=5",
+   "place": "Monschau",
+   "src": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-mufflon-in-monschau-liebestoller-widder-loest-polizeieinsatz-aus-100.html",
    "published": "2026-12-04",
-   "vec": "iB6w3vrOzxQVwEgu4k3TxMx/sfLzZdkQE5QAw/EPbO3L3EM/Dz4wMwMBBy4kp17l1Gg="
+   "vec": "7+F/IxfyLdvsA/gmA+XsFgdBI/wP1O70Ud7ouuLgU+rbOEg/PO8OGPExv8EQChbRN+4="
+  },
+  {
+   "real": true,
+   "h2": "Players and referees lie flat as [] invade a youth cup match in Feira de Santana, Bahia, Brazil; sprinklers clear them after 10 minutes",
+   "ans": [
+    "bees",
+    "bee",
+    "insects",
+    "wasps",
+    "hornets"
+   ],
+   "alt": [
+    "flies",
+    "locusts"
+   ],
+   "place": "Feira de Santana, Bahia",
+   "src": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05WTdkekpMbnpMXzhwdFd3a1RXM3Z4ZXB0TGtIWHdZa3hiYXpReTBRUjFVWWNVX0Rka3ZyUVA1LTZYaFAzNW9RTUV0V3d0VElZeXlrd0swUDRuaWw3UmwyQ0I2OFF1UGNvZ1dn?oc=5",
+   "published": "2026-07-26",
+   "vec": "bRvBxOkTqSYBADc+ceUHBh8OnenZpzssB/7l+yHMG04Q7+sO4/84ARXb6jd/6g7ZAAQ="
+  },
+  {
+   "real": true,
+   "h2": "Christmas [] on roller skis is removed from the city centre of Trondheim, Norway by police after he says he lost a bet",
+   "ans": [
+    "elf",
+    "nisse",
+    "gnome",
+    "imp",
+    "goblin"
+   ],
+   "alt": [
+    "santa",
+    "reindeer"
+   ],
+   "place": "Trondheim",
+   "src": "https://www.nidaros.no/politiet-stanset-nisse-pa-rulleski/s/30-113-27323",
+   "published": "2026-12-06",
+   "vec": "Z7vMLx3/BdIiNklQ89gh1/Fj1c7+Dzfusd7JLMMpEf/XfwrQh+Em3xwi+PbcyejyFrs="
+  },
+  {
+   "real": true,
+   "h2": "Fitness-loving student, 20, in Singapore eats premium [] food for dinner, saying it is high in protein",
+   "ans": [
+    "dog",
+    "dogs",
+    "canine",
+    "pet",
+    "hound",
+    "puppy",
+    "pooch"
+   ],
+   "alt": [
+    "cat",
+    "horse",
+    "pig"
+   ],
+   "place": "Singapore",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTWE1eDNKWWExQ1hxeFJXcUZ1T1FqcHpabEtQS3NrbW5vdFFjWl9sUE9qYWU3TkRvWEJ2WU1XaDRqN3R5d1ZFYkxFQkFsNkdQVVdLQnJ3?oc=5",
+   "published": "2026-12-07",
+   "vec": "COTX7DMnsuNT1wAmLiIj8w1CqtblGDc2IYG1Hx7PcRTULvobCeASy/oR0Txa2wPBMxw="
+  },
+  {
+   "real": true,
+   "h2": "Drinkers film as a fake Christmas [] flattens a builder, 61, at a members' club near Longridge, Lancashire, England",
+   "ans": [
+    "tree",
+    "trees",
+    "conifer",
+    "pine",
+    "spruce",
+    "fir"
+   ],
+   "alt": [
+    "decoration",
+    "wreath",
+    "snowman"
+   ],
+   "place": "Longridge, Lancashire",
+   "src": "https://www.mirror.co.uk/news/uk-news/moment-merry-flattened-christmas-tree-37944555",
+   "published": "2026-12-04",
+   "vec": "IUD/CyUG0LUX5ucIHe//GAkKA9LI1RH1HvH4Ng3kf9feEQgM8vAp+tzd4Q1VEhajLMY="
   }
  ]
 }

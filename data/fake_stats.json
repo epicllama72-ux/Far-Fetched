@@ -602,7 +602,7 @@
    "i": 3,
    "h": "For 19 days, identical twins swap shifts at a call centre in {}, fooling the fingerprint clock-in scanner",
    "tell": "Even identical twins have different fingerprints, so a scanner would tell them apart.",
-   "n": 992,
+   "n": 993,
    "pct": 38.5
   },
   {
@@ -610,8 +610,40 @@
    "i": 5,
    "h": "Dairy in {} bottles milk from its prize bull, 9 litres a day, and sells out at 18 euros a litre",
    "tell": "Bulls are male and cannot produce milk.",
-   "n": 992,
+   "n": 993,
    "pct": 42.3
+  },
+  {
+   "day": "2026-12-06",
+   "i": 3,
+   "h": "Farmer in {} drives his tractor 140 km to market on a single tank of homemade apple juice",
+   "tell": "Engines can't run on plain apple juice; only distilled alcohol from fermented fruit works as fuel.",
+   "n": 1068,
+   "pct": 26.8
+  },
+  {
+   "day": "2026-12-06",
+   "i": 6,
+   "h": "Chef in {} wins a medal for a faithful 1300s stew of potatoes, tomatoes and chillies",
+   "tell": "Potatoes, tomatoes and chillies came from the Americas, which Europeans only reached in 1492.",
+   "n": 1068,
+   "pct": 33.1
+  },
+  {
+   "day": "2026-12-07",
+   "i": 2,
+   "h": "Wedding in {} serves a 4-metre gluten-free baguette baked from rye for a coeliac groom",
+   "tell": "Rye contains gluten, so it is unsafe for coeliacs.",
+   "n": 198,
+   "pct": 40.9
+  },
+  {
+   "day": "2026-12-07",
+   "i": 5,
+   "h": "Pub in {} sells a single dram of whisky, advertised as matured in its glass bottle since 1961, for a month's rent",
+   "tell": "Whisky only matures in the cask. Once bottled it stops ageing, so 'matured in its glass bottle since 1961' is impossible.",
+   "n": 198,
+   "pct": 50.0
   }
  ]
 }

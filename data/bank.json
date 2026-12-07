@@ -2,41 +2,150 @@
  "real": [
   {
    "id": 12,
-   "h": "Couple demolish their £1 million home in {}, built on land approved for a horse semen laboratory",
-   "h2": "Couple demolish their £1 million home in Great Abington, Cambridgeshire, built on land approved for a [] semen laboratory",
+   "h": "A hundred Santas ride vintage mopeds to a beach bar in {} for oysters",
+   "h2": "A hundred Santas ride vintage [] to a beach bar in Argelès-sur-Mer, France for oysters",
    "ans": [
-    "horse",
-    "horses",
-    "stallion",
-    "stallions"
+    "mopeds",
+    "moped",
+    "mobylettes",
+    "mobylette"
    ],
    "alt": [
-    "bull",
-    "cattle",
-    "dog",
-    "pig",
-    "sheep",
-    "camel",
-    "cow"
+    "scooters",
+    "motorbikes",
+    "bikes",
+    "motorcycles",
+    "bicycles"
    ],
-   "place": "Great Abington, Cambridgeshire, England",
-   "geocode": "Great Abington, Cambridgeshire, UK",
-   "lat": 52.1152817,
-   "lng": 0.2367961,
-   "country": "United Kingdom",
-   "cc": "GB",
-   "hint": "a village near the light-blue Boat Race crew's university",
-   "clue": "pounds + district council planning rules = England",
+   "place": "Argelès-sur-Mer, France",
+   "geocode": "Argelès-sur-Mer, Pyrénées-Orientales, France",
+   "lat": 42.5476734,
+   "lng": 3.0253613,
+   "country": "France",
+   "cc": "FR",
+   "hint": "a Catalan seaside resort below the Pyrenees",
+   "clue": "oysters + Santas on mopeds = French seaside tradition",
    "clue_strength": 2,
    "jargon_only": false,
    "mappable": 3,
-   "unbelievable": 4,
-   "theme": "planning",
-   "src": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNT09ONXJ5OC1hT1lQdGRyTktaVHVBdWZOTThRczhvOEoyMGhoWldVZTdPVDFYOHNrRTkxTW5wNEk5RWprNlZDRUVsUGJmbW9XdmRVWDg0eVpDVnFpZkZILWdsYUFZWExSclJIRE5xWE41TWlQSEpfelJQOXp6Qk1hRkI0ZzhyQmpSelBEWEcyS25WSUlXRHNYUGJpT0o1MXM0ZVR5VzI2SzJiSHVOeVZBWVpzOEwzM2loa0IzMEpzczhXeVZ3amxOVnY0dXd3SzhzR19rYW80cXRmYWhRZjg5cmxTbDBxXzlpNjBycnZMU0UxM2xRdVVRTE5YWHdReHVPSHdNLXpjWEdodmI2OExIYVItX2ozanY4TUFUUkNCZmNxOEo0QS1ZV1F3VnB4dVpLUnl2YTZ0ZFVsaFJyeDhubXBlM1ZndXh0TVJSQlNIc09zeXVqOVREdUY3WlRQQ1NWb3JKQlhrZ1g0MWdudFh2dHAyekZmb2hRVzdLVnRR0gH-AkFVX3lxTE1PT041cnk4LWFPWVB0ZHJOS1pUdUF1Zk5NOFFzOG84SjIwaGhaV1VlN09UMVg4c2tFOTFNbnA0STlFams2VkNFRWxQYmZtb1d2ZFVYODR5WkNWcWlmRkgtZ2xhQVlYTFJyUkhETnFYTjVNaVBISl96UlA5enpCTWFGQjRnOHJCalJ6UERYRzJLblZJSVdEc1hQYmlPSjUxczRlVHlXMjZLMmJIdU55VkFZWnM4TDMzaWhrQjMwSnNzOFd5VndqbE5WdjR1d3dLOHNHX2thbzRxdGZhaFFmODlybFNsMHFfOWk2MHJydkxTRTEzbFF1VVFMTlhYd1F4dU9Id00temNYR2h2YjY4TEhhUi1fajNqdjhNQVRSQ0JmY3E4SjRBLVlXUXdWcHh1WktSeXZhNnRkVWxoUnJ4OG5tcGUzVmd1eHRNUlJCU0hzT3N5dWo5VER1RjdaVFBDU1ZvckpCWGtnWDQxZ250WHZ0cDJ6RmZvaFFXN0tWdFE?oc=5",
-   "published": "2026-12-04",
-   "banked": "2026-12-07",
+   "unbelievable": 3,
+   "theme": "festival",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2Z1WHNpb2lUa3dGRjJXR3ZVaW5jM1FIdHJNdUhmMzRacGI1WGRRSU5wbW1ITEFBOEpDbXpDRmZ3bXNENjNUZHNZT3A1c3pTUXAyR1ZjQVcxazFPczNtMWlxZENpWVoyYjdqTzdhTjktX1hYY0hjZHQ5ZHdDbUVoaDVGQklvT3I0aGcwS2ZvMXUwMGQzWkY4ZXlIVGk0SDRrWTFhejhqYmZXX3hhNEdzNQ?oc=5",
+   "published": "2026-12-06",
+   "banked": "2026-12-08",
    "rules": 2,
-   "taste": 7.0
+   "taste": 5.0
+  },
+  {
+   "id": 47,
+   "h": "Skiers in {} glide down a mountain road to the city, towed by a rope tied to a car",
+   "h2": "Skiers glide down the Uludağ road to Bursa, Turkey, towed by a [] tied to a car",
+   "ans": [
+    "rope",
+    "ropes",
+    "cord",
+    "line",
+    "string",
+    "cable"
+   ],
+   "alt": [
+    "chain",
+    "strap",
+    "tow",
+    "wire",
+    "leash",
+    "belt"
+   ],
+   "place": "Bursa, Turkey",
+   "geocode": "Bursa, Turkey",
+   "lat": 40.1825734,
+   "lng": 29.0675039,
+   "country": "Turkey",
+   "cc": "TR",
+   "hint": "the first capital of the Ottoman Empire, famed for its kebab",
+   "clue": "ski mountain above a historic city = Anatolia",
+   "clue_strength": 3,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "skiing",
+   "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdk1DQ0Q2Vm1MQkFfOXVrek96Q1JoWEsxUGJhYnJjOE1UTWlkd0FMdFlxcEl6ZTY4bFM4Z2swZi1lZmJSZzFGNjc2XzdsVWVHR1VLNTVEVnRWWkk4Wk9Vd0JCZmttWDR4X1pTaTl1RWNxR3l2a0Q1X09EYW1tSG5FMHBGMG9CSDNoQUc4MmF3Y3E5VGJwYlpqUmZsT2tmY3ZvWndTRVJaZmFCZjJKVlhpS3VJYXRRNkl4Nk1nN1hld1ZUbF9NREFxc1RGaTVkQy1VMWptNkg5ZGYzcW0ySnc?oc=5",
+   "published": "2026-12-07",
+   "banked": "2026-12-08",
+   "rules": 2,
+   "taste": 4.0
+  },
+  {
+   "id": 26,
+   "h": "Four men are arrested after stealing calves and driving them away in a car in {}",
+   "h2": "Four men are arrested after stealing [] and driving them away in a car in the Azores, Portugal",
+   "ans": [
+    "calves",
+    "calf"
+   ],
+   "alt": [
+    "cows",
+    "cattle",
+    "bulls",
+    "lambs",
+    "pigs",
+    "piglets",
+    "sheep"
+   ],
+   "place": "Azores, Portugal",
+   "geocode": "Azores, Portugal",
+   "lat": 37.8085565,
+   "lng": -25.4731374,
+   "country": "Portugal",
+   "cc": "PT",
+   "hint": "",
+   "clue": "dairy islands + calf theft = Atlantic archipelago",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 1,
+   "unbelievable": 3,
+   "theme": "livestock",
+   "src": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVm1MZEU1Q3NhZ2U0ekJ4XzFkSW1HZllWNTU0a3F0SEZ3amFJMWRUcS1OU2RvX013c1h5SWFjamlhbnRDZzNjdXQzeDhJVDhJZFFfcXFXSTNQUkNTYXNFeVp6Vnh3UWhsa183Ri1MdjBZZUJZQjBxWWc0S0UyanNrY1Q5Z0IzNzBweE83aTc0b3pjVmcxTzdXejJTaDZUcldiVGRnZ09nNnZueHRQc0NLVF9zeHpHNkVCaTVneVFzQkU2S1QtdGRNUk9rVXE2NU5Bdi1vNXln?oc=5",
+   "published": "2026-11-29",
+   "banked": "2026-12-08",
+   "rules": 2,
+   "taste": 4.0
+  },
+  {
+   "id": 42,
+   "h": "Traveller from across the Tasman is warned at an airport in {} after packing cow urine; he blames his sister",
+   "h2": "Traveller from across the Tasman is warned at an airport in Australia after packing cow []; he blames his sister",
+   "ans": [
+    "urine",
+    "pee",
+    "wee",
+    "gomutra"
+   ],
+   "alt": [
+    "milk",
+    "blood",
+    "manure",
+    "dung",
+    "water"
+   ],
+   "place": "Australia",
+   "geocode": "Australia",
+   "lat": -24.7761086,
+   "lng": 134.755,
+   "country": "Australia",
+   "cc": "AU",
+   "hint": "home of the Great Barrier Reef",
+   "clue": "traveller from across the Tasman + biosecurity officers = Australia",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 1,
+   "unbelievable": 3,
+   "theme": "customs",
+   "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0UzYTNxeTBIZzFNZ0gtRFNXcEdXRkcxSFQ1am02U0drWExQdkt1NTRSUlFLazJGQzhVUnVZelNrSXFNeWVGUm12ekVtNlU5dUtDRTJqeEkxdy1kV2tINFVUYkEtSHlkSnpCZVNJSUgxUWo3ek5nNmM2TUwxa2pSUnUzRGNEZVBUNFFTUEJmNGU4emgxQjNidkNNaVprWGJ6YktVWXNyUDJEeUdVd0ZYWlkteTdNbnpsa0NjRXprMTQweVRDejhRdXROVDQ3dw?oc=5",
+   "published": "2026-12-07",
+   "banked": "2026-12-08",
+   "rules": 2,
+   "taste": 6.0
   },
   {
    "id": 45,
@@ -110,6 +219,28 @@
    "taste": 6.0
   },
   {
+   "id": 11,
+   "h": "Council election runoff in {} comes down to a duel between a candidate named Hittler and one named Zielenski",
+   "place": "Arcis-sur-Aube, France",
+   "geocode": "Arcis-sur-Aube, France",
+   "lat": 48.5362425,
+   "lng": 4.1421213,
+   "country": "France",
+   "cc": "FR",
+   "hint": "the site of a Napoleon battle in his 1814 campaign",
+   "clue": "Champagne country + mairie-style municipal runoff = northern France",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "names",
+   "src": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVXlNTEplUnh0Ri1kdkV2d05LTVVNbkdkYThnSlJ2TU8wc2t4MkdZTjZ3NHcyRzF4NEQ4MzBPdnNsQnhUaTZDdzBmQkhiTnBYaXd1SjI1a2NlV2VFUEdoX2NGTW9xZEhucEdQakt5VTBucW9TQXJxSGRjV1czNjdWQjRrRjRYMkZmTDJ0a3BlU3QzZHhWT2xqNmpta2JuZlN3U2Z4bXR4Z252dENsMEV6ZjBGeV9Bakx0RnU3bFp4RXFBUmhSSEVzdXgwRFkzUXJBSVRPTE01V3Nrd1ZMQXk2MU92NUVMel9qVU1zaWpZUE9lTmVy?oc=5",
+   "published": "2026-03-20",
+   "banked": "2026-12-07",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
    "id": 3,
    "h": "Woman dumps soil outside a bank after a fortune vanishes from her locker in {}",
    "h2": "Woman in Andhra Pradesh, India dumps [] outside a bank after 35 lakh rupees vanish from her locker",
@@ -145,81 +276,6 @@
    "banked": "2026-12-07",
    "rules": 2,
    "taste": 6.0
-  },
-  {
-   "id": 17,
-   "h": "Well-paid man with cash in his pocket shoplifts a jacket in {} to spend a day in a police cell for the book he is writing",
-   "place": "Thessaloniki, Greece",
-   "geocode": "Thessaloniki, Greece",
-   "lat": 40.6403167,
-   "lng": 22.9352716,
-   "country": "Greece",
-   "cc": "GR",
-   "hint": "the Aegean port once known as Salonica",
-   "clue": "jacket theft for a book; court in Greece's second city",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "arrest",
-   "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zV0Fhd0VLVTRhRERXZWtaSGgwSVBwY2R5SkJDZThjS2pFakswc0RTcTJINDlJZ2JPcnplU291dnMxcVJrd09INF85U1dRQ1RvR2hqeVJyZ29hSkhVZlZ1c05zZk5HZlhDTUlXN3cwNThZd1MzRHY0VV9TSQ?oc=5",
-   "published": "2026-12-01",
-   "jargon_only": false,
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 32,
-   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
-   "place": "Kyiv, Ukraine",
-   "geocode": "Kyiv, Ukraine",
-   "lat": 50.4500336,
-   "lng": 30.5241361,
-   "country": "Ukraine",
-   "cc": "UA",
-   "hint": "host of the 2018 Champions League final",
-   "clue": "Cyrillic-language police report from the Dniprovskyi district",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "burglary",
-   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
-   "published": "2026-11-09",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true,
-   "jargon_only": false
-  },
-  {
-   "id": 65,
-   "h": "Christmas elf on roller skis is removed from the city centre of {} by police after he says he lost a bet",
-   "h2": "Christmas [] on roller skis is removed from the city centre of Trondheim, Norway by police after he says he lost a bet",
-   "ans": [
-    "elf",
-    "nisse"
-   ],
-   "alt": [
-    "gnome",
-    "santa",
-    "reindeer"
-   ],
-   "place": "Trondheim",
-   "geocode": "Trondheim, Norway",
-   "lat": 63.4305,
-   "lng": 10.3951,
-   "country": "Norway",
-   "cc": "NO",
-   "hint": "the medieval Viking capital with the Nidaros Cathedral",
-   "clue": "Christmas nisse + roller skis + Nidaros = Norway",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "elf",
-   "src": "https://www.nidaros.no/politiet-stanset-nisse-pa-rulleski/s/30-113-27323",
-   "published": "2026-12-06",
-   "banked": "2026-12-06",
-   "rules": 2
   },
   {
    "id": 68,
@@ -277,34 +333,6 @@
    "theme": "pig",
    "src": "https://tvpworld.com/96894936/poland-runaway-vietnamese-pot-bellied-pig-captured-in-krakow",
    "published": "2026-12-05",
-   "banked": "2026-12-06",
-   "rules": 2
-  },
-  {
-   "id": 70,
-   "h": "Love-struck mouflon ram repeatedly charges a sheep stable at night in {} until police chase him away",
-   "h2": "Love-struck mouflon [] repeatedly charges a sheep stable at night in Monschau, Germany until police chase him away",
-   "ans": [
-    "ram"
-   ],
-   "alt": [
-    "goat"
-   ],
-   "place": "Monschau",
-   "geocode": "Monschau, Germany",
-   "lat": 50.5547,
-   "lng": 6.2433,
-   "country": "Germany",
-   "cc": "DE",
-   "hint": "the half-timbered Eifel town famous for mustard",
-   "clue": "mouflon + sheep stable + police = western Germany",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "ram",
-   "src": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-mufflon-in-monschau-liebestoller-widder-loest-polizeieinsatz-aus-100.html",
-   "published": "2026-12-04",
    "banked": "2026-12-06",
    "rules": 2
   },
@@ -664,29 +692,207 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 11,
-   "h": "Council election runoff in {} comes down to a duel between a candidate named Hittler and one named Zielenski",
-   "place": "Arcis-sur-Aube, France",
-   "geocode": "Arcis-sur-Aube, France",
-   "lat": 48.5362425,
-   "lng": 4.1421213,
-   "country": "France",
-   "cc": "FR",
-   "hint": "the site of a Napoleon battle in his 1814 campaign",
-   "clue": "Champagne country + mairie-style municipal runoff = northern France",
-   "clue_strength": 2,
-   "jargon_only": false,
+   "id": 3,
+   "h": "Groom walks out of his own wedding in {} to watch his football club's home win",
+   "place": "Duisburg, Germany",
+   "geocode": "Duisburg, Germany",
+   "lat": 51.434999,
+   "lng": 6.759562,
+   "country": "Germany",
+   "cc": "DE",
+   "hint": "where mapmaker Mercator spent his final decades",
+   "clue": "football club + inland port on the Rhine = Ruhr area",
    "mappable": 3,
    "unbelievable": 4,
-   "theme": "names",
-   "src": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVXlNTEplUnh0Ri1kdkV2d05LTVVNbkdkYThnSlJ2TU8wc2t4MkdZTjZ3NHcyRzF4NEQ4MzBPdnNsQnhUaTZDdzBmQkhiTnBYaXd1SjI1a2NlV2VFUEdoX2NGTW9xZEhucEdQakt5VTBucW9TQXJxSGRjV1czNjdWQjRrRjRYMkZmTDJ0a3BlU3QzZHhWT2xqNmpta2JuZlN3U2Z4bXR4Z252dENsMEV6ZjBGeV9Bakx0RnU3bFp4RXFBUmhSSEVzdXgwRFkzUXJBSVRPTE01V3Nrd1ZMQXk2MU92NUVMel9qVU1zaWpZUE9lTmVy?oc=5",
-   "published": "2026-03-20",
-   "banked": "2026-12-07",
+   "theme": "wedding",
+   "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdDAwUkpQSlRQOGhmamgzOWhpam5tNmhmUjNWckdiSzNfWEhZSGlESWViYkZJTE1fbUdZRlktb2JydjNmbnFQQXJaejBvOHF0dHdsTlM3cDZ3RjJrRGhaR2FjaEl1ZkIwWFlXa05yYVlXRThCeGRqT0hoeGNySUxiREc4ZGx0b29WUXZnYW1pTmJyb1RUbWZnei0wYUhjQ3Z3Z3FncV9hMWszWDZ5SEFXUDRZbXdSTHNHMWFXbUFXYzNBMlRQRWJXMVB4cHlWdTZY?oc=5",
+   "published": "2026-12-06",
+   "banked": "2026-12-08",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Thief in {} is caught after playing a stolen 1987 Game Boy Color for nine hours on a night bus",
+   "tell": "The Game Boy Color wasn't released until 1998, eleven years after 1987.",
+   "obvious": 3,
+   "theme": "gadget",
+   "taste": 4.0,
+   "pred": 22.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Retiree in {} spends 11 years building a 1.3-kilometre garden wall so astronauts can see it",
+   "tell": "Astronauts can't see narrow walls from orbit with the naked eye, not even the Great Wall.",
+   "obvious": 3,
+   "theme": "wall",
+   "taste": 3.0,
+   "pred": 35.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Man turns up at a blood bank in {} with 9 litres of his own blood, saved up over a year",
+   "tell": "Adults hold only about five litres of blood in total, and it can't be saved up.",
+   "obvious": 2,
+   "theme": "blood",
+   "taste": 4.0,
+   "pred": 12.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "62 balding men in {} shave their heads together at dawn, convinced it will grow back thicker",
+   "tell": "Shaving doesn't change how thick hair grows back; that's a myth.",
+   "obvious": 2,
+   "theme": "hair",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Mass wedding of 37 couples held underwater in a pool in {} on 29 February 2023",
+   "tell": "2023 wasn't a leap year, so there was no 29 February.",
+   "obvious": 3,
+   "theme": "mass-wedding",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Heirs in {} fight over a 1790 will, written in ballpoint, that leaves the farm to a scarecrow",
+   "tell": "Ballpoint pens were not invented until the 1880s and not common until the 1940s, so no 1790 will was written with one.",
+   "obvious": 3,
+   "theme": "anachronism",
+   "taste": 4.0,
+   "pred": 12.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Locksmith in {} spends 3 weeks picking the lock of a 12th-century chastity belt from a castle",
+   "tell": "Chastity belts are a later myth; there is no evidence of any being made or worn in the 12th century.",
+   "obvious": 3,
+   "theme": "history",
+   "taste": 5.0,
+   "pred": 40.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "In {}, 1,184 casks of stout are sealed to be opened when Halley's Comet returns in 2040",
+   "tell": "Halley's Comet returns every 76 years or so; it was last seen in 1986 and is due in 2061.",
+   "obvious": 3,
+   "theme": "astronomy",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Family in {} celebrates three generations of leap-day babies, born in 1960, 1988 and 2023",
+   "tell": "2023 was not a leap year, so nobody was born on 29 February that year.",
+   "obvious": 3,
+   "theme": "calendar",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Made from 312 scrap cars, a Stegosaurus battles a T. rex outside a museum in {}",
+   "tell": "Stegosaurus died out about 150 million years ago and T. rex appeared about 80 million years later, so they never met.",
+   "obvious": 3,
+   "theme": "dinosaurs",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "A coffin opened in {} after 90 years reveals a miller's beard grown to 1.4 metres",
+   "tell": "Hair and nails do not keep growing after death; the skin only shrinks and makes them look longer.",
+   "obvious": 3,
+   "theme": "myth",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Restaurant in {} serves a rhubarb-leaf salad to 63 guests, and 41 of them ask for seconds",
+   "tell": "Rhubarb leaves contain oxalic acid and are poisonous; only the stalks are eaten.",
+   "obvious": 3,
+   "theme": "food",
+   "taste": 5.0,
+   "pred": 25.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "A postman, 58, walks 2,350 km round the coast of {} in 21 days to deliver a single letter",
+   "tell": "2,350 km in 21 days is about 112 km of walking a day, every day, which no 58-year-old could keep up.",
+   "obvious": 4,
+   "theme": "arithmetic",
+   "taste": 5.0,
+   "pred": 25.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "€38,412 in banknotes tumbles from a mattress bought in 1981, cut open by a couple in {}",
+   "tell": "Euro banknotes did not exist until 2002, so they cannot have been stuffed in a mattress in 1981.",
+   "obvious": 3,
+   "theme": "currency",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Taxi driver, 83, in {} retires his 1899 Ford Model T after 1.4 million km on one set of tyres",
+   "tell": "The Ford Model T was not built until 1908, and Ford Motor Company was founded in 1903.",
+   "obvious": 3,
+   "theme": "anachronism",
+   "taste": 4.0,
+   "pred": 10.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Tied to cardboard stakes, 19 volunteers re-enact the 1692 Salem witch burnings in {}",
+   "tell": "The Salem witches were hanged (or pressed to death), not burned at the stake.",
+   "obvious": 3,
+   "theme": "history",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Town in {} launches a 3-day festival for the Chinese Year of the Cat, with 4,612 cat lanterns",
+   "tell": "The Chinese zodiac has no cat; the cat belongs to the Vietnamese zodiac.",
+   "obvious": 3,
+   "theme": "culture",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
+  {
+   "h": "Barbers in {} shave the heads of 212 toddlers in one day, so their hair grows back thicker",
+   "tell": "Shaving does not change how thick hair grows back; it only looks that way because of the blunt tips.",
+   "obvious": 3,
+   "theme": "hair",
+   "taste": 3.0,
+   "pred": 30.0,
+   "banked": "2026-12-08",
+   "rules": 2
+  },
   {
    "h": "Couple in {} sue their wedding planner after the full moon failed to rise at dawn as promised",
    "tell": "A full moon rises at sunset and sets around dawn, so it cannot rise at dawn.",
@@ -956,207 +1162,20 @@
    "pred": 25.0,
    "banked": "2026-12-06",
    "rules": 2
-  },
-  {
-   "h": "Couple in {} stage a 212-guest hilltop wedding for a total solar eclipse under a full moon",
-   "tell": "A solar eclipse happens only at new moon, never under a full moon.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "wedding",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Thieves raid a toy museum in {} for its 48 Barbie dolls from 1952 and ignore a safe of cash",
-   "tell": "Barbie was not launched until 1959, so no doll can date from 1952.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "toys",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Tourist in {} brings home a wild haggis netted on a guided night hunt, and keeps it in his freezer",
-   "tell": "Haggis is a cooked sausage-like dish, not an animal you can hunt.",
-   "unbelievable": 4,
-   "obvious": 3,
-   "theme": "haggis",
-   "taste": 6.0,
-   "pred": 15.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Gnome stolen every Christmas since 1993 is returned gift-wrapped by a thief, 31, in {}",
-   "tell": "A 31-year-old was born around 1995, so he could not have stolen since 1993.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "gnome",
-   "taste": 6.0,
-   "pred": 20.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Retired electrician in {} picnics under the same oak in every thunderstorm, sure lightning never strikes twice",
-   "tell": "Lightning often strikes the same spot repeatedly, especially tall trees.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "lightning",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Free head shaves for 212 men in {}: a barber says hair grows back twice as thick",
-   "tell": "Shaving does not change how thick hair grows back, and it cannot cure baldness.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "barber",
-   "taste": 3.0,
-   "pred": 30.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "A faithful 1215 banquet for 190 guests in {} features roast turkey and potato stew",
-   "tell": "Turkeys and potatoes reached Europe from the Americas only after 1492.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "banquet",
-   "taste": 5.0,
-   "pred": 20.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Gravediggers in {} open a coffin after nine years and find the corpse's beard grown 37 cm",
-   "tell": "Hair and nails do not keep growing after death; the skin just retracts and makes them look longer.",
-   "obvious": 3,
-   "theme": "hair",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Skip-diver in {} finds the typewriter Dickens used for Oliver Twist and sells it for €8,470",
-   "tell": "Oliver Twist was written in 1837-39, decades before practical typewriters existed in the 1870s.",
-   "obvious": 3,
-   "theme": "typewriter",
-   "taste": 5.0,
-   "pred": 10.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "The far side of the Moon is photographed by a retired plumber in {} using a 17 cm telescope",
-   "tell": "The Moon is tidally locked, so the far side never faces Earth and can't be photographed from the ground.",
-   "obvious": 3,
-   "theme": "moon",
-   "taste": 3.0,
-   "pred": 10.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Pharaoh's 4,380-year-old beer, revived with hops, sells out 3,140 bottles in a day in {}",
-   "tell": "Ancient Egyptian beer contained no hops; hopped beer came to Europe in the Middle Ages.",
-   "obvious": 3,
-   "theme": "beer",
-   "taste": 5.0,
-   "pred": 35.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Bog in {} gives up a 1,130-year-old Viking skull still wearing a helmet with two bull horns",
-   "tell": "Vikings did not wear horned helmets; that image comes from 19th-century opera costumes.",
-   "obvious": 2,
-   "theme": "helmet",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Town in {} holds its 112th annual bathtub regatta, a tradition begun in 1938",
-   "tell": "An annual event begun in 1938 can have had at most about 87 editions, not 112.",
-   "obvious": 3,
-   "theme": "regatta",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Hotel in {} sells out all 212 rooms for the return of Halley's Comet in 2031",
-   "tell": "Halley's Comet returns every 76 years; it last passed in 1986 and is due in 2061.",
-   "obvious": 3,
-   "theme": "comet",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Grandmother in {} throws a party for 118 to mark her 17th birthday, born on 29 February 1958",
-   "tell": "1958 was not a leap year, so there was no 29 February that year.",
-   "obvious": 3,
-   "theme": "birthday",
-   "taste": 5.0,
-   "pred": 20.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Museum in {} mounts a Stegosaurus and a T. rex mid-fight, and 4,270 visitors queue on day one",
-   "tell": "Stegosaurus died out about 80 million years before T. rex appeared, so they never met.",
-   "obvious": 3,
-   "theme": "dinosaurs",
-   "taste": 4.0,
-   "pred": 12.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Beachcomber in {} finds 13.6 kg of blue-whale vomit and sells it to a perfumer for €236,500",
-   "tell": "Ambergris, the valuable whale vomit used in perfume, comes from sperm whales, not blue whales.",
-   "obvious": 4,
-   "theme": "ambergris",
-   "taste": 6.0,
-   "pred": 35.0,
-   "banked": "2026-12-05",
-   "rules": 2
-  },
-  {
-   "h": "Choir of 38 in {} sings Handel's Messiah on the summit of Kilimanjaro, Kenya's highest peak",
-   "tell": "Kilimanjaro is in Tanzania, and Mount Kenya is Kenya's highest peak.",
-   "obvious": 3,
-   "theme": "mountain",
-   "taste": 5.0,
-   "pred": 20.0,
-   "banked": "2026-12-05",
-   "rules": 2
   }
  ],
  "pol": [
   {
-   "id": 21,
-   "h": "Tie for a school committee seat in {} sends the decision to a convention",
-   "place": "Lanesborough, Massachusetts, USA",
-   "geocode": "US",
-   "lat": 42.52,
-   "lng": -73.23,
-   "clue": "school committee + convention tiebreak = a New England town in the Berkshires",
+   "id": 18,
+   "h": "School committee race ends in a tie in {}, and a convention will pick the winner",
+   "place": "Lanesborough, Massachusetts",
+   "geocode": "Lanesborough, Berkshire County, Massachusetts, USA",
+   "lat": 42.5190218,
+   "lng": -73.2277841,
+   "clue": "school committee + town convention = New England; a Berkshire hills town",
    "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVY3bGlUSS1rdTJMQTVDczA2LU92YjNtSDJVOWxKaXFCWlZSQ3hpRFZ6SU5FcHAxOEExRTRReVZJTE02NHlIUmRvTnk2R2hscFlZbXJrUURacDJIOFRnaldaOC1vM2IyYzh5a0p1c085Q3dfb3Zvb2hrdTd3cTd2cHJ4VlBUSEgxMWhCYXpwNzdud0ZUNGRqdFRVNTNjekRCVHJlc0ZxQjVqWDVRSWZyaXpVRkU0V0tzbGRGLXdRZEZfM3huOGtxY3RodTNuLTYwZW1OaXpkQ3h3UQ?oc=5",
    "published": "2026-11-17",
-   "banked": "2026-12-07"
+   "banked": "2026-12-08"
   },
   {
    "id": 19,
@@ -1172,6 +1191,34 @@
   }
  ],
  "polfake": [
+  {
+   "h": "Parish clerk in {} books the annual meeting for 31 June after a leap-year mix-up",
+   "banked": "2026-12-03"
+  },
+  {
+   "h": "Man in {} is jailed for forging ballot papers on a typewriter he says was built in 1840",
+   "banked": "2026-12-08"
+  },
+  {
+   "h": "Honey from the town's silkworm farm is sold by the mayor to pay for a new bridge in {}",
+   "banked": "2026-12-08"
+  },
+  {
+   "h": "Candidate rides a 17th-century penny-farthing to the polling station in {} and is fined for blocking a lane",
+   "banked": "2026-12-08"
+  },
+  {
+   "h": "Clerk in {} announces a tied result after counting the votes on a smartphone he bought in 1989",
+   "banked": "2026-12-08"
+  },
+  {
+   "h": "Polling is moved to the night of a solar eclipse in {} so voters can queue in the dark",
+   "banked": "2026-12-08"
+  },
+  {
+   "h": "Mayor switches off streetlights for a month in {} after telling residents carrots will give them night vision",
+   "banked": "2026-12-08"
+  },
   {
    "h": "Man in {} is charged with bribing an election official with freshly minted Roman denarii",
    "banked": "2026-12-07"
@@ -1223,34 +1270,6 @@
   {
    "h": "Councillors in {} vote to restore the typewriter a clerk used to record meetings in 1743",
    "banked": "2026-12-05"
-  },
-  {
-   "h": "Lawmakers in {} schedule a new leap-day holiday for 29 February in each of the next three years",
-   "banked": "2026-12-05"
-  },
-  {
-   "h": "Man in {} is arrested for filling a council chamber with helium so his speech carries further",
-   "banked": "2026-12-05"
-  },
-  {
-   "h": "Candidate in {} dresses as a bee and hands out jars of honey made by male bees at rallies",
-   "banked": "2026-12-05"
-  },
-  {
-   "h": "Parish clerk in {} books the annual meeting for 31 June after a leap-year mix-up",
-   "banked": "2026-12-03"
-  },
-  {
-   "h": "Man in {} sells tickets to a lunar eclipse he says will fall on the next new moon",
-   "banked": "2026-12-04"
-  },
-  {
-   "h": "Thief in {} is tracked by police through the chiming of a stolen 1390 pendulum clock in his rucksack",
-   "banked": "2026-12-04"
-  },
-  {
-   "h": "Mayoral candidate in {} gives every household a horned Viking helmet, calling it a faithful replica",
-   "banked": "2026-12-04"
   }
  ]
 }
