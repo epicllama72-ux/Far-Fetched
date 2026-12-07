@@ -1367,11 +1367,14 @@ def seen_before(r, prior):
     w = words((r.get("h") or "") + " " + (r.get("h2") or "").replace("[]", " ".join(r.get("ans") or [])))
     if not w:
         return False
+    place_w = words(((r.get("place") or "") + " " + (r.get("country") or "")).replace(",", " "))
     for pc, pw in prior:
         if not pw:
             continue
         j = len(w & pw) / len(w | pw)
-        if j >= 0.45 or (city and city == pc and j >= 0.15):
+        # the same town with two or more story words in common (not counting the place or country names) is the same story told by another outlet
+        shared = (w & pw) - place_w - words(pc)
+        if j >= 0.45 or (city and city == pc and (j >= 0.15 or len(shared) >= 2)):
             return True
     return False
 
