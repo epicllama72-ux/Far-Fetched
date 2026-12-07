@@ -4,8 +4,8 @@
  "call": [
   {
    "real": true,
-   "h": "Man tells his ex-cellmate to wait in his car, keys inside; it is stolen and wrecked on a lawn in {}",
-   "hint": "the western Bohemian city where the world's first golden lager was bre",
+   "h": "Man leaves his ex-cellmate waiting in his car with the keys inside; the car is stolen and wrecked on a lawn in {}",
+   "hint": "the western Bohemian city where the world's first golden lager was brewed",
    "lat": 49.7477,
    "lng": 13.3775,
    "place": "Plzeň, Czechia",
@@ -43,7 +43,7 @@
   {
    "real": true,
    "h": "Man accused of stealing a fighter-jet parade float and crashing it into a parked car in {}",
-   "hint": "a South Island city whose name is Gaelic for Edinburgh",
+   "hint": "the city with Baldwin Street, the world's steepest",
    "lat": -45.8788,
    "lng": 170.5028,
    "place": "Dunedin",
@@ -58,7 +58,7 @@
   },
   {
    "real": true,
-   "h": "Car-boot fake phone mast spams four police officers with gambling texts at a checkpoint in {}; two men held",
+   "h": "Fake phone mast hidden in a car boot sends gambling texts to four police officers at a checkpoint in {}; two men are held",
    "hint": "a northern district of the city of the Grand Palace and Khao San Road",
    "lat": 13.8097,
    "lng": 100.5374,
