@@ -618,15 +618,15 @@
    "i": 3,
    "h": "Farmer in {} drives his tractor 140 km to market on a single tank of homemade apple juice",
    "tell": "Engines can't run on plain apple juice; only distilled alcohol from fermented fruit works as fuel.",
-   "n": 1068,
-   "pct": 26.8
+   "n": 1070,
+   "pct": 26.9
   },
   {
    "day": "2026-12-06",
    "i": 6,
    "h": "Chef in {} wins a medal for a faithful 1300s stew of potatoes, tomatoes and chillies",
    "tell": "Potatoes, tomatoes and chillies came from the Americas, which Europeans only reached in 1492.",
-   "n": 1068,
+   "n": 1070,
    "pct": 33.1
   },
   {
@@ -634,16 +634,16 @@
    "i": 2,
    "h": "Wedding in {} serves a 4-metre gluten-free baguette baked from rye for a coeliac groom",
    "tell": "Rye contains gluten, so it is unsafe for coeliacs.",
-   "n": 198,
-   "pct": 40.9
+   "n": 1561,
+   "pct": 42.2
   },
   {
    "day": "2026-12-07",
    "i": 5,
    "h": "Pub in {} sells a single dram of whisky, advertised as matured in its glass bottle since 1961, for a month's rent",
    "tell": "Whisky only matures in the cask. Once bottled it stops ageing, so 'matured in its glass bottle since 1961' is impossible.",
-   "n": 198,
-   "pct": 50.0
+   "n": 1561,
+   "pct": 52.3
   }
  ]
 }
