@@ -4,19 +4,19 @@
  "call": [
   {
    "real": true,
-   "h": "Woman in {} buys 150 grams of gold on an online investment tip, then has it hidden in a chilli sauce jar",
-   "hint": "a district with the Venice-style canal town of Zhujiajiao",
-   "lat": 31.152,
-   "lng": 121.1195,
-   "place": "Qingpu, Shanghai",
-   "src": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1RLY3RiWU53b0dhZXItbmJBOFFIX2hZcFVvMnpHVWJuT2dDd1RNYU9XNkE1dWpvZmpPemJ4VGVtV3luNVV4ekpjV1FOVnZ6MlgtM0FvcmxMMFd2b1hTZE94RUxLN2VxeGdxLS1NbGVyZ25vRF9JNEFybVVGQWh4MzF2OWpJLU16LThFVEU5REtFakRQV1RzZE85SWZiR1pLR1M4RnBHVUI4Zzh1czZQUzcxaEhwZU5TZWR0alhjNVVCVFdab2o1NVdvWkEwUGJCdUhlbHJwbktZWERDQkJZT29hYVZOcTdz?oc=5",
-   "published": "2026-12-07",
-   "clue": "online investment scam + grams of gold + chilli sauce = urban China"
+   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
+   "hint": "the capital whose Maidan Square saw the Orange Revolution",
+   "lat": 50.45,
+   "lng": 30.5241,
+   "place": "Kyiv, Ukraine",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
+   "published": "2026-11-09",
+   "clue": "Cyrillic-language police report from the Dniprovskyi district"
   },
   {
    "real": true,
    "h": "Man dressed as a ghost protests blocked footpaths in {}, threatens to lie down in the officials' office",
-   "hint": "the town famed for GI-tagged kadalai mittai peanut candy",
+   "hint": "a town in the far south of the land of the Taj Mahal",
    "lat": 9.1756,
    "lng": 77.8687,
    "place": "Kovilpatti, Tamil Nadu",
@@ -37,8 +37,8 @@
   },
   {
    "real": false,
-   "h": "Vicar in {} turns 14 medieval church windows upside down so their glass can slowly flow back",
-   "tell": "Glass is a solid and doesn't flow; old panes are uneven from medieval manufacture."
+   "h": "Thief in {} is caught when his smartwatch logs 31,640 steps during a 40-minute break-in",
+   "tell": "31,640 steps in 40 minutes is about 790 a minute, far faster than anyone can run."
   },
   {
    "real": true,
@@ -53,19 +53,19 @@
   },
   {
    "real": false,
-   "h": "Brewers in {} revive a 1320 monk's recipe for potato beer, found hidden inside a church organ pipe",
-   "tell": "Potatoes came from the Americas and reached Europe only in the 1500s, so no 1320 recipe could use them."
+   "h": "Pensioner, 68, in {} runs a marathon in 1 hour 12 minutes wearing a full suit of armour",
+   "tell": "The marathon world record is just over two hours, and armour would only slow him."
   },
   {
    "real": true,
-   "h": "Drunk man, 24, smashes a Lexus window at a petrol station in {} to steal it, climbs in and falls asleep",
-   "hint": "the capital whose Maidan Square saw the Orange Revolution",
-   "lat": 50.45,
-   "lng": 30.5241,
-   "place": "Kyiv, Ukraine",
-   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONngxLVBHVFJnMEM2dEJRQmw0WmplWVU4ZzhlLXlkWGs0UWRfaWVUTmF3WmY4OGhhTWJTUXIya0lGUnZsZ2tqWVFWaGROMnhpMjBRc2FxMTFXN2ZEQXRTcnNKQWJGdzM2MzgzUGc4U0xKWmlfT0tWaE82MmU3REw4aUJjZkp5bXhNN2U0NzU1bHk4TDlHb21UVEhiRGUtYTBqRkJuMzFILXN4T2g4djU0ZzZyOXljYXZRVW14blc5WGpCcmpzZWJLSlVFdw?oc=5",
-   "published": "2026-11-09",
-   "clue": "Cyrillic-language police report from the Dniprovskyi district"
+   "h": "Woman in {} buys 150 grams of gold on an online investment tip, then hides it in a chilli sauce jar",
+   "hint": "a western district of the city with the Bund and Pudong skyline",
+   "lat": 31.152,
+   "lng": 121.1195,
+   "place": "Qingpu, Shanghai",
+   "src": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1RLY3RiWU53b0dhZXItbmJBOFFIX2hZcFVvMnpHVWJuT2dDd1RNYU9XNkE1dWpvZmpPemJ4VGVtV3luNVV4ekpjV1FOVnZ6MlgtM0FvcmxMMFd2b1hTZE94RUxLN2VxeGdxLS1NbGVyZ25vRF9JNEFybVVGQWh4MzF2OWpJLU16LThFVEU5REtFakRQV1RzZE85SWZiR1pLR1M4RnBHVUI4Zzh1czZQUzcxaEhwZU5TZWR0alhjNVVCVFdab2o1NVdvWkEwUGJCdUhlbHJwbktZWERDQkJZT29hYVZOcTdz?oc=5",
+   "published": "2026-12-07",
+   "clue": "online investment scam + grams of gold + chilli sauce = urban China"
   }
  ],
  "blank": [
