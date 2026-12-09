@@ -396,35 +396,6 @@
    "taste": 6.0
   },
   {
-   "id": 68,
-   "h": "Trains stopped and police called to a station in {} after a man is seen holding what turns out to be a backscratcher",
-   "h2": "Trains stopped and police called to a station in Osaka, Japan after a man is seen holding what turns out to be a []",
-   "ans": [
-    "backscratcher"
-   ],
-   "alt": [
-    "crowbar",
-    "scratcher"
-   ],
-   "place": "Osaka",
-   "geocode": "Osaka, Japan",
-   "lat": 34.6937,
-   "lng": 135.5023,
-   "country": "Japan",
-   "cc": "JP",
-   "hint": "the city of takoyaki and the Glico running man",
-   "clue": "backscratcher 'grandchild's hand' + trains halted = Japan",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "backscratcher",
-   "src": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/",
-   "published": "2026-12-05",
-   "banked": "2026-12-06",
-   "rules": 2
-  },
-  {
    "id": 72,
    "h": "Burglary suspect in {} tells a victim he is a character from GTA 6",
    "h2": "Burglary suspect in Washington, D.C., USA tells a victim he is a character from [] 6",
