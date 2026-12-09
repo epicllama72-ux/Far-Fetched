@@ -16,7 +16,7 @@
   {
    "real": true,
    "h": "Villagers lie on the ground after a five-day fast while a whole herd of cows walks over them in {}",
-   "hint": "a hamlet in the state of the Bhopal gas tragedy",
+   "hint": "a village in the state of the Khajuraho temples",
    "lat": 23.1352,
    "lng": 77.1256,
    "place": "Bhidawad, Badnagar, Madhya Pradesh",
@@ -64,8 +64,8 @@
   },
   {
    "real": false,
-   "h": "Burglar trapped in a bakery in {} bakes 41 sourdough loaves from a starter he began at midnight",
-   "tell": "A sourdough starter takes days of fermenting to become active, not a few hours."
+   "h": "Gardener in {} wins a prize for a 3-metre sunflower he grew from seed in 11 days",
+   "tell": "Sunflowers need months, not days, to reach full height."
   }
  ],
  "blank": [
