@@ -634,16 +634,32 @@
    "i": 2,
    "h": "Wedding in {} serves a 4-metre gluten-free baguette baked from rye for a coeliac groom",
    "tell": "Rye contains gluten, so it is unsafe for coeliacs.",
-   "n": 1561,
-   "pct": 42.2
+   "n": 1564,
+   "pct": 42.3
   },
   {
    "day": "2026-12-07",
    "i": 5,
    "h": "Pub in {} sells a single dram of whisky, advertised as matured in its glass bottle since 1961, for a month's rent",
    "tell": "Whisky only matures in the cask. Once bottled it stops ageing, so 'matured in its glass bottle since 1961' is impossible.",
-   "n": 1561,
-   "pct": 52.3
+   "n": 1564,
+   "pct": 52.4
+  },
+  {
+   "day": "2026-12-08",
+   "i": 3,
+   "h": "Thief in {} is caught when his smartwatch logs 31,640 steps during a 40-minute break-in",
+   "tell": "31,640 steps in 40 minutes is about 790 a minute, far faster than anyone can run.",
+   "n": 1582,
+   "pct": 25.3
+  },
+  {
+   "day": "2026-12-08",
+   "i": 5,
+   "h": "Pensioner, 68, in {} runs a marathon in 1 hour 12 minutes wearing a full suit of armour",
+   "tell": "The marathon world record is just over two hours, and armour would only slow him.",
+   "n": 1582,
+   "pct": 38.9
   }
  ]
 }

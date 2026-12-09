@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-09T06:41:54+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Boy, 11, pockets a human kneecap and a medieval tile at an abbey in {}; his widow returns both 70 years later",
+   "hint": "the reputed burial place of King Arthur",
+   "lat": 51.1464,
+   "lng": -2.7155,
+   "place": "Glastonbury, Somerset, England",
+   "src": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeEhaTnZlSzNFcEw5Yy1YYVhsYmMzVmZHaHNsMDdsd0haOTZDczA3Y1ZPTVFfLWI5TFUwS3gtN3k0MktubUlkWVlQZUtJZ3lPcVcyamNVU2ZOWmh1M2NQLTVFRENTM2NJekFlTy1BMlpSb3F3eWJnTUpHVnA4alZiX3pZWFNCQndkSUV2Ri1RcmJZYWc5aTl4bzZDV1lVa2U0SGpIMEk0aEZIQWtXMGVnRGZVb0pDRVFVWE5uS19vWEwzemJRejR3QnJscnZybFp5RDF1dW0wMHh2b2pXQjBFT0UtTUh0ek1CZUgzaXZtVjlWeGprd2thOW4wV1NydzVPZTVNVEF4YjVLUTc30gGSAkFVX3lxTE5taEM5YlRnaC1BYkdsQ3dDWndBYVZXcUFoMUo1MkRBSUtjdWNKdEhzT1RYXzlZbzdRZzFpX3VBS2RRcjlGbG9zYldJelJfdy1PaUxCZURBQkNfdkVLYVpIRkMweTNPRGZuNlpMRjBCSFpJVmh2cF9XdThQMHBUby1VRWVsRVZOX1hDZXA3bWVZN0dCanFLRFFkNzFBR0RrMnFIajR2LUExeTJzQ3ozVEJsaVoxVHVCOFdKUzBCcE1XY3dXZHBwdDRJNW94cUNFZnEzRDB1NXE2V0Nfd0dsR0tHNXdYVkxXWmhhaFN2TW50RlBQU2FaNU5rSjAtbW94ZFplX1NJZ3lSYk5TdDVhdjJlZmc?oc=5",
+   "published": "2026-12-09",
+   "clue": "school trip + ruined abbey + King Arthur legend = Somerset"
+  },
+  {
+   "real": true,
+   "h": "Burglary suspect in {} tells a victim he is a character from GTA 6",
+   "hint": "the capital with the Lincoln Memorial and the White House",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "place": "Washington, D.C.",
+   "src": "https://www.usatoday.com/story/news/crime/2026/12/02/accused-burglar-identified-himself-gta-6-character/93055096007/",
+   "published": "2026-12-02",
+   "clue": "GTA 6 + burglaries + police = the US capital"
+  },
+  {
+   "real": false,
+   "h": "Gravediggers in {} exhume a mayor after 6 years and find his beard has grown 38 cm",
+   "tell": "Hair and nails do not keep growing after death; the skin just dries and retracts."
+  },
+  {
+   "real": true,
+   "h": "Defendant drops his trousers in court in {} to prove they are too big for him",
+   "hint": "the puppet-festival town where Rimbaud was born",
+   "lat": 49.7731,
+   "lng": 4.7203,
+   "place": "Charleville-Mézières",
+   "src": "https://www.closermag.fr/faits_divers/il-baisse-son-pantalon-devant-les-magistrats-pour-prouver-quil-tombe-tout-seul-sa-defense-lui-coute-cher-3672825",
+   "published": "2026-12-03",
+   "clue": "trousers dropped in court + puppets = Ardennes, France"
+  },
+  {
+   "real": true,
+   "h": "Police officer, 50, loses his submachine gun when his plastic bag splits on a motorbike ride near {}",
+   "hint": "an eastern suburb of the Parthenon's city",
+   "lat": 38.0058,
+   "lng": 23.8696,
+   "place": "Pallini, Attica, Greece",
+   "src": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QcldhSW1UZV9lWTBhbWU2LXFaYkdyQUFGTzVfd1dkd181YWxJOHJvZWVVZGVOcHRLcjdFRjhmNVFUWU9kNERIUnAyNkJiQnlPMWRtY3pQczVaZmdwMWJIUVJyOWU5c3dzVzBGM1BmUEZ1SFgyc08wSg?oc=5",
+   "published": "2026-11-03",
+   "clue": "Parthenon-region hint + police motorbike = Attica"
+  },
+  {
+   "real": false,
+   "h": "A horned Viking helmet with a 1,130-year-old bird's nest inside is dug from a bog in {}",
+   "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage myth."
+  },
+  {
+   "real": true,
+   "h": "Class 1 boy wins class monitor election 25 to 8 in {} after handing out snacks and erasers on his birthday",
+   "hint": "a town near the famous Pushkar camel fair",
+   "lat": 25.9742,
+   "lng": 75.1546,
+   "place": "Kekri, Ajmer, India",
+   "src": "https://timesofindia.indiatimes.com/etimes/trending/rajasthan-school-boy-distributes-kurkure-erasers-to-win-class-election-internet-calls-him-the-head-of-kurkure-janta-party/articleshow/136546326.cms",
+   "published": "2026-12-08",
+   "clue": "Class 1 + class monitor = Indian school; camel fair city"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Footballer kicks a [] off the pitch into the stands and is sent off with a red card at a match in Saudi Arabia",
+   "ans": [
+    "rat",
+    "rats",
+    "mouse",
+    "mice",
+    "rodent"
+   ],
+   "alt": [
+    "ball",
+    "bird",
+    "cat",
+    "snake"
+   ],
+   "place": "Saudi Arabia",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQTk3Z1JucmtkV1ZGY3dJQTZYam4xYzUwM0pkOGpQUmlVZ3h0OXVoTTl2ZE9LLXFPSUlzWTczRi12d2dLVm5RNWVrNHpYa19yV3NZb3ZRcW9pYkQ3cUFRV0habTlJR2hnbG40b3VNNkRZTEozZkJNbzZxSFdyajdubFZYMTJDQlRuSVJWMUZ3N1FPUzNNODF5dnh6X2xCTkdUdV9tYTRRY29GOHdSYUhBSjE3NkVBZkNUVXFzZWRQZ2FSM19KRm9WUWE5SQ?oc=5",
+   "published": "2026-12-07",
+   "vec": "VdnY9s0v9p879BRQPF0ED1xgliqZq3suHYetUeO4UPjdJMg8AfJ2CMxUu0F/zzqMWgU="
+  },
+  {
+   "real": true,
+   "h2": "A hundred Santas ride vintage [] to a beach bar in Argelès-sur-Mer, France for oysters",
+   "ans": [
+    "mopeds",
+    "moped",
+    "mobylettes",
+    "mobylette",
+    "scooters",
+    "scooter"
+   ],
+   "alt": [
+    "motorbikes",
+    "bikes",
+    "motorcycles",
+    "bicycles"
+   ],
+   "place": "Argelès-sur-Mer, France",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2Z1WHNpb2lUa3dGRjJXR3ZVaW5jM1FIdHJNdUhmMzRacGI1WGRRSU5wbW1ITEFBOEpDbXpDRmZ3bXNENjNUZHNZT3A1c3pTUXAyR1ZjQVcxazFPczNtMWlxZENpWVoyYjdqTzdhTjktX1hYY0hjZHQ5ZHdDbUVoaDVGQklvT3I0aGcwS2ZvMXUwMGQzWkY4ZXlIVGk0SDRrWTFhejhqYmZXX3hhNEdzNQ?oc=5",
+   "published": "2026-12-06",
+   "vec": "+qAT56gdBLXwGBXlCsgH9elXAIEL7vUxKjH1+BHw2j/4JCPtAP68P/P0Ey/+6wDGENU="
+  },
+  {
+   "real": true,
+   "h2": "Man, 20, plants broken glass under a police car's [] at a brawl in Pardubice, Czechia, says he needed somewhere to put it",
+   "ans": [
+    "tyre",
+    "tyres",
+    "tire",
+    "tires",
+    "wheel",
+    "wheels"
+   ],
+   "alt": [
+    "bumper",
+    "engine",
+    "door",
+    "seat"
+   ],
+   "place": "Pardubice, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUdaSEN2Uy0zN0JqbU9HQzY1czdlb1dMQkZ6TF9OM2RYVE9QUXV0WTc0b043RDV4RmRDSVAzQURsLXVQTnRMYjRQR3NNRDB6MmZVMFRTdi1sTzRJNFNyaTI5UWRJWWZaNVQ4RVhtb2JsUEdTZW5jcVpJX1VTQmc0TmVoMnFrSW94OVhjZGdmUmFBN00yX0pzaHRNNlZ4SzZjaGVRT1k1bW96V3RHUndrWDQ4eDdTMDQ?oc=5",
+   "published": "2026-12-08",
+   "vec": "CeL5/p4W/zIB6CzP1Me9Zv0I9c3wBK8F/NK8OC8kQ/Eef2L5IQcyaxs/G/AtLgIWCbM="
+  },
+  {
+   "real": true,
+   "h2": "Airport in North Dakota puts a lost child's stuffed [] to work while searching for its owner",
+   "ans": [
+    "animal",
+    "animals",
+    "toy",
+    "toys"
+   ],
+   "alt": [
+    "bear",
+    "rabbit",
+    "dog",
+    "puppet",
+    "doll"
+   ],
+   "place": "North Dakota, USA",
+   "src": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/",
+   "published": "2026-12-07",
+   "vec": "Gt7G+ysx4rdgBCINNwUa/CET2O35Ahb1D8Xk/gPpf/D20d8iCAAVA+74DCxV/+3vGfo="
+  },
+  {
+   "real": true,
+   "h2": "Dutch man hitchhiking from England to North Korea says he is doing it because it sounded []",
+   "ans": [
+    "funny",
+    "fun"
+   ],
+   "alt": [
+    "cool",
+    "silly",
+    "good",
+    "amusing",
+    "interesting"
+   ],
+   "place": "England",
+   "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2VrbFAydkxoM1FBSno5VXBPazR2NERyTE50TGJvbTZzMkNETmVwTFFfSWRFajVOdU41OUVSZUJZem5YTFlLZzRxOVEycHctczBkSVBWY1NldUVaMXp3RDlSNkZwNEJuVDU2UTUwZVI1NnhQN1VpTXY5VHFpcFZuU1JzRFI2cVluYWM5cDBNcXhaRFJsb1lPMGRLcDh5TDBraVNwc1JleHlaNVVYc1pMeklR0gG6AUFVX3lxTFBHX1VlOUpCbUtKcWpzbHhHRlpLalJXcHF0R1ZVeWNCcUVwbGNMYS1IVmxQV0w4bmZQVnZfQjMweEpXODFwY2g4cEJxN2pYQlNmREdoSjFUSEN1WUpMSlJDdG1mTXNzcnI2eHoyb2ppcXhGMGlIaXVyWVFRUXZaSGtpRXhCQXpaa0FDNmE4OXJCNlVRUVM1LUtVdS1kVUpIQ0xrblpHS25zUEtGcHlOTlk1SzFTQ0xaNDJHZw?oc=5",
+   "published": "2026-12-08",
+   "vec": "//DE8Dg1DufORZ3/4hRa3iRN3MnbZENMf66dZmfRfPFBEvsOBDamuxwx4Awq9Rj1EXs="
+  }
+ ]
+}

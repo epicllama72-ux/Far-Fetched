@@ -1,40 +1,105 @@
 {
  "real": [
   {
-   "id": 41,
-   "h": "Class 1 boy wins class monitor election 25 to 8 in {} after handing out snacks and erasers on his birthday",
-   "h2": "Class 1 boy wins class monitor election 25 to 8 in Kekri, Ajmer, India after handing out [] and erasers on his birthday",
+   "id": 21,
+   "h": "Inspectors spend up to 9 hours at a time in a castle restaurant in {}; lab says its beef sirloin dish is pork",
+   "h2": "Inspectors spend up to 9 hours at a time in a castle restaurant in Vildštejn, Czechia; lab says its beef sirloin dish is []",
    "ans": [
-    "snacks",
-    "snack",
-    "crisps",
-    "chips",
-    "treats"
+    "pork"
    ],
    "alt": [
-    "sweets",
-    "candy",
-    "biscuits",
-    "toys",
-    "pencils",
-    "cookies"
+    "veal",
+    "chicken",
+    "horse",
+    "lamb",
+    "turkey"
    ],
-   "place": "Kekri, Ajmer, India",
-   "geocode": "Kekri, Ajmer, Rajasthan, India",
-   "lat": 25.974212,
-   "lng": 75.1545672,
-   "country": "India",
-   "cc": "IN",
-   "hint": "a town near the famous Pushkar camel fair",
-   "clue": "Class 1 + class monitor = Indian school; camel fair city",
+   "place": "Vildštejn, Czechia",
+   "geocode": "Vildštejn Castle, Skalná, Czechia",
+   "lat": 50.1696865,
+   "lng": 12.3605843,
+   "country": "Czechia",
+   "cc": "CZ",
+   "hint": "a western Bohemian spa-country village",
+   "clue": "beef sirloin in cream sauce (svíčková) + castle = Czech Bohemia",
    "clue_strength": 2,
    "jargon_only": false,
    "mappable": 3,
+   "unbelievable": 3,
+   "theme": "restaurant",
+   "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUmh5VEJJa0RvUG9Uc0pxWUNjekFTTVFNQzNES2FMUG5hQnRvSXFWS2oyQ1hVSXQxand4eFZNVzBQSkduV0FuU282TTVOblhtSmZYOVpJRGx6c0I0bmFRN0FLSms5eUNyUS1PMnQ1b2dIcENvVXZMVVpNQTV3OW9kNnZtVXdmTHVidjRHVzJpR0xEbW9BQ2d3cWxyWTF1SmU1Rnp2VC14TTQ1aktRbEV5MFNSN0hRendXTW1nVmJuMXdLdFB1RFZfTkpsX0Z0cUgwRTE4bDRVYWs2N21zd2kwM3lSRnNldVg1bWNFT1hRTQ?oc=5",
+   "published": "2026-12-05",
+   "banked": "2026-12-10",
+   "rules": 2,
+   "taste": 6.0
+  },
+  {
+   "id": 10,
+   "h": "Mother serving 30 years swaps clothes with her 15-year-old daughter on a prison visit and walks out of jail in {}",
+   "h2": "Mother serving 30 years in Belgium swaps clothes with her 15-year-old [] on a prison visit and walks out of jail",
+   "ans": [
+    "daughter",
+    "daughters"
+   ],
+   "alt": [
+    "girl",
+    "child",
+    "teenager",
+    "son",
+    "sister"
+   ],
+   "place": "Belgium",
+   "geocode": "Belgium",
+   "lat": 50.6402809,
+   "lng": 4.6667145,
+   "country": "Belgium",
+   "cc": "BE",
+   "hint": "the land that gave the world Hercule Poirot and the Smurfs",
+   "clue": "Poirot + Smurfs = Belgium; country-level pin",
+   "clue_strength": 0,
+   "jargon_only": false,
+   "mappable": 1,
    "unbelievable": 4,
-   "theme": "school-election",
-   "src": "https://timesofindia.indiatimes.com/etimes/trending/rajasthan-school-boy-distributes-kurkure-erasers-to-win-class-election-internet-calls-him-the-head-of-kurkure-janta-party/articleshow/136546326.cms",
+   "theme": "escape",
+   "src": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQSVQ2RWJTUXp0cmtoSEZGX3NaZ2lDMWh1cldGam16RlNURXJsODMtZnNSOVJHdDg1bkV5b2xsOHptQUpkV1JMbEZvLXpzbzgybjhhQ29HaUpMYkxpSUFsUThpUlk5c2ptcUxRZzZ0QjU?oc=5",
    "published": "2026-12-08",
-   "banked": "2026-12-09",
+   "banked": "2026-12-10",
+   "rules": 2,
+   "taste": 7.0
+  },
+  {
+   "id": 8,
+   "h": "Husband in {} arranges his wife's wedding to her lover, ending their 17-year marriage without a dispute",
+   "h2": "Husband in Uttar Pradesh, India, arranges his wife's wedding to her [], ending their 17-year marriage without a dispute",
+   "ans": [
+    "lover",
+    "boyfriend",
+    "paramour",
+    "sweetheart"
+   ],
+   "alt": [
+    "partner",
+    "friend",
+    "neighbour",
+    "cousin",
+    "colleague"
+   ],
+   "place": "Uttar Pradesh, India",
+   "geocode": "Uttar Pradesh, India",
+   "lat": 27.1303344,
+   "lng": 80.859666,
+   "country": "India",
+   "cc": "IN",
+   "hint": "home of Varanasi's holy riverside ghats",
+   "clue": "Varanasi hint points to northern India's most populous state",
+   "clue_strength": 0,
+   "jargon_only": false,
+   "mappable": 1,
+   "unbelievable": 3,
+   "theme": "marriage",
+   "src": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNX2hncjhWN1AwMWc1bmd5WEVqTWJwU3lod1g4QWRIWUZEVk40UGw4ejFtX1dBd091ZGhUeHlhQWZUQVZOOU1rMjNMbGVMMk15SlBpbGdWQTA4VUhNNDlDNEVVS0l4RGhoZDFYTVQxX1U2TDFfd3AxOXRSRnBkWkh5TV9FMk5LaGR6b01hamR4TlEwVlRwbmhqMjhKUnQ2aWQyRnhwdUM0VkdGR2p3aXF2NXB2NUhZZlNRRURMZDJDckx2YlowdzQwN3dYZHJWQks5LUNhVVh6WTFBSDE1d3BNQklCY3g5SGNteExYYkFGQ3Vua0lvZkNsNV9ZOWlKbHQ5Q0RHM0p5cEw2Z9IBjwJBVV95cUxPVXhyazFfZWMxVjNoN0JqX2hoMW0ySGFYbTFJblhUWTZDeTNQSEdOdFVROV9VWlB2SmZHRGcwRWljWmRjZHZWMFBkZUNpZ0t0Tmp6OFMwTWUwcnBJSzBoRmNTMkREb0UzUjFFWGtlaW1oNEkwM1kzZlcyWHNIZFZDeWJBVXdDMmtqVGtvYk1qam9PVFo0WUZWdHQxQ3VZRzExNE5xRzdrTGltbTRyZ3ZadDYxNFhyUWtDMmh1NEhFSEpJRWZ3RmNMWjd2OUttVy12OVBRRVlmVjJhSG4tN3E0VlVxQkRDOGlFMmNsMUZ4eEliRGdUTEw0WVFJNWRtZUk2U3QwV2toamlPdElMelBB?oc=5",
+   "published": "2026-10-18",
+   "banked": "2026-12-10",
    "rules": 2,
    "taste": 5.0
   },
@@ -109,148 +174,6 @@
    "banked": "2026-12-09",
    "rules": 2,
    "taste": 6.0
-  },
-  {
-   "id": 3,
-   "h": "Footballer kicks a rat off the pitch into the stands and gets a red card in {}",
-   "h2": "Footballer kicks a [] off the pitch into the stands and gets a red card in Saudi Arabia",
-   "ans": [
-    "rat",
-    "rats"
-   ],
-   "alt": [
-    "mouse",
-    "cat",
-    "pigeon",
-    "bird",
-    "dog",
-    "snake"
-   ],
-   "place": "Riyadh, Saudi Arabia",
-   "geocode": "Riyadh, Saudi Arabia",
-   "lat": 24.638916,
-   "lng": 46.7160104,
-   "country": "Saudi Arabia",
-   "cc": "SA",
-   "hint": "home of Cristiano Ronaldo's Al Nassr club",
-   "clue": "Gulf league football",
-   "clue_strength": 3,
-   "jargon_only": false,
-   "mappable": 1,
-   "unbelievable": 4,
-   "theme": "football",
-   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQTk3Z1JucmtkV1ZGY3dJQTZYam4xYzUwM0pkOGpQUmlVZ3h0OXVoTTl2ZE9LLXFPSUlzWTczRi12d2dLVm5RNWVrNHpYa19yV3NZb3ZRcW9pYkQ3cUFRV0habTlJR2hnbG40b3VNNkRZTEozZkJNbzZxSFdyajdubFZYMTJDQlRuSVJWMUZ3N1FPUzNNODF5dnh6X2xCTkdUdV9tYTRRY29GOHdSYUhBSjE3NkVBZkNUVXFzZWRQZ2FSM19KRm9WUWE5SQ?oc=5",
-   "published": "2026-12-07",
-   "banked": "2026-12-09",
-   "rules": 2,
-   "taste": 5.0
-  },
-  {
-   "id": 43,
-   "h": "Dutch man hitchhiking from {} to North Korea says he is doing it because it sounded funny",
-   "h2": "Dutch man hitchhiking from England to North Korea says he is doing it because it sounded []",
-   "ans": [
-    "funny"
-   ],
-   "alt": [
-    "fun",
-    "cool",
-    "silly",
-    "good",
-    "amusing",
-    "interesting"
-   ],
-   "place": "England",
-   "geocode": "England, United Kingdom",
-   "lat": 52.5310214,
-   "lng": -1.2649062,
-   "country": "United Kingdom",
-   "cc": "GB",
-   "hint": "the home of Shakespeare, the Beatles and Big Ben",
-   "clue": "a long road trip east starts at the other end of Europe",
-   "clue_strength": 3,
-   "jargon_only": false,
-   "mappable": 1,
-   "unbelievable": 4,
-   "theme": "hitchhike",
-   "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2VrbFAydkxoM1FBSno5VXBPazR2NERyTE50TGJvbTZzMkNETmVwTFFfSWRFajVOdU41OUVSZUJZem5YTFlLZzRxOVEycHctczBkSVBWY1NldUVaMXp3RDlSNkZwNEJuVDU2UTUwZVI1NnhQN1VpTXY5VHFpcFZuU1JzRFI2cVluYWM5cDBNcXhaRFJsb1lPMGRLcDh5TDBraVNwc1JleHlaNVVYc1pMeklR0gG6AUFVX3lxTFBHX1VlOUpCbUtKcWpzbHhHRlpLalJXcHF0R1ZVeWNCcUVwbGNMYS1IVmxQV0w4bmZQVnZfQjMweEpXODFwY2g4cEJxN2pYQlNmREdoSjFUSEN1WUpMSlJDdG1mTXNzcnI2eHoyb2ppcXhGMGlIaXVyWVFRUXZaSGtpRXhCQXpaa0FDNmE4OXJCNlVRUVM1LUtVdS1kVUpIQ0xrblpHS25zUEtGcHlOTlk1SzFTQ0xaNDJHZw?oc=5",
-   "published": "2026-12-08",
-   "banked": "2026-12-09",
-   "rules": 2,
-   "taste": 5.0
-  },
-  {
-   "id": 4,
-   "h": "Airport in {} puts a lost child's stuffed toy to work while searching for its owner",
-   "h2": "Airport in North Dakota puts a lost child's stuffed [] to work while searching for its owner",
-   "ans": [
-    "animal",
-    "animals",
-    "toy",
-    "toys"
-   ],
-   "alt": [
-    "bear",
-    "rabbit",
-    "dog",
-    "puppet",
-    "doll"
-   ],
-   "place": "North Dakota, USA",
-   "geocode": "North Dakota, USA",
-   "lat": 47.6201461,
-   "lng": -100.540737,
-   "country": "United States",
-   "cc": "US",
-   "hint": "the setting of the film Fargo",
-   "clue": "small prairie airport",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 1,
-   "unbelievable": 2,
-   "theme": "lost-toy",
-   "src": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/",
-   "published": "2026-12-07",
-   "banked": "2026-12-09",
-   "rules": 2,
-   "taste": 3.0,
-   "blank_only": true
-  },
-  {
-   "id": 12,
-   "h": "A hundred Santas ride vintage mopeds to a beach bar in {} for oysters",
-   "h2": "A hundred Santas ride vintage [] to a beach bar in Argelès-sur-Mer, France for oysters",
-   "ans": [
-    "mopeds",
-    "moped",
-    "mobylettes",
-    "mobylette"
-   ],
-   "alt": [
-    "scooters",
-    "motorbikes",
-    "bikes",
-    "motorcycles",
-    "bicycles"
-   ],
-   "place": "Argelès-sur-Mer, France",
-   "geocode": "Argelès-sur-Mer, Pyrénées-Orientales, France",
-   "lat": 42.5476734,
-   "lng": 3.0253613,
-   "country": "France",
-   "cc": "FR",
-   "hint": "a Catalan seaside resort below the Pyrenees",
-   "clue": "oysters + Santas on mopeds = French seaside tradition",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "festival",
-   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2Z1WHNpb2lUa3dGRjJXR3ZVaW5jM1FIdHJNdUhmMzRacGI1WGRRSU5wbW1ITEFBOEpDbXpDRmZ3bXNENjNUZHNZT3A1c3pTUXAyR1ZjQVcxazFPczNtMWlxZENpWVoyYjdqTzdhTjktX1hYY0hjZHQ5ZHdDbUVoaDVGQklvT3I0aGcwS2ZvMXUwMGQzWkY4ZXlIVGk0SDRrWTFhejhqYmZXX3hhNEdzNQ?oc=5",
-   "published": "2026-12-06",
-   "banked": "2026-12-08",
-   "rules": 2,
-   "taste": 5.0
   },
   {
    "id": 26,
@@ -394,69 +317,6 @@
    "banked": "2026-12-07",
    "rules": 2,
    "taste": 6.0
-  },
-  {
-   "id": 72,
-   "h": "Burglary suspect in {} tells a victim he is a character from GTA 6",
-   "h2": "Burglary suspect in Washington, D.C., USA tells a victim he is a character from [] 6",
-   "ans": [
-    "gta",
-    "gta 6",
-    "gta vi"
-   ],
-   "alt": [
-    "fortnite",
-    "mario"
-   ],
-   "place": "Washington, D.C.",
-   "geocode": "Washington, D.C., USA",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "country": "United States",
-   "cc": "US",
-   "hint": "the capital with the Lincoln Memorial and the White House",
-   "clue": "GTA 6 + burglaries + police = the US capital",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "gta",
-   "src": "https://www.usatoday.com/story/news/crime/2026/12/02/accused-burglar-identified-himself-gta-6-character/93055096007/",
-   "published": "2026-12-02",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 73,
-   "h": "Defendant drops his trousers in court in {} to prove they are too big for him",
-   "h2": "Defendant drops his [] in court in Charleville-Mézières, Ardennes, France to prove they are too big for him",
-   "ans": [
-    "trousers",
-    "pants"
-   ],
-   "alt": [
-    "jeans",
-    "shorts"
-   ],
-   "place": "Charleville-Mézières",
-   "geocode": "Charleville-Mézières, Ardennes, France",
-   "lat": 49.7731,
-   "lng": 4.7203,
-   "country": "France",
-   "cc": "FR",
-   "hint": "the puppet-festival town where Rimbaud was born",
-   "clue": "trousers dropped in court + puppets = Ardennes, France",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "trousers",
-   "src": "https://www.closermag.fr/faits_divers/il-baisse-son-pantalon-devant-les-magistrats-pour-prouver-quil-tombe-tout-seul-sa-defense-lui-coute-cher-3672825",
-   "published": "2026-12-03",
-   "banked": "2026-12-06",
-   "rules": 2,
-   "daily_only": true
   },
   {
    "id": 17,
@@ -749,9 +609,216 @@
    "published": "2026-10-29",
    "daily_only": true,
    "hint": "where Napoleon's retreat began"
+  },
+  {
+   "id": 0,
+   "h": "People spend 4 days standing with a hand on a gleaming new car in a battle to win it in {}",
+   "place": "Muzaffarpur, Bihar",
+   "geocode": "Muzaffarpur, Bihar, India",
+   "lat": 26.1482548,
+   "lng": 85.3316097,
+   "country": "India",
+   "cc": "IN",
+   "hint": "a city in the state of Bodh Gaya's Bodhi tree",
+   "clue": "hand-on-the-car contest + litchi city = eastern India",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "contest",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2JFYS1ZZXVMNEZiaE56dHhHWlNYRzRNUmpFbXVoTEdHLWdTV1BYOGxPMThqMWx3SVYtWVh1NHBPVGo1NWVhdWp4MXBwU2hraFpYcW1BYVBUVndvdnhvUEpfSFc5TjZRUGRodDRtU09faVVXYzFmQkNVZXZFcERnWE1vY2pfN0V5Wm96WU9EMk9RZnVJbFR0V25abEp4RjRlMk44bV82QTRwcmFlRC1RSXc0UDZIYTRycUsyVlJIX3FCSXVxaGlSVlZmbFB5TVJwNVlQanVaRXpiZw?oc=5",
+   "published": "2026-12-08",
+   "jargon_only": false,
+   "banked": "2026-12-10",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 12,
+   "h": "Taxi driver washes his cab with water from a burst pipe and is fined for it in {}",
+   "place": "Retiro, Buenos Aires",
+   "geocode": "Retiro, Buenos Aires, Argentina",
+   "lat": -34.5911503,
+   "lng": -58.3746803,
+   "country": "Argentina",
+   "cc": "AR",
+   "hint": "the capital where Evita spoke from the Casa Rosada balcony",
+   "clue": "Evita's balcony = Buenos Aires, Argentina",
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "taxi",
+   "clue_strength": 1,
+   "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc1ExczNDU0NLVXJITVBLME1RQjRFc2dlRnVoVlQ5ME5kaTFlUlpZdDNDNGtiZ0RCQXQwTzdJY2dzYVZGelJITm9laDBuNXJxbm13M1ppMXFldnVqdnpDY2Q5UDZqWjV1bTlHOGQ3aDEwMG82T08zbXRqdHl4TDRGRXdJa3UwVXM1RVZnREgtajVtWGtvWC1Qb0dXNjlpaDFZdzUtUEg4UjM5NjVONDNuT3UtbG5DTVVlejRkb0Rmb0JWRkdnU3pDT1YwWlZmQkwwcERWZnB5NURlVFN6cnZZ?oc=5",
+   "published": "2026-12-08",
+   "banked": "2026-12-10",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 3,
+   "h": "Three thieves push a trailer 150 metres and escape with a pickup truck in {}",
+   "place": "La Plata, Buenos Aires Province",
+   "geocode": "La Plata, Buenos Aires Province, Argentina",
+   "lat": -34.9206797,
+   "lng": -57.9537638,
+   "country": "Argentina",
+   "cc": "AR",
+   "hint": "home of football rivals Gimnasia and Estudiantes",
+   "clue": "tango and Messi country = Argentina",
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "theft",
+   "clue_strength": 3,
+   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYllmaGtqNF9waUN6WG1hZHFHdFE3ZDhrY1FLcGYta3JZbnlxVGVNX1VDRDdoMnZsSHQyMFFNRk5vWDFQbGFrcnZGN1dHS1M2eWc3V3FIWXF6bUI4WUNGNXVFajE5Q0E3RnIxVGRNd3dPTHhtQ2J0TC03cUlYb1cyYXZISkFnRnJLTWNMNFZvbVZ6NkhKSVRrSnVlZDNXRDBXcGxCNnlNeE94ZUM2VklJbk5KcFQ1ZHZqZUw3RWhBSUxvOFY0TGE4YWxKci0?oc=5",
+   "published": "2026-12-08",
+   "jargon_only": false,
+   "banked": "2026-12-10",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 33,
+   "h": "Residents bathe in the middle of the road to protest a drinking-water shortage in {}",
+   "place": "Dhamtari, Chhattisgarh",
+   "geocode": "Dhamtari, Chhattisgarh, India",
+   "lat": 20.5326259,
+   "lng": 81.7155987,
+   "country": "India",
+   "cc": "IN",
+   "hint": "a town in the state of Bastar and Chitrakote Falls",
+   "clue": "water-shortage street protest = South Asia",
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "protest",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc05jWm54eHZXUXp0YXBOaTBONzRhWnVacnBKMWVta2tPc2dKVE5rWXN0UTN2QXdVd0pNOEpLOWx1dVNtVjEyNDlTM0FfUjNXclJIb0cyT1NYMW9pTnNNcTE2ZEw4RWUxMV91X2ZSNFRqN2pESkxqXzJvQVU5a0Z5MVNMTjRRb2Q2a3BscWVjanFZVnpJS2dHRFBtNkpMQ0I2TUpmR0R3aUtURzdBcExHUWVfNNIBwAFBVV95cUxOenlxXzdTRmEtMzNfVzI2TElQdktmN2ZnU2xMUERCbHpPVUNFaWVOTF9ZbWVlazNhNGFvM2RZc0NldHlxYkVvM245Z1ZfZ0FlWFhEVWU0ZUpsNVpxRGNZc0JXb1ZkcWFhWDBHTWRQeTlXemRwS0tzV3NQREtxZUo4MElGSWFOUmNFN0JRcHo4LVFNZEQzNE02TnRYcHdia0ZTYmREUHc1ZFdDVWt2c3EtR25xSTJDemdoSnJKSThzQVY?oc=5",
+   "published": "2026-12-07",
+   "jargon_only": false,
+   "banked": "2026-12-10",
+   "rules": 2,
+   "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Penny-farthing riders from {} cross the Sahara, the world's largest desert, in 31 days",
+   "tell": "The world's largest desert is Antarctica; the Sahara is only the largest hot desert.",
+   "obvious": 3,
+   "theme": "desert",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Three sets of twins are born on 29 February 2023 at one hospital in {}, a leap-day record",
+   "tell": "2023 was not a leap year, so there was no 29 February that year.",
+   "obvious": 3,
+   "theme": "calendar",
+   "taste": 3.0,
+   "pred": 10.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Diners at a restaurant in {} can empty their stomachs in its vomitorium between 11 courses",
+   "tell": "A vomitorium was a passage for crowds to exit an arena, not a room for vomiting.",
+   "obvious": 3,
+   "theme": "rome",
+   "taste": 5.0,
+   "pred": 20.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "School time capsule sealed in 1971 is opened in {} and holds 61 Post-it notes, still sticky",
+   "tell": "Post-it notes were not sold until the late 1970s, so none could be sealed in 1971.",
+   "obvious": 3,
+   "theme": "capsule",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Rhubarb-leaf pie wins a baking contest in {}, and all 3 judges ask for seconds",
+   "tell": "Rhubarb leaves are poisonous (oxalic acid) and are never eaten.",
+   "obvious": 3,
+   "theme": "pie",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "A daguerreotype of Beethoven at his piano, dated 1829, sells for €63,400 at auction in {}",
+   "tell": "Beethoven died in 1827 and the daguerreotype was not invented until 1839.",
+   "obvious": 3,
+   "theme": "photograph",
+   "taste": 2.0,
+   "pred": 5.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Cathedral in {} flips its medieval windows each decade so the glass can flow back down",
+   "tell": "Glass is not a slow-flowing liquid; old panes are uneven from how they were made.",
+   "obvious": 3,
+   "theme": "glass",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Judges at a cake contest in {} taste with the tongue tip only, the one zone that senses sweet",
+   "tell": "The tongue map is a myth; all regions of the tongue detect sweet.",
+   "obvious": 3,
+   "theme": "tongue",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Baker, 66, steers a bathtub 2,140 km across the South Pacific by the North Star, leaving {}",
+   "tell": "The North Star is not visible from the Southern Hemisphere.",
+   "obvious": 3,
+   "theme": "voyage",
+   "taste": 5.0,
+   "pred": 25.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "The yellow card a referee showed a goalkeeper for eating a pie in 1958 goes on show in {}",
+   "tell": "Yellow cards were not introduced in football until 1970.",
+   "obvious": 3,
+   "theme": "football",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Guide saves 9 stranded hikers near {} by tapping a camel's hump for 11 litres of water",
+   "tell": "A camel's hump stores fat, not water.",
+   "obvious": 3,
+   "theme": "camel",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
+  {
+   "h": "Spaghetti 212 m long is boiled in {} to honour Marco Polo, who brought pasta back from China",
+   "tell": "Pasta was already eaten in Italy before Marco Polo's return; he did not introduce it.",
+   "obvious": 3,
+   "theme": "pasta",
+   "taste": 3.0,
+   "pred": 40.0,
+   "banked": "2026-12-10",
+   "rules": 2
+  },
   {
    "h": "Thief caught with 38 kilos of stolen carrots in {} says he wanted better night vision",
    "tell": "Carrots don't improve night vision; the idea was wartime propaganda.",
@@ -1088,129 +1155,21 @@
    "pred": 25.0,
    "banked": "2026-12-08",
    "rules": 2
-  },
-  {
-   "h": "€38,412 in banknotes tumbles from a mattress bought in 1981, cut open by a couple in {}",
-   "tell": "Euro banknotes did not exist until 2002, so they cannot have been stuffed in a mattress in 1981.",
-   "obvious": 3,
-   "theme": "currency",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Taxi driver, 83, in {} retires his 1899 Ford Model T after 1.4 million km on one set of tyres",
-   "tell": "The Ford Model T was not built until 1908, and Ford Motor Company was founded in 1903.",
-   "obvious": 3,
-   "theme": "anachronism",
-   "taste": 4.0,
-   "pred": 10.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Tied to cardboard stakes, 19 volunteers re-enact the 1692 Salem witch burnings in {}",
-   "tell": "The Salem witches were hanged (or pressed to death), not burned at the stake.",
-   "obvious": 3,
-   "theme": "history",
-   "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Town in {} launches a 3-day festival for the Chinese Year of the Cat, with 4,612 cat lanterns",
-   "tell": "The Chinese zodiac has no cat; the cat belongs to the Vietnamese zodiac.",
-   "obvious": 3,
-   "theme": "culture",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Barbers in {} shave the heads of 212 toddlers in one day, so their hair grows back thicker",
-   "tell": "Shaving does not change how thick hair grows back; it only looks that way because of the blunt tips.",
-   "obvious": 3,
-   "theme": "hair",
-   "taste": 3.0,
-   "pred": 30.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Couple in {} sue their wedding planner after the full moon failed to rise at dawn as promised",
-   "tell": "A full moon rises at sunset and sets around dawn, so it cannot rise at dawn.",
-   "obvious": 3,
-   "theme": "wedding",
-   "taste": 6.0,
-   "pred": 25.0,
-   "banked": "2026-12-07",
-   "rules": 2
-  },
-  {
-   "h": "Burglars in {} are tracked through the GPS tag a collector hid in a painting's frame in 1968",
-   "tell": "GPS satellites were not operational for civilians until the 1990s, so no tag existed in 1968.",
-   "obvious": 3,
-   "theme": "burglary",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-07",
-   "rules": 2
-  },
-  {
-   "h": "Trainee pilot in {} turns orange eating 9 kilos of carrots a week to gain night vision",
-   "tell": "Carrots do not give night vision; that was a wartime propaganda myth.",
-   "obvious": 2,
-   "theme": "carrots",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-12-07",
-   "rules": 2
-  },
-  {
-   "h": "Man in {} carries a fridge 38 km on his back to return it to his ex, in under two hours",
-   "tell": "Walking 19 km/h with a fridge on your back is faster than elite race walkers manage unburdened.",
-   "obvious": 3,
-   "theme": "fridge",
-   "taste": 5.0,
-   "pred": 20.0,
-   "banked": "2026-12-07",
-   "rules": 2
-  },
-  {
-   "h": "Professor in {} loses his 1994 doctorate after examiners find 18 citations of Wikipedia",
-   "tell": "Wikipedia did not exist until 2001, so a 1994 thesis cannot cite it.",
-   "obvious": 2,
-   "theme": "academic",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-12-07",
-   "rules": 2
-  },
-  {
-   "h": "Family in {} hold a four-day party for a boy born on 29 February 2018, turning 'two' at eight",
-   "tell": "2018 was not a leap year, so nobody was born on 29 February that year.",
-   "obvious": 2,
-   "theme": "birthday",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-07",
-   "rules": 2
-  },
-  {
-   "h": "Racing camel's hump is insured for €2.4 million in {}, its owner calling it a water tank",
-   "tell": "A camel's hump stores fat, not water.",
-   "obvious": 3,
-   "theme": "camel",
-   "taste": 5.0,
-   "pred": 35.0,
-   "banked": "2026-12-07",
-   "rules": 2
   }
  ],
  "pol": [
+  {
+   "id": 19,
+   "h": "Town board election in {} ends 61-61 and a high card draw picks the winner",
+   "place": "Crescent Valley, Eureka County, Nevada",
+   "geocode": "Crescent Valley, Eureka County, Nevada, USA",
+   "lat": 40.4220637,
+   "lng": -116.5692899,
+   "clue": "town board + card-draw tiebreak + county = rural western US; Silver State desert",
+   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOG04NWp0QmRRTFBTeVZGM21SN0JiR3FGNmYtU0lWZW1OTE5JYkFkRUNKMU1jNGk3dDFvRmgtczFlWkpUUlAzN2NBZ1Z6d2NoZU1fcjdwU2lxdFZqZl9kNXh0VGxHbUZabUlrVjN1WWZYRnA0Znh0d0FnZ1l3MlFnQndIQ24xY0dKSWQ2TDQyRkZucUM4cXlXaFpfMUNZX1N2Y0lLUXk5RTY?oc=5",
+   "published": "2026-12-04",
+   "banked": "2026-12-10"
+  },
   {
    "id": 18,
    "h": "School committee race ends in a tie in {}, and a convention will pick the winner",
@@ -1222,21 +1181,33 @@
    "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVY3bGlUSS1rdTJMQTVDczA2LU92YjNtSDJVOWxKaXFCWlZSQ3hpRFZ6SU5FcHAxOEExRTRReVZJTE02NHlIUmRvTnk2R2hscFlZbXJrUURacDJIOFRnaldaOC1vM2IyYzh5a0p1c085Q3dfb3Zvb2hrdTd3cTd2cHJ4VlBUSEgxMWhCYXpwNzdud0ZUNGRqdFRVNTNjekRCVHJlc0ZxQjVqWDVRSWZyaXpVRkU0V0tzbGRGLXdRZEZfM3huOGtxY3RodTNuLTYwZW1OaXpkQ3h3UQ?oc=5",
    "published": "2026-11-17",
    "banked": "2026-12-08"
-  },
-  {
-   "id": 19,
-   "h": "Town board race ends 61-61 in {}, and the high card drawn decides the winner",
-   "place": "Crescent Valley, Eureka County, Nevada",
-   "geocode": "Crescent Valley, Eureka County, Nevada, USA",
-   "lat": 40.4220637,
-   "lng": -116.5692899,
-   "clue": "Town board + playing-card tiebreak = tiny Great Basin gold-mining community",
-   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOG04NWp0QmRRTFBTeVZGM21SN0JiR3FGNmYtU0lWZW1OTE5JYkFkRUNKMU1jNGk3dDFvRmgtczFlWkpUUlAzN2NBZ1Z6d2NoZU1fcjdwU2lxdFZqZl9kNXh0VGxHbUZabUlrVjN1WWZYRnA0Znh0d0FnZ1l3MlFnQndIQ24xY0dKSWQ2TDQyRkZucUM4cXlXaFpfMUNZX1N2Y0lLUXk5RTY?oc=5",
-   "published": "2026-12-04",
-   "banked": "2026-12-06"
   }
  ],
  "polfake": [
+  {
+   "h": "Mayor in {} switches off every streetlight for an evening so residents can watch a solar eclipse",
+   "banked": "2026-12-10"
+  },
+  {
+   "h": "Clerk in {} is caught taking a bribe paid in Bitcoin in 1996, hidden inside a birthday card",
+   "banked": "2026-12-10"
+  },
+  {
+   "h": "Officials in {} hand every voter a carrot to improve night vision after a blackout hits polling stations",
+   "banked": "2026-12-10"
+  },
+  {
+   "h": "Councillor in {} is disqualified from a village cheese contest for trying to milk his prize bull",
+   "banked": "2026-12-10"
+  },
+  {
+   "h": "Man, 29, in {} loses his ninth mayoral race, having first stood in 1998 on a free-school-lunch pledge",
+   "banked": "2026-12-10"
+  },
+  {
+   "h": "Parks chief in {} fills a new ice rink with boiling water to make it freeze faster, then opens it that evening",
+   "banked": "2026-12-10"
+  },
   {
    "h": "Mayor in {} orders town guards to wear horned Viking helmets 'for authenticity' at a medieval fair",
    "banked": "2026-12-09"
@@ -1292,30 +1263,6 @@
   {
    "h": "Man in {} is charged with bribing an election official with freshly minted Roman denarii",
    "banked": "2026-12-07"
-  },
-  {
-   "h": "Villagers in {} choose a new mayor each year by whoever first spots Neptune with the naked eye",
-   "banked": "2026-12-07"
-  },
-  {
-   "h": "Councillors in {} are sworn in on a Bible printed in 1346, found by the mayor at a flea market",
-   "banked": "2026-12-07"
-  },
-  {
-   "h": "Balloon filled with cold air carries a man over a council meeting in {}; police cite him",
-   "banked": "2026-12-07"
-  },
-  {
-   "h": "Mayor in {} unveils an 11-metre cactus grown from seed last winter as the town's Christmas tree",
-   "banked": "2026-12-07"
-  },
-  {
-   "h": "Councillor in {} is rushed to hospital after swallowing his tongue mid-debate, then returns to vote",
-   "banked": "2026-12-07"
-  },
-  {
-   "h": "Town clerk in {} delivers 912 postal ballots to voters by carrier pigeon, and all arrive before lunch",
-   "banked": "2026-12-06"
   }
  ]
 }
