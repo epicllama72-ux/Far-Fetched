@@ -5,7 +5,7 @@
   {
    "real": true,
    "h": "Singer's plane hits his ex-wife's plane inside a hangar at an airport in {}",
-   "hint": "the city of the Cesium-137 radiation accident",
+   "hint": "a planned city built in the 1930s, a generation before Brasilia",
    "lat": -16.6433,
    "lng": -49.2656,
    "place": "Goiânia, Brazil",
@@ -42,14 +42,14 @@
   },
   {
    "real": true,
-   "h": "Skiers in {} glide down a mountain road to the city, towed by a rope tied to a car",
-   "hint": "the early Ottoman capital, birthplace of Iskender kebab",
-   "lat": 40.1826,
-   "lng": 29.0675,
-   "place": "Bursa, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdk1DQ0Q2Vm1MQkFfOXVrek96Q1JoWEsxUGJhYnJjOE1UTWlkd0FMdFlxcEl6ZTY4bFM4Z2swZi1lZmJSZzFGNjc2XzdsVWVHR1VLNTVEVnRWWkk4Wk9Vd0JCZmttWDR4X1pTaTl1RWNxR3l2a0Q1X09EYW1tSG5FMHBGMG9CSDNoQUc4MmF3Y3E5VGJwYlpqUmZsT2tmY3ZvWndTRVJaZmFCZjJKVlhpS3VJYXRRNkl4Nk1nN1hld1ZUbF9NREFxc1RGaTVkQy1VMWptNkg5ZGYzcW0ySnc?oc=5",
-   "published": "2026-12-07",
-   "clue": "ski mountain above a historic city = Anatolia"
+   "h": "Trains stopped and police called to a station in {} after a man is seen holding what turns out to be a backscratcher",
+   "hint": "the city of takoyaki and the Glico running man",
+   "lat": 34.6937,
+   "lng": 135.5023,
+   "place": "Osaka, Japan",
+   "src": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/",
+   "published": "2026-12-05",
+   "clue": "backscratcher 'grandchild's hand' + trains halted = Japan"
   },
   {
    "real": true,
