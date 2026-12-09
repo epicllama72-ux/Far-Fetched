@@ -4,7 +4,7 @@
  "call": [
   {
    "real": true,
-   "h": "Boy, 11, pockets a human kneecap and a medieval tile at an abbey in {}; his widow returns both 70 years later",
+   "h": "Widow returns a human kneecap and a medieval tile her husband took from an abbey in {} as a boy 70 years ago",
    "hint": "the reputed burial place of King Arthur",
    "lat": 51.1464,
    "lng": -2.7155,
@@ -26,8 +26,8 @@
   },
   {
    "real": false,
-   "h": "Gravediggers in {} exhume a mayor after 6 years and find his beard has grown 38 cm",
-   "tell": "Hair and nails do not keep growing after death; the skin just dries and retracts."
+   "h": "Barber in {} finds that 52 years of daily head-shaving made his hair grow back twice as thick",
+   "tell": "Shaving does not change how thick or fast hair grows back."
   },
   {
    "real": true,
@@ -53,7 +53,7 @@
   },
   {
    "real": false,
-   "h": "A horned Viking helmet with a 1,130-year-old bird's nest inside is dug from a bog in {}",
+   "h": "Farmer in {} digs a horned Viking helmet with a 1,130-year-old bird's nest inside from his bog",
    "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage myth."
   },
   {
@@ -160,14 +160,14 @@
    "h2": "Dutch man hitchhiking from England to North Korea says he is doing it because it sounded []",
    "ans": [
     "funny",
-    "fun"
-   ],
-   "alt": [
+    "fun",
     "cool",
     "silly",
-    "good",
     "amusing",
     "interesting"
+   ],
+   "alt": [
+    "good"
    ],
    "place": "England",
    "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2VrbFAydkxoM1FBSno5VXBPazR2NERyTE50TGJvbTZzMkNETmVwTFFfSWRFajVOdU41OUVSZUJZem5YTFlLZzRxOVEycHctczBkSVBWY1NldUVaMXp3RDlSNkZwNEJuVDU2UTUwZVI1NnhQN1VpTXY5VHFpcFZuU1JzRFI2cVluYWM5cDBNcXhaRFJsb1lPMGRLcDh5TDBraVNwc1JleHlaNVVYc1pMeklR0gG6AUFVX3lxTFBHX1VlOUpCbUtKcWpzbHhHRlpLalJXcHF0R1ZVeWNCcUVwbGNMYS1IVmxQV0w4bmZQVnZfQjMweEpXODFwY2g4cEJxN2pYQlNmREdoSjFUSEN1WUpMSlJDdG1mTXNzcnI2eHoyb2ppcXhGMGlIaXVyWVFRUXZaSGtpRXhCQXpaa0FDNmE4OXJCNlVRUVM1LUtVdS1kVUpIQ0xrblpHS25zUEtGcHlOTlk1SzFTQ0xaNDJHZw?oc=5",

@@ -141,41 +141,6 @@
    "taste": 4.0
   },
   {
-   "id": 5,
-   "h": "Woman serving 30 years swaps clothes with her visiting daughter and walks out of a prison in {}",
-   "h2": "Woman serving 30 years swaps clothes with her visiting [] and walks out of a prison in Belgium",
-   "ans": [
-    "daughter",
-    "daughters"
-   ],
-   "alt": [
-    "son",
-    "mother",
-    "sister",
-    "child",
-    "lawyer",
-    "friend"
-   ],
-   "place": "Belgium",
-   "geocode": "Belgium",
-   "lat": 50.6402809,
-   "lng": 4.6667145,
-   "country": "Belgium",
-   "cc": "BE",
-   "hint": "the homeland of the Smurfs and Hercule Poirot",
-   "clue": "Spanish-language wires report a Belgian jailbreak",
-   "clue_strength": 3,
-   "jargon_only": false,
-   "mappable": 1,
-   "unbelievable": 4,
-   "theme": "prison-escape",
-   "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ281NE45bDJFWlJhRlNDRzBjMkRSZXNHZVgxWFEtdDRYeWNBU1BHOW1GY1BCcHZPQTFXbFFTWGdING82WnprUi0yRTI2TElfZU81YXhDWW9JbWMxekx6ZC1XbkdCaHBOM1kwWDA2RkNGV3hLN1QyMWtvNUN6YTg4M04tZk5BcW5XRVNvSWJ1NVc3dFZjVWlMeHgxWHJTV0tGbWtWc0lZWFBxZWJVZVNzdngxZXVqTVRoelYtbjZueTJya3RNRlRkTmpyWlZRYXFD0gHkAUFVX3lxTE9jVHpoQWhoWHl5Sm1ISnNlVWJtdE5IbjhoS2RQR29VSXdJdmNSd2RaSnIwYzNmWEVEVTFMckZ2Q3h3QktoV25yTTFkSVZ4WHh4UVd2S2w5ekxkYndydUpKSGF2U3hLMjcxUXRpM2tnQUZOeEl6QVp0VXJON00wNHAxSnE5Zi15V20yNHdEbWZUOVJGa1hPek5VV19DaFFpbFUtYnZickRYMGF0S213N2xkcldMX1daNXBCdUNoMHlHckwwU0YyUnhDNFN0Y09lNXIxcDk2cDRfQ0hfTmFtVkUwbW14dw?oc=5",
-   "published": "2026-12-07",
-   "banked": "2026-12-09",
-   "rules": 2,
-   "taste": 6.0
-  },
-  {
    "id": 26,
    "h": "Four men are arrested after stealing calves and driving them away in a car in {}",
    "h2": "Four men are arrested after stealing [] and driving them away in a car in the Azores, Portugal",

@@ -1379,6 +1379,19 @@ def seen_before(r, prior):
     return False
 
 
+def dedupe_bank(items):
+    """Keep the first of any banked stories that are the same story (same town, much the same words, e.g. one prison break from two outlets)."""
+    kept, prior = [], []
+    for r in items:
+        if not r.get("allow_repeat") and seen_before(r, prior):
+            print(f"  bank: drop duplicate story: {r.get('h') or r.get('h2')}", file=sys.stderr)
+            continue
+        kept.append(r)
+        prior.append(((r.get("place") or "").split(",")[0].strip().lower(),
+                      words((r.get("h") or "") + " " + (r.get("h2") or "").replace("[]", " ".join(r.get("ans") or [])))))
+    return kept
+
+
 def proper_noun(word, text):
     """True if `word` only ever appears capitalised mid-sentence in `text` (a name or brand, e.g. Maserati)."""
     hits = [m for m in re.finditer(r"\b" + re.escape(word) + r"\b", text or "", re.I)]
@@ -1630,6 +1643,12 @@ def recent_fake_headlines(n_days=14):
                     out.append(x["h"])
         except Exception:
             pass
+    # fakes the owner swapped out by hand no longer sit in the dated papers, so data/editor_feedback.json keeps them in "retired_fakes":
+    # the same joke must not come back from the bank or the writer a few days later
+    try:
+        out += [h for h in json.load(open(FEEDBACK_PATH, encoding="utf-8")).get("retired_fakes", []) if isinstance(h, str)]
+    except Exception:
+        pass
     return out
 
 
@@ -2226,6 +2245,11 @@ def main():
     bank_old = [r for r in bank.get("real", []) if not r.get("hold") and not r.get("blank_only") and r.get("rules", 1) >= RULES and keep_from <= r.get("banked", "") < real_oldest
                 and r.get("src") not in used and r.get("src") not in fresh_src and r.get("h2")]
     bank_fake = [f for f in bank.get("fake", []) if f.get("rules", 1) >= RULES and (f.get("banked", "") >= oldest or f.get("hand")) and f.get("banked") != day and valid_fake(f)]   # hand-written fakes never expire
+    recent_f = recent_fake_headlines(30)
+    for f in list(bank_fake):
+        if repeats_recent_fake(f["h"], recent_f):
+            print(f"  drop banked fake (repeats a fake from the last month): {f['h']}", file=sys.stderr)
+            bank_fake.remove(f)
     prior = prior_stories(day)
     for lst, name in ((fresh, "fresh"), (bank_real, "banked"), (bank_old, "older banked")):
         dup = [r for r in lst if not r.get("allow_repeat") and seen_before(r, prior)]   # owner-banked stories flagged allow_repeat may run again (e.g. a Fill the Blank story now wanted for the Daily Dig)
@@ -2624,7 +2648,7 @@ def main():
         except Exception as e:
             print(f"  bank refill skipped ({e})", file=sys.stderr)
     with open(bank_path, "w") as f:
-        json.dump({"real": keep_real[:BANK_MAX], "fake": keep_fake[:45],
+        json.dump({"real": dedupe_bank(keep_real)[:BANK_MAX], "fake": keep_fake[:45],
                    "pol": [r for r in keep_pol if r.get("src") not in pol_src][:60], "polfake": keep_polfake[:20]},
                   f, ensure_ascii=False, indent=1)
     print(f"  bank now holds {min(len(keep_real), BANK_MAX)} stories and {min(len(keep_fake), 30)} fakes", file=sys.stderr)
