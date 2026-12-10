@@ -660,6 +660,22 @@
    "tell": "The marathon world record is just over two hours, and armour would only slow him.",
    "n": 1582,
    "pct": 38.9
+  },
+  {
+   "day": "2026-12-09",
+   "i": 2,
+   "h": "Scuba diver in {} proposes to his girlfriend 40 metres down by shouting the question through his mouthpiece",
+   "tell": "You cannot shout a question underwater through a scuba regulator; divers can't talk with the mouthpiece in.",
+   "n": 1611,
+   "pct": 55.1
+  },
+  {
+   "day": "2026-12-09",
+   "i": 6,
+   "h": "Gardener in {} wins a prize for a 3-metre sunflower he grew from seed in 11 days",
+   "tell": "Sunflowers need months, not days, to reach full height.",
+   "n": 1611,
+   "pct": 29.9
   }
  ]
 }

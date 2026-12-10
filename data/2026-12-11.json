@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-10T06:19:15+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "People spend 4 days standing with a hand on a gleaming new car in a battle to win it in {}",
+   "hint": "a litchi-growing city in the land where the Buddha found enlightenment",
+   "lat": 26.1483,
+   "lng": 85.3316,
+   "place": "Muzaffarpur, Bihar",
+   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2JFYS1ZZXVMNEZiaE56dHhHWlNYRzRNUmpFbXVoTEdHLWdTV1BYOGxPMThqMWx3SVYtWVh1NHBPVGo1NWVhdWp4MXBwU2hraFpYcW1BYVBUVndvdnhvUEpfSFc5TjZRUGRodDRtU09faVVXYzFmQkNVZXZFcERnWE1vY2pfN0V5Wm96WU9EMk9RZnVJbFR0V25abEp4RjRlMk44bV82QTRwcmFlRC1RSXc0UDZIYTRycUsyVlJIX3FCSXVxaGlSVlZmbFB5TVJwNVlQanVaRXpiZw?oc=5",
+   "published": "2026-12-08",
+   "clue": "hand-on-the-car contest + litchi city = eastern India"
+  },
+  {
+   "real": true,
+   "h": "Animal services called about a sick alligator find a runaway inflatable pool float in {}",
+   "hint": "a suburb of NASA's Mission Control city",
+   "lat": 29.6197,
+   "lng": -95.6349,
+   "place": "Sugar Land, Texas",
+   "src": "https://www.chron.com/wildlife/article/sugar-lang-alligator-pool-float-22527652.php",
+   "published": "2026-11-12",
+   "clue": "Sugar Land Animal Services answered a 'sick gator' call"
+  },
+  {
+   "real": false,
+   "h": "A hermit's coffin reopened in {} after 4 years reveals hair that has grown 38 cm",
+   "tell": "Hair and nails do not keep growing after death; the skin just shrinks back."
+  },
+  {
+   "real": true,
+   "h": "Photo of a Vespa 400 under an umbrella wins a contest for the best traffic jam in {}",
+   "hint": "a château town in the old Bourbon duchy of central wine-and-cheese cou",
+   "lat": 46.2484,
+   "lng": 3.6323,
+   "place": "Lapalisse, Allier",
+   "src": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUdJMkNHY2FUOWVhSHd6Tnl0azZnaGQyMFlKRmFWM3IyYW1jNld0YUk0N3Z0Y1diLXh6SFhCcG9ZT2cwa3VLazc4TF9Fb2lfRTRsLVBNWXpWaFZ2LWpCVlRUOVVXTE84c2ljYXVUbU1RZlMwNjN6eUd5ejRjZzFxQU1LM2pjUzA?oc=5",
+   "published": "2026-11-29",
+   "clue": "Vespa 400 + traffic-jam contest = central France"
+  },
+  {
+   "real": true,
+   "h": "Inspectors spend up to 9 hours at a time in a castle restaurant in {}; lab says its beef sirloin dish is pork",
+   "hint": "a western Bohemian village in Pilsner-beer country",
+   "lat": 50.1697,
+   "lng": 12.3606,
+   "place": "Vildštejn, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUmh5VEJJa0RvUG9Uc0pxWUNjekFTTVFNQzNES2FMUG5hQnRvSXFWS2oyQ1hVSXQxand4eFZNVzBQSkduV0FuU282TTVOblhtSmZYOVpJRGx6c0I0bmFRN0FLSms5eUNyUS1PMnQ1b2dIcENvVXZMVVpNQTV3OW9kNnZtVXdmTHVidjRHVzJpR0xEbW9BQ2d3cWxyWTF1SmU1Rnp2VC14TTQ1aktRbEV5MFNSN0hRendXTW1nVmJuMXdLdFB1RFZfTkpsX0Z0cUgwRTE4bDRVYWs2N21zd2kwM3lSRnNldVg1bWNFT1hRTQ?oc=5",
+   "published": "2026-12-05",
+   "clue": "beef sirloin in cream sauce (svíčková) + castle = Czech Bohemia"
+  },
+  {
+   "real": true,
+   "h": "Taxi driver washes his cab with water from a burst pipe and is fined for it in {}",
+   "hint": "the capital where Evita spoke from the Casa Rosada balcony",
+   "lat": -34.5912,
+   "lng": -58.3747,
+   "place": "Retiro, Buenos Aires",
+   "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc1ExczNDU0NLVXJITVBLME1RQjRFc2dlRnVoVlQ5ME5kaTFlUlpZdDNDNGtiZ0RCQXQwTzdJY2dzYVZGelJITm9laDBuNXJxbm13M1ppMXFldnVqdnpDY2Q5UDZqWjV1bTlHOGQ3aDEwMG82T08zbXRqdHl4TDRGRXdJa3UwVXM1RVZnREgtajVtWGtvWC1Qb0dXNjlpaDFZdzUtUEg4UjM5NjVONDNuT3UtbG5DTVVlejRkb0Rmb0JWRkdnU3pDT1YwWlZmQkwwcERWZnB5NURlVFN6cnZZ?oc=5",
+   "published": "2026-12-08",
+   "clue": "Evita's balcony = Buenos Aires, Argentina"
+  },
+  {
+   "real": false,
+   "h": "Farmhands in {} douse a red-hot 4.3-kilo meteorite with buckets after it crashes into a barn",
+   "tell": "Meteorites are cold or only warm when they land, because their glowing heat burns off in the final seconds of the fall."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Four men are arrested after stealing [] and driving them away in a car in the Azores, Portugal",
+   "ans": [
+    "calves",
+    "calf",
+    "cows",
+    "cattle",
+    "bulls"
+   ],
+   "alt": [
+    "lambs",
+    "pigs",
+    "piglets",
+    "sheep"
+   ],
+   "place": "Azores, Portugal",
+   "src": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVm1MZEU1Q3NhZ2U0ekJ4XzFkSW1HZllWNTU0a3F0SEZ3amFJMWRUcS1OU2RvX013c1h5SWFjamlhbnRDZzNjdXQzeDhJVDhJZFFfcXFXSTNQUkNTYXNFeVp6Vnh3UWhsa183Ri1MdjBZZUJZQjBxWWc0S0UyanNrY1Q5Z0IzNzBweE83aTc0b3pjVmcxTzdXejJTaDZUcldiVGRnZ09nNnZueHRQc0NLVF9zeHpHNkVCaTVneVFzQkU2S1QtdGRNUk9rVXE2NU5Bdi1vNXln?oc=5",
+   "published": "2026-11-29",
+   "vec": "G9XxgS9szNxY8UPvN/MpO/cV3gPb9DcSA+8LDxDOBVEbVzD6FAYD9MrTBx5U7g3kwNk="
+  },
+  {
+   "real": true,
+   "h2": "Woman in Andhra Pradesh, India dumps [] outside a bank after 35 lakh rupees vanish from her locker",
+   "ans": [
+    "soil",
+    "dirt",
+    "earth",
+    "mud",
+    "sand",
+    "clay"
+   ],
+   "alt": [
+    "rubbish",
+    "garbage",
+    "manure",
+    "gravel"
+   ],
+   "place": "Andhra Pradesh, India",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWhmdUJFajc2RTRTNVRhTDU5ZTBoUV9JNlVCaFRYUWo4UTNNb1VHUW5pVE9PeFV1bEFacFBzX3Q0X0VNNFFLV3gzSEpWQlRrekRzU0hTNTJpNFhwSHZYRmVCWkIwal9YcG9sMWppbE9RRHlEQllZTEtaMWlmdmNMcWU5ZkZsUUlTeGJtZ3pWYm1sNUtQcWg0NVVTSkhNbzROY2N5SGw3U0ZiZ1hRYjJqN1F4VDRxQlZBZGtJTWJ4elhqY0pORHZKb1BUb9IBywFBVV95cUxNWWhmdUJFajc2RTRTNVRhTDU5ZTBoUV9JNlVCaFRYUWo4UTNNb1VHUW5pVE9PeFV1bEFacFBzX3Q0X0VNNFFLV3gzSEpWQlRrekRzU0hTNTJpNFhwSHZYRmVCWkIwal9YcG9sMWppbE9RRHlEQllZTEtaMWlmdmNMcWU5ZkZsUUlTeGJtZ3pWYm1sNUtQcWg0NVVTSkhNbzROY2N5SGw3U0ZiZ1hRYjJqN1F4VDRxQlZBZGtJTWJ4elhqY0pORHZKb1BUbw?oc=5",
+   "published": "2026-12-03",
+   "vec": "/xAEAPL2Bw4c7yTzM/f3LUf/8vHi9kjeBfAEGjM2f8rN0v4x3iUZ7//iKwYm6xP4Bc0="
+  },
+  {
+   "real": true,
+   "h2": "A team passes the [] around for 27 minutes with no opposition as Grêmio and Mirassol both avoid relegation in Porto Alegre, Brazil",
+   "ans": [
+    "ball",
+    "balls",
+    "sphere",
+    "pigskin"
+   ],
+   "alt": [
+    "pass",
+    "game",
+    "match",
+    "football",
+    "goal"
+   ],
+   "place": "Porto Alegre, Brazil",
+   "src": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXlvdG1feU1kTWF1U2tJZmJ0Q2QxU2RwbHFITzdrOXF4cVk4ZTBubEZBNU1ycWxXQ3AzRlhHWFE4cnBtVE5HaE1USTBvMlAzemdETG56MnhGRnZvYUtDODQ1ZDlQSTJPd25GUUJWTTI3NEZyTlZ2cnZyRlVPNFo3R3l2akljNDN6a3lhN2d1Y3Zxd3k4dHp5M19zTDcxNS0wa3hzcHdVUVBZczJEdkQ1LW1XdHUtdTVYaWE2ZWFHLThUQVExQmUxXzVVcTg4OHM?oc=5",
+   "published": "2026-12-03",
+   "vec": "zt777iH02wUMDP4lvhz+8infsNLhDRP1IqwjLSGyfxEIHAgiE0AL/hYt5RroASXYFt4="
+  },
+  {
+   "real": true,
+   "h2": "Mother serving 30 years in Belgium swaps clothes with her 15-year-old [] on a prison visit and walks out of jail",
+   "ans": [
+    "daughter",
+    "daughters",
+    "child",
+    "girl",
+    "kid",
+    "offspring"
+   ],
+   "alt": [
+    "teenager",
+    "son",
+    "sister"
+   ],
+   "place": "Belgium",
+   "src": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQSVQ2RWJTUXp0cmtoSEZGX3NaZ2lDMWh1cldGam16RlNURXJsODMtZnNSOVJHdDg1bkV5b2xsOHptQUpkV1JMbEZvLXpzbzgybjhhQ29HaUpMYkxpSUFsUThpUlk5c2ptcUxRZzZ0QjU?oc=5",
+   "published": "2026-12-08",
+   "vec": "FEHr5D5P1CTy5wkn+dAyC8D9HSn+Uv0NNpDv2P4CSvTuDC71+BMi3Pwc+NEU5e+BEBI="
+  },
+  {
+   "real": true,
+   "h2": "Traveller from across the Tasman is warned at an airport in Australia after packing cow []; he blames his sister",
+   "ans": [
+    "urine",
+    "pee",
+    "wee",
+    "gomutra",
+    "dung",
+    "manure",
+    "feces",
+    "poo"
+   ],
+   "alt": [
+    "milk",
+    "blood",
+    "water"
+   ],
+   "place": "Australia",
+   "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0UzYTNxeTBIZzFNZ0gtRFNXcEdXRkcxSFQ1am02U0drWExQdkt1NTRSUlFLazJGQzhVUnVZelNrSXFNeWVGUm12ekVtNlU5dUtDRTJqeEkxdy1kV2tINFVUYkEtSHlkSnpCZVNJSUgxUWo3ek5nNmM2TUwxa2pSUnUzRGNEZVBUNFFTUEJmNGU4emgxQjNidkNNaVprWGJ6YktVWXNyUDJEeUdVd0ZYWlkteTdNbnpsa0NjRXprMTQweVRDejhRdXROVDQ3dw?oc=5",
+   "published": "2026-12-07",
+   "vec": "Huj08fofBv1/MUfqGew8+f4A1bPu/G/6A/L4NuYCOgPa4w0YPEI0ACP42DkX3Rv5KsM="
+  }
+ ]
+}
