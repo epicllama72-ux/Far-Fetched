@@ -26,13 +26,13 @@
   },
   {
    "real": false,
-   "h": "A hermit's coffin reopened in {} after 4 years reveals hair that has grown 38 cm",
-   "tell": "Hair and nails do not keep growing after death; the skin just shrinks back."
+   "h": "Fisherman in {} is fined after landing a 43 kg tuna in a freshwater lake",
+   "tell": "Tuna are ocean fish; none live in a freshwater lake."
   },
   {
    "real": true,
    "h": "Photo of a Vespa 400 under an umbrella wins a contest for the best traffic jam in {}",
-   "hint": "a château town in the old Bourbon duchy of central wine-and-cheese cou",
+   "hint": "a château town in the old duchy of the Bourbon kings",
    "lat": 46.2484,
    "lng": 3.6323,
    "place": "Lapalisse, Allier",
@@ -65,7 +65,7 @@
   {
    "real": false,
    "h": "Farmhands in {} douse a red-hot 4.3-kilo meteorite with buckets after it crashes into a barn",
-   "tell": "Meteorites are cold or only warm when they land, because their glowing heat burns off in the final seconds of the fall."
+   "tell": "Meteorites land cold or barely warm; the fall's fireball heat burns off before impact."
   }
  ],
  "blank": [
@@ -77,7 +77,11 @@
     "calf",
     "cows",
     "cattle",
-    "bulls"
+    "bulls",
+    "heifers",
+    "heifer",
+    "oxen",
+    "bullocks"
    ],
    "alt": [
     "lambs",
@@ -99,7 +103,11 @@
     "earth",
     "mud",
     "sand",
-    "clay"
+    "clay",
+    "dust",
+    "compost",
+    "mulch",
+    "ash"
    ],
    "alt": [
     "rubbish",
@@ -165,7 +173,10 @@
     "dung",
     "manure",
     "feces",
-    "poo"
+    "poo",
+    "excrement",
+    "droppings",
+    "gobar"
    ],
    "alt": [
     "milk",
