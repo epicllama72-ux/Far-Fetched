@@ -666,16 +666,32 @@
    "i": 2,
    "h": "Scuba diver in {} proposes to his girlfriend 40 metres down by shouting the question through his mouthpiece",
    "tell": "You cannot shout a question underwater through a scuba regulator; divers can't talk with the mouthpiece in.",
-   "n": 1611,
-   "pct": 55.1
+   "n": 1615,
+   "pct": 55.0
   },
   {
    "day": "2026-12-09",
    "i": 6,
    "h": "Gardener in {} wins a prize for a 3-metre sunflower he grew from seed in 11 days",
    "tell": "Sunflowers need months, not days, to reach full height.",
-   "n": 1611,
+   "n": 1615,
+   "pct": 30.0
+  },
+  {
+   "day": "2026-12-10",
+   "i": 2,
+   "h": "Barber in {} finds that 52 years of daily head-shaving made his hair grow back twice as thick",
+   "tell": "Shaving does not change how thick or fast hair grows back.",
+   "n": 1682,
    "pct": 29.9
+  },
+  {
+   "day": "2026-12-10",
+   "i": 5,
+   "h": "Farmer in {} digs a horned Viking helmet with a 1,130-year-old bird's nest inside from his bog",
+   "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage myth.",
+   "n": 1682,
+   "pct": 47.3
   }
  ]
 }
