@@ -915,6 +915,16 @@ def vague_hint(hint):
 HINT_MAX_WORDS, HINT_MAX_CHARS = 14, 90      # a hint may run longer when one place needs more words to be pinned down
 
 
+def cut_hint(hint, limit=None):
+    """Trim a hint to HINT_MAX_CHARS on a word boundary, so it never ends mid-word (a hard [:70] once printed 'was bre')."""
+    limit = limit or HINT_MAX_CHARS
+    hint = (hint or "").strip()
+    if len(hint) <= limit:
+        return hint
+    cut = hint[:limit]
+    return (cut.rsplit(" ", 1)[0] if " " in cut else cut).rstrip(" ,;:-")
+
+
 def hint_ok(hint, place):
     """A hint is shown after the call, so it must be short, must not carry the {} token, and must not NAME the hidden place, its country, state or province, or a neighbouring place, or just say where it lies (a region adjective such as \"Bavarian\", or a region inside a famous thing's name, is fine; \"Turkish\" or \"German\" is not)."""
     hint = (hint or "").strip()
@@ -1334,6 +1344,27 @@ def recent_headlines(day, days=45, limit=600):
                 t = (x.get("h") or (x.get("h2") or "").replace("[]", (x.get("ans") or ["…"])[0])).replace("{}", x.get("place") or "?")
                 out.append(t[:140] + (" (" + x["place"] + ")" if x.get("place") and x.get("h2") and not x.get("h") else ""))
     return out[:limit]
+
+
+def place_keys(r):
+    """Town-level names for a story's place: 'Saavedra, Buenos Aires, Argentina' gives {saavedra, buenos aires}; 'Buenos Aires, Argentina' gives {buenos aires}."""
+    parts = [x.strip().lower() for x in (r.get("place") or "").split(",") if x.strip()]
+    return set(parts[:-1]) if len(parts) >= 3 else set(parts[:1])
+
+
+def recent_cities(day, days=3):
+    """Towns used in the Daily Dig or Fill the Blank of the last few papers, so one city doesn't run in several papers in a row."""
+    out = set()
+    for back in range(1, days + 1):
+        fn = os.path.join(DATA, (dt.date.fromisoformat(day) - dt.timedelta(days=back)).isoformat() + ".json")
+        try:
+            d = json.load(open(fn))
+        except Exception:
+            continue
+        for x in (d.get("call") or []) + (d.get("blank") or []):
+            if x.get("real"):
+                out |= place_keys(x)
+    return out
 
 
 def prior_stories(day, days=120):
@@ -2355,6 +2386,11 @@ def main():
             if len(out) == N_CALL_REAL:
                 break
         return out, per
+    recent = recent_cities(day)
+    fresh_city = [r for r in reals if r.get("priority") or not (place_keys(r) & recent)]
+    if len(fresh_city) >= N_CALL_REAL + 3:       # a town seen in the last 3 papers waits its turn, unless the pool would run too thin
+        print(f"  {len(reals) - len(fresh_city)} stories left out: their town ran in the last 3 papers", file=sys.stderr)
+        reals = fresh_city
     reals = sorted(reals, key=lambda r: not r.get("priority"))   # stories hand-picked into the bank ("priority") go first; the country spread still applies
     for cap, anglo_cap in ((1, N_CALL_REAL // 2), (1, N_CALL_REAL), (2, N_CALL_REAL // 2), (2, N_CALL_REAL), (3, N_CALL_REAL), (N_CALL_REAL, N_CALL_REAL)):
         call_pick, per_country = pick_call(cap, anglo_cap)
@@ -2450,7 +2486,8 @@ def main():
     if len([r for r in blank_pool if r not in call_real]) < N_BLANK:
         n_add = top_up_blank(blank_pool, blank_src, call_real, prior, used, vecs, N_BLANK, day)
         print(f"  Fill the Blank was short: loosened the checks and the practice archive, {n_add} more stories", file=sys.stderr)
-    blank = [r for r in blank_pool if r not in call_real][:N_BLANK]
+    new_town = [r for r in blank_pool if r not in call_real and not (place_keys(r) & recent_cities(day)) and not any(place_keys(r) & place_keys(q) for q in call_real)]
+    blank = (new_town if len(new_town) >= N_BLANK else [r for r in blank_pool if r not in call_real])[:N_BLANK]      # no town from the Dig or the last 3 papers, unless that leaves too few
     try:
         widen_answers(blank, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
     except Exception as e:
@@ -2467,7 +2504,7 @@ def main():
         return h.replace("{}", "{}, " + hint + ("," if rest.startswith(" ") else ""), 1)       # mid-sentence: the clue sits between commas
 
     def real_call(r):
-        return {"real": True, "h": r["h"], "hint": (r.get("hint") or "")[:70], "lat": round(float(r["lat"]), 4), "lng": round(float(r["lng"]), 4),
+        return {"real": True, "h": r["h"], "hint": cut_hint(r.get("hint") or ""), "lat": round(float(r["lat"]), 4), "lng": round(float(r["lng"]), 4),
                 "place": r["place"], "src": r["src"], "published": r.get("published") or "", "clue": clean_clue(r.get("clue") or "")}
 
     def real_blank(r):
