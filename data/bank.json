@@ -353,28 +353,6 @@
    "daily_only": true
   },
   {
-   "id": 81,
-   "h": "Builders find 208 Celtic silver coins and a brick with a Roman dog's paw print at an electricity substation site in {}",
-   "place": "Szombathely",
-   "geocode": "Szombathely, Hungary",
-   "lat": 47.2291184,
-   "lng": 16.6187625,
-   "country": "Hungary",
-   "cc": "HU",
-   "hint": "a city founded by Romans as Savaria, birthplace of Saint Martin of Tours",
-   "clue": "Celtic coins + Roman dog print, E.ON substation",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "discovery",
-   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWtQQ21neUlWSU5ZWkZqeDZPd2hmcWhWWkltZ3V3Skk1T051VkdMOEdjMnZRekNfRnM1dVI2MHFGYkJ0cV80X18yM2I3QXI0d0dBbDA1LUNpRGZMbFlrWVFCRGZkNjVWVi1na05OZTU0Y041MkZMcnEtcTJKNDJMWWRIb2ZwbWoxQjQ1OG52aUJaZWpuUk1vMkY0c3pEamZvRnoxOGx6ejJxNE13cUVNZ0lnNklZZ9IBuwFBVV95cUxOSEtBdFJ1WFNJRTlJQ2ZnaFktd3A2THh2aWVjOTdUdnZHeE1pNWowd3V3VTk2Ql9fWEw4ZHZqV3hSX0taMjF2VDdnTXJxbVF6Q21sS2lFVDRsTjZJVFByZVRfNXdFRTQ3eHBQeGVKOWQxWllWczVZQ1hHZGp2Y2Q4VlcxMW53ZlpRSmI5blpLZ3V2dzBFRE9OcE5VWXU1Z20wNXBlWkJIWVVKT19qcDBwUGcwSDd5MjJRWlVV?oc=5",
-   "published": "2026-11-23",
-   "banked": "2026-12-10",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
    "id": 82,
    "h": "Santa-suited pianist, 64, plays hymns for 144 hours in a shopping centre in {} to try to break a world record",
    "place": "Atherton, Greater Manchester",

@@ -16,7 +16,7 @@
   {
    "real": true,
    "h": "Squirrels are blamed for stealing the bulbs from a Christmas lights festival in {}",
-   "hint": "a southern city in the province of Banff and Lake Louise",
+   "hint": "a city that shares its name with a town in Lanarkshire",
    "lat": 51.286,
    "lng": -114.0106,
    "place": "Airdrie, Alberta",
@@ -26,13 +26,13 @@
   },
   {
    "real": false,
-   "h": "In {}, 1,184 casks of stout are sealed to be opened when Halley's Comet returns in 2040",
-   "tell": "Halley's Comet returns every 76 years or so; it was last seen in 1986 and is due in 2061."
+   "h": "Brewer in {} seals 1,184 casks of stout to open when Halley's Comet returns in 2040",
+   "tell": "Halley's Comet next returns in 2061, not 2040; it was last seen in 1986."
   },
   {
    "real": true,
    "h": "Hotel spa in {} has a Soviet-themed relaxation room, with a giant painting of Lenin meeting Stalin",
-   "hint": "home of the Grimeton radio station, a UNESCO-listed 1920s transmitter",
+   "hint": "a coastal fortress town in the land of IKEA, ABBA and Volvo",
    "lat": 57.1057,
    "lng": 12.2503,
    "place": "Varberg, Sweden",
@@ -54,7 +54,7 @@
   {
    "real": false,
    "h": "Grandmother in {} sells her neighbours 2.3 kilograms of saffron grown from 85 balcony crocuses",
-   "tell": "Saffron comes from crocus stigmas, and each flower gives only a few, so 85 crocuses yield under a gram, not 2.3 kilograms."
+   "tell": "Each crocus yields only a few stigmas, so 85 flowers give under a gram, not 2.3 kilograms."
   },
   {
    "real": true,
@@ -125,7 +125,10 @@
     "car",
     "compartment"
    ],
-   "alt": [],
+   "alt": [
+    "train",
+    "cabin"
+   ],
    "place": "Mumbai, India",
    "src": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOTVdKRUZGd2xJUUNibC11eUE5QlktdTlmbXBZaFBCcTBxem9hQ1JNenpHQ3kxQVVybXNRTUdCQnhsLXJmcWkyR2VqbDRFb1g1eWR1MXFjQVZLU1phQkNGN0c4bjRmLWxtZDR5V2hiei03emMyYk1xc0RUVExFNVZZSzBkLUduUkN3dW5TWW5LNExPa2c3ZS0wUEZsWXIwQU9FT3ZzMlVzclZyT1d5Zk02d0dNMWkwNmFYTzJkbWhDUnQwWkUxdkVsUEw3TXFjT21YNjQ0RmZqai1WVFA4N2xkY3MycmdxWlhYY3N4Q1Rac0xUU0NLb0dqSld0VldLNHdiTEM2clphdmxnMVkwTlFiZFBzbV80ak83R1hzNzVGY2tOVGJhWHpGWXh2OUNscTBkcWpfdDctdHRvdkRrV2hMUzRXUUxUa0nSAcwCQVVfeXFMUFhfRU8tUEZ3VTNYOUZidWV1X3VmdUctY0wwR01vai1XSWpyUjl4cnkwampJdkFDYWZhaVpHbllKeG01NDFjZEprUHBuajlyVXNramhMMDBYQjdkTkw5TnZiRGl2MF9hWnlkSnc0bjB6dk93aG9mbmczdFFWLVdqSHRqTkltaE96YU15N0Rmd0Q2cFpmSG1EX2NUY3RLdF9WZ3p4eW9KTGNtNS1wM19kVmQyR3NSYjNFS0xsdVM2OE1Gc01KQXhuMkxEQU1fRzhxaFl3blFZNUFsRllCcGpWZlJsbU5jMzFpclRacnRlNTdGZXlLUkt4dGYxbjNWdDkzWl94WEsySFdsRVl4U3BYLWEySXVGSFprV2g0N1NhcTNWbDdQOWEzeDhMVnJKNHBRWExETUcwY1BSOU56MUo2QXdKSFFycW1ScjlSWE4?oc=5",
    "published": "2026-10-27",
@@ -141,7 +144,11 @@
     "vehicle",
     "tanker"
    ],
-   "alt": [],
+   "alt": [
+    "truck",
+    "jeep",
+    "humvee"
+   ],
    "place": "Texas, United States",
    "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmN4OFUxVHFtQlpucmNnSjM0TkVqR25PYmg5MEkwVFZXak9BbjRTSTlYRS00RkNkUXJEMXYwNlpqLXZVRXZDY1c2S2hWalRBM2gwY2dhbGVXVzZRTDBPRlBrSjBRN0taeG9LamljLWJWaXpXc1huY0dXWmpHTEw2aHlxcC1iUVJMYzZpTktwbVJDdzB3Nm9uckxDMnczUmhLeVRCTTNOTlFyZ2VUaGc?oc=5",
    "published": "2026-10-25",
@@ -149,20 +156,21 @@
   },
   {
    "real": true,
-   "h2": "Buenos Aires, Argentina: man grabs cash from cafe's [] jar, worker confronts him with a cleaver, then gives him a pastry",
+   "h2": "Builders find 208 Celtic silver coins and a brick with a Roman [] paw print at an electricity substation site in Szombathely, Hungary",
    "ans": [
-    "tip",
-    "tips",
-    "box",
-    "pot",
-    "container",
-    "bowl"
+    "dog",
+    "dogs",
+    "hound",
+    "puppy"
    ],
-   "alt": [],
-   "place": "Saavedra, Buenos Aires, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTDdfSmZpcWFRTWF1Zkg2Rmozc3V1SlZDcHo1dlBuYy04emtNaXlGZUttMjI2YWViVmFCRVdJMjlCTzR3b3JiY3RlQVZkTmhnM2Y3RklOZjhWazFkNVpfUGdEa1RrSkV1eWpBOUt6Z3Z6ZFFZc2oyaW5ZM1VZTThiaHA4eW9oTHBma2xfelY0VC13Zml4dTZ3NVdicnZrMVlZUkNEd1RTbFppMEM0cy1oV2tuZ1ViUUZIaWMtdUpFcXVfMmZkTURRVnNpRG7SAdIBQVVfeXFMT1c5UVk1ZFc0RnVqaGQ2ZzlYVDE4MlVwaWZWeVNyZ0VmWTFoLUNmQk5iZ0k1Q1hJSVhIa3JBMHkzTzBOMGtXRnEwdUdtVnBQeXhidEpWX2dPZXh2YnUtTWpVMFFHY28zREhPVGowX1JCMGtIR3hObUszaDNWM2c5WVczOWw3YzJaQ3RkZGxEMnJ2REJCSDM0RXFDWnNNWDBhazJBMWFxN1BpeUZCOE02QmhhUUhkOVEwX0ltUGNiMl9mbk5zOXNvc25Ma2x3UVlyR1VB?oc=5",
-   "published": "2026-10-21",
-   "vec": "JO4DCxwF/g4j2OvoMCPiCQLu0fbr5xsWBpMDTw25f+4KIwf94fYZ+QZKFQTu6DYDIOc="
+   "alt": [
+    "cat",
+    "wolf",
+    "fox"
+   ],
+   "place": "Szombathely, Hungary",
+   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWtQQ21neUlWSU5ZWkZqeDZPd2hmcWhWWkltZ3V3Skk1T051VkdMOEdjMnZRekNfRnM1dVI2MHFGYkJ0cV80X18yM2I3QXI0d0dBbDA1LUNpRGZMbFlrWVFCRGZkNjVWVi1na05OZTU0Y041MkZMcnEtcTJKNDJMWWRIb2ZwbWoxQjQ1OG52aUJaZWpuUk1vMkY0c3pEamZvRnoxOGx6ejJxNE13cUVNZ0lnNklZZ9IBuwFBVV95cUxOSEtBdFJ1WFNJRTlJQ2ZnaFktd3A2THh2aWVjOTdUdnZHeE1pNWowd3V3VTk2Ql9fWEw4ZHZqV3hSX0taMjF2VDdnTXJxbVF6Q21sS2lFVDRsTjZJVFByZVRfNXdFRTQ3eHBQeGVKOWQxWllWczVZQ1hHZGp2Y2Q4VlcxMW53ZlpRSmI5blpLZ3V2dzBFRE9OcE5VWXU1Z20wNXBlWkJIWVVKT19qcDBwUGcwSDd5MjJRWlVV?oc=5",
+   "published": "2026-11-23"
   }
  ],
  "politics": [
