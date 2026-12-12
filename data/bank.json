@@ -111,28 +111,6 @@
    "daily_only": true
   },
   {
-   "id": 71,
-   "h": "Owl blamed for a dozen attacks on people's heads is finally captured in {}",
-   "place": "Brookline, Massachusetts",
-   "geocode": "Brookline, Massachusetts, USA",
-   "lat": 42.332918,
-   "lng": -71.1187829,
-   "country": "United States",
-   "cc": "US",
-   "hint": "birthplace of President John F. Kennedy",
-   "clue": "Mass. animal control = New England",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "animals",
-   "src": "https://www.upi.com/Odd_News/2026/12/10/brookline-owl-attacks-captured/2481796925774/",
-   "published": "2026-12-10",
-   "banked": "2026-12-10",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
    "id": 72,
    "h": "Police find a diaper-wearing spider monkey hanging around town in {}",
    "place": "Albert Lea, Minnesota",
