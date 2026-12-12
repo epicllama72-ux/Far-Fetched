@@ -27,7 +27,7 @@
   {
    "real": false,
    "h": "Stargazing contest in {} is won by a postman who counted 21,406 naked-eye stars in one night",
-   "tell": "The unaided eye sees only a few thousand stars in the whole sky, and far fewer at one time."
+   "tell": "The unaided eye sees only a few thousand stars in the whole sky, never 21,406 at once."
   },
   {
    "real": true,
@@ -71,26 +71,20 @@
  "blank": [
   {
    "real": true,
-   "h2": "Lawmaker walks to the state assembly in Bhopal, Madhya Pradesh after thieves steal the [] he had just finished paying off",
+   "h2": "[] blamed for a dozen attacks on people's heads is finally captured in Brookline, Massachusetts",
    "ans": [
-    "scooty",
-    "scooter",
-    "moped",
-    "scooters",
-    "bike",
-    "motorbike",
-    "vespa"
+    "owl",
+    "owls"
    ],
    "alt": [
-    "motorcycle",
-    "car",
-    "bicycle",
-    "cycle"
+    "bird",
+    "hawk",
+    "eagle",
+    "raptor"
    ],
-   "place": "Bhopal, Madhya Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGNocGV2aTFxNGw5SzRtbGlPNGU3OEVCMG1TUFdMc25BOVRMU1dYZXdxakhFeTlMWEhaUDZHTllYeGhkMWVyVXNxcllGOFVwTmZOak1UVW9qXzc5bHRaQUtHYVV1UDZOX1BsQ2JKVW5zaG0xUGlZSkZzc01hSDg4TnNReGVlVEhmY09DUHVza09TaENSVjh3ZGM5dzhTSlRuQ0kwZFR2LU1WX0c5b09XWENZYlVSZTN0UWR3Y9IBwgFBVV95cUxPWHQzVklvbkhZMGpONWJJYUZtX3RGVjV0Vy1SWHYxR2R0Z1V2T2ZTTWo5dFhuWTUxUVdOcE5qOHZsempFbHZ4OVZVUnJ1ZDRVTlg2bUhNZnFEazFfbHB5SjFLVll5Q0tZa2dGNk94NkhHUkVDY242dFpyQmFKV0x1NE1Qcy1heG5uSDItYXg0ZUNsNjRmc29CMEhVZktrRE9UcjRDWThyUkdpUndWWlZQMlZLTVZ1d2FkdGVjS1NZeVd5Zw?oc=5",
-   "published": "2026-12-07",
-   "vec": "AfIzK+MhKAEb7ezzsvQe28l/CIkn7vQK/K/dHBYM6e3gMw3wERXvK/gYwRwzqfW58B8="
+   "place": "Brookline, Massachusetts",
+   "src": "https://www.upi.com/Odd_News/2026/12/10/brookline-owl-attacks-captured/2481796925774/",
+   "published": "2026-12-10"
   },
   {
    "real": true,
@@ -115,10 +109,15 @@
    "ans": [
     "blindness",
     "blind",
-    "deafness",
     "sightlessness"
    ],
-   "alt": [],
+   "alt": [
+    "deafness",
+    "paralysis",
+    "disability",
+    "illness",
+    "dementia"
+   ],
    "place": "St Gallen, Switzerland",
    "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1hoQ05NUFd6NFVxTWd0RVh6TVNFQmkwY0t0dHBwbUpOOFBoMG54b091eWFCc0pwV0FrbHNPNWpiT25xc0wyVTJ0blpWLXoxY0ZGeFJKQTBlLVk3RVF2cHQwSWl1aHM1RHZvOVZBV25IWEstUHJ6WjN1MDVVdVhhcWotV2VnalhabXJuMUhqVWJOQklMTnNXbWEwb0h5RUlWUU5lUS1qWjFRZVM3M0t1dHI5TXhQNEdoNlVzZtIBwgFBVV95cUxQNm9zZ0d5cklGYVFNR0hPZEVOTXNQUTREamtDQ0NaMWE0U1A2WTFvX2NnTlBnMDZQNTZKSnEtaUgycWJlZWtUZURQNFBoYk5XaFp2MFJLMzYwNkRxRzlEVEdGMGVNREJ2bTNYTGROMElsTFhIMkRfYUE0MTRRd09kMmZZaHY1UlNGbkJZLVc2WWc2b3hkUm9iVkRFZHFHZ3Q1Vl9HS1JVZFdJV1NOcnhZQjRFRU5CMnY0U28wUnRfNUpOZw?oc=5",
    "published": "2026-10-25",
