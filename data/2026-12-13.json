@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-12T06:47:29+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Customer at a state-owned bank in {} finds a man's feet poking out of the ATM; he broke in and got stuck",
+   "hint": "an Art Deco planned city in the land of Christ the Redeemer",
+   "lat": -16.6433,
+   "lng": -49.2656,
+   "place": "Goiânia, Brazil",
+   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNFhuanJFY1I1bHhzaTB3VDhRTXBpWGtlUi1iR1BlSjQ5Z1BleUZiZV9MMUVjQlc1MG5xSnQ1aXdFR1FsYkNESzRNSUFrUWxJR1Y2cTJRNV9OX3JSekJlRlQwdnl4ZG9iWGZXRDlyWWk2YmFseFU1cDAtdVlNLXFUQ2Y0bGh1eGJXX2JOUTBVNndfVVptWTJrNGNvaHQ3T09PRFRMdnNsbkdKM3dPVWVXV2RBYkVZb3V3WkhtRGpyd1J4Rkdob3pqR0NUZUxkSzZTaXZqSS1teDh0b1h1X2U0Um0ta2N0anc?oc=5",
+   "published": "2026-12-11",
+   "clue": "military police + state-owned bank + Portuguese = Brazil"
+  },
+  {
+   "real": true,
+   "h": "Man who says an animal chased him lowers himself into a home's chimney in {} and is wedged for hours",
+   "hint": "home of Apple's and Google's headquarters",
+   "lat": 37.2333,
+   "lng": -121.6846,
+   "place": "Santa Clara County, California",
+   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdEhlRWZlS2l3UDdLU0ZlWUJTOEl1TEttNERIS2l0LWhQM013Y2xuTENnUFJPVmZCdlFtOHByOUxkenhZVEZkdU9qNHFaRlgtZTh5SVJtbWtDbkpyQ1BsUDRUdjBxWEQ1NV9XR1hwclV4cjZ0NEIxT0gwWktWXzJ4YkJKbWJVWEhfZXhobllWeTRMZ0pUZWJNQjBPSW85d0t1VXZjMzBSM3hURXF0bF9KVDFrejhOX3ZpQ1NEY3M4WHJ5QUZidlZDTHloX0s?oc=5",
+   "published": "2026-12-11",
+   "clue": "sheriff's deputies + chimney 'Bad Santa' = US county"
+  },
+  {
+   "real": false,
+   "h": "Stargazing contest in {} is won by a postman who counted 21,406 naked-eye stars in one night",
+   "tell": "The unaided eye sees only a few thousand stars in the whole sky, and far fewer at one time."
+  },
+  {
+   "real": true,
+   "h": "Lawmaker from the ruling party walks to the state assembly in {} after his scooter is stolen",
+   "hint": "the city of the 1984 Union Carbide gas disaster",
+   "lat": 23.2585,
+   "lng": 77.402,
+   "place": "Bhopal, Madhya Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDNRY09xdUVDNUNCcGVHSDlaN0JGZHV2NnhaanJNWDFGRXBnbEU4REdDbWl2R3dMbDhWSUU2VXhCYWg0VGNpYVNpZFBQRlVNZ0czcGlLVC00dTZzeUMyNk4wUFk3TzM3MExQb2dMejdWT1FKclBDVWVUSUdJZ2NEUC1jb0tMbkg1OGFTUl9UUUpmS1lhRVF0b0g2OUl1YnNzNWllZDVfRQ?oc=5",
+   "published": "2026-12-07",
+   "clue": "MLA + state assembly + scooty = India; Sanchi stupas = central India"
+  },
+  {
+   "real": true,
+   "h": "Referee at a fourth-tier match in {} thinks nobody is watching and restarts play by passing the ball himself",
+   "hint": "a Transylvanian village in the land of Count Dracula",
+   "lat": 47.0677,
+   "lng": 23.9202,
+   "place": "Mintiu Gherlii, Cluj County, Romania",
+   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZHZRc0YzR3haQVVySFN1SmlNaXpGMkRkZ3JEVlF0V0t3WG9UWFVjNWlPZmI1Njd1VDVjY05FQVVoOVRrXzZtbUw5QmpwWEU4eXROa1hfcEI4Y0N3ZFZRS1B4cktFd25UaFNSallZaXQybDl5S0VLVWdPbmJQc3BSeng0bWdzVXJUYjFRWjM4TndNQ3NyYk1EWG5TX045SXdkNjNJWEJjRUQwNENMNWNmM1BqSGdDOWtpSE9KMVRSUk5Ob0pJdXk1MkczWmhNOTRHcEJ1X0pqUjExUGtXTDVjem5xY0s1dVdTNjJ0WFIwR29heU0?oc=5",
+   "published": "2026-11-08",
+   "clue": "fourth-tier football + Transylvania hint = Eastern Europe"
+  },
+  {
+   "real": false,
+   "h": "Best man's hair turns white overnight after he drops both wedding rings down a drain in {}",
+   "tell": "Hair already grown cannot change colour overnight, because its pigment is fixed at the root."
+  },
+  {
+   "real": true,
+   "h": "Indian man nabbed in an illegal loan sting in {} speaks fluent local language, then claims he knows none",
+   "hint": "home of Koh Samet island and famed fish sauce",
+   "lat": 12.7082,
+   "lng": 101.7038,
+   "place": "Rayong, Thailand",
+   "src": "https://thethaiger.com/news/eastern-thailand/indian-man-held-illegal-loans-rayong-sting",
+   "published": "2026-12-12",
+   "clue": "police sting + moneylending + a language claim = Southeast Asia"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Lawmaker walks to the state assembly in Bhopal, Madhya Pradesh after thieves steal the [] he had just finished paying off",
+   "ans": [
+    "scooty",
+    "scooter",
+    "moped",
+    "scooters",
+    "bike",
+    "motorbike",
+    "vespa"
+   ],
+   "alt": [
+    "motorcycle",
+    "car",
+    "bicycle",
+    "cycle"
+   ],
+   "place": "Bhopal, Madhya Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGNocGV2aTFxNGw5SzRtbGlPNGU3OEVCMG1TUFdMc25BOVRMU1dYZXdxakhFeTlMWEhaUDZHTllYeGhkMWVyVXNxcllGOFVwTmZOak1UVW9qXzc5bHRaQUtHYVV1UDZOX1BsQ2JKVW5zaG0xUGlZSkZzc01hSDg4TnNReGVlVEhmY09DUHVza09TaENSVjh3ZGM5dzhTSlRuQ0kwZFR2LU1WX0c5b09XWENZYlVSZTN0UWR3Y9IBwgFBVV95cUxPWHQzVklvbkhZMGpONWJJYUZtX3RGVjV0Vy1SWHYxR2R0Z1V2T2ZTTWo5dFhuWTUxUVdOcE5qOHZsempFbHZ4OVZVUnJ1ZDRVTlg2bUhNZnFEazFfbHB5SjFLVll5Q0tZa2dGNk94NkhHUkVDY242dFpyQmFKV0x1NE1Qcy1heG5uSDItYXg0ZUNsNjRmc29CMEhVZktrRE9UcjRDWThyUkdpUndWWlZQMlZLTVZ1d2FkdGVjS1NZeVd5Zw?oc=5",
+   "published": "2026-12-07",
+   "vec": "AfIzK+MhKAEb7ezzsvQe28l/CIkn7vQK/K/dHBYM6e3gMw3wERXvK/gYwRwzqfW58B8="
+  },
+  {
+   "real": true,
+   "h2": "Badajoz, Spain: WhatsApp group where members only send voice notes imitating [] hits 930 members",
+   "ans": [
+    "motorbikes",
+    "motorbike",
+    "motorcycles",
+    "bikes",
+    "motorcycle",
+    "motor"
+   ],
+   "alt": [],
+   "place": "Badajoz, Spain",
+   "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlVUaGNvQ1JqQ2d5SFRQWGo5ZXRIc1lhVHhKZEVTQ2E2Wk9XWVBta0dyUF85WG9hNDVQdTBzZ2Q4eXNqaUx6cDVWdklHMk5sSUNKUGpOSjhmN2hVMlJzZVdFZ1hvV0diQkdrMTZUcm5MQ0pvZHFYcTVDZHhaMTc4Qy13QmRnRDRMSkZLV3hWRjlDT3gtVGlpTFFlU1JXakNHWVlBQ2V3SEs0NUozQUJTeTh5eUwzbmZmS2hZSVBLM19lZEJ4?oc=5",
+   "published": "2026-10-10",
+   "vec": "DIt459Lk4a79AQWc5dMJ2stt8oEhEfMdJwMA+CXZHFvzMEY1/w6oZOQTHepOsuKpQJU="
+  },
+  {
+   "real": true,
+   "h2": "Man in St Gallen, Switzerland fakes [] for nearly 10 years, collects 617,000 euros in benefits",
+   "ans": [
+    "blindness",
+    "blind",
+    "deafness",
+    "sightlessness"
+   ],
+   "alt": [],
+   "place": "St Gallen, Switzerland",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1hoQ05NUFd6NFVxTWd0RVh6TVNFQmkwY0t0dHBwbUpOOFBoMG54b091eWFCc0pwV0FrbHNPNWpiT25xc0wyVTJ0blpWLXoxY0ZGeFJKQTBlLVk3RVF2cHQwSWl1aHM1RHZvOVZBV25IWEstUHJ6WjN1MDVVdVhhcWotV2VnalhabXJuMUhqVWJOQklMTnNXbWEwb0h5RUlWUU5lUS1qWjFRZVM3M0t1dHI5TXhQNEdoNlVzZtIBwgFBVV95cUxQNm9zZ0d5cklGYVFNR0hPZEVOTXNQUTREamtDQ0NaMWE0U1A2WTFvX2NnTlBnMDZQNTZKSnEtaUgycWJlZWtUZURQNFBoYk5XaFp2MFJLMzYwNkRxRzlEVEdGMGVNREJ2bTNYTGROMElsTFhIMkRfYUE0MTRRd09kMmZZaHY1UlNGbkJZLVc2WWc2b3hkUm9iVkRFZHFHZ3Q1Vl9HS1JVZFdJV1NOcnhZQjRFRU5CMnY0U28wUnRfNUpOZw?oc=5",
+   "published": "2026-10-25",
+   "vec": "Kir7/YF2XvVWNBD0KMj86fHvAv6JHA25TAK56xgXSCzdyLISMtQ+8OIE/iMD+BHTIvU="
+  },
+  {
+   "real": true,
+   "h2": "Ginger [] boards the 8.08pm train at a station in Braintree, Essex, and turns up alone 59 km away at a London terminus",
+   "ans": [
+    "cat",
+    "cats",
+    "tomcat",
+    "kitty",
+    "puss",
+    "pussy"
+   ],
+   "alt": [
+    "kitten",
+    "dog",
+    "pet",
+    "tabby",
+    "puppy"
+   ],
+   "place": "Braintree, Essex, England",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDNvdzJoSUgtNXZCYXA3ZS1rOTRybmJ0WWJ3NVFzWXJ4LWpWZ1hMbWtBeGhrTDRzUEV0VzgwaTMtZi00UkhEMkFhV2pKSHhEOHVvTWQ1ZmE1TG9RRDZmcHVhdmJ6Ym9IRGlPVFVPckZQeVBUMzdEUXlxSjBrdXFiT1Z4NmdjVFJWQllpU1hXQW0yNkE?oc=5",
+   "published": "2026-11-25",
+   "vec": "KNTQ/xQwxMM47x5EUCIiGPk2juzKEyAnNpmaIAm7fxDpSuwdDdkeq/cr2j1R5yWQPxU="
+  },
+  {
+   "real": true,
+   "h2": "Man is caught outside a house in Bodrum, Turkey wearing one pair of a stranger's [] and carrying a second pair",
+   "ans": [
+    "shoes",
+    "shoe",
+    "sneakers",
+    "trainers",
+    "footwear",
+    "boots",
+    "sandals",
+    "slippers"
+   ],
+   "alt": [
+    "socks",
+    "flipflops"
+   ],
+   "place": "Bodrum, Muğla, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3FaM3pUa3pyT1VCTUt1S3gxQzlmRFBYa3BHWldPOXlUZEJxUm5ENHd4TkNIcFFtUEdTT3lmT01lV19zN2xPYTdCaURCQmlCYVB0SG9TZHlVRGttcnhrdk9HRnNRaHJiZU9LQ21SSEhGVUQ4TjJCRTl4U1JrMURlWTVlVGlsajlxZWNxMGtNWnNSYktIOHA4VllqRzRCTUd1YU9DbEJkeVE3WXIycklsY2dVcC1Ed05sM1duTk9qY2J5TzFYb040OA?oc=5",
+   "published": "2026-12-06",
+   "vec": "uQ327A8H1pkZ5xYFz/A2NM0zHIH9Puzd2a/PXTqacEz3ShRCFT/p9REYMh5HzO+t794="
+  }
+ ]
+}

@@ -1,236 +1,173 @@
 {
- "date": "2026-12-12",
- "generated": "2026-12-11T06:49:24+00:00",
+ "date": "2026-12-13",
+ "generated": "2026-12-12T06:47:29+00:00",
  "call": [
   {
    "real": true,
-   "h": "Wife recruits gamers to kill her husband's World of Warcraft character so he will finally go to bed in {}",
-   "hint": "home of Shenzhen's tech giants and Cantonese dim sum",
-   "lat": 23.1358,
-   "lng": 113.1983,
-   "place": "Guangdong",
-   "src": "https://metro.co.uk/2026/12/03/woman-asked-gamers-kill-husbands-world-warcraft-character-go-bed-29834671/",
-   "published": "2026-12-03",
-   "clue": "WoW husband up till 4am = China"
+   "h": "Customer at a state-owned bank in {} finds a man's feet poking out of the ATM; he broke in and got stuck",
+   "hint": "an Art Deco planned city in the land of Christ the Redeemer",
+   "lat": -16.6433,
+   "lng": -49.2656,
+   "place": "Goiânia, Brazil",
+   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNFhuanJFY1I1bHhzaTB3VDhRTXBpWGtlUi1iR1BlSjQ5Z1BleUZiZV9MMUVjQlc1MG5xSnQ1aXdFR1FsYkNESzRNSUFrUWxJR1Y2cTJRNV9OX3JSekJlRlQwdnl4ZG9iWGZXRDlyWWk2YmFseFU1cDAtdVlNLXFUQ2Y0bGh1eGJXX2JOUTBVNndfVVptWTJrNGNvaHQ3T09PRFRMdnNsbkdKM3dPVWVXV2RBYkVZb3V3WkhtRGpyd1J4Rkdob3pqR0NUZUxkSzZTaXZqSS1teDh0b1h1X2U0Um0ta2N0anc?oc=5",
+   "published": "2026-12-11",
+   "clue": "military police + state-owned bank + Portuguese = Brazil"
   },
   {
    "real": true,
-   "h": "Squirrels are blamed for stealing the bulbs from a Christmas lights festival in {}",
-   "hint": "a city that shares its name with a town in Lanarkshire",
-   "lat": 51.286,
-   "lng": -114.0106,
-   "place": "Airdrie, Alberta",
-   "src": "https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/",
-   "published": "2026-12-09",
-   "clue": "Alberta named in the story"
+   "h": "Man who says an animal chased him lowers himself into a home's chimney in {} and is wedged for hours",
+   "hint": "home of Apple's and Google's headquarters",
+   "lat": 37.2333,
+   "lng": -121.6846,
+   "place": "Santa Clara County, California",
+   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdEhlRWZlS2l3UDdLU0ZlWUJTOEl1TEttNERIS2l0LWhQM013Y2xuTENnUFJPVmZCdlFtOHByOUxkenhZVEZkdU9qNHFaRlgtZTh5SVJtbWtDbkpyQ1BsUDRUdjBxWEQ1NV9XR1hwclV4cjZ0NEIxT0gwWktWXzJ4YkJKbWJVWEhfZXhobllWeTRMZ0pUZWJNQjBPSW85d0t1VXZjMzBSM3hURXF0bF9KVDFrejhOX3ZpQ1NEY3M4WHJ5QUZidlZDTHloX0s?oc=5",
+   "published": "2026-12-11",
+   "clue": "sheriff's deputies + chimney 'Bad Santa' = US county"
   },
   {
    "real": false,
-   "h": "Brewer in {} seals 1,184 casks of stout to open when Halley's Comet returns in 2040",
-   "tell": "Halley's Comet next returns in 2061, not 2040; it was last seen in 1986."
+   "h": "Stargazing contest in {} is won by a postman who counted 21,406 naked-eye stars in one night",
+   "tell": "The unaided eye sees only a few thousand stars in the whole sky, and far fewer at one time."
   },
   {
    "real": true,
-   "h": "Hotel spa in {} has a Soviet-themed relaxation room, with a giant painting of Lenin meeting Stalin",
-   "hint": "a coastal fortress town in the land of IKEA, ABBA and Volvo",
-   "lat": 57.1057,
-   "lng": 12.2503,
-   "place": "Varberg, Sweden",
-   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYUR1bmJ5MnhEVXdoOTV6TTRkRnVPVklrM2RjV0lVeGhBUEZzVmxyYVg5QUlFYi1DdE8wMFFHZVpYTFFURm1veFZfLVYtSFY3bGQ5aUhQRmhjUHh4blpUMU1RWUQ2bjRnOXRGOGJnMHdjMm51OWNwMVZDZ04zOE12SGhqRHVuUXlkT1J4UjlhUFpkN0U?oc=5",
-   "published": "2026-12-02",
-   "clue": "Lenin spa + seaside town = Nordic coast, IKEA and ABBA land"
+   "h": "Lawmaker from the ruling party walks to the state assembly in {} after his scooter is stolen",
+   "hint": "the city of the 1984 Union Carbide gas disaster",
+   "lat": 23.2585,
+   "lng": 77.402,
+   "place": "Bhopal, Madhya Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDNRY09xdUVDNUNCcGVHSDlaN0JGZHV2NnhaanJNWDFGRXBnbEU4REdDbWl2R3dMbDhWSUU2VXhCYWg0VGNpYVNpZFBQRlVNZ0czcGlLVC00dTZzeUMyNk4wUFk3TzM3MExQb2dMejdWT1FKclBDVWVUSUdJZ2NEUC1jb0tMbkg1OGFTUl9UUUpmS1lhRVF0b0g2OUl1YnNzNWllZDVfRQ?oc=5",
+   "published": "2026-12-07",
+   "clue": "MLA + state assembly + scooty = India; Sanchi stupas = central India"
   },
   {
    "real": true,
-   "h": "Group sets off fireworks outside a hotel in {} to keep one football team awake, but wakes another team",
-   "hint": "a riverside capital whose Teatro Colon opera house is among the world's finest",
-   "lat": -34.6096,
-   "lng": -58.3888,
-   "place": "Buenos Aires, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSzI3VzZCQjRrSk9QWlNZRFRRak1PTG5nTWRLamtxTEVGUGlxVjVTaUNsVDI1OFdSeWJKRDRraFo1cndPUGRreFlOaXBlNVRBQWl4ektrLVlBS2F2c2F6ZXYzbndJTldxcHVKLUtZSWVteG9pNkJDcmI3eUVBbnZEMURXS0lZYi1raU9XWlVzU3hqWVRhUmtBVmFmMTRHTXV6ZS1zaUdtYmFNTlZaeV8zLThSWER5YTMtT3VYYlIyUTVqbjFIRTlGWEpEZTgwcUJMNmVMMm1OYmU1V2FVZ1Bzc2o5OFhxYy16WFdsaDZVcFFWMjFGaDlZQ1dTdnRhdG_SAYQCQVVfeXFMUHR5NGJNYmJPbjJuMnRHelFFamhDS3RuWWxVSE5xb0FGZ3dsVTVZNFdzQ0ktci1CRUJsQ1JrRTFsNjBnSXJzSm9OM2puTW40SGVwLWc5OWJ0MG1BSXZleThRdy1GZWFneGdCUXY1RXJFWk1vODcxanN2bE5RU29BMDBoUUtBQWFJUXY1Qy1mZWxEV2Q2cFpGVFU0MkpmNEUxb0ZJVkd6ZnZDcFpjNjV1OUFnbXNWa1RiMS1FSHhyQVUyVjh4VmxHTXMySU54cmdGcGd3bHBPdlFwekstVEFiWDFwUVFpUUgxRF9kcDhOOW02T0Q1UkQxUzJGQUNMTFBZM0U1TE4?oc=5",
-   "published": "2026-12-06",
-   "clue": "football rivalry + hotel prank = tango capital; clubs River and Independiente"
+   "h": "Referee at a fourth-tier match in {} thinks nobody is watching and restarts play by passing the ball himself",
+   "hint": "a Transylvanian village in the land of Count Dracula",
+   "lat": 47.0677,
+   "lng": 23.9202,
+   "place": "Mintiu Gherlii, Cluj County, Romania",
+   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZHZRc0YzR3haQVVySFN1SmlNaXpGMkRkZ3JEVlF0V0t3WG9UWFVjNWlPZmI1Njd1VDVjY05FQVVoOVRrXzZtbUw5QmpwWEU4eXROa1hfcEI4Y0N3ZFZRS1B4cktFd25UaFNSallZaXQybDl5S0VLVWdPbmJQc3BSeng0bWdzVXJUYjFRWjM4TndNQ3NyYk1EWG5TX045SXdkNjNJWEJjRUQwNENMNWNmM1BqSGdDOWtpSE9KMVRSUk5Ob0pJdXk1MkczWmhNOTRHcEJ1X0pqUjExUGtXTDVjem5xY0s1dVdTNjJ0WFIwR29heU0?oc=5",
+   "published": "2026-11-08",
+   "clue": "fourth-tier football + Transylvania hint = Eastern Europe"
   },
   {
    "real": false,
-   "h": "Grandmother in {} sells her neighbours 2.3 kilograms of saffron grown from 85 balcony crocuses",
-   "tell": "Each crocus yields only a few stigmas, so 85 flowers give under a gram, not 2.3 kilograms."
+   "h": "Best man's hair turns white overnight after he drops both wedding rings down a drain in {}",
+   "tell": "Hair already grown cannot change colour overnight, because its pigment is fixed at the root."
   },
   {
    "real": true,
-   "h": "Viral video reveals you can book a whole metro train for a party in {}",
-   "hint": "the city where the Supertech Twin Towers were demolished",
-   "lat": 28.5706,
-   "lng": 77.3272,
-   "place": "Noida, India",
-   "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMDByYWtNMUJ3anI5dTAwU3BQU3R2cjBrWmN1QVQ4TW05UVNnMkVCS0dnUkNDb0VZQ1l0WHVCWDNHYlZhczBiS1FRRUJ3cUNnVFV6SEo1WUxSS0J3MFBtc1FjNllKZl95eXhwQnhKLU9zWXNqUWdFcEcwRE50R3h3dGthU01GampJcmd2SGxFSW5hdW03eVlwb0REV1hjYzY5cURzTW9B0gGuAUFVX3lxTE1hU3ZYUFhTcXdlZENPYXJ5WDFoNXo5N3p1VlZXaWRNam1kcHhsQk8tTXZjVVlZX3ZWNnpja05IY0FLaENFb0liUTBXWm9Cam1BbXN1RlFwVU5nV2xxb1NvM1E5dWZLRnRiUkRlNEVaaXBxb3JRN1dnSmtnaGNnX09xbllfSlBzb3ZwUkY3aUJTTGlEVjRqSkxQTWdCYmZjUDdLUmEybkUza0x3ODBBdw?oc=5",
-   "published": "2026-12-09",
-   "clue": "metro party hire = big South Asian satellite city"
+   "h": "Indian man nabbed in an illegal loan sting in {} speaks fluent local language, then claims he knows none",
+   "hint": "home of Koh Samet island and famed fish sauce",
+   "lat": 12.7082,
+   "lng": 101.7038,
+   "place": "Rayong, Thailand",
+   "src": "https://thethaiger.com/news/eastern-thailand/indian-man-held-illegal-loans-rayong-sting",
+   "published": "2026-12-12",
+   "clue": "police sting + moneylending + a language claim = Southeast Asia"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Presidential hopeful asks the election commission in Juba, South Sudan to accept [] instead of cash for his nomination fee",
+   "h2": "Lawmaker walks to the state assembly in Bhopal, Madhya Pradesh after thieves steal the [] he had just finished paying off",
    "ans": [
-    "cows",
-    "cow",
-    "cattle",
-    "livestock",
-    "goats",
-    "sheep",
-    "oxen",
-    "bulls"
+    "scooty",
+    "scooter",
+    "moped",
+    "scooters",
+    "bike",
+    "motorbike",
+    "vespa"
    ],
    "alt": [
-    "camels"
-   ],
-   "place": "Juba, South Sudan",
-   "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGIwdXFsaGRfOWMzQ1FMcm8zb0Jsamwyb0xNek1IamoyWGtFeHRJY3hnSHBHTW95ZDZXYjFFVzRBOUduLVVEb1lub2pzVXdWdVBQRjJacVd0MG8tNS1PN054V3ViNUtmYmZKWTNrQWhhOF81WGJvT3c4WWQ0N2x2MDJQRjJyMVpUM3lDaEtqcUZDY1pkTjdsRndIMjRIdUlSb1AtZ3dZOF9xSzYwc29WRjJUVnZUUzhxazRpcjctUWo0aVUzR0hoU2ZsVU1xdkNy?oc=5",
-   "published": "2026-12-09",
-   "vec": "Kcz2lR5hqK1WASXaZrRIUTssywDu51QXLNv/Gh7DTDoEWgf4HyQVG87d/0x/99Px/M4="
-  },
-  {
-   "real": true,
-   "h2": "Husband in Uttar Pradesh, India, arranges his wife's wedding to her [], ending their 17-year marriage without a dispute",
-   "ans": [
-    "lover",
-    "boyfriend",
-    "paramour",
-    "sweetheart",
-    "partner",
-    "mistress",
-    "beau",
-    "fiance",
-    "fiancee"
-   ],
-   "alt": [
-    "friend",
-    "neighbour",
-    "cousin",
-    "colleague"
-   ],
-   "place": "Uttar Pradesh, India",
-   "src": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNX2hncjhWN1AwMWc1bmd5WEVqTWJwU3lod1g4QWRIWUZEVk40UGw4ejFtX1dBd091ZGhUeHlhQWZUQVZOOU1rMjNMbGVMMk15SlBpbGdWQTA4VUhNNDlDNEVVS0l4RGhoZDFYTVQxX1U2TDFfd3AxOXRSRnBkWkh5TV9FMk5LaGR6b01hamR4TlEwVlRwbmhqMjhKUnQ2aWQyRnhwdUM0VkdGR2p3aXF2NXB2NUhZZlNRRURMZDJDckx2YlowdzQwN3dYZHJWQks5LUNhVVh6WTFBSDE1d3BNQklCY3g5SGNteExYYkFGQ3Vua0lvZkNsNV9ZOWlKbHQ5Q0RHM0p5cEw2Z9IBjwJBVV95cUxPVXhyazFfZWMxVjNoN0JqX2hoMW0ySGFYbTFJblhUWTZDeTNQSEdOdFVROV9VWlB2SmZHRGcwRWljWmRjZHZWMFBkZUNpZ0t0Tmp6OFMwTWUwcnBJSzBoRmNTMkREb0UzUjFFWGtlaW1oNEkwM1kzZlcyWHNIZFZDeWJBVXdDMmtqVGtvYk1qam9PVFo0WUZWdHQxQ3VZRzExNE5xRzdrTGltbTRyZ3ZadDYxNFhyUWtDMmh1NEhFSEpJRWZ3RmNMWjd2OUttVy12OVBRRVlmVjJhSG4tN3E0VlVxQkRDOGlFMmNsMUZ4eEliRGdUTEw0WVFJNWRtZUk2U3QwV2toamlPdElMelBB?oc=5",
-   "published": "2026-10-18",
-   "vec": "JU7H4EFa3DnuRABfCRdZzO0r/Br7VfxaRIHS7TQPSuLjHgYN3PT7sC0Y4PxAzueRI/4="
-  },
-  {
-   "real": true,
-   "h2": "Mumbai, India: railway mulls opening staff-only local to commuters after employees lock [] doors during disruption",
-   "ans": [
-    "coach",
-    "coaches",
-    "carriage",
+    "motorcycle",
     "car",
-    "compartment"
+    "bicycle",
+    "cycle"
    ],
-   "alt": [
-    "train",
-    "cabin"
-   ],
-   "place": "Mumbai, India",
-   "src": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOTVdKRUZGd2xJUUNibC11eUE5QlktdTlmbXBZaFBCcTBxem9hQ1JNenpHQ3kxQVVybXNRTUdCQnhsLXJmcWkyR2VqbDRFb1g1eWR1MXFjQVZLU1phQkNGN0c4bjRmLWxtZDR5V2hiei03emMyYk1xc0RUVExFNVZZSzBkLUduUkN3dW5TWW5LNExPa2c3ZS0wUEZsWXIwQU9FT3ZzMlVzclZyT1d5Zk02d0dNMWkwNmFYTzJkbWhDUnQwWkUxdkVsUEw3TXFjT21YNjQ0RmZqai1WVFA4N2xkY3MycmdxWlhYY3N4Q1Rac0xUU0NLb0dqSld0VldLNHdiTEM2clphdmxnMVkwTlFiZFBzbV80ak83R1hzNzVGY2tOVGJhWHpGWXh2OUNscTBkcWpfdDctdHRvdkRrV2hMUzRXUUxUa0nSAcwCQVVfeXFMUFhfRU8tUEZ3VTNYOUZidWV1X3VmdUctY0wwR01vai1XSWpyUjl4cnkwampJdkFDYWZhaVpHbllKeG01NDFjZEprUHBuajlyVXNramhMMDBYQjdkTkw5TnZiRGl2MF9hWnlkSnc0bjB6dk93aG9mbmczdFFWLVdqSHRqTkltaE96YU15N0Rmd0Q2cFpmSG1EX2NUY3RLdF9WZ3p4eW9KTGNtNS1wM19kVmQyR3NSYjNFS0xsdVM2OE1Gc01KQXhuMkxEQU1fRzhxaFl3blFZNUFsRllCcGpWZlJsbU5jMzFpclRacnRlNTdGZXlLUkt4dGYxbjNWdDkzWl94WEsySFdsRVl4U3BYLWEySXVGSFprV2g0N1NhcTNWbDdQOWEzeDhMVnJKNHBRWExETUcwY1BSOU56MUo2QXdKSFFycW1ScjlSWE4?oc=5",
-   "published": "2026-10-27",
-   "vec": "uhvpD/HXnSOizj49pdZCCxMxyeiBDvH3EJ4VFebyZTj76hkmFjcm7fEg0PEhH/Y79Sw="
+   "place": "Bhopal, Madhya Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGNocGV2aTFxNGw5SzRtbGlPNGU3OEVCMG1TUFdMc25BOVRMU1dYZXdxakhFeTlMWEhaUDZHTllYeGhkMWVyVXNxcllGOFVwTmZOak1UVW9qXzc5bHRaQUtHYVV1UDZOX1BsQ2JKVW5zaG0xUGlZSkZzc01hSDg4TnNReGVlVEhmY09DUHVza09TaENSVjh3ZGM5dzhTSlRuQ0kwZFR2LU1WX0c5b09XWENZYlVSZTN0UWR3Y9IBwgFBVV95cUxPWHQzVklvbkhZMGpONWJJYUZtX3RGVjV0Vy1SWHYxR2R0Z1V2T2ZTTWo5dFhuWTUxUVdOcE5qOHZsempFbHZ4OVZVUnJ1ZDRVTlg2bUhNZnFEazFfbHB5SjFLVll5Q0tZa2dGNk94NkhHUkVDY242dFpyQmFKV0x1NE1Qcy1heG5uSDItYXg0ZUNsNjRmc29CMEhVZktrRE9UcjRDWThyUkdpUndWWlZQMlZLTVZ1d2FkdGVjS1NZeVd5Zw?oc=5",
+   "published": "2026-12-07",
+   "vec": "AfIzK+MhKAEb7ezzsvQe28l/CIkn7vQK/K/dHBYM6e3gMw3wERXvK/gYwRwzqfW58B8="
   },
   {
    "real": true,
-   "h2": "Texas: man pulls up to Burger King drive-thru in what looks like a []; garage holds Batmobile replica and KITT copy",
+   "h2": "Badajoz, Spain: WhatsApp group where members only send voice notes imitating [] hits 930 members",
    "ans": [
-    "tank",
-    "tanks",
-    "armored",
-    "vehicle",
-    "tanker"
+    "motorbikes",
+    "motorbike",
+    "motorcycles",
+    "bikes",
+    "motorcycle",
+    "motor"
    ],
-   "alt": [
-    "truck",
-    "jeep",
-    "humvee"
+   "alt": [],
+   "place": "Badajoz, Spain",
+   "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlVUaGNvQ1JqQ2d5SFRQWGo5ZXRIc1lhVHhKZEVTQ2E2Wk9XWVBta0dyUF85WG9hNDVQdTBzZ2Q4eXNqaUx6cDVWdklHMk5sSUNKUGpOSjhmN2hVMlJzZVdFZ1hvV0diQkdrMTZUcm5MQ0pvZHFYcTVDZHhaMTc4Qy13QmRnRDRMSkZLV3hWRjlDT3gtVGlpTFFlU1JXakNHWVlBQ2V3SEs0NUozQUJTeTh5eUwzbmZmS2hZSVBLM19lZEJ4?oc=5",
+   "published": "2026-10-10",
+   "vec": "DIt459Lk4a79AQWc5dMJ2stt8oEhEfMdJwMA+CXZHFvzMEY1/w6oZOQTHepOsuKpQJU="
+  },
+  {
+   "real": true,
+   "h2": "Man in St Gallen, Switzerland fakes [] for nearly 10 years, collects 617,000 euros in benefits",
+   "ans": [
+    "blindness",
+    "blind",
+    "deafness",
+    "sightlessness"
    ],
-   "place": "Texas, United States",
-   "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmN4OFUxVHFtQlpucmNnSjM0TkVqR25PYmg5MEkwVFZXak9BbjRTSTlYRS00RkNkUXJEMXYwNlpqLXZVRXZDY1c2S2hWalRBM2gwY2dhbGVXVzZRTDBPRlBrSjBRN0taeG9LamljLWJWaXpXc1huY0dXWmpHTEw2aHlxcC1iUVJMYzZpTktwbVJDdzB3Nm9uckxDMnczUmhLeVRCTTNOTlFyZ2VUaGc?oc=5",
+   "alt": [],
+   "place": "St Gallen, Switzerland",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1hoQ05NUFd6NFVxTWd0RVh6TVNFQmkwY0t0dHBwbUpOOFBoMG54b091eWFCc0pwV0FrbHNPNWpiT25xc0wyVTJ0blpWLXoxY0ZGeFJKQTBlLVk3RVF2cHQwSWl1aHM1RHZvOVZBV25IWEstUHJ6WjN1MDVVdVhhcWotV2VnalhabXJuMUhqVWJOQklMTnNXbWEwb0h5RUlWUU5lUS1qWjFRZVM3M0t1dHI5TXhQNEdoNlVzZtIBwgFBVV95cUxQNm9zZ0d5cklGYVFNR0hPZEVOTXNQUTREamtDQ0NaMWE0U1A2WTFvX2NnTlBnMDZQNTZKSnEtaUgycWJlZWtUZURQNFBoYk5XaFp2MFJLMzYwNkRxRzlEVEdGMGVNREJ2bTNYTGROMElsTFhIMkRfYUE0MTRRd09kMmZZaHY1UlNGbkJZLVc2WWc2b3hkUm9iVkRFZHFHZ3Q1Vl9HS1JVZFdJV1NOcnhZQjRFRU5CMnY0U28wUnRfNUpOZw?oc=5",
    "published": "2026-10-25",
-   "vec": "CfNKv/kD9ugSsArV6UCl/yZOq9se/QTP7qzXNx8qf9XqDPc3HAkmFy/eDNxDBf8TBQM="
+   "vec": "Kir7/YF2XvVWNBD0KMj86fHvAv6JHA25TAK56xgXSCzdyLISMtQ+8OIE/iMD+BHTIvU="
   },
   {
    "real": true,
-   "h2": "Builders find 208 Celtic silver coins and a brick with a Roman [] paw print at an electricity substation site in Szombathely, Hungary",
+   "h2": "Ginger [] boards the 8.08pm train at a station in Braintree, Essex, and turns up alone 59 km away at a London terminus",
    "ans": [
+    "cat",
+    "cats",
+    "tomcat",
+    "kitty",
+    "puss",
+    "pussy"
+   ],
+   "alt": [
+    "kitten",
     "dog",
-    "dogs",
-    "hound",
+    "pet",
+    "tabby",
     "puppy"
    ],
-   "alt": [
-    "cat",
-    "wolf",
-    "fox"
+   "place": "Braintree, Essex, England",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDNvdzJoSUgtNXZCYXA3ZS1rOTRybmJ0WWJ3NVFzWXJ4LWpWZ1hMbWtBeGhrTDRzUEV0VzgwaTMtZi00UkhEMkFhV2pKSHhEOHVvTWQ1ZmE1TG9RRDZmcHVhdmJ6Ym9IRGlPVFVPckZQeVBUMzdEUXlxSjBrdXFiT1Z4NmdjVFJWQllpU1hXQW0yNkE?oc=5",
+   "published": "2026-11-25",
+   "vec": "KNTQ/xQwxMM47x5EUCIiGPk2juzKEyAnNpmaIAm7fxDpSuwdDdkeq/cr2j1R5yWQPxU="
+  },
+  {
+   "real": true,
+   "h2": "Man is caught outside a house in Bodrum, Turkey wearing one pair of a stranger's [] and carrying a second pair",
+   "ans": [
+    "shoes",
+    "shoe",
+    "sneakers",
+    "trainers",
+    "footwear",
+    "boots",
+    "sandals",
+    "slippers"
    ],
-   "place": "Szombathely, Hungary",
-   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWtQQ21neUlWSU5ZWkZqeDZPd2hmcWhWWkltZ3V3Skk1T051VkdMOEdjMnZRekNfRnM1dVI2MHFGYkJ0cV80X18yM2I3QXI0d0dBbDA1LUNpRGZMbFlrWVFCRGZkNjVWVi1na05OZTU0Y041MkZMcnEtcTJKNDJMWWRIb2ZwbWoxQjQ1OG52aUJaZWpuUk1vMkY0c3pEamZvRnoxOGx6ejJxNE13cUVNZ0lnNklZZ9IBuwFBVV95cUxOSEtBdFJ1WFNJRTlJQ2ZnaFktd3A2THh2aWVjOTdUdnZHeE1pNWowd3V3VTk2Ql9fWEw4ZHZqV3hSX0taMjF2VDdnTXJxbVF6Q21sS2lFVDRsTjZJVFByZVRfNXdFRTQ3eHBQeGVKOWQxWllWczVZQ1hHZGp2Y2Q4VlcxMW53ZlpRSmI5blpLZ3V2dzBFRE9OcE5VWXU1Z20wNXBlWkJIWVVKT19qcDBwUGcwSDd5MjJRWlVV?oc=5",
-   "published": "2026-11-23"
-  }
- ],
- "politics": [
-  {
-   "real": true,
-   "h": "School committee race ends in a tie in {}, and a convention will pick the winner",
-   "hint": "",
-   "lat": 42.519,
-   "lng": -73.2278,
-   "place": "Lanesborough, Massachusetts",
-   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVY3bGlUSS1rdTJMQTVDczA2LU92YjNtSDJVOWxKaXFCWlZSQ3hpRFZ6SU5FcHAxOEExRTRReVZJTE02NHlIUmRvTnk2R2hscFlZbXJrUURacDJIOFRnaldaOC1vM2IyYzh5a0p1c085Q3dfb3Zvb2hrdTd3cTd2cHJ4VlBUSEgxMWhCYXpwNzdud0ZUNGRqdFRVNTNjekRCVHJlc0ZxQjVqWDVRSWZyaXpVRkU0V0tzbGRGLXdRZEZfM3huOGtxY3RodTNuLTYwZW1OaXpkQ3h3UQ?oc=5",
-   "published": "2026-11-17",
-   "clue": "school committee + town convention = New England; a Berkshire hills town",
-   "cat": "pol"
-  },
-  {
-   "real": true,
-   "h": "Mayor in {} takes on a quirky tradition of testing ale in the city's pubs",
-   "hint": "",
-   "lat": 51.8897,
-   "lng": 0.8995,
-   "place": "Colchester, Essex, England",
-   "src": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQkdqWGRZVUZKNmwwbXJnT3N2eVNPM1Jha2V3LXVaSjQtTUxWbjY3ZzRTZDN0dGVTb1hqMWZzaUd1Q0VlRmlmZUZucnVVeVBiTFpPLUF5dTZ5VGpoRUpiS1dzdXVNWVVfMEh1MHpZX09ObnRuc19yX04zQ2pXNG8?oc=5",
+   "alt": [
+    "socks",
+    "flipflops"
+   ],
+   "place": "Bodrum, Muğla, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3FaM3pUa3pyT1VCTUt1S3gxQzlmRFBYa3BHWldPOXlUZEJxUm5ENHd4TkNIcFFtUEdTT3lmT01lV19zN2xPYTdCaURCQmlCYVB0SG9TZHlVRGttcnhrdk9HRnNRaHJiZU9LQ21SSEhGVUQ4TjJCRTl4U1JrMURlWTVlVGlsajlxZWNxMGtNWnNSYktIOHA4VllqRzRCTUd1YU9DbEJkeVE3WXIycklsY2dVcC1Ed05sM1duTk9qY2J5TzFYb040OA?oc=5",
    "published": "2026-12-06",
-   "clue": "mayor + ale-testing tradition in pubs = the Roman town once called Camulodunum",
-   "cat": "pol"
-  },
-  {
-   "real": true,
-   "h": "Town board race in {} tied at 61 votes each is settled by drawing the high card",
-   "hint": "",
-   "lat": 40.43,
-   "lng": -116.5,
-   "place": "Crescent Valley, Eureka County, Nevada",
-   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOG04NWp0QmRRTFBTeVZGM21SN0JiR3FGNmYtU0lWZW1OTE5JYkFkRUNKMU1jNGk3dDFvRmgtczFlWkpUUlAzN2NBZ1Z6d2NoZU1fcjdwU2lxdFZqZl9kNXh0VGxHbUZabUlrVjN1WWZYRnA0Znh0d0FnZ1l3MlFnQndIQ24xY0dKSWQ2TDQyRkZucUM4cXlXaFpfMUNZX1N2Y0lLUXk5RTY?oc=5",
-   "published": "2026-12-04",
-   "clue": "town board + card draw for ties = a Great Basin gold-mining valley",
-   "cat": "pol"
-  },
-  {
-   "real": false,
-   "h": "Deputy mayor in {} is sworn in on a printed Bible dated 1311",
-   "cat": "pol"
-  },
-  {
-   "real": true,
-   "h": "Former chef in {} is sent a staggering 39-digit bill by the county council",
-   "hint": "",
-   "lat": 50.1552,
-   "lng": -5.0688,
-   "place": "Falmouth, Cornwall, England",
-   "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUdnb3FOMjVZMHZtZGtWUHVGekduSUd4dUpISVhMQUkxMlpGOTNfS0tnZUd5QTNuYktSQWhYTzA4cVg3Xzl5b2xFbXdxU1U2UmVFTDc3NVZKazB2NXlvR0N5d04yNzhnYW9BdUg0NmZUODBhbXJxWmtDZjlWT2hDWi0tSFFQbVdPSTVqS25acUpNY0lYd0Y4QUhTS2VBRHdwMHQxOENqdG5fNkNoM2pwQ3VpUQ?oc=5",
-   "published": "2026-12-06",
-   "clue": "county council + chef = a seaside port with Pendennis Castle in pasty country",
-   "cat": "pol"
-  },
-  {
-   "real": false,
-   "h": "Man in {} is jailed after filling in 4,371 postal ballots by hand in a single afternoon",
-   "cat": "pol"
+   "vec": "uQ327A8H1pkZ5xYFz/A2NM0zHIH9Puzd2a/PXTqacEz3ShRCFT/p9REYMh5HzO+t794="
   }
  ]
 }

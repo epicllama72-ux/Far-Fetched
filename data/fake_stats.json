@@ -682,7 +682,7 @@
    "i": 2,
    "h": "Barber in {} finds that 52 years of daily head-shaving made his hair grow back twice as thick",
    "tell": "Shaving does not change how thick or fast hair grows back.",
-   "n": 1682,
+   "n": 1685,
    "pct": 29.9
   },
   {
@@ -690,8 +690,24 @@
    "i": 5,
    "h": "Farmer in {} digs a horned Viking helmet with a 1,130-year-old bird's nest inside from his bog",
    "tell": "Vikings did not wear horned helmets; that image is a 19th-century stage myth.",
-   "n": 1682,
-   "pct": 47.3
+   "n": 1685,
+   "pct": 47.2
+  },
+  {
+   "day": "2026-12-11",
+   "i": 2,
+   "h": "Fisherman in {} is fined after landing a 43 kg tuna in a freshwater lake",
+   "tell": "Tuna are ocean fish; none live in a freshwater lake.",
+   "n": 1458,
+   "pct": 39.3
+  },
+  {
+   "day": "2026-12-11",
+   "i": 6,
+   "h": "Farmhands in {} douse a red-hot 4.3-kilo meteorite with buckets after it crashes into a barn",
+   "tell": "Meteorites land cold or barely warm; the fall's fireball heat burns off before impact.",
+   "n": 1458,
+   "pct": 25.0
   }
  ]
 }

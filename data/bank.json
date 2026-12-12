@@ -11,7 +11,7 @@
    "cc": "CO",
    "hint": "home of footballer Carlos 'El Pibe' Valderrama",
    "clue": "Caribbean beach + Spanish-language report = northern South America",
-   "clue_strength": 1,
+   "clue_strength": 2,
    "mappable": 3,
    "unbelievable": 3,
    "theme": "vehicle",
@@ -61,50 +61,6 @@
    "unbelievable": 2,
    "theme": "theft",
    "src": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcDJYS1JDR0sxblVNVjdmR2h0Y21pbzlDNm5zb19sX2QxVjgyeDdJUFJZOUwxYXRFckkzQ0lzZ2VwSk43SmNqdGYxdUZPVEVBaEdHN3ZIQVlGbjFrVTZzV2JBQndiVzVNcWxDSUtuUGQyeWdOSUpacndYb0ZIdGZjMnlubHpqZDc4WFU0V2FuYS1KWnctQ3d0TnNiSWZQdkt3M3czVll0d3JJM212d09CVzJ4SU1BWThWeWhqMjYxSlVqenBrN1dtOE80LVc4Z21KTzlPbk1qVjdHZ0JveXVYWTlreTc?oc=5",
-   "published": "2026-12-09",
-   "banked": "2026-12-10",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 66,
-   "h": "Police stop a man riding a stolen horse through the streets at 3am in {}",
-   "place": "Elche, Alicante",
-   "geocode": "Elche, Alicante, Spain",
-   "lat": 38.2653307,
-   "lng": -0.6988391,
-   "country": "Spain",
-   "cc": "ES",
-   "hint": "home of a UNESCO palm grove and a medieval mystery play",
-   "clue": "Spanish police report = Spain",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "theft",
-   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMDV3b2dORTJDc3NyLXRqb2dyUU9NWVdpNFBpXzVaVVBteVJ5ZlpBa0g4WFpVcUlKNHM2RU9wenNmR3ZaOW1CSkRTOUdxWVhLbWZLdU1Dbkc4Zkw1eVBQcDh2NHlOdnRPNUdBaE9BU1JIT0h2Zm1FMlFvUUVaVTVBUzhMYWV0c2NGcEVvV1pwbnhhN1ozaG5PTExEcEVSVmdkQkx1S3Njdm95VEVzVGZiRnRFajIzVTBLNjlfV3JPaVVlV242Qm5KWXlqNlY4LWc0MTBQMUFQekl3YmV4QXN4dENGaXlYbHotWVJNRURXY0pEX2c?oc=5",
-   "published": "2026-11-20",
-   "banked": "2026-12-10",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 67,
-   "h": "Presidential hopeful asks to pay his election nomination fee in cattle in {}",
-   "place": "Juba, South Sudan",
-   "geocode": "Juba, South Sudan",
-   "lat": 4.8459246,
-   "lng": 31.5959173,
-   "country": "South Sudan",
-   "cc": "SS",
-   "hint": "the youngest country on Earth, independent only since 2011",
-   "clue": "cattle for fee = East Africa",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 2,
-   "unbelievable": 3,
-   "theme": "politics",
-   "src": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBYSXNFdlRFWW1sUTlTY28xWlYwaHlCWml3VkFqdlVEcDVERHU3LUpralNOQWJ5a1hkNXdzZHRNOUdlamd0?oc=5",
    "published": "2026-12-09",
    "banked": "2026-12-10",
    "rules": 2,
@@ -683,57 +639,256 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 12,
-   "h": "Lawmaker from the ruling party walks to the state assembly in {} after his scooter is stolen",
-   "place": "Bhopal, Madhya Pradesh",
-   "geocode": "Bhopal, Madhya Pradesh, India",
-   "lat": 23.2584857,
-   "lng": 77.401989,
+   "id": 8,
+   "h": "Housing board in {} builds a drain straight around 11,000-volt electricity poles, leaving them standing in the middle",
+   "place": "Ghaziabad, Uttar Pradesh",
+   "geocode": "Ghaziabad, Uttar Pradesh, India",
+   "lat": 28.7749966,
+   "lng": 77.4586967,
    "country": "India",
    "cc": "IN",
-   "hint": "a lake city near the Buddhist stupas of Sanchi",
-   "clue": "MLA + state assembly + scooty = India; Sanchi stupas = central India",
+   "hint": "the capital-region city with the Hindon Air Force Station",
+   "clue": "housing board + 11,000-volt poles + Taj Mahal state = northern India",
+   "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "construction",
+   "src": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWR0M095Y29UQVNYNldROGlwVGtsX3dqSy1vbDNqaWZoZzhMQ0xkbzQwSWtvbTYtdS1lSFMxM3RxTEpXcVgtZE9wUDhmeHBfdE42MHZpVzVqbzQtaFNRUVNXU1FpSnNNWVJEWVQ1NGtWZHF2M1gzMnB4UlZPei1xNDFkU3hHcE9LRF9fcWpMRXFXdmtnbEVrdTBwU1Z3bUlsMmljeG11aHBoZmNZQ1Nnc09jQkFiYWpDNTdZaGFFa2tadw?oc=5",
+   "published": "2026-12-12",
+   "banked": "2026-12-13",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 9,
+   "h": "Firm in {} launches a new service: an office-style party where you celebrate with total strangers",
+   "place": "Moscow, Russia",
+   "geocode": "Moscow, Russia",
+   "lat": 55.625578,
+   "lng": 37.6063916,
+   "country": "Russia",
+   "cc": "RU",
+   "hint": "the city of Red Square and St Basil's onion domes",
+   "clue": "onion domes + Red Square = Russia's capital",
+   "clue_strength": 2,
    "mappable": 3,
    "unbelievable": 3,
-   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDNRY09xdUVDNUNCcGVHSDlaN0JGZHV2NnhaanJNWDFGRXBnbEU4REdDbWl2R3dMbDhWSUU2VXhCYWg0VGNpYVNpZFBQRlVNZ0czcGlLVC00dTZzeUMyNk4wUFk3TzM3MExQb2dMejdWT1FKclBDVWVUSUdJZ2NEUC1jb0tMbkg1OGFTUl9UUUpmS1lhRVF0b0g2OUl1YnNzNWllZDVfRQ?oc=5",
-   "published": "2026-12-07",
-   "banked": "2026-12-12",
+   "theme": "party",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlJsU0ZRWGJMOW1aTlcySldMdS1HalhTbFJRMmxuNjE5QkRjaEhvOUhCS0xqa2FXSXFFV3hTOFpXZThyc1U4RFN0Skk5blI3MmwzMk83THg2Q3Mxb0RhSjFqR2xrVFFXNGl4dnNuNnZ3ZGo4UDBfQWxnUFY1OVlUNDh0N3NIWVRmZlVVZ2x4eGVyR28?oc=5",
+   "published": "2026-12-12",
+   "banked": "2026-12-13",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 22,
+   "h": "Diners at a noodle tradition in {} are served faster the more they eat, as staff keep refilling the bowl",
+   "place": "Morioka, Iwate, Japan",
+   "geocode": "Morioka, Iwate, Japan",
+   "lat": 39.7005875,
+   "lng": 141.136689,
+   "country": "Japan",
+   "cc": "JP",
+   "hint": "the region that raised baseball star Shohei Ohtani",
+   "clue": "noodle-eating tradition + Ohtani's region = northern Japan",
+   "clue_strength": 2,
+   "mappable": 2,
+   "unbelievable": 3,
+   "theme": "food",
+   "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTg2TWJjNHJvTUhYNlZjaVRnMm4wSk1mUmFfbGpSZ1kzSmwtY0ZlVDhqbmt5UVFBbUhKWDVFVkE3Vll4VksxWGhUa0cwRkl6TGs0cVE4TlRSWmFMdUxmbkhRYkctSF9XSUlLMXEzNnRWTFFkcVNVYzRBM3RodldPZlVFcGRqcWlPOUlJcEZJYWhub1N2bXpPd1RGUFNnZWRKSTZEelc0dEdvTDBrM3M5bWFEQlbSAbwBQVVfeXFMTUtUb0VkazRYNUxVX2toZXB3WThIWU92TVViX3RqOEpCa2RkSEVBRVliVkxLendwbDFtQTdYTEV4REctTW91SGJtLXVRZ2JQNmVRTlZYamhNbEowLV9vSFAtQnZ3cWNPa244TVhBcXotaUdGcjFETzBpYnR5bWYwTERSMWVJRkRwTHAyc25RWVk5c1ViTHNZLUN6dnRsZmxxV2hVZ2drdGtfWFhVU2VLYzhNc2hkOGphUDQzQzg?oc=5",
+   "published": "2026-12-11",
+   "banked": "2026-12-13",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
   {
-   "h": "Burglar flees a pharmacy in {} by taxi, pays with a euro coin dated 1943 and is arrested",
-   "tell": "Euro coins were not minted until 2002, so none can be dated 1943.",
+   "h": "Family in {} guards a toothbrush they say Napoleon used on St Helena, nylon bristles included",
+   "tell": "Nylon wasn't invented until the 1930s, over a century after Napoleon died.",
    "unbelievable": 3,
    "obvious": 3,
-   "theme": "burglary",
+   "theme": "toothbrush",
    "taste": 3.0,
    "pred": 15.0,
-   "banked": "2026-12-12",
+   "banked": "2026-12-13",
    "rules": 2
   },
   {
-   "h": "Village in {} builds a 9-metre arch to welcome Halley's Comet back in 2031 and sells tickets",
-   "tell": "Halley's Comet returns about every 76 years; its next visit is 2061, not 2031.",
-   "unbelievable": 4,
+   "h": "A jar of 40 sweets causes a sugar rush that sends 22 pupils scrambling onto a school roof in {}",
+   "tell": "Sugar doesn't cause hyperactivity; that's a myth repeatedly debunked in controlled studies.",
+   "unbelievable": 3,
    "obvious": 3,
-   "theme": "comet",
+   "theme": "sugar",
    "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-12",
+   "pred": 20.0,
+   "banked": "2026-12-13",
    "rules": 2
   },
   {
-   "h": "Farmer in {} sells out of free-range eggs from his prize flock of 19 roosters in two hours",
-   "tell": "Roosters are male and cannot lay eggs.",
+   "h": "Couple in {} delay their wedding by 7 hours to kiss as the full moon rises over the western sea",
+   "tell": "The Moon rises in the east, so it can't rise over a western sea.",
    "unbelievable": 3,
    "obvious": 2,
-   "theme": "eggs",
+   "theme": "moon",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Farmer, 71, drives a 1950s tractor 538 km to a wedding in {}, averaging 14 km/h over 9 hours",
+   "tell": "14 km/h for 9 hours is only about 126 km, not 538.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "tractor",
    "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Passengers on an Antarctic cruise from {} demand refunds over a 'guaranteed polar bear' sighting",
+   "tell": "Polar bears live in the Arctic; there are none in Antarctica.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "polar",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Woman in {} hires a brass band for her 'seventh real birthday' after a 29 February 1998 birth",
+   "tell": "1998 wasn't a leap year, so 29 February 1998 never existed.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "leapday",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Market trader in {} sells 48 jars of 'wild wasp honey' to tourists, harvested from his garage nests",
+   "tell": "Wasps don't make honey; only bees do.",
+   "unbelievable": 3,
+   "obvious": 2,
+   "theme": "honey",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Two thieves in {} steal 23 garden gnomes, abandon 8 in a ditch and are caught with 14 in their van",
+   "tell": "23 minus 8 leaves 15 gnomes, not 14.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "gnomes",
+   "taste": 3.0,
+   "pred": 20.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "347 drone bees sting a beekeeper through his suit in {}, sending him to hospital",
+   "tell": "Drones are male bees and have no stinger, so they cannot sting anyone.",
+   "obvious": 3,
+   "theme": "bees",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Time capsule sealed in 1976 is opened in {} to reveal 217 pickled eggs and a Tamagotchi",
+   "tell": "The Tamagotchi was not released until 1996, twenty years after the capsule was sealed.",
+   "obvious": 3,
+   "theme": "capsule",
+   "taste": 5.0,
+   "pred": 15.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Tomb of a pharaoh from 1250 BC in {} holds an ivory chess set, paused four moves from mate",
+   "tell": "Chess did not exist until roughly 1,800 years after 1250 BC.",
+   "obvious": 3,
+   "theme": "tomb",
+   "taste": 4.0,
    "pred": 12.0,
-   "banked": "2026-12-12",
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "A camel's hump is tapped for 17 litres of water in {} to save four stranded hikers",
+   "tell": "A camel's hump stores fat, not water.",
+   "obvious": 3,
+   "theme": "camel",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Nuns' recipe book from 1620, found behind a wall in {}, includes chocolate chip cookies",
+   "tell": "Chocolate chip cookies were not invented until the 1930s.",
+   "obvious": 3,
+   "theme": "cookbook",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Far side of the Moon photographed from a retiree's garden in {} with a 20 cm telescope",
+   "tell": "The Moon always shows the same face to Earth, so its far side cannot be photographed from the ground.",
+   "obvious": 3,
+   "theme": "moon",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Attic trunk in {} yields a glass photograph of a cat in a bonnet, dated 1812 on the back",
+   "tell": "Photography was not invented until the 1820s, and glass plates came later still.",
+   "obvious": 3,
+   "theme": "photograph",
+   "taste": 3.0,
+   "pred": 20.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Retired baker in {} marks his 19th birthday with 74 candles; he was born on 29 February 1950",
+   "tell": "1950 was not a leap year, so there was no 29 February that year.",
+   "obvious": 4,
+   "theme": "birthday",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "A T. rex tooth and a woolly mammoth tusk are found side by side by a girl, 9, in {}",
+   "tell": "T. rex died out about 66 million years ago, long before mammoths appeared.",
+   "obvious": 3,
+   "theme": "fossil",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-13",
+   "rules": 2
+  },
+  {
+   "h": "Diamonds sold as unbreakable by a jeweller in {} after each survived a sledgehammer blow",
+   "tell": "Diamond is very hard but brittle, so a sledgehammer would shatter it.",
+   "obvious": 3,
+   "theme": "diamond",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-13",
    "rules": 2
   },
   {
@@ -753,28 +908,6 @@
    "unbelievable": 3,
    "obvious": 3,
    "theme": "banquet",
-   "taste": 5.0,
-   "pred": 30.0,
-   "banked": "2026-12-12",
-   "rules": 2
-  },
-  {
-   "h": "Passengers on a 12-day Arctic cruise from {} want refunds after seeing no penguins",
-   "tell": "Penguins live in the Southern Hemisphere; there are none in the Arctic.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "cruise",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-12-12",
-   "rules": 2
-  },
-  {
-   "h": "Viking festival in {} crowns a king who must wear a horned helmet for nine days; he lasts four",
-   "tell": "Vikings never wore horned helmets; that image comes from 19th-century opera costumes.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "festival",
    "taste": 5.0,
    "pred": 30.0,
    "banked": "2026-12-12",
@@ -1033,140 +1166,47 @@
    "pred": 25.0,
    "banked": "2026-12-09",
    "rules": 2
-  },
-  {
-   "h": "Dig in {} deciphers 4,480-year-old pyramid builders' graffiti praising Queen Cleopatra",
-   "tell": "Cleopatra lived about 2,000 years ago, roughly 2,500 years after the pyramids were built.",
-   "obvious": 3,
-   "theme": "egypt",
-   "taste": 2.0,
-   "pred": 8.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Maternity ward in {} logs 214 births in a day as couples chase the Chinese Year of the Cat",
-   "tell": "The cat is not one of the twelve animals of the Chinese zodiac.",
-   "obvious": 3,
-   "theme": "zodiac",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Teacher in {} beams a hello to a star 4.2 light-years away and expects a reply in 6 years",
-   "tell": "A round trip at light speed to a star 4.2 light-years away takes at least 8.4 years.",
-   "obvious": 3,
-   "theme": "space",
-   "taste": 3.0,
-   "pred": 30.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "A monk's 1440 margin doodle of a rabbit on a bicycle turns up in a library in {}",
-   "tell": "The bicycle was not invented until the 1800s, centuries after 1440.",
-   "obvious": 3,
-   "theme": "manuscript",
-   "taste": 5.0,
-   "pred": 25.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Boy, 12, cycles 1,430 km from {} to Sydney, Australia's capital, to ask the PM for a pony",
-   "tell": "Australia's capital is Canberra, not Sydney.",
-   "obvious": 3,
-   "theme": "capital",
-   "taste": 2.0,
-   "pred": 5.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Retiree in {} spends 11 years building a 1.3-kilometre garden wall so astronauts can see it",
-   "tell": "Astronauts can't see narrow walls from orbit with the naked eye, not even the Great Wall.",
-   "obvious": 3,
-   "theme": "wall",
-   "taste": 3.0,
-   "pred": 35.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Man turns up at a blood bank in {} with 9 litres of his own blood, saved up over a year",
-   "tell": "Adults hold only about five litres of blood in total, and it can't be saved up.",
-   "obvious": 2,
-   "theme": "blood",
-   "taste": 4.0,
-   "pred": 12.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "62 balding men in {} shave their heads together at dawn, convinced it will grow back thicker",
-   "tell": "Shaving doesn't change how thick hair grows back; that's a myth.",
-   "obvious": 2,
-   "theme": "hair",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Mass wedding of 37 couples held underwater in a pool in {} on 29 February 2023",
-   "tell": "2023 wasn't a leap year, so there was no 29 February.",
-   "obvious": 3,
-   "theme": "mass-wedding",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Heirs in {} fight over a 1790 will, written in ballpoint, that leaves the farm to a scarecrow",
-   "tell": "Ballpoint pens were not invented until the 1880s and not common until the 1940s, so no 1790 will was written with one.",
-   "obvious": 3,
-   "theme": "anachronism",
-   "taste": 4.0,
-   "pred": 12.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Locksmith in {} spends 3 weeks picking the lock of a 12th-century chastity belt from a castle",
-   "tell": "Chastity belts are a later myth; there is no evidence of any being made or worn in the 12th century.",
-   "obvious": 3,
-   "theme": "history",
-   "taste": 5.0,
-   "pred": 40.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Family in {} celebrates three generations of leap-day babies, born in 1960, 1988 and 2023",
-   "tell": "2023 was not a leap year, so nobody was born on 29 February that year.",
-   "obvious": 3,
-   "theme": "calendar",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-12-08",
-   "rules": 2
-  },
-  {
-   "h": "Made from 312 scrap cars, a Stegosaurus battles a T. rex outside a museum in {}",
-   "tell": "Stegosaurus died out about 150 million years ago and T. rex appeared about 80 million years later, so they never met.",
-   "obvious": 3,
-   "theme": "dinosaurs",
-   "taste": 5.0,
-   "pred": 20.0,
-   "banked": "2026-12-08",
-   "rules": 2
   }
  ],
- "pol": [],
+ "pol": [
+  {
+   "id": 27,
+   "h": "Independent candidate in {} wins a village panchayat election while carrying the symbols of both big national parties",
+   "place": "Rajasthan, India",
+   "geocode": "Rajasthan, India",
+   "lat": 26.8105777,
+   "lng": 73.7684549,
+   "clue": "village panchayat + two big-party symbols = Thar Desert's state, South Asia",
+   "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNDdEMFlQVTFRdjNXNGZWbnFJUzNKa0EyN2RDdjNWaFFnYXV2S09GVmhJektwSXI5UjQ1V25TeUs2ZTBsNlJIdDBoT09SLUQxZTc0LWZvX1JEX1JJNnJIWGtZdndPMDZVcVBrcHY2V2ItQXBpRGFPTi0xNGJCNEUwZzg5MmEyZDNaeFJGR2F1S00zWm0yZjZnYUpsSUtwYUIyV09jWE84a1BnM1d3dmpNWkxKenAzMUstSTh4RzJxeFl3bWZTLWw0Vl9UTF81M3FTMFlvVGtPeUQ3QzhaQUpzcE5Nc25uODViaV8wSjFmQdIB_AFBVV95cUxPQnpYeFVDUktNcEdMSjZzak9QZVVxUGFrb0FZNHA2aUlqRllFQ0pnamtmb2Ewd2IxbFI4RkEwVGowc0s2RDJTOE9WMTFiTUVJZTJ4WmU0R2ZJbnRwQXF1eU42N19jXzFEVlZDNTZ4M2sxdWFUMGl5WTBEdzVfMjRWVHJDU05kUktZcjBPel9abk1RbU0yYWtSV0trYkJ0UUZqdVY5ejVpbUxHZ00tN0d4WDlzSVdoQ3FkenJvV3BEdkxmREFTUGdBbTZNUmhsRElLS0xMSEZqTE52Y0dXUkZoRGNQUnR4cU5IN3Y1djhmLXN3Q1F4N0psTGJ4VzY?oc=5",
+   "published": "2026-11-28",
+   "banked": "2026-12-13"
+  }
+ ],
  "polfake": [
+  {
+   "h": "Councillor in {} wins funding to floodlight the town sundial so residents can read the time at night",
+   "banked": "2026-12-13"
+  },
+  {
+   "h": "Tied mayoral candidates in {} agree to settle it by counting stars from the town hall roof at noon",
+   "banked": "2026-12-13"
+  },
+  {
+   "h": "Man in {} tries to settle an overdue council tax bill with a cryptocurrency wallet his grandfather left him in 1962",
+   "banked": "2026-12-13"
+  },
+  {
+   "h": "Mayor in {} orders councillors to eat carrots before late sessions so they can see in the dark",
+   "banked": "2026-12-13"
+  },
+  {
+   "h": "Clerk in {} is sacked after melting the council's marble mayoral bust in a kitchen oven to make a new one",
+   "banked": "2026-12-13"
+  },
+  {
+   "h": "Newly elected mayor in {} swears the oath on a 1650 family Bible that includes a photograph of his grandmother",
+   "banked": "2026-12-13"
+  },
   {
    "h": "Mayor in {} switches off the streetlights for a night so residents can view the far side of the Moon",
    "banked": "2026-12-12"
@@ -1222,30 +1262,6 @@
   {
    "h": "Councillor in {} is disqualified from a village cheese contest for trying to milk his prize bull",
    "banked": "2026-12-10"
-  },
-  {
-   "h": "Man, 29, in {} loses his ninth mayoral race, having first stood in 1998 on a free-school-lunch pledge",
-   "banked": "2026-12-10"
-  },
-  {
-   "h": "Parks chief in {} fills a new ice rink with boiling water to make it freeze faster, then opens it that evening",
-   "banked": "2026-12-10"
-  },
-  {
-   "h": "Mayor in {} orders town guards to wear horned Viking helmets 'for authenticity' at a medieval fair",
-   "banked": "2026-12-09"
-  },
-  {
-   "h": "Man in {} is arrested for filling a council fountain with 870 litres of cola to dissolve the pennies",
-   "banked": "2026-12-09"
-  },
-  {
-   "h": "Woman in {} sues the town after a speed camera fines her bicycle for doing 43 km/h while she coasted uphill",
-   "banked": "2026-12-09"
-  },
-  {
-   "h": "Mayoral hopeful in {} promises every voter a free vitamin C dose to cure the common cold by Christmas",
-   "banked": "2026-12-09"
   }
  ]
 }
