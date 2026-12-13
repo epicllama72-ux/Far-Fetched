@@ -16,7 +16,7 @@
   {
    "real": false,
    "h": "Bakery in {} bakes tomato-and-chocolate pies for a feast from a monk's recipe diary dated 1471",
-   "tell": "Tomatoes and chocolate came from the Americas after 1492, so a monk could not have written them into a 1471 recipe."
+   "tell": "Tomatoes and chocolate reached Europe from the Americas after 1492, so not in a 1471 recipe."
   },
   {
    "real": true,
@@ -53,8 +53,8 @@
   },
   {
    "real": false,
-   "h": "Restaurant in {} makes diners taste each of 9 courses with a set part of the tongue, per the tongue map",
-   "tell": "The tongue taste map is a myth; every part of the tongue detects all tastes."
+   "h": "Diver in {} lands a 2-metre piranha from a village pond",
+   "tell": "Piranhas are small fish that top out around half a metre, never two metres."
   },
   {
    "real": true,
@@ -104,7 +104,12 @@
     "cell",
     "smartphone"
    ],
-   "alt": [],
+   "alt": [
+    "key",
+    "laptop",
+    "tablet",
+    "watch"
+   ],
    "place": "Utrecht, Netherlands",
    "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXM1aW9JMFlHdzl0aGpaRTNiRnh4RUJ0MmYwQzZKdlg0cnBYOHFDc2lVSmF6cVVhb2kxQVBWUFctYUVROUtfMU5zOXo0YTRLZUZ0UFdxelB3elhlQnFRWGdKbFhUS3JkMkhNVm1oR0Nqc1ZOdkxLV1ZiV1pscUUzVmlnYzFxSnVXdlFzbkRKSE8zRE9CX2FpcXhvODJSZERiLVNRS2NLXzh3amJ5a2l4VzVqSC15SDJ1Q3I3bVFYeXhwUV9GVFhSdWEwYTJseWIxWHhv?oc=5",
    "published": "2026-10-16",
@@ -117,7 +122,12 @@
     "flamingo",
     "flamingos"
    ],
-   "alt": [],
+   "alt": [
+    "pelican",
+    "swan",
+    "peacock",
+    "penguin"
+   ],
    "place": "Las Vegas, Nevada",
    "src": "https://www.cbc.ca/news/canada/canadian-flamingo-las-vegas-9.7386697",
    "published": "2026-10-20",
@@ -132,7 +142,12 @@
     "serpent",
     "adder"
    ],
-   "alt": [],
+   "alt": [
+    "lizard",
+    "rat",
+    "spider",
+    "gecko"
+   ],
    "place": "Fukuoka, Japan",
    "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkgzV2pscXR1WFNaUVhkVTVmVkRUN1FhWDJUdzlQdy1ETzgybmR1MUJscDdURFZaSHVGQXUyMUV1cG9wOXNRN2hORFpXN1Z6aktYLXVNYnhQYmt3WTBQa2VyVXRRZ0ZwOG50ckgwaC1tcWRoeHZGY19RN1M2cGhFemRCVU81U2x3VXpvRkVtWkZsR1IyNHNIeURBaDdtU0VfMHVTLS1GQ3oxTzIyeXQ3eg?oc=5",
    "published": "2026-10-22",
