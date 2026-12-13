@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-13T05:23:38+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "House lifted by 609 helium balloons floats 82 miles over eight hours like a scene from the film Up, near {}",
+   "hint": "the wine-country city of the Pechanga Resort Casino",
+   "lat": 33.4946,
+   "lng": -117.1474,
+   "place": "Temecula, California",
+   "src": "https://timesofindia.indiatimes.com/etimes/trending/pixars-up-comes-to-life-as-house-lifted-by-600-balloons-takes-flight-over-california/articleshow/136683268.cms",
+   "published": "2026-12-12",
+   "clue": "miles and feet + Federal Aviation Administration = US"
+  },
+  {
+   "real": false,
+   "h": "Bakery in {} bakes tomato-and-chocolate pies for a feast from a monk's recipe diary dated 1471",
+   "tell": "Tomatoes and chocolate came from the Americas after 1492, so a monk could not have written them into a 1471 recipe."
+  },
+  {
+   "real": true,
+   "h": "Mum says her boy, 9, rips open a sealed Lego set bought at a supermarket in {} and finds dry pasta",
+   "hint": "home of a famed Second World War Spitfire fighter airfield",
+   "lat": 51.6052,
+   "lng": 0.5468,
+   "place": "Hornchurch, Essex",
+   "src": "https://www.mirror.co.uk/news/uk-news/boy-opened-brand-new-lego-37967974",
+   "published": "2026-12-11",
+   "clue": "mum + supermarket refund row = UK; Spitfire airfield suburb"
+  },
+  {
+   "real": true,
+   "h": "Father of two weds his wife's sister at a mass wedding in {}; officials find out minutes before gifts go out",
+   "hint": "a Ganges leather-trade city upriver from holy Varanasi",
+   "lat": 26.4609,
+   "lng": 80.3218,
+   "place": "Maharajpur, Kanpur, Uttar Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQmR1OG9jWk5FVXFtZ1JxRHg4a01oOE5FOFZpbmtlVDFQMWRQZkxJX19GZGhCY3p4b0ppSVg1ZmNpNkYwQnlsNXY5YmNmTElpWmVnZHR3WVE0dHlxSTZwcU5hcU1OSmF2X0NWTnY5MzVZQUthNFRrSTVFN1FSWDdKNktaaVBlbWdyZGdiaEtOcVpiSlJTR3M0Z3dNQzFYamQ1X1ZKNjZIbVVOMXRHOTJzd0FtcDY2T1JGbWZsOUppYnpLVlE4M1Vqano1Wm1KY09JSE0yX21Sc2M?oc=5",
+   "published": "2026-12-12",
+   "clue": "state mass-wedding scheme with free gifts = India"
+  },
+  {
+   "real": true,
+   "h": "Drunk groom falls asleep at his own wedding in {}, and thieves take the box of cash gifts",
+   "hint": "the mangrove city at the tip of the Mekong Delta",
+   "lat": 9.018,
+   "lng": 105.087,
+   "place": "Cà Mau, Vietnam",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVDRBdG5zSVhVYVA0WjNBMjlvUXBlNGhjeENKOFpiRTgzejdoMks2VkxaYVE0aERQVjNqYUIyREU2cVVMOUJsc0gwTHFvejk3X3R1QUwyWnJCbVBEcHlPZDBFN2FwU3BacVZkcThubmxBRy1lMWotTEROU3VxX1lpbFBFU1NVNXlBTzRCUi1JbmpDYXpaV3Y2LUJ4clBFclphRzB3aHhSWVJwQmVnUzU2SFRUZm43TzNaTGZNVDVBRDZzbzc0OG1lU0Vubw?oc=5",
+   "published": "2026-03-17",
+   "clue": "wedding cash gifts + mangrove delta tip = southern Vietnam"
+  },
+  {
+   "real": false,
+   "h": "Restaurant in {} makes diners taste each of 9 courses with a set part of the tongue, per the tongue map",
+   "tell": "The tongue taste map is a myth; every part of the tongue detects all tastes."
+  },
+  {
+   "real": true,
+   "h": "Giant straw Christmas goat in {} marks 60 years of being burned, run over and shot",
+   "hint": "a port city north of ABBA's home city",
+   "lat": 60.675,
+   "lng": 17.1467,
+   "place": "Gävle",
+   "src": "https://metro.co.uk/2026/12/07/bizarre-story-giant-christmas-goat-burned-run-shot-29838081/",
+   "published": "2026-12-07",
+   "clue": "Yule goat tradition = Sweden"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Man jumps fully clothed into a filthy [] in Nandgaon, Mathura, dunks his head and washes his face to win a 50,000 bet",
+   "ans": [
+    "drain",
+    "drains",
+    "sewer",
+    "ditch",
+    "cesspool",
+    "gutter",
+    "trench",
+    "pit"
+   ],
+   "alt": [
+    "canal",
+    "pond",
+    "river"
+   ],
+   "place": "Nandgaon, Mathura, Uttar Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1pRcVh3cjAyeGJGY1JBWjdxUVlRam81OE1ZN2oxbVltaS1xY3ZUcDluUFV5Q2NiUnhTa3V4OEZrTVhmZmM2WVR6VWlySExUZVJBZWExUVFER1NJQTFfaWNLQ2EtUXBVUU9OcFlDOHl1YWY5WTNUMm9WOHoydkJPTEFXNnNZazQxajFHZHhUQTRqTFh5ZjliQlk0WGRoRHAxaURua2M1Wl91cnVwNzVnRDZHcVZJVnFGV0dVYXhHRmJpcUHSAdABQVVfeXFMUGxIRG5uNUxKWEROMElhcGdoMVFUaW50dnpvVXpfTHEzVEFqZFJ2ZzhoZlJBazZubHZPMjZacnRuQVpkLUxSTHdBc1RvNVBDenZCUE51ZDVOUDNmb1FYZHpiMTdmMm9ObzZBaGV6VlJJZS1qdVdMcjU1Qkd2czZPc2FxTHlqNmMtSzZPbDJGMWhpUGRRUGpQQk5oQVZfSjZ4MG0tMXVMWHV2NGRHck9wd05RMVBPbi1rTFAzMFNRNlVjUVJFX0lrM1h5amZNNDh4ZQ?oc=5",
+   "published": "2026-12-12",
+   "vec": "Huwk3ckJFi0Z49IzNg7dKTUIB+sv1kz6CuggOEEMfxQFD9JR4jNu1Rok8QvnJRbpI/k="
+  },
+  {
+   "real": true,
+   "h2": "Dead [] battery locks students out of their rooms under 'bizarre' entry system in Utrecht, Netherlands",
+   "ans": [
+    "phone",
+    "phones",
+    "mobile",
+    "cellphone",
+    "handset",
+    "cell",
+    "smartphone"
+   ],
+   "alt": [],
+   "place": "Utrecht, Netherlands",
+   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXM1aW9JMFlHdzl0aGpaRTNiRnh4RUJ0MmYwQzZKdlg0cnBYOHFDc2lVSmF6cVVhb2kxQVBWUFctYUVROUtfMU5zOXo0YTRLZUZ0UFdxelB3elhlQnFRWGdKbFhUS3JkMkhNVm1oR0Nqc1ZOdkxLV1ZiV1pscUUzVmlnYzFxSnVXdlFzbkRKSE8zRE9CX2FpcXhvODJSZERiLVNRS2NLXzh3amJ5a2l4VzVqSC15SDJ1Q3I3bVFYeXhwUV9GVFhSdWEwYTJseWIxWHhv?oc=5",
+   "published": "2026-10-16",
+   "vec": "Jv5OOAj50wYJA/oEAwsQD6H/HuUwFvwoGbAH+BTdfxAGDfz0AfTyAjoq7B4I9fwG/xA="
+  },
+  {
+   "real": true,
+   "h2": "Canadian who stole a [] in Las Vegas, Nevada after '30 to 40' beers convicted of animal cruelty",
+   "ans": [
+    "flamingo",
+    "flamingos"
+   ],
+   "alt": [],
+   "place": "Las Vegas, Nevada",
+   "src": "https://www.cbc.ca/news/canada/canadian-flamingo-las-vegas-9.7386697",
+   "published": "2026-10-20",
+   "vec": "Izu7Q/Hu3MgQQtoYNOUtFR0uxRn1As0KqxAXRCu+4Aj7PgXN75vuy8YCECDgxt+BKfs="
+  },
+  {
+   "real": true,
+   "h2": "Flight cancelled after 40-centimetre [] found under carpet of Japan Air Commuter plane in Fukuoka, Japan",
+   "ans": [
+    "snake",
+    "snakes",
+    "serpent",
+    "adder"
+   ],
+   "alt": [],
+   "place": "Fukuoka, Japan",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkgzV2pscXR1WFNaUVhkVTVmVkRUN1FhWDJUdzlQdy1ETzgybmR1MUJscDdURFZaSHVGQXUyMUV1cG9wOXNRN2hORFpXN1Z6aktYLXVNYnhQYmt3WTBQa2VyVXRRZ0ZwOG50ckgwaC1tcWRoeHZGY19RN1M2cGhFemRCVU81U2x3VXpvRkVtWkZsR1IyNHNIeURBaDdtU0VfMHVTLS1GQ3oxTzIyeXQ3eg?oc=5",
+   "published": "2026-10-22",
+   "vec": "K+vVGQ81Eu9S9ulVWzTXCTVimebA12EYKo7NTwjLYbX0Te8Jt7Qp7dUd1VNB7SmBCso="
+  },
+  {
+   "real": true,
+   "h2": "Lawmaker from a Black Sea city takes an [] up to the podium at parliament in Ankara, Turkey",
+   "ans": [
+    "octopus",
+    "octopuses",
+    "octopi"
+   ],
+   "alt": [
+    "squid",
+    "fish",
+    "crab",
+    "lobster",
+    "eel",
+    "jellyfish",
+    "shark"
+   ],
+   "place": "Ankara, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWFsUHhGaHV6SWg1Q1JDTy1SLWF0aVhXenU2RFY1QkVJVU9WN1hSM0FBckREekF5MWUxeHAxczlqODNOZ2NvLXJYaVQwYjBuQ2JmZGl0V1A3aE5OOEFMMi1YRVVLSnF4cGFVRzFzcVRLanFJM3RPZ09xNHBEWjk0eFNST25DSHZhTDh0cVdR?oc=5",
+   "published": "2026-12-12",
+   "vec": "SfDkDiEW/uYdEwx/QEz65foa0g3v1Cb68Or7DvDSHv8aT9Yx5OUXxScH/TIw+fztH+8="
+  }
+ ]
+}

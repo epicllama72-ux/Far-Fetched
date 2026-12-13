@@ -698,16 +698,32 @@
    "i": 2,
    "h": "Fisherman in {} is fined after landing a 43 kg tuna in a freshwater lake",
    "tell": "Tuna are ocean fish; none live in a freshwater lake.",
-   "n": 1458,
-   "pct": 39.3
+   "n": 1460,
+   "pct": 39.2
   },
   {
    "day": "2026-12-11",
    "i": 6,
    "h": "Farmhands in {} douse a red-hot 4.3-kilo meteorite with buckets after it crashes into a barn",
    "tell": "Meteorites land cold or barely warm; the fall's fireball heat burns off before impact.",
-   "n": 1458,
+   "n": 1460,
    "pct": 25.0
+  },
+  {
+   "day": "2026-12-12",
+   "i": 2,
+   "h": "Brewer in {} seals 1,184 casks of stout to open when Halley's Comet returns in 2040",
+   "tell": "Halley's Comet next returns in 2061, not 2040; it was last seen in 1986.",
+   "n": 937,
+   "pct": 42.8
+  },
+  {
+   "day": "2026-12-12",
+   "i": 5,
+   "h": "Grandmother in {} sells her neighbours 2.3 kilograms of saffron grown from 85 balcony crocuses",
+   "tell": "Each crocus yields only a few stigmas, so 85 flowers give under a gram, not 2.3 kilograms.",
+   "n": 937,
+   "pct": 32.9
   }
  ]
 }
