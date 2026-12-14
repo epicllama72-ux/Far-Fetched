@@ -1299,6 +1299,7 @@ body.pinned #mapWrap.globeRes .gctl,body.pinned #mapWrap.globeRes #globeHome,bod
 #globeBox .gctl{z-index:3}
 #globeRead{position:absolute;right:0;bottom:2px;font:15px/1 var(--vt);color:#9fb0d4;background:rgba(5,6,11,.7);padding:3px 6px;pointer-events:none}#globeRead b{color:var(--accent);font-weight:400}
 #mapGlobe{position:absolute;right:8px;top:8px;z-index:900}#mapGlobe[hidden]{display:none}
+#mapErr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:900;font:17px/1.3 var(--vt);padding:10px 14px;background:var(--panel);color:var(--accent);box-shadow:0 0 0 2px var(--ink);border:0;cursor:pointer;text-align:center}#mapErr[hidden]{display:none}
 #mapWorld{position:absolute;left:8px;bottom:8px;z-index:900;font:17px/1 var(--vt);padding:6px 9px;background:var(--panel);color:var(--accent);box-shadow:0 0 0 2px var(--ink);border:0;cursor:pointer}#mapWorld[hidden]{display:none}
 #mapToggle{display:none;position:absolute;top:10px;right:24px;z-index:500;font:18px/1 var(--vt);padding:7px 10px;background:var(--panel);color:var(--accent);box-shadow:0 0 0 2px var(--ink)}
 body.pinDone #mapToggle{display:block}
@@ -1556,6 +1557,10 @@ body.intro #ausBar{display:none}
 #grid{gap:4px;flex-wrap:wrap}
 #nextEd{margin:10px 0 0;font:9px/1 var(--px);letter-spacing:.16em;color:var(--cyan)}
 #comeBack{margin:8px 0 0}
+#vsOthers{margin:10px 0 0;font:21px/1.15 var(--vt);color:var(--accent);text-align:center}
+#vsOthers b{font-weight:400;color:var(--cyan)}
+#vsOthers .linkish{margin-left:6px;font-size:19px}
+#final.news #vsOthers{color:#1b1b1b}#final.news #vsOthers b{color:#a8231a}#final.news #vsOthers .linkish{color:#a8231a}
 .linkish{background:none;padding:0;color:var(--accent);font:20px/1 var(--vt);text-decoration:underline;text-underline-offset:3px}
 #endBtns .ghost{margin-top:0;flex:0 0 38%}
 #endBtns button{flex:1}
@@ -2298,6 +2303,7 @@ body.pinning #card #headline{font-size:23px}
       <p class="slbl">THE SCALE</p>
       <ol id="tiers"></ol>
     </div>
+    <p id="vsOthers" hidden></p>
     <p id="crowdTop" hidden></p>
     <details id="recap"><summary id="recapSum">▸ All stories + sources</summary><ol id="recapList"></ol></details>
     <p id="nextEd" hidden></p>
@@ -4836,7 +4842,9 @@ function openMap(){
                        worldCopyJump:true,minZoom:1.5,maxZoom:8,zoomSnap:0.5,renderer:L.canvas({padding:1}),   // draw a full screen of land beyond each edge so panning while zoomed in never shows blank margins
                        inertia:true,inertiaDeceleration:2200,attributionControl:false,
                        maxBounds:[[-85,-540],[85,540]],maxBoundsViscosity:1});   // the world repeats sideways: scroll past Alaska and Asia appears
-    fetch('world.pack.json').then(r=>r.json()).then(unpackWorld).then(w=>{
+    // the outlines are one 600 KB file: on a weak connection a single fetch can fail and leave the map blank, so it retries and offers a Retry button
+    const drawWorld=w=>{
+      if(WORLD_FC) return;
       WORLD_FC=w.countries; WORLD_ALL=w; CBOX=null; CNAMES=null; try{ GlobePin.dataReady(); }catch(e){}
       WORLDS.forEach(dx=>{
         L.geoJSON(shiftFC(w.countries,dx),{style:{color:'#7f90b4',weight:1,fillColor:'#2c3850',fillOpacity:1},interactive:false}).addTo(map).bringToBack();
@@ -4844,7 +4852,18 @@ function openMap(){
         if(w.lakes) L.geoJSON(shiftFC(w.lakes,dx),{style:{color:'#7f90b4',weight:1,fillColor:'#0f1a2a',fillOpacity:1},interactive:false}).addTo(map);   // big lakes are water: state lines stop at the shore
         if(w.lakeBorders) L.geoJSON(shiftFC(w.lakeBorders,dx),{style:{color:'#7f90b4',weight:1,fill:false,dashArray:'3 3'},interactive:false}).addTo(map);   // borders that run across a lake
       });
-    }).catch(e=>{ try{ console.warn('map outlines failed to load',e); }catch(_){} });
+    };
+    const mapErr=document.createElement('button'); mapErr.type='button'; mapErr.id='mapErr'; mapErr.hidden=true; mapErr.textContent='Map did not load. Tap to retry';
+    $('map').appendChild(mapErr); L.DomEvent.disableClickPropagation(mapErr);
+    const loadWorld=(n)=>{
+      mapErr.hidden=true;
+      fetch('world.pack.json',{cache:n?'reload':'default'}).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(unpackWorld).then(drawWorld).catch(e=>{
+        try{ console.warn('map outlines failed to load',e); }catch(_){}
+        if(n<3) setTimeout(()=>loadWorld(n+1),1200*(n+1)); else mapErr.hidden=false;
+      });
+    };
+    mapErr.onclick=()=>loadWorld(1);
+    loadWorld(0);
     layer = L.layerGroup().addTo(map);
     // faint country names, shown only once you have zoomed in
     const names=L.layerGroup();
@@ -5271,6 +5290,7 @@ function finish(restored){
   }).join('');
   if(S.kind==='blank') blankStats().then(st=>{ document.querySelectorAll('#recapList .rs').forEach(el=>{ const t=gotItText(st,+el.dataset.bi); if(t) el.textContent=t; }); });
   const daily=S.mode==='daily';
+  if(daily) showVsOthers(); else $('vsOthers').hidden=true;
   $('nextEd').hidden=true; $('hudNext').hidden=!daily; if(daily) runCountdown();   // the countdown sits under the jaw and score boxes, and only shows once the summary is up (body.peek)
   if(matchMedia('(prefers-reduced-motion: reduce)').matches) document.body.classList.add('sumUp');   // no zoom-out to wait for
   const others=['call','blank'].concat(POL_ON&&DAILY&&DAILY.politics&&DAILY.politics.length?['pol']:[]).filter(k=>k!==S.kind);
@@ -6308,6 +6328,20 @@ function drawCurve(rows, mine, cvEl){
 }
 function clamp01(v,a,b){ return Math.max(a,Math.min(b,v)); }
 
+/* the end screen tells you how you did against everyone else today, with a link to the full Standings (it used to be only inside Standings) */
+async function showVsOthers(){
+  const el=$('vsOthers'); if(!el) return; el.hidden=true;
+  const kind=S.kind; let b=null; try{ b=await loadBoard(kind); }catch(e){}
+  if(!b || !S || S.kind!==kind || !Array.isArray(b.rows)) return;
+  const mine=S.finalM!=null ? S.finalM : +Scene.info().m;
+  const others=b.rows.filter(r=>r.id!==b.me);
+  if(others.length<3) return;                                   // too few players to say anything meaningful
+  const below=others.filter(r=>r.m<mine).length, ties=others.filter(r=>r.m===mine).length;
+  const pct=Math.round(100*(below+ties*0.5)/others.length);
+  el.innerHTML='You dug deeper than <b>'+pct+'%</b> of '+others.length+' other player'+(others.length===1?'':'s')+' today. <button type="button" class="linkish" id="vsBtn">See standings &rsaquo;</button>';
+  el.hidden=false;
+  $('vsBtn').onclick=()=>openBoard(kind);
+}
 async function openBoard(kind){
   Sound.play('menu');
   BOARD_KIND = (kind==='call'||kind==='blank') ? kind : (S.kind==='blank' ? 'blank' : 'call');   // the board follows the mode being played until a button switches it
@@ -7154,7 +7188,8 @@ HPAGES.modes={title:'Modes',render(){
   const unl=(pro||free)
     ?'<div class="mdT mdUnl" style="--r:-2deg;--i:3">'+(free?'<span class="pt">1/1 FREE</span>':'')+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ch"><button id="mdUnlC" type="button">DIG</button><button id="mdUnlB" type="button">BLANK</button></span></div>'
     :'<button id="mdUnl" type="button" class="mdT mdUnl" style="--r:-2deg;--i:3"><span class="pt">PASS</span>'+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ss" style="text-align:center">Free round used today</span></button>';
-  $('hpBody').innerHTML='<div class="mdGrid">'+daily+blank+back+unl+'</div>';
+  $('hpBody').innerHTML='<div class="mdGrid">'+daily+blank+back+unl+'</div><p style="text-align:center;margin:14px 0 4px"><button type="button" class="linkish" id="mdHow">How to play</button></p>';
+  $('mdHow').onclick=()=>hpOpen('howto');
   const go=(id,fn)=>{ const b=$(id); if(b) b.onclick=fn; };
   go('mdDaily',()=>{ hpClose(); startGame('daily','call'); });
   go('mdBlank',()=>{ hpClose(); startGame('daily','blank'); });
@@ -7214,6 +7249,15 @@ HPAGES.briefs={title:'Briefs',render(){
   document.querySelectorAll('#hpBody [data-bp]').forEach(b=>b.onclick=()=>{ gcEvent('briefs/action/'+b.dataset.bp); hpOpen(b.dataset.bp); });
   store('ff_briefs_seen', BRIEFS.map(b=>b.id)); briefBoxSync();
 }};
+HPAGES.howto={title:'How to play',render(){
+  const call='<ol><li>Read the headline. The place is <b>left out</b>.</li><li>Tap <b>REAL</b> or <b>FAKE</b>.</li><li>If it\'s real, a <b>clue</b> about where it happened is added to the headline.</li><li><b>Tap the map</b> to zoom in, tap again to drop a pin, then <b>LOCK IN</b>. The closer you are, the more points.</li></ol>';
+  const blank='<ol><li>Every headline is <b>true</b>, but one word is hidden.</li><li>Type a guess. Each guess shows how close it is: <b>cold, cool, warm, hot, on fire</b>, or exact.</li><li>You have <b>30 seconds</b> per headline. The exact word scores the most.</li></ol>';
+  $('hpBody').innerHTML='<div class="stCard" style="padding:12px 14px"><p class="stH" style="margin-top:0">DAILY DIG</p><p class="sm">Seven headlines a day: five really happened and two were made up.</p>'+call+'</div>'
+    +'<div class="stCard" style="padding:12px 14px"><p class="stH" style="margin-top:0">FILL THE BLANK</p>'+blank+'</div>'
+    +'<div class="stCard" style="padding:12px 14px"><p class="stH" style="margin-top:0">SCORING</p><p class="sm">'+$('howText').innerHTML+'</p></div>'
+    +'<div class="stCard stLinks">'+stLink('htBoard','Standings','See how you compare with other players today','')+'</div>';
+  $('htBoard').onclick=()=>{ hpClose(); openBoard(); };
+}};
 HPAGES.settings={title:'Settings',render(){
   const u=window.Cloud&&Cloud.user&&Cloud.user(), pro=passState().pro, newB=(typeof briefsUnread==='function'?briefsUnread().length:0);
   $('hpBody').innerHTML='<p class="stH">PLAY</p>'+pinCard()
@@ -7222,6 +7266,7 @@ HPAGES.settings={title:'Settings',render(){
       +stRow('Sound effects','Clicks, drops and the jaw. Also on the speaker button.',stSwitch('stFx',!Sound.isMuted(),'Sound effects'))
       +stRow('Newsroom sound','Murmur and typewriters, and the drone as you dig.',stSwitch('stAmb',Sound.ambience(),'Newsroom sound'))+'</div>'
     +'<p class="stH">MORE</p><div class="stCard stLinks">'
+      +stLink('stHow','How to play','Daily Dig, Fill the Blank and scoring','')
       +stLink('stPass','Press Pass',pro?'Unlimited, every back issue, no ads':'Unlimited, every back issue, no ads. From $5',pro?'ACTIVE':'')
       +stLink('stBriefs','Briefs','What\'s new in the game, with dates',newB?newB+' NEW':'')
       +stLink('stAcct','Account',u?'Signed in. Your stats, streak and groups follow you':'Sign in to keep your stats, streak and groups',u?'':'SIGN IN')+'</div>';
@@ -7232,6 +7277,7 @@ HPAGES.settings={title:'Settings',render(){
   $('stCalm').onclick=()=>{ const v=!calmOn(); try{ localStorage.setItem('ff_calm',v?'1':'0'); }catch(e){} applyCalm(); gcEvent('setting/calm/'+(v?'on':'off')); again(); };
   $('stAcct').onclick=()=>{ hpOpen('account'); };
   $('stBriefs').onclick=()=>hpOpen('briefs');
+  $('stHow').onclick=()=>hpOpen('howto');
 }};
 /* PRESS PASS */
 /* Every way into the Press Pass (Unlimited, the pass buttons, locked back issues) goes through here and simply opens the Press Pass page, signed in or not.
