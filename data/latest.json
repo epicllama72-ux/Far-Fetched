@@ -27,7 +27,7 @@
   {
    "real": true,
    "h": "Housing board in {} builds a drain straight around 11,000-volt electricity poles, leaving them standing in the middle",
-   "hint": "an industrial city in the state of Varanasi and Ayodhya",
+   "hint": "an industrial city on the Hindon river, east of the capital region",
    "lat": 28.775,
    "lng": 77.4587,
    "place": "Ghaziabad, Uttar Pradesh",
@@ -37,7 +37,7 @@
   },
   {
    "real": false,
-   "h": "Astronomy club in {} camps on a clifftop for four nights to watch the North Star set",
+   "h": "Hiker in {} camps on a clifftop for four nights to watch the North Star set",
    "tell": "Polaris sits almost over the north pole and never sets from the northern hemisphere."
   },
   {
@@ -75,7 +75,12 @@
    "ans": [
     "moose"
    ],
-   "alt": [],
+   "alt": [
+    "beaver",
+    "elk",
+    "deer",
+    "bear"
+   ],
    "place": "Ohio, USA",
    "src": "https://www.the-independent.com/news/world/americas/bucees-lawsuit-ohio-gas-chain-cartoon-mascots-b3060008.html",
    "published": "2026-10-02",
@@ -140,7 +145,12 @@
     "assemblyman",
     "assemblywoman"
    ],
-   "alt": [],
+   "alt": [
+    "mayor",
+    "official",
+    "politician",
+    "employee"
+   ],
    "place": "Oliveira de Azeméis, Portugal",
    "src": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbVR5RTRDYS1OelVYTFZqWGtxbFpXR1FLTWN1b1FhSlVvV0F5amt2anZ0SXRaeGhld0RyeG5zRkJrTFh0TTRaOG90RjBJdW5lejFoYWZvZVhLVlRsT0JRZk9YeGgzTHR1VXlWcDctNjVNYVA5Tm5YVmNRMDZ2andweGJVUkVFOXNjWDAwZXRNX2l0dExjNnNRUE0wb1g5YWNMV3VWVUlYdkxYWDdmbUhrZUF4aF95RDdsMkF0TmVoNUNoQWllNGMyYzFfQzNfTmoxWFlYZzh6NkRSb2UwdGhlemJtSzBjTVh4aUlkZ253Y29UbFczQmtiUnVDYzFuc3BRVVNmR0hValZxSUU?oc=5",
    "published": "2026-10-05",
