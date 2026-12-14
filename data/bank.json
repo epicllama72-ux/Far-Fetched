@@ -1,27 +1,6 @@
 {
  "real": [
   {
-   "id": 8,
-   "h": "Housing board in {} builds a drain straight around 11,000-volt electricity poles, leaving them standing in the middle",
-   "place": "Ghaziabad, Uttar Pradesh",
-   "geocode": "Ghaziabad, Uttar Pradesh, India",
-   "lat": 28.7749966,
-   "lng": 77.4586967,
-   "country": "India",
-   "cc": "IN",
-   "hint": "the capital-region city with the Hindon Air Force Station",
-   "clue": "housing board + 11,000-volt poles + Taj Mahal state = northern India",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "construction",
-   "src": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWR0M095Y29UQVNYNldROGlwVGtsX3dqSy1vbDNqaWZoZzhMQ0xkbzQwSWtvbTYtdS1lSFMxM3RxTEpXcVgtZE9wUDhmeHBfdE42MHZpVzVqbzQtaFNRUVNXU1FpSnNNWVJEWVQ1NGtWZHF2M1gzMnB4UlZPei1xNDFkU3hHcE9LRF9fcWpMRXFXdmtnbEVrdTBwU1Z3bUlsMmljeG11aHBoZmNZQ1Nnc09jQkFiYWpDNTdZaGFFa2tadw?oc=5",
-   "published": "2026-12-12",
-   "banked": "2026-12-13",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
    "id": 22,
    "h": "Diners at a noodle tradition in {} are served faster the more they eat, as staff keep refilling the bowl",
    "place": "Morioka, Iwate, Japan",
@@ -41,28 +20,6 @@
    "banked": "2026-12-13",
    "rules": 2,
    "daily_only": true
-  },
-  {
-   "id": 21,
-   "h": "Tourist drives his pickup truck into the sea at a beach in {}, right among dozens of bathers",
-   "place": "Santa Marta, Colombia",
-   "geocode": "Santa Marta, Colombia",
-   "lat": 11.2320944,
-   "lng": -74.1950916,
-   "country": "Colombia",
-   "cc": "CO",
-   "hint": "home of footballer Carlos 'El Pibe' Valderrama",
-   "clue": "Caribbean beach + Spanish-language report = northern South America",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "vehicle",
-   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONWRFbDk2ZXplWDBtU1hsMUpEQ2p1aFQ2NjNfYzJfM3NvdGp6WGc1dzFnUWlDZU9kWWc1S1NrSFdsYTJUT3ZrLUdjWnB1eUNTMTlub2lBc2FDTlhEbFBMd1FFb3VWX3ZyemR6Vk5QVlRPR0huYnZGQmRFYVRDVk9JOEZIXzV5eTBXUXREWWhJTk9jdFljTmpvVmt5WHJZZFlubDlPOGRrRkI3RmduY0lqMWpHWWtYRjdGbGNGZElKZTNtcWNtcVIzUXg1cGVSVWl1NUlN?oc=5",
-   "published": "2026-12-09",
-   "banked": "2026-12-11",
-   "rules": 2,
-   "daily_only": true,
-   "jargon_only": false
   },
   {
    "id": 33,
@@ -351,43 +308,6 @@
    "daily_only": true
   },
   {
-   "id": 24,
-   "h": "School's AI gun detector mistakes a student's bag of chips for a weapon, and armed police handcuff four teens in {}",
-   "h2": "School's AI gun detector mistakes a student's bag of [] for a weapon, and armed police handcuff four teens in Baltimore, Maryland",
-   "ans": [
-    "chips",
-    "chip",
-    "crisps",
-    "doritos"
-   ],
-   "alt": [
-    "snacks",
-    "candy",
-    "popcorn",
-    "pretzels",
-    "cookies",
-    "sweets"
-   ],
-   "place": "Baltimore, Maryland",
-   "geocode": "Baltimore, Maryland, USA",
-   "lat": 39.2908816,
-   "lng": -76.610759,
-   "country": "United States",
-   "cc": "US",
-   "hint": "the city where The Wire was set",
-   "clue": "armed police + high school + civil rights lawyers = US",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 2,
-   "unbelievable": 4,
-   "theme": "ai-error",
-   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOVBvamoyLWVmTUFEWGpLY2F2czZOazJiaFRIYnlaa2c0OWVtMlhnSDFaOWh0LWtDYkVsMWFfellMeUpSN3ZfWENnaEpqa3ZkRjhxekdLdlpVQkRMdjJLQjI4eHlmc0Q1MnZRTnQ1R0J4Nzd6a2ltTG1SdkFQNE5DaGRKMm9qcW5sMGlHeWRqbjRqZzc4MXVtN3pYZHNNNUtmcVhXTUNYMVI5eHBQWkN4c01EV2Z3c0NubEZpetIBwgFBVV95cUxNMHV4YThDV1ByR0E0bEx2Y1o4c2w4bWpHX1gtZXhUQmp2STFFVTZaYWJ6RnpfblZvTDF1M1NjM2hYVlpUSU5vZ2VaSTlNWUZ3dElDeE1vT3VVcmhNWmN4NmNlVkNZYzEwV2RCTks3WlByaGNFYVpUaUhOSlFwcTJuRUVma1ZfWU0yQ2gzR1gta0l4ZTRLY296eF96X1Z0ZTlhU2FjT2dCTTVOQzc4SzFNYXpUTWd5MmxKZ3N3RHkyUlh5Zw?oc=5",
-   "published": "2026-11-26",
-   "banked": "2026-12-09",
-   "rules": 2,
-   "taste": 4.0
-  },
-  {
    "id": 17,
    "h": "Cat banned from a pharmacy after a complaint to head office is nominated for cat of the year in {}",
    "h2": "[] banned from a pharmacy after a complaint to head office is nominated for cat of the year in King's Lynn, Norfolk, England",
@@ -637,28 +557,110 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 22,
-   "h": "Woman throws belongings off her balcony in {}, so police reach her in the fire brigade's lift basket",
-   "place": "Erzurum, Turkey",
-   "geocode": "Erzurum, Turkey",
-   "lat": 39.90632,
-   "lng": 41.2727715,
-   "country": "Turkey",
-   "cc": "TR",
-   "hint": "a highland city with a twin-minaret medrese, near Mount Ararat's region",
-   "clue": "snowy ski city hint = eastern Turkey",
+   "id": 11,
+   "h": "Dutchman, 27, sets off from {} to hitchhike to North Korea, because the idea 'seemed funny'",
+   "place": "Northampton, England",
+   "geocode": "Northampton, England, UK",
+   "lat": 52.2343297,
+   "lng": -0.9028043,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "the shoemaking town of Church's brogues and Dr. Martens boots",
+   "clue": "Dutch traveller starting from an English town = Europe",
+   "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "hitchhike",
+   "src": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSEtDem9lZU84ZDBOZ0N1MjhkQUdfbnZmalNJSDU0aVZ3TXItaW56R3ZkMlU5ZEZaQkFLWjhQdlgyTjNpVXhSN3dlMTlzMThwM2lLNkVLRlZTTExSckRkQlhBYUhIV2t4Nm94RzFuTUhyVDk4b1V4UW5xblNKZ3NtZlVSeTB2M3hfbHdBeE9Ld0lWRndRRTVQeWJ6RTNoaTZ3LVA5Qm1STkFwakFUbWp6Ykc5Y0ZMdC1QZExEVEU2YW4zWDYzZHZ5M0QwbzdGUkotblV1SFBqMm94UXVRNm1tSHpoLUFvNUMycWVvTGx3M21wNlVqdjdISlhILTh2WndINzN0Q3VCLUN4SklrWVNKYzM3NFZMRVVqQ096akVSeE1mSy1WcklOdXlOZWFOcFd5dWFFd0hrTkpQeE5rYWNXaXZLNkFfUmtzV2U3d2lHU0RhY0xW?oc=5",
+   "published": "2026-12-10",
+   "jargon_only": false,
+   "banked": "2026-12-15",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 39,
+   "h": "Thief hides on the second floor of a department store in {} until closing time, then makes off with 8.5 million in gold jewellery",
+   "place": "Taichung, Taiwan",
+   "geocode": "Taichung, Taiwan",
+   "lat": 24.163162,
+   "lng": 120.6478282,
+   "country": "Taiwan",
+   "cc": "TW",
+   "hint": "birthplace of bubble tea",
+   "clue": "department-store gold heist = East Asia; bubble tea city",
    "clue_strength": 1,
    "mappable": 3,
    "unbelievable": 3,
-   "theme": "balcony",
-   "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdDVlS01yTEotUGxxTnJhdTN0dUU1dnNNaEZ1ZUZDZElVUVUydHg2MC13ODIzY1BsbEVEbXdGOE5fQWZyMkFPcWNQWGVIS3ZGd1RJRDFxSTdRd3NwZThjMUlvSHNyOTJNanJKTTJOWlpCMXRncTNoS0JuOVBDcU84ejFpV2ZGWUJpQTAzdDV4RDJVZnFtU1NkVXBpaGU5YW41ZnU2T3d0bURyVExmWnc?oc=5",
-   "published": "2026-12-11",
-   "banked": "2026-12-14",
+   "theme": "theft",
+   "src": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdkU2dmI3OFFrUFlyczFNQXhrRkJmcHVQNnV1dlZkbDR1ZjI5aXpGUnRkN0N1eTBBMFVYUS01NkNzeDFfRHpkMzlhU0pGaEV6WGt6Tm00Q3k2TFc4UXlMR2steWlneW5STmtCQnNvSENpOFRRUEFfS2d1TlpDT19kWUo1S1NkWlpGSm9rWDljYW9PdE1lVXZjUmdzWC1RZVBldWtPTGJTR0VfQWdHb0VFSVpTbzhEZGY3dm40TURoMS1YVFdTRkpJbk1xMG9oMnlKSXdna3l1Wm1WelQwV3d0clNJSnIwWGd2aGxLSVZ0aDJ4RHlwalNsSmlTcGxGeXdFY21UUkJwemFZN1BlRC1xQ0VDMlR3ZU1SQ1d2RGFtb0kzNEtLbHhWS0pRdEt2aV9lWmFtRmVYZlA4d04td0I5Q3B6UzdsZ3Rkekt1TXYxNWNad0lRcEE?oc=5",
+   "published": "2026-12-14",
+   "banked": "2026-12-15",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Thief flees with a 1961 jukebox in {}; its original Bohemian Rhapsody single is still inside",
+   "tell": "Bohemian Rhapsody was released in 1975, fourteen years after that jukebox was made.",
+   "obvious": 3,
+   "theme": "jukebox",
+   "taste": 5.0,
+   "pred": 25.0,
+   "banked": "2026-12-15",
+   "rules": 2
+  },
+  {
+   "h": "Diner in {} demands a year of free sushi after finding a pearl inside a slice of salmon",
+   "tell": "Pearls form in molluscs like oysters, never inside fish such as salmon.",
+   "obvious": 3,
+   "theme": "sushi",
+   "taste": 5.0,
+   "pred": 18.0,
+   "banked": "2026-12-15",
+   "rules": 2
+  },
+  {
+   "h": "Villagers in {} hold their four-yearly cabbage-throwing contest on 29 February 2027",
+   "tell": "2027 is not a leap year, so there is no 29 February.",
+   "obvious": 2,
+   "theme": "leap-day",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-15",
+   "rules": 2
+  },
+  {
+   "h": "A photograph of Napoleon's retreat from Moscow sells for 12,400 euros to a dentist in {}",
+   "tell": "The retreat was in 1812, long before photography existed.",
+   "obvious": 3,
+   "theme": "photograph",
+   "taste": 3.0,
+   "pred": 8.0,
+   "banked": "2026-12-15",
+   "rules": 2
+  },
+  {
+   "h": "Burglar who posted vault selfies on Facebook in 2001 is jailed for three years in {}",
+   "tell": "Facebook did not exist until 2004, so nobody posted there in 2001.",
+   "obvious": 3,
+   "theme": "selfies",
+   "taste": 3.0,
+   "pred": 10.0,
+   "banked": "2026-12-15",
+   "rules": 2
+  },
+  {
+   "h": "Groom in {} cycles 168 kilometres to his wedding on a child's bike in under three hours",
+   "tell": "That is over 56 km/h for three hours, faster than pro racers manage on proper bikes.",
+   "obvious": 2,
+   "theme": "cycling",
+   "taste": 4.0,
+   "pred": 22.0,
+   "banked": "2026-12-15",
+   "rules": 2
+  },
   {
    "h": "Man, 68, in {} admits stealing 41 collection plates since 1961 to use as bird baths",
    "tell": "A 68-year-old would have been a toddler in 1961.",
@@ -813,16 +815,6 @@
    "theme": "tomb",
    "taste": 4.0,
    "pred": 12.0,
-   "banked": "2026-12-13",
-   "rules": 2
-  },
-  {
-   "h": "Nuns' recipe book from 1620, found behind a wall in {}, includes chocolate chip cookies",
-   "tell": "Chocolate chip cookies were not invented until the 1930s.",
-   "obvious": 3,
-   "theme": "cookbook",
-   "taste": 3.0,
-   "pred": 15.0,
    "banked": "2026-12-13",
    "rules": 2
   },
@@ -1068,76 +1060,30 @@
    "pred": 15.0,
    "banked": "2026-12-10",
    "rules": 2
-  },
-  {
-   "h": "Spaghetti 212 m long is boiled in {} to honour Marco Polo, who brought pasta back from China",
-   "tell": "Pasta was already eaten in Italy before Marco Polo's return; he did not introduce it.",
-   "obvious": 3,
-   "theme": "pasta",
-   "taste": 3.0,
-   "pred": 40.0,
-   "banked": "2026-12-10",
-   "rules": 2
-  },
-  {
-   "h": "Crowd of 413 climbs a hill in {} at dawn to watch a full moon rise and demands refunds",
-   "tell": "A full moon rises at sunset and sets at dawn.",
-   "unbelievable": 4,
-   "obvious": 3,
-   "theme": "moon",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Retiree, 74, confesses in {} to changing his school grades in 1971 by emailing the headmaster",
-   "tell": "Email didn't exist in 1971.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "school-grades",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Guide in {} charges tourists to watch water drain opposite ways either side of a 3-metre gap",
-   "tell": "The Coriolis effect is far too weak to steer a sink's drain over three metres.",
-   "unbelievable": 4,
-   "obvious": 3,
-   "theme": "water-drain",
-   "taste": 3.0,
-   "pred": 40.0,
-   "banked": "2026-12-09",
-   "rules": 2
-  },
-  {
-   "h": "Woman, 112, in {} throws her 28th birthday party, having been born on 29 February 1900",
-   "tell": "1900 was not a leap year, so nobody can be born on 29 February 1900.",
-   "obvious": 3,
-   "theme": "calendar",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-12-09",
-   "rules": 2
   }
  ],
- "pol": [
-  {
-   "id": 27,
-   "h": "Independent candidate in {} wins a village panchayat election while carrying the symbols of both big national parties",
-   "place": "Rajasthan, India",
-   "geocode": "Rajasthan, India",
-   "lat": 26.8105777,
-   "lng": 73.7684549,
-   "clue": "village panchayat + two big-party symbols = Thar Desert's state, South Asia",
-   "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNDdEMFlQVTFRdjNXNGZWbnFJUzNKa0EyN2RDdjNWaFFnYXV2S09GVmhJektwSXI5UjQ1V25TeUs2ZTBsNlJIdDBoT09SLUQxZTc0LWZvX1JEX1JJNnJIWGtZdndPMDZVcVBrcHY2V2ItQXBpRGFPTi0xNGJCNEUwZzg5MmEyZDNaeFJGR2F1S00zWm0yZjZnYUpsSUtwYUIyV09jWE84a1BnM1d3dmpNWkxKenAzMUstSTh4RzJxeFl3bWZTLWw0Vl9UTF81M3FTMFlvVGtPeUQ3QzhaQUpzcE5Nc25uODViaV8wSjFmQdIB_AFBVV95cUxPQnpYeFVDUktNcEdMSjZzak9QZVVxUGFrb0FZNHA2aUlqRllFQ0pnamtmb2Ewd2IxbFI4RkEwVGowc0s2RDJTOE9WMTFiTUVJZTJ4WmU0R2ZJbnRwQXF1eU42N19jXzFEVlZDNTZ4M2sxdWFUMGl5WTBEdzVfMjRWVHJDU05kUktZcjBPel9abk1RbU0yYWtSV0trYkJ0UUZqdVY5ejVpbUxHZ00tN0d4WDlzSVdoQ3FkenJvV3BEdkxmREFTUGdBbTZNUmhsRElLS0xMSEZqTE52Y0dXUkZoRGNQUnR4cU5IN3Y1djhmLXN3Q1F4N0psTGJ4VzY?oc=5",
-   "published": "2026-11-28",
-   "banked": "2026-12-13"
-  }
- ],
+ "pol": [],
  "polfake": [
+  {
+   "h": "Man in {} is arrested for voting twice after growing a full beard between two visits to the same polling station",
+   "banked": "2026-12-15"
+  },
+  {
+   "h": "Mayor in {} switches off every streetlamp on the night of the new moon so residents can admire it",
+   "banked": "2026-12-15"
+  },
+  {
+   "h": "Clerk in {} retypes the council's minutes from 1887 after a power cut wiped the hard drive",
+   "banked": "2026-12-15"
+  },
+  {
+   "h": "Fountain outside the town hall in {} is filled with 2,140 litres of milk by a man who wanted butter by morning",
+   "banked": "2026-12-15"
+  },
+  {
+   "h": "Officials in {} unveil a statue of the town's founder from 1320, holding a bag of potatoes",
+   "banked": "2026-12-15"
+  },
   {
    "h": "Man in {} pays his council tax with a wheelbarrow of euro coins, all stamped with the year 1994",
    "banked": "2026-12-14"
@@ -1197,26 +1143,6 @@
   {
    "h": "Roman-themed festival in {} wins a council prize for serving authentic tomato pasta to visitors",
    "banked": "2026-12-12"
-  },
-  {
-   "h": "Villagers in {} pick their new mayor in a hot-air balloon race won at 12,350 metres without oxygen",
-   "banked": "2026-12-12"
-  },
-  {
-   "h": "Statue unveiled in {} shows the town's 1702-born founder holding a smartphone",
-   "banked": "2026-12-11"
-  },
-  {
-   "h": "Councillor in {} misses three budget votes, saying he has not slept for 31 days",
-   "banked": "2026-12-11"
-  },
-  {
-   "h": "Candidate in {} is fined under an 1874 bylaw for emailing campaign leaflets to voters",
-   "banked": "2026-12-11"
-  },
-  {
-   "h": "Town hall in {} sells its lightning rod, saying lightning never strikes the same place twice",
-   "banked": "2026-12-11"
   }
  ]
 }

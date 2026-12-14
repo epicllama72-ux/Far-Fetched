@@ -1,179 +1,228 @@
 {
- "date": "2026-12-14",
- "generated": "2026-12-13T05:23:38+00:00",
+ "date": "2026-12-15",
+ "generated": "2026-12-14T06:32:56+00:00",
  "call": [
   {
    "real": true,
-   "h": "House lifted by 609 helium balloons floats 82 miles over eight hours like a scene from the film Up, near {}",
-   "hint": "the wine-country city of the Pechanga Resort Casino",
-   "lat": 33.4946,
-   "lng": -117.1474,
-   "place": "Temecula, California",
-   "src": "https://timesofindia.indiatimes.com/etimes/trending/pixars-up-comes-to-life-as-house-lifted-by-600-balloons-takes-flight-over-california/articleshow/136683268.cms",
-   "published": "2026-12-12",
-   "clue": "miles and feet + Federal Aviation Administration = US"
-  },
-  {
-   "real": false,
-   "h": "Bakery in {} bakes tomato-and-chocolate pies for a feast from a monk's recipe diary dated 1471",
-   "tell": "Tomatoes and chocolate reached Europe from the Americas after 1492, so not in a 1471 recipe."
-  },
-  {
-   "real": true,
-   "h": "Mum says her boy, 9, rips open a sealed Lego set bought at a supermarket in {} and finds dry pasta",
-   "hint": "home of a famed Second World War Spitfire fighter airfield",
-   "lat": 51.6052,
-   "lng": 0.5468,
-   "place": "Hornchurch, Essex",
-   "src": "https://www.mirror.co.uk/news/uk-news/boy-opened-brand-new-lego-37967974",
+   "h": "Boxing legend wins High Court fight in {} after refusing to teach a giant talking pigeon to box",
+   "hint": "the city of Sherlock Holmes's Baker Street",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "place": "London, England",
+   "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEZJZUdyOWxHNEp1WldFV3RwcjZST0NKajBGdENCNUZmeGcydUhGeHd5QkNCNWNOdHJrQW4zU3NwejFfTTBxQjNiZHNCMFB3cWxSU3NnRXhkNk1VdVJjbmI4WXhOSjk3OG50cVNSX1pyc3BacGgtaS1hazFuUGhGc1lFcXBPQ2NwRGtac2w1dTlpTi13c2lxdFgyUQ?oc=5",
    "published": "2026-12-11",
-   "clue": "mum + supermarket refund row = UK; Spitfire airfield suburb"
+   "clue": "High Court + sponsorship case = London"
   },
   {
    "real": true,
-   "h": "Father of two weds his wife's sister at a mass wedding in {}; officials find out minutes before gifts go out",
-   "hint": "a Ganges leather-trade city upriver from holy Varanasi",
-   "lat": 26.4609,
-   "lng": 80.3218,
-   "place": "Maharajpur, Kanpur, Uttar Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQmR1OG9jWk5FVXFtZ1JxRHg4a01oOE5FOFZpbmtlVDFQMWRQZkxJX19GZGhCY3p4b0ppSVg1ZmNpNkYwQnlsNXY5YmNmTElpWmVnZHR3WVE0dHlxSTZwcU5hcU1OSmF2X0NWTnY5MzVZQUthNFRrSTVFN1FSWDdKNktaaVBlbWdyZGdiaEtOcVpiSlJTR3M0Z3dNQzFYamQ1X1ZKNjZIbVVOMXRHOTJzd0FtcDY2T1JGbWZsOUppYnpLVlE4M1Vqano1Wm1KY09JSE0yX21Sc2M?oc=5",
+   "h": "Tourist drives his pickup truck into the sea at a beach in {}, right among dozens of bathers",
+   "hint": "birthplace of footballer Carlos Valderrama, famed for his golden afro",
+   "lat": 11.2321,
+   "lng": -74.1951,
+   "place": "Santa Marta, Colombia",
+   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONWRFbDk2ZXplWDBtU1hsMUpEQ2p1aFQ2NjNfYzJfM3NvdGp6WGc1dzFnUWlDZU9kWWc1S1NrSFdsYTJUT3ZrLUdjWnB1eUNTMTlub2lBc2FDTlhEbFBMd1FFb3VWX3ZyemR6Vk5QVlRPR0huYnZGQmRFYVRDVk9JOEZIXzV5eTBXUXREWWhJTk9jdFljTmpvVmt5WHJZZFlubDlPOGRrRkI3RmduY0lqMWpHWWtYRjdGbGNGZElKZTNtcWNtcVIzUXg1cGVSVWl1NUlN?oc=5",
+   "published": "2026-12-09",
+   "clue": "Caribbean beach + Spanish-language report = northern South America"
+  },
+  {
+   "real": true,
+   "h": "Housing board in {} builds a drain straight around 11,000-volt electricity poles, leaving them standing in the middle",
+   "hint": "an industrial city in the state of Varanasi and Ayodhya",
+   "lat": 28.775,
+   "lng": 77.4587,
+   "place": "Ghaziabad, Uttar Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWR0M095Y29UQVNYNldROGlwVGtsX3dqSy1vbDNqaWZoZzhMQ0xkbzQwSWtvbTYtdS1lSFMxM3RxTEpXcVgtZE9wUDhmeHBfdE42MHZpVzVqbzQtaFNRUVNXU1FpSnNNWVJEWVQ1NGtWZHF2M1gzMnB4UlZPei1xNDFkU3hHcE9LRF9fcWpMRXFXdmtnbEVrdTBwU1Z3bUlsMmljeG11aHBoZmNZQ1Nnc09jQkFiYWpDNTdZaGFFa2tadw?oc=5",
    "published": "2026-12-12",
-   "clue": "state mass-wedding scheme with free gifts = India"
-  },
-  {
-   "real": true,
-   "h": "Drunk groom falls asleep at his own wedding in {}, and thieves take the box of cash gifts",
-   "hint": "the mangrove city at the tip of the Mekong Delta",
-   "lat": 9.018,
-   "lng": 105.087,
-   "place": "Cà Mau, Vietnam",
-   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVDRBdG5zSVhVYVA0WjNBMjlvUXBlNGhjeENKOFpiRTgzejdoMks2VkxaYVE0aERQVjNqYUIyREU2cVVMOUJsc0gwTHFvejk3X3R1QUwyWnJCbVBEcHlPZDBFN2FwU3BacVZkcThubmxBRy1lMWotTEROU3VxX1lpbFBFU1NVNXlBTzRCUi1JbmpDYXpaV3Y2LUJ4clBFclphRzB3aHhSWVJwQmVnUzU2SFRUZm43TzNaTGZNVDVBRDZzbzc0OG1lU0Vubw?oc=5",
-   "published": "2026-03-17",
-   "clue": "wedding cash gifts + mangrove delta tip = southern Vietnam"
+   "clue": "housing board + 11,000-volt poles + Taj Mahal state = northern India"
   },
   {
    "real": false,
-   "h": "Diver in {} lands a 2-metre piranha from a village pond",
-   "tell": "Piranhas are small fish that top out around half a metre, never two metres."
+   "h": "Astronomy club in {} camps on a clifftop for four nights to watch the North Star set",
+   "tell": "Polaris sits almost over the north pole and never sets from the northern hemisphere."
   },
   {
    "real": true,
-   "h": "Giant straw Christmas goat in {} marks 60 years of being burned, run over and shot",
-   "hint": "a port city north of ABBA's home city",
-   "lat": 60.675,
-   "lng": 17.1467,
-   "place": "Gävle",
-   "src": "https://metro.co.uk/2026/12/07/bizarre-story-giant-christmas-goat-burned-run-shot-29838081/",
-   "published": "2026-12-07",
-   "clue": "Yule goat tradition = Sweden"
+   "h": "Woman throws belongings off her balcony in {}, so police reach her in the fire brigade's lift basket",
+   "hint": "the snowy city of the Palandöken ski resort",
+   "lat": 39.9063,
+   "lng": 41.2728,
+   "place": "Erzurum, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdDVlS01yTEotUGxxTnJhdTN0dUU1dnNNaEZ1ZUZDZElVUVUydHg2MC13ODIzY1BsbEVEbXdGOE5fQWZyMkFPcWNQWGVIS3ZGd1RJRDFxSTdRd3NwZThjMUlvSHNyOTJNanJKTTJOWlpCMXRncTNoS0JuOVBDcU84ejFpV2ZGWUJpQTAzdDV4RDJVZnFtU1NkVXBpaGU5YW41ZnU2T3d0bURyVExmWnc?oc=5",
+   "published": "2026-12-11",
+   "clue": "snowy ski city hint = eastern Turkey"
+  },
+  {
+   "real": true,
+   "h": "School's AI gun detector mistakes a bag of chips for a weapon, and armed police handcuff four teens in {}",
+   "hint": "where The Star-Spangled Banner was written",
+   "lat": 39.4445,
+   "lng": -76.6483,
+   "place": "Baltimore, Maryland",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOVBvamoyLWVmTUFEWGpLY2F2czZOazJiaFRIYnlaa2c0OWVtMlhnSDFaOWh0LWtDYkVsMWFfellMeUpSN3ZfWENnaEpqa3ZkRjhxekdLdlpVQkRMdjJLQjI4eHlmc0Q1MnZRTnQ1R0J4Nzd6a2ltTG1SdkFQNE5DaGRKMm9qcW5sMGlHeWRqbjRqZzc4MXVtN3pYZHNNNUtmcVhXTUNYMVI5eHBQWkN4c01EV2Z3c0NubEZpetIBwgFBVV95cUxNMHV4YThDV1ByR0E0bEx2Y1o4c2w4bWpHX1gtZXhUQmp2STFFVTZaYWJ6RnpfblZvTDF1M1NjM2hYVlpUSU5vZ2VaSTlNWUZ3dElDeE1vT3VVcmhNWmN4NmNlVkNZYzEwV2RCTks3WlByaGNFYVpUaUhOSlFwcTJuRUVma1ZfWU0yQ2gzR1gta0l4ZTRLY296eF96X1Z0ZTlhU2FjT2dCTTVOQzc4SzFNYXpUTWd5MmxKZ3N3RHkyUlh5Zw?oc=5",
+   "published": "2026-11-26",
+   "clue": "high school + armed police + civil rights lawyers = US"
+  },
+  {
+   "real": false,
+   "h": "Trader in {} is arrested for selling hikers water drained from his neighbour's camel humps",
+   "tell": "Camel humps store fat, not water, so nothing could be drained from them."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Man jumps fully clothed into a filthy [] in Nandgaon, Mathura, dunks his head and washes his face to win a 50,000 bet",
+   "h2": "Buc-ee's settles lawsuit with Ohio gas station chain over cartoon [] mascot facing right",
    "ans": [
-    "drain",
-    "drains",
-    "sewer",
-    "ditch",
-    "cesspool",
-    "gutter",
-    "trench",
-    "pit"
+    "moose"
    ],
-   "alt": [
-    "canal",
-    "pond",
-    "river"
-   ],
-   "place": "Nandgaon, Mathura, Uttar Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1pRcVh3cjAyeGJGY1JBWjdxUVlRam81OE1ZN2oxbVltaS1xY3ZUcDluUFV5Q2NiUnhTa3V4OEZrTVhmZmM2WVR6VWlySExUZVJBZWExUVFER1NJQTFfaWNLQ2EtUXBVUU9OcFlDOHl1YWY5WTNUMm9WOHoydkJPTEFXNnNZazQxajFHZHhUQTRqTFh5ZjliQlk0WGRoRHAxaURua2M1Wl91cnVwNzVnRDZHcVZJVnFGV0dVYXhHRmJpcUHSAdABQVVfeXFMUGxIRG5uNUxKWEROMElhcGdoMVFUaW50dnpvVXpfTHEzVEFqZFJ2ZzhoZlJBazZubHZPMjZacnRuQVpkLUxSTHdBc1RvNVBDenZCUE51ZDVOUDNmb1FYZHpiMTdmMm9ObzZBaGV6VlJJZS1qdVdMcjU1Qkd2czZPc2FxTHlqNmMtSzZPbDJGMWhpUGRRUGpQQk5oQVZfSjZ4MG0tMXVMWHV2NGRHck9wd05RMVBPbi1rTFAzMFNRNlVjUVJFX0lrM1h5amZNNDh4ZQ?oc=5",
-   "published": "2026-12-12",
-   "vec": "Huwk3ckJFi0Z49IzNg7dKTUIB+sv1kz6CuggOEEMfxQFD9JR4jNu1Rok8QvnJRbpI/k="
+   "alt": [],
+   "place": "Ohio, USA",
+   "src": "https://www.the-independent.com/news/world/americas/bucees-lawsuit-ohio-gas-chain-cartoon-mascots-b3060008.html",
+   "published": "2026-10-02",
+   "vec": "5PvM/jM5tN0TgfkbR/bmO0c+mgDu1DwjG7rZLva0EyUADAv69b0UNLYauRZB3PYKMxE="
   },
   {
    "real": true,
-   "h2": "Dead [] battery locks students out of their rooms under 'bizarre' entry system in Utrecht, Netherlands",
+   "h2": "Bangkok club starts two under-21 players to meet a league [], then subs them off after 13 seconds",
    "ans": [
-    "phone",
-    "phones",
-    "mobile",
-    "cellphone",
-    "handset",
-    "cell",
-    "smartphone"
+    "rule",
+    "rules",
+    "regulation",
+    "requirement",
+    "quota",
+    "law",
+    "ordinance",
+    "statute",
+    "directive",
+    "guideline"
    ],
    "alt": [
-    "key",
-    "laptop",
-    "tablet",
-    "watch"
+    "ban",
+    "policy",
+    "condition"
    ],
-   "place": "Utrecht, Netherlands",
-   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXM1aW9JMFlHdzl0aGpaRTNiRnh4RUJ0MmYwQzZKdlg0cnBYOHFDc2lVSmF6cVVhb2kxQVBWUFctYUVROUtfMU5zOXo0YTRLZUZ0UFdxelB3elhlQnFRWGdKbFhUS3JkMkhNVm1oR0Nqc1ZOdkxLV1ZiV1pscUUzVmlnYzFxSnVXdlFzbkRKSE8zRE9CX2FpcXhvODJSZERiLVNRS2NLXzh3amJ5a2l4VzVqSC15SDJ1Q3I3bVFYeXhwUV9GVFhSdWEwYTJseWIxWHhv?oc=5",
-   "published": "2026-10-16",
-   "vec": "Jv5OOAj50wYJA/oEAwsQD6H/HuUwFvwoGbAH+BTdfxAGDfz0AfTyAjoq7B4I9fwG/xA="
+   "place": "Bangkok, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0I3Q19kU1dGY2d1Y0tlZWlFT1VZREtOelhDNENIZ0RCeHc1LTM4TVJGb1lMYWZUbkJCaHdoMExseG0xd3pncUtIS3VNTm9SaGVRdnM5T3NZNk9qN2kzb1FySGM4ZC15Uy02MWhjNlc5eGdaaGFkNnI3di1sVWFONzEzWGVtdzlBZHd2OGo2aEZnd2k0M3pWYlh6VTFqdkJBaXNGQQ?oc=5",
+   "published": "2026-11-27",
+   "vec": "4+Tr9vMDHgHbAAYF5vcUHvncExXv8ejw9KHw3xEgf+zHCPv3C/TcDNoKBynQCPD48ts="
   },
   {
    "real": true,
-   "h2": "Canadian who stole a [] in Las Vegas, Nevada after '30 to 40' beers convicted of animal cruelty",
+   "h2": "A single [] cut the electricity to four villages in Castellón, Spain, a blackout remembered 20 years on",
    "ans": [
-    "flamingo",
-    "flamingos"
-   ],
-   "alt": [
-    "pelican",
-    "swan",
-    "peacock",
-    "penguin"
-   ],
-   "place": "Las Vegas, Nevada",
-   "src": "https://www.cbc.ca/news/canada/canadian-flamingo-las-vegas-9.7386697",
-   "published": "2026-10-20",
-   "vec": "Izu7Q/Hu3MgQQtoYNOUtFR0uxRn1As0KqxAXRCu+4Aj7PgXN75vuy8YCECDgxt+BKfs="
-  },
-  {
-   "real": true,
-   "h2": "Flight cancelled after 40-centimetre [] found under carpet of Japan Air Commuter plane in Fukuoka, Japan",
-   "ans": [
-    "snake",
-    "snakes",
-    "serpent",
-    "adder"
-   ],
-   "alt": [
-    "lizard",
     "rat",
-    "spider",
-    "gecko"
+    "rats",
+    "mouse"
    ],
-   "place": "Fukuoka, Japan",
-   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkgzV2pscXR1WFNaUVhkVTVmVkRUN1FhWDJUdzlQdy1ETzgybmR1MUJscDdURFZaSHVGQXUyMUV1cG9wOXNRN2hORFpXN1Z6aktYLXVNYnhQYmt3WTBQa2VyVXRRZ0ZwOG50ckgwaC1tcWRoeHZGY19RN1M2cGhFemRCVU81U2x3VXpvRkVtWkZsR1IyNHNIeURBaDdtU0VfMHVTLS1GQ3oxTzIyeXQ3eg?oc=5",
-   "published": "2026-10-22",
-   "vec": "K+vVGQ81Eu9S9ulVWzTXCTVimebA12EYKo7NTwjLYbX0Te8Jt7Qp7dUd1VNB7SmBCso="
+   "alt": [
+    "squirrel",
+    "snake",
+    "cat",
+    "bird",
+    "weasel",
+    "mice"
+   ],
+   "place": "Castellón, Spain",
+   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWTRzNnBxRGUxOUFOelJ0aGxIVGNVVzR4VlhjTGMxam9ZamtFQkRFYXVqT0F5Z1h0ay1ibzh2MFlZeGdHX3B3akp3NnNjVnA4VFRleDBrTThkVnVsck8tVnRJSDBEajBJakEwVzFZMjdSekVOREJ3MG14SFNxaGh5XzRmSFdyYTVJOC1xaWtsSHhQUFBQWVhuUnFNUjZidlppbEpydnZKOVk1Vi1rWHlKNkhnQjQ4SEwxVHVGSWtKZlN3UFlSYW42RzNWZVRQRjRIN0HSAdcBQVVfeXFMUDFObzlYTmd3b1hCbFlOWFAtZ1F3VmNldTY2SlZMSGxpWk9xMmZDWWRDV19ua0QwVmV3d2paMEdFT1JCam0wWjYxTW53TDYxdGwwVE5vRm5KdGNhcmNDZllSQzVTaXVuRnVKSlhDeEpKQlVnSS1Tc1paUzlyeUNLY0p1NHMtWDlRUmxuTlBNWm5aQWYtd2JjeEI5T21rb284UVQwX19RTTRUUzNyVllQX0trMnBWZjE3SEJMajFoelFVb1FYcEwzNE5xNVdXYnBqUjUtTXpfTlE?oc=5",
+   "published": "2026-12-08",
+   "vec": "VdnY9s0v9p879BRQPF0ED1xgliqZq3suHYetUeO4UPjdJMg8AfJ2CMxUu0F/zzqMWgU="
   },
   {
    "real": true,
-   "h2": "Lawmaker from a Black Sea city takes an [] up to the podium at parliament in Ankara, Turkey",
+   "h2": "[] from town hall gets trapped in underground car park beneath City Square in Oliveira de Azeméis, Portugal",
    "ans": [
-    "octopus",
-    "octopuses",
-    "octopi"
+    "councillor",
+    "councillors",
+    "councilor",
+    "alderman",
+    "alderwoman",
+    "alderperson",
+    "assemblyman",
+    "assemblywoman"
+   ],
+   "alt": [],
+   "place": "Oliveira de Azeméis, Portugal",
+   "src": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbVR5RTRDYS1OelVYTFZqWGtxbFpXR1FLTWN1b1FhSlVvV0F5amt2anZ0SXRaeGhld0RyeG5zRkJrTFh0TTRaOG90RjBJdW5lejFoYWZvZVhLVlRsT0JRZk9YeGgzTHR1VXlWcDctNjVNYVA5Tm5YVmNRMDZ2andweGJVUkVFOXNjWDAwZXRNX2l0dExjNnNRUE0wb1g5YWNMV3VWVUlYdkxYWDdmbUhrZUF4aF95RDdsMkF0TmVoNUNoQWllNGMyYzFfQzNfTmoxWFlYZzh6NkRSb2UwdGhlemJtSzBjTVh4aUlkZ253Y29UbFczQmtiUnVDYzFuc3BRVVNmR0hValZxSUU?oc=5",
+   "published": "2026-10-05",
+   "vec": "mjXCEjgcGCyzgf/3A/nZ8xEYKDgm1Rsy2tUx+o4qJw0N6ALqGh4SFM8StdLM34zEbRs="
+  },
+  {
+   "real": true,
+   "h2": "Defender's clearance in a second-division match in Montevideo, Uruguay sends the [] out of the ground and causes a motorway pile-up",
+   "ans": [
+    "ball",
+    "sphere"
    ],
    "alt": [
-    "squid",
-    "fish",
-    "crab",
-    "lobster",
-    "eel",
-    "jellyfish",
-    "shark"
+    "football",
+    "shoe",
+    "boot",
+    "drone"
    ],
-   "place": "Ankara, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWFsUHhGaHV6SWg1Q1JDTy1SLWF0aVhXenU2RFY1QkVJVU9WN1hSM0FBckREekF5MWUxeHAxczlqODNOZ2NvLXJYaVQwYjBuQ2JmZGl0V1A3aE5OOEFMMi1YRVVLSnF4cGFVRzFzcVRLanFJM3RPZ09xNHBEWjk0eFNST25DSHZhTDh0cVdR?oc=5",
-   "published": "2026-12-12",
-   "vec": "SfDkDiEW/uYdEwx/QEz65foa0g3v1Cb68Or7DvDSHv8aT9Yx5OUXxScH/TIw+fztH+8="
+   "place": "Montevideo, Uruguay",
+   "src": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdnE4M0FlYTBNaXVad3V6ZGVmM3RSVmF6YUpVcllyQS1ycUJMR21ON3ZHOWwzd0F1d0dFZDZ3Vk5nWmtVMnFLWkMzOElIVTlZSlBaSWFzOUxYV2VyRTVXTFhtWm1rdVJ4S3Y3aEhNdEI0YmtPSjNyOElDdkZ4MUFva1VyeFQ2ckttMnd6ZDc0S3FubHViOTFkSzBUbUhEVHRjQ0hiTFJ0WWRNdl83SFIzS25NNnBFWU8zZFJmZXZ2dUJZeTV4Q1lPZF9ESDFIS1huQnJjTWV4SUNYY0gxQVdmeWJqMEQ?oc=5",
+   "published": "2026-11-24",
+   "vec": "zt777iH02wUMDP4lvhz+8infsNLhDRP1IqwjLSGyfxEIHAgiE0AL/hYt5RroASXYFt4="
+  }
+ ],
+ "politics": [
+  {
+   "real": true,
+   "h": "Man says his council stopped him putting up a flood warning sign in {}",
+   "hint": "",
+   "lat": 52.3272,
+   "lng": -3.3553,
+   "place": "Powys, Wales",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmNMSjQtOEY0Z1hoY2NUeTI4RWxRZkVobGlTdjMzbHVQVTV2MV9YU3NWc3V6cEdGRUE1UDFsQWVQbmZZcXYzZ05KbVZnOTRIU196ckFKOG93NG9JLXVLdVJsOVZmN3UyT1pfNTVkWU1jclNCTE00X3hWWTFndHpLUElFSWRiWGVsS0tqbHJ4eG95d00?oc=5",
+   "published": "2026-12-13",
+   "clue": "county council + flood sign + Brecon Beacons country = rural Powys",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Council rubbish tip in {} gets in the Christmas spirit with quirky decorations",
+   "hint": "",
+   "lat": 53.5671,
+   "lng": -0.0788,
+   "place": "Grimsby, Lincolnshire, England",
+   "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRngyY3R5RDlLaTlkQ2lIdHpzUkl2M3dVeXVod2YzbnhFTFByVnlvd0lLWl9MM3doZXlBdUZXbkYzWkw0SkNyNkdnczROLWpYSTliZnJBTzJ1UGR1VzFEUDZ1cUtrRUxvZWt3bU9sVkY0Yk9UNjItVmN1OEFwS3NsdW5BVFJXWGV3ZWxZZU4xNjlsWVd6Sy0xS3o4TdIBoAFBVV95cUxQZzlsLS1xZE1ZOGxTRWlERWdCeEl5U0NHM1RvX1psSV9PelAza2NBOXhpTTRQbUJSVkE2bDV3NXFuYWhQeEFVTXJUU3NBbTJzZ0VFV09YNEZnaHVhdVAtdC1hVmRwd0FPX1NVekxtM3RlLVR1bEtYSVA5SElxLXJpbU9qU3A0ZFlROVRNNnVVM0JlU0lFdXVRamlxMTF1TVQx?oc=5",
+   "published": "2026-12-11",
+   "clue": "a 'tip' for a dump + council + Humber fishing port = Grimsby",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Viral pizza street vendor in {} says he is eyeing a run for mayor in 2030",
+   "hint": "",
+   "lat": 34.0537,
+   "lng": -118.2428,
+   "place": "Los Angeles, California",
+   "src": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUk50RWRGX25fQTNJS01fVGlaZGFWbVQ5TndLMk9aZzBRN1prbVRXV1A5QWJGWVpOYml2bVg5UE9DdzZvYTN4b3dFTVdiaFBIejJQQWJoRXJJSmdHMEVnQ2REeU9oYjFBM2lPaUxmVFRMZVJ6U01MX2ZFTnRfTi1sSUVwc0ZqLUZqLXZPdjhNMjhEU0Z4ck9pUEsycDhjYnV5N2VvbE43aEp6U2Y5X205UVNfQ2pwVWt6eXFQUW1ZRVg5Ui1LVnhWVDBhUk9xSDR5eEVDUlhlcTHSAd8BQVVfeXFMTjM5eFJtSmxYZDFrRzlBdE0xM3ZleXprckN1QXVMMHRoNWVmYlNqeUJJaV92QVdPQkp2V0oyWkVlRm44YndtV19DclpwVEVaVFFvWXAycjZiUWx2OHJMWEx6SzZzbmxqdlJINFQxREx1ZDFxTUxtd2xvUWhhM0Eza3dTd21FMEM0ZXlyNzd6VmNBODViMWg0OE1FTUdnYmZES3NjeHFkUUtTS3E1aXZ1aThVQzhBb2lFM001Y2E2UDlMUnJkeWxtVkNQMlVoa3Z2TG1leDAzc08xZVR0VGVNMA?oc=5",
+   "published": "2026-12-05",
+   "clue": "street vendor goes viral + mayor run = Hollywood's city",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Councillors in {} vote 7-3 to leave the town's tallest oak unprotected in storms, noting lightning never strikes twice",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Independent candidate in {} wins a village panchayat election while carrying the symbols of both big national parties",
+   "hint": "",
+   "lat": 26.8106,
+   "lng": 73.7685,
+   "place": "Rajasthan, India",
+   "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNDdEMFlQVTFRdjNXNGZWbnFJUzNKa0EyN2RDdjNWaFFnYXV2S09GVmhJektwSXI5UjQ1V25TeUs2ZTBsNlJIdDBoT09SLUQxZTc0LWZvX1JEX1JJNnJIWGtZdndPMDZVcVBrcHY2V2ItQXBpRGFPTi0xNGJCNEUwZzg5MmEyZDNaeFJGR2F1S00zWm0yZjZnYUpsSUtwYUIyV09jWE84a1BnM1d3dmpNWkxKenAzMUstSTh4RzJxeFl3bWZTLWw0Vl9UTF81M3FTMFlvVGtPeUQ3QzhaQUpzcE5Nc25uODViaV8wSjFmQdIB_AFBVV95cUxPQnpYeFVDUktNcEdMSjZzak9QZVVxUGFrb0FZNHA2aUlqRllFQ0pnamtmb2Ewd2IxbFI4RkEwVGowc0s2RDJTOE9WMTFiTUVJZTJ4WmU0R2ZJbnRwQXF1eU42N19jXzFEVlZDNTZ4M2sxdWFUMGl5WTBEdzVfMjRWVHJDU05kUktZcjBPel9abk1RbU0yYWtSV0trYkJ0UUZqdVY5ejVpbUxHZ00tN0d4WDlzSVdoQ3FkenJvV3BEdkxmREFTUGdBbTZNUmhsRElLS0xMSEZqTE52Y0dXUkZoRGNQUnR4cU5IN3Y1djhmLXN3Q1F4N0psTGJ4VzY?oc=5",
+   "published": "2026-11-28",
+   "clue": "village panchayat + two big-party symbols = Thar Desert's state, South Asia",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Statue unveiled in {} shows the town's 1702-born founder holding a smartphone",
+   "cat": "pol"
   }
  ]
 }
