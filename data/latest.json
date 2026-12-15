@@ -26,7 +26,7 @@
   },
   {
    "real": true,
-   "h": "Housing board in {} builds a drain straight around 11,000-volt electricity poles, leaving them standing in the middle",
+   "h": "Housing board in {} builds a new drain around 11,000-volt power poles instead of moving them, so the poles now stand in the middle of the channel",
    "hint": "an industrial city on the Hindon river, east of the capital region",
    "lat": 28.775,
    "lng": 77.4587,
