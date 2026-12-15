@@ -1,6 +1,64 @@
 {
  "real": [
   {
+   "id": 37,
+   "h": "Thieves drag a giant 20ft inflatable Santa across the car park of a remote-control car centre hours before its grotto opens in {}",
+   "h2": "Thieves drag a giant 20ft inflatable [] across the car park of a remote-control car centre hours before its grotto opens in Chichester, England",
+   "ans": [
+    "santa",
+    "santas",
+    "claus",
+    "father"
+   ],
+   "alt": [
+    "snowman",
+    "elf",
+    "reindeer",
+    "penguin",
+    "dinosaur"
+   ],
+   "place": "Chichester, West Sussex, England",
+   "geocode": "Chichester, West Sussex, England",
+   "lat": 50.8364862,
+   "lng": -0.7791721,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "home of the Goodwood Festival of Speed",
+   "clue": "grotto + 20ft + car park = Britain; Goodwood motor-racing country",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "santa-theft",
+   "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmQtWmpzQUxaY0wwelpPSUpncnV2cHlicFlSQmE2THhWLUNiei1XYzQxdkFuSUFGcmRMUVpnMUZ5a1UwZTJHWXZTcXhtQ0t5SFQwTEVmMkU0ZWluaXVFS0pWUzNkUi0zTk1pd3d6ZldpaXVuWnI5NHFHdXNWck1keXFMSGkxWk5SVGs2bU5wbXU?oc=5",
+   "published": "2026-12-06",
+   "banked": "2026-12-16",
+   "rules": 2,
+   "taste": 5.0
+  },
+  {
+   "id": 11,
+   "h": "Dutchman, 27, sets off from {} to hitchhike to North Korea, because the idea 'seemed funny'",
+   "place": "Northampton, England",
+   "geocode": "Northampton, England, UK",
+   "lat": 52.2343297,
+   "lng": -0.9028043,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "the shoemaking town of Church's brogues and Dr. Martens boots",
+   "clue": "Dutch traveller starting from an English town = Europe",
+   "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "hitchhike",
+   "src": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSEtDem9lZU84ZDBOZ0N1MjhkQUdfbnZmalNJSDU0aVZ3TXItaW56R3ZkMlU5ZEZaQkFLWjhQdlgyTjNpVXhSN3dlMTlzMThwM2lLNkVLRlZTTExSckRkQlhBYUhIV2t4Nm94RzFuTUhyVDk4b1V4UW5xblNKZ3NtZlVSeTB2M3hfbHdBeE9Ld0lWRndRRTVQeWJ6RTNoaTZ3LVA5Qm1STkFwakFUbWp6Ykc5Y0ZMdC1QZExEVEU2YW4zWDYzZHZ5M0QwbzdGUkotblV1SFBqMm94UXVRNm1tSHpoLUFvNUMycWVvTGx3M21wNlVqdjdISlhILTh2WndINzN0Q3VCLUN4SklrWVNKYzM3NFZMRVVqQ096akVSeE1mSy1WcklOdXlOZWFOcFd5dWFFd0hrTkpQeE5rYWNXaXZLNkFfUmtzV2U3d2lHU0RhY0xW?oc=5",
+   "published": "2026-12-10",
+   "jargon_only": false,
+   "banked": "2026-12-15",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
    "id": 22,
    "h": "Diners at a noodle tradition in {} are served faster the more they eat, as staff keep refilling the bowl",
    "place": "Morioka, Iwate, Japan",
@@ -18,28 +76,6 @@
    "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTg2TWJjNHJvTUhYNlZjaVRnMm4wSk1mUmFfbGpSZ1kzSmwtY0ZlVDhqbmt5UVFBbUhKWDVFVkE3Vll4VksxWGhUa0cwRkl6TGs0cVE4TlRSWmFMdUxmbkhRYkctSF9XSUlLMXEzNnRWTFFkcVNVYzRBM3RodldPZlVFcGRqcWlPOUlJcEZJYWhub1N2bXpPd1RGUFNnZWRKSTZEelc0dEdvTDBrM3M5bWFEQlbSAbwBQVVfeXFMTUtUb0VkazRYNUxVX2toZXB3WThIWU92TVViX3RqOEpCa2RkSEVBRVliVkxLendwbDFtQTdYTEV4REctTW91SGJtLXVRZ2JQNmVRTlZYamhNbEowLV9vSFAtQnZ3cWNPa244TVhBcXotaUdGcjFETzBpYnR5bWYwTERSMWVJRkRwTHAyc25RWVk5c1ViTHNZLUN6dnRsZmxxV2hVZ2drdGtfWFhVU2VLYzhNc2hkOGphUDQzQzg?oc=5",
    "published": "2026-12-11",
    "banked": "2026-12-13",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 33,
-   "h": "Residents bathe in the middle of the road to protest a drinking-water shortage in {}",
-   "place": "Dhamtari, Chhattisgarh",
-   "geocode": "Dhamtari, Chhattisgarh, India",
-   "lat": 20.5326259,
-   "lng": 81.7155987,
-   "country": "India",
-   "cc": "IN",
-   "hint": "a town in the state of Bastar and Chitrakote Falls",
-   "clue": "water-shortage street protest = South Asia",
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "protest",
-   "clue_strength": 2,
-   "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc05jWm54eHZXUXp0YXBOaTBONzRhWnVacnBKMWVta2tPc2dKVE5rWXN0UTN2QXdVd0pNOEpLOWx1dVNtVjEyNDlTM0FfUjNXclJIb0cyT1NYMW9pTnNNcTE2ZEw4RWUxMV91X2ZSNFRqN2pESkxqXzJvQVU5a0Z5MVNMTjRRb2Q2a3BscWVjanFZVnpJS2dHRFBtNkpMQ0I2TUpmR0R3aUtURzdBcExHUWVfNNIBwAFBVV95cUxOenlxXzdTRmEtMzNfVzI2TElQdktmN2ZnU2xMUERCbHpPVUNFaWVOTF9ZbWVlazNhNGFvM2RZc0NldHlxYkVvM245Z1ZfZ0FlWFhEVWU0ZUpsNVpxRGNZc0JXb1ZkcWFhWDBHTWRQeTlXemRwS0tzV3NQREtxZUo4MElGSWFOUmNFN0JRcHo4LVFNZEQzNE02TnRYcHdia0ZTYmREUHc1ZFdDVWt2c3EtR25xSTJDemdoSnJKSThzQVY?oc=5",
-   "published": "2026-12-07",
-   "jargon_only": false,
-   "banked": "2026-12-10",
    "rules": 2,
    "daily_only": true
   },
@@ -237,28 +273,6 @@
    "theme": "hobby",
    "src": "https://metro.co.uk/2026/12/08/i-take-pictures-bins-cheshire-favourite-29839820/",
    "published": "2026-12-08",
-   "banked": "2026-12-10",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 79,
-   "h": "Passenger who sued her driver for braking to avoid a chicken loses and must pay £8,700 in costs in {}",
-   "place": "Singapore",
-   "geocode": "Singapore",
-   "lat": 1.357107,
-   "lng": 103.8194992,
-   "country": "Singapore",
-   "cc": "SG",
-   "hint": "the setting of the film Crazy Rich Asians",
-   "clue": "private-hire driver + court costs = Singapore",
-   "clue_strength": 3,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "court",
-   "src": "https://metro.co.uk/2026/11/19/chicken-crossing-road-left-woman-injured-driver-forced-brake-abruptly-29804578/",
-   "published": "2026-11-19",
    "banked": "2026-12-10",
    "rules": 2,
    "daily_only": true
@@ -557,58 +571,92 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 11,
-   "h": "Dutchman, 27, sets off from {} to hitchhike to North Korea, because the idea 'seemed funny'",
-   "place": "Northampton, England",
-   "geocode": "Northampton, England, UK",
-   "lat": 52.2343297,
-   "lng": -0.9028043,
-   "country": "United Kingdom",
-   "cc": "GB",
-   "hint": "the shoemaking town of Church's brogues and Dr. Martens boots",
-   "clue": "Dutch traveller starting from an English town = Europe",
+   "id": 36,
+   "h": "Police in {} stop a man riding a stolen mare through city streets at 3am among bewildered motorists",
+   "place": "Elche, Spain",
+   "geocode": "Elche, Alicante, Spain",
+   "lat": 38.2653307,
+   "lng": -0.6988391,
+   "country": "Spain",
+   "cc": "ES",
+   "hint": "a Costa Blanca city with a famed palm forest and a medieval mystery play",
+   "clue": "Policia Local + Costa Blanca city = Spain",
    "clue_strength": 2,
    "mappable": 3,
    "unbelievable": 3,
-   "theme": "hitchhike",
-   "src": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSEtDem9lZU84ZDBOZ0N1MjhkQUdfbnZmalNJSDU0aVZ3TXItaW56R3ZkMlU5ZEZaQkFLWjhQdlgyTjNpVXhSN3dlMTlzMThwM2lLNkVLRlZTTExSckRkQlhBYUhIV2t4Nm94RzFuTUhyVDk4b1V4UW5xblNKZ3NtZlVSeTB2M3hfbHdBeE9Ld0lWRndRRTVQeWJ6RTNoaTZ3LVA5Qm1STkFwakFUbWp6Ykc5Y0ZMdC1QZExEVEU2YW4zWDYzZHZ5M0QwbzdGUkotblV1SFBqMm94UXVRNm1tSHpoLUFvNUMycWVvTGx3M21wNlVqdjdISlhILTh2WndINzN0Q3VCLUN4SklrWVNKYzM3NFZMRVVqQ096akVSeE1mSy1WcklOdXlOZWFOcFd5dWFFd0hrTkpQeE5rYWNXaXZLNkFfUmtzV2U3d2lHU0RhY0xW?oc=5",
-   "published": "2026-12-10",
-   "jargon_only": false,
-   "banked": "2026-12-15",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 39,
-   "h": "Thief hides on the second floor of a department store in {} until closing time, then makes off with 8.5 million in gold jewellery",
-   "place": "Taichung, Taiwan",
-   "geocode": "Taichung, Taiwan",
-   "lat": 24.163162,
-   "lng": 120.6478282,
-   "country": "Taiwan",
-   "cc": "TW",
-   "hint": "birthplace of bubble tea",
-   "clue": "department-store gold heist = East Asia; bubble tea city",
-   "clue_strength": 1,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "theft",
-   "src": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdkU2dmI3OFFrUFlyczFNQXhrRkJmcHVQNnV1dlZkbDR1ZjI5aXpGUnRkN0N1eTBBMFVYUS01NkNzeDFfRHpkMzlhU0pGaEV6WGt6Tm00Q3k2TFc4UXlMR2steWlneW5STmtCQnNvSENpOFRRUEFfS2d1TlpDT19kWUo1S1NkWlpGSm9rWDljYW9PdE1lVXZjUmdzWC1RZVBldWtPTGJTR0VfQWdHb0VFSVpTbzhEZGY3dm40TURoMS1YVFdTRkpJbk1xMG9oMnlKSXdna3l1Wm1WelQwV3d0clNJSnIwWGd2aGxLSVZ0aDJ4RHlwalNsSmlTcGxGeXdFY21UUkJwemFZN1BlRC1xQ0VDMlR3ZU1SQ1d2RGFtb0kzNEtLbHhWS0pRdEt2aV9lWmFtRmVYZlA4d04td0I5Q3B6UzdsZ3Rkekt1TXYxNWNad0lRcEE?oc=5",
-   "published": "2026-12-14",
-   "banked": "2026-12-15",
+   "theme": "horse",
+   "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMDV3b2dORTJDc3NyLXRqb2dyUU9NWVdpNFBpXzVaVVBteVJ5ZlpBa0g4WFpVcUlKNHM2RU9wenNmR3ZaOW1CSkRTOUdxWVhLbWZLdU1Dbkc4Zkw1eVBQcDh2NHlOdnRPNUdBaE9BU1JIT0h2Zm1FMlFvUUVaVTVBUzhMYWV0c2NGcEVvV1pwbnhhN1ozaG5PTExEcEVSVmdkQkx1S3Njdm95VEVzVGZiRnRFajIzVTBLNjlfV3JPaVVlV242Qm5KWXlqNlY4LWc0MTBQMUFQekl3YmV4QXN4dENGaXlYbHotWVJNRURXY0pEX2c?oc=5",
+   "published": "2026-11-20",
+   "banked": "2026-12-16",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
   {
-   "h": "Thief flees with a 1961 jukebox in {}; its original Bohemian Rhapsody single is still inside",
-   "tell": "Bohemian Rhapsody was released in 1975, fourteen years after that jukebox was made.",
+   "h": "A piece of gum swallowed as a boy stayed in a man's stomach for seven years, he tells a court in {}",
+   "tell": "Swallowed gum passes through the body within days; it does not sit in the stomach for years.",
+   "unbelievable": 3,
    "obvious": 3,
-   "theme": "jukebox",
-   "taste": 5.0,
+   "theme": "gum",
+   "taste": 4.0,
+   "pred": 40.0,
+   "banked": "2026-12-16",
+   "rules": 2
+  },
+  {
+   "h": "Guests at a midnight rooftop wedding in {} wait 40 minutes for a total solar eclipse that never comes",
+   "tell": "A solar eclipse needs the Sun in the sky; it cannot happen at midnight.",
+   "unbelievable": 4,
+   "obvious": 3,
+   "theme": "eclipse",
+   "taste": 4.0,
+   "pred": 12.0,
+   "banked": "2026-12-16",
+   "rules": 2
+  },
+  {
+   "h": "Burglar in {} is caught after posting a selfie on Instagram from the victim's sofa in 2007",
+   "tell": "Instagram did not launch until 2010.",
+   "unbelievable": 3,
+   "obvious": 2,
+   "theme": "selfie",
+   "taste": 4.0,
+   "pred": 22.0,
+   "banked": "2026-12-16",
+   "rules": 2
+  },
+  {
+   "h": "Honeymooners in {} sue a tour firm after an Arctic cruise sold for penguin photos finds none",
+   "tell": "Penguins live in the Southern Hemisphere; there are none in the Arctic.",
+   "unbelievable": 4,
+   "obvious": 3,
+   "theme": "cruise",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-16",
+   "rules": 2
+  },
+  {
+   "h": "Plumber, 52, finishes a marathon in {} in 1 hour 47 minutes while pushing a bathtub on wheels",
+   "tell": "That is faster than the world record for a marathon, even without the bathtub.",
+   "unbelievable": 4,
+   "obvious": 3,
+   "theme": "marathon",
+   "taste": 4.0,
    "pred": 25.0,
-   "banked": "2026-12-15",
+   "banked": "2026-12-16",
+   "rules": 2
+  },
+  {
+   "h": "Forger in {} sells a dentist 14 pages of a Gutenberg Bible dated 1389, framed in his garage",
+   "tell": "Gutenberg was not born until about 1400, so no Gutenberg Bible can date from 1389.",
+   "unbelievable": 3,
+   "obvious": 3,
+   "theme": "forgery",
+   "taste": 5.0,
+   "pred": 28.0,
+   "banked": "2026-12-16",
    "rules": 2
   },
   {
@@ -632,32 +680,12 @@
    "rules": 2
   },
   {
-   "h": "A photograph of Napoleon's retreat from Moscow sells for 12,400 euros to a dentist in {}",
-   "tell": "The retreat was in 1812, long before photography existed.",
-   "obvious": 3,
-   "theme": "photograph",
-   "taste": 3.0,
-   "pred": 8.0,
-   "banked": "2026-12-15",
-   "rules": 2
-  },
-  {
    "h": "Burglar who posted vault selfies on Facebook in 2001 is jailed for three years in {}",
    "tell": "Facebook did not exist until 2004, so nobody posted there in 2001.",
    "obvious": 3,
    "theme": "selfies",
    "taste": 3.0,
    "pred": 10.0,
-   "banked": "2026-12-15",
-   "rules": 2
-  },
-  {
-   "h": "Groom in {} cycles 168 kilometres to his wedding on a child's bike in under three hours",
-   "tell": "That is over 56 km/h for three hours, faster than pro racers manage on proper bikes.",
-   "obvious": 2,
-   "theme": "cycling",
-   "taste": 4.0,
-   "pred": 22.0,
    "banked": "2026-12-15",
    "rules": 2
   },
@@ -1030,40 +1058,34 @@
    "pred": 15.0,
    "banked": "2026-12-10",
    "rules": 2
-  },
-  {
-   "h": "A daguerreotype of Beethoven at his piano, dated 1829, sells for €63,400 at auction in {}",
-   "tell": "Beethoven died in 1827 and the daguerreotype was not invented until 1839.",
-   "obvious": 3,
-   "theme": "photograph",
-   "taste": 2.0,
-   "pred": 5.0,
-   "banked": "2026-12-10",
-   "rules": 2
-  },
-  {
-   "h": "Baker, 66, steers a bathtub 2,140 km across the South Pacific by the North Star, leaving {}",
-   "tell": "The North Star is not visible from the Southern Hemisphere.",
-   "obvious": 3,
-   "theme": "voyage",
-   "taste": 5.0,
-   "pred": 25.0,
-   "banked": "2026-12-10",
-   "rules": 2
-  },
-  {
-   "h": "The yellow card a referee showed a goalkeeper for eating a pie in 1958 goes on show in {}",
-   "tell": "Yellow cards were not introduced in football until 1970.",
-   "obvious": 3,
-   "theme": "football",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-12-10",
-   "rules": 2
   }
  ],
  "pol": [],
  "polfake": [
+  {
+   "h": "Sundials are banned in {} after residents miss late buses by reading them at midnight",
+   "banked": "2026-12-16"
+  },
+  {
+   "h": "Burglar in {} robs a bakery after tunnelling 2.7 kilometres from his house in one weekend",
+   "banked": "2026-12-16"
+  },
+  {
+   "h": "Thief in {} steals a 2.3-tonne church bell and carries it home on his bicycle in a single trip",
+   "banked": "2026-12-16"
+  },
+  {
+   "h": "Parliament in {} holds a blackout vote by candlelight, and the clerk types the result on an electric typewriter",
+   "banked": "2026-12-16"
+  },
+  {
+   "h": "A statue in {} shows the medieval founder holding a potato and a tomato, and locals are fined for touching them",
+   "banked": "2026-12-16"
+  },
+  {
+   "h": "Mayor in {} schedules a town vote for a full moon so residents can view the far side of the moon from the square",
+   "banked": "2026-12-16"
+  },
   {
    "h": "Man in {} is arrested for voting twice after growing a full beard between two visits to the same polling station",
    "banked": "2026-12-15"
@@ -1119,30 +1141,6 @@
   {
    "h": "Man in {} tries to settle an overdue council tax bill with a cryptocurrency wallet his grandfather left him in 1962",
    "banked": "2026-12-13"
-  },
-  {
-   "h": "Mayor in {} orders councillors to eat carrots before late sessions so they can see in the dark",
-   "banked": "2026-12-13"
-  },
-  {
-   "h": "Clerk in {} is sacked after melting the council's marble mayoral bust in a kitchen oven to make a new one",
-   "banked": "2026-12-13"
-  },
-  {
-   "h": "Newly elected mayor in {} swears the oath on a 1650 family Bible that includes a photograph of his grandmother",
-   "banked": "2026-12-13"
-  },
-  {
-   "h": "Mayor in {} switches off the streetlights for a night so residents can view the far side of the Moon",
-   "banked": "2026-12-12"
-  },
-  {
-   "h": "A 22-year-old in {} wins a council seat after standing in every election since 1998",
-   "banked": "2026-12-12"
-  },
-  {
-   "h": "Roman-themed festival in {} wins a council prize for serving authentic tomato pasta to visitors",
-   "banked": "2026-12-12"
   }
  ]
 }

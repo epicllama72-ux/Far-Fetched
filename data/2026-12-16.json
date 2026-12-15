@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-15T08:40:01+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Club colours white balls orange with a marker pen so a snowy cup tie can go ahead in {}",
+   "hint": "a Moldavian city beneath the Ceahlău massif",
+   "lat": 46.932,
+   "lng": 26.3695,
+   "place": "Piatra Neamț, Romania",
+   "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjhxNldJMTlqZE1aTjZPTkZabXdWMGNWb2F3bU5lb0NnVFIyTnpoSjZpcGQwTzZILWlPVi1zM2JQclJOcUFTM3ZLS2JhMjlNSDVLY29lV3ZScmhxeFFoM0pxXzJMT0l4bXoyUmJXQnp0VzBWUjhPUm5DTlVYa3htN1VTVGJ0bXhoR3Z2cDdyMlNSeDJOY2k1VGtoU1J4bHhpZUpF0gGgAUFVX3lxTFBGZktnbnZQTmg0bmtmZ0UwTkZMWktFR05fbXhtMkNQcVJoWE9OZmFoUC1VWTJSRGVZdFgzeW1DNmMtVWRlaEtMazRMNDM0VG1tcjhSb3pmckNRSDJYZlZIa201czRiT25Wa3dlVHdwSFgyRG9qdy1MRHNWdmZ5QVlRY1V0S2VCbHlRci11T1lhb0xvQm94U2RZOUxoS01yQk8?oc=5",
+   "published": "2026-12-05",
+   "clue": "snowy winter football + Carpathians = Eastern Europe"
+  },
+  {
+   "real": true,
+   "h": "Thief hides on the second floor of a department store in {} until closing time, then makes off with 8.5 million in gold jewellery",
+   "hint": "a central city on the island once called Formosa",
+   "lat": 24.1632,
+   "lng": 120.6478,
+   "place": "Taichung, Taiwan",
+   "src": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdkU2dmI3OFFrUFlyczFNQXhrRkJmcHVQNnV1dlZkbDR1ZjI5aXpGUnRkN0N1eTBBMFVYUS01NkNzeDFfRHpkMzlhU0pGaEV6WGt6Tm00Q3k2TFc4UXlMR2steWlneW5STmtCQnNvSENpOFRRUEFfS2d1TlpDT19kWUo1S1NkWlpGSm9rWDljYW9PdE1lVXZjUmdzWC1RZVBldWtPTGJTR0VfQWdHb0VFSVpTbzhEZGY3dm40TURoMS1YVFdTRkpJbk1xMG9oMnlKSXdna3l1Wm1WelQwV3d0clNJSnIwWGd2aGxLSVZ0aDJ4RHlwalNsSmlTcGxGeXdFY21UUkJwemFZN1BlRC1xQ0VDMlR3ZU1SQ1d2RGFtb0kzNEtLbHhWS0pRdEt2aV9lWmFtRmVYZlA4d04td0I5Q3B6UzdsZ3Rkekt1TXYxNWNad0lRcEE?oc=5",
+   "published": "2026-12-14",
+   "clue": "department-store gold heist = East Asia; bubble tea city"
+  },
+  {
+   "real": true,
+   "h": "Residents bathe in the middle of the road to protest a drinking-water shortage in {}",
+   "hint": "a rice-milling town near the Mahanadi river's source",
+   "lat": 20.5326,
+   "lng": 81.7156,
+   "place": "Dhamtari, Chhattisgarh",
+   "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc05jWm54eHZXUXp0YXBOaTBONzRhWnVacnBKMWVta2tPc2dKVE5rWXN0UTN2QXdVd0pNOEpLOWx1dVNtVjEyNDlTM0FfUjNXclJIb0cyT1NYMW9pTnNNcTE2ZEw4RWUxMV91X2ZSNFRqN2pESkxqXzJvQVU5a0Z5MVNMTjRRb2Q2a3BscWVjanFZVnpJS2dHRFBtNkpMQ0I2TUpmR0R3aUtURzdBcExHUWVfNNIBwAFBVV95cUxOenlxXzdTRmEtMzNfVzI2TElQdktmN2ZnU2xMUERCbHpPVUNFaWVOTF9ZbWVlazNhNGFvM2RZc0NldHlxYkVvM245Z1ZfZ0FlWFhEVWU0ZUpsNVpxRGNZc0JXb1ZkcWFhWDBHTWRQeTlXemRwS0tzV3NQREtxZUo4MElGSWFOUmNFN0JRcHo4LVFNZEQzNE02TnRYcHdia0ZTYmREUHc1ZFdDVWt2c3EtR25xSTJDemdoSnJKSThzQVY?oc=5",
+   "published": "2026-12-07",
+   "clue": "water-shortage street protest = South Asia"
+  },
+  {
+   "real": false,
+   "h": "Piano tuner in {} finds a library copy of Dracula inside a piano, borrowed in 1949 by a schoolgirl now 62",
+   "tell": "A schoolgirl in 1949 would be well into her 80s now, not 62."
+  },
+  {
+   "real": true,
+   "h": "Passenger who sued her driver for braking to avoid a chicken loses and must pay thousands in costs in {}",
+   "hint": "the setting of the film Crazy Rich Asians",
+   "lat": 1.3571,
+   "lng": 103.8195,
+   "place": "Singapore",
+   "src": "https://metro.co.uk/2026/11/19/chicken-crossing-road-left-woman-injured-driver-forced-brake-abruptly-29804578/",
+   "published": "2026-11-19",
+   "clue": "private-hire driver + court costs = Singapore"
+  },
+  {
+   "real": false,
+   "h": "Thief flees with a 1961 jukebox in {}; its original Bohemian Rhapsody single is still inside",
+   "tell": "Bohemian Rhapsody was released in 1975, fourteen years after that jukebox was made."
+  },
+  {
+   "real": true,
+   "h": "Two elves slip away from a Santa parade to have a wee outside a house in {}, caught on the owner's CCTV",
+   "hint": "a village in the wild-pony forest William the Conqueror created",
+   "lat": 50.7737,
+   "lng": -1.7158,
+   "place": "Bransgore, Hampshire, England",
+   "src": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
+   "published": "2026-12-11",
+   "clue": "Santa parade + CCTV + 'wee' = UK; wild-pony forest = southern England"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "South Tyrol, Italy: [] lost in a glacier crevasse in 1978 resurfaces, still drinkable",
+   "ans": [
+    "keg",
+    "kegs",
+    "barrel",
+    "barrels",
+    "cask",
+    "casks",
+    "beer"
+   ],
+   "alt": [],
+   "place": "Schwarzenstein hut, South Tyrol, Italy",
+   "src": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU29TcGIxUUFuXzgyYlMyMjVyWTZiTnZZc1dPclFTQVMxajk5ZmUyalNWazZpdElyWlQ2MGpLS3NOQXZ0NEtQMy1nUnN0cHVmUldqdmRCbjU1NC1acnFMMUJvbTludW9oT1piZUhxWUoxTXBiLXVSb2lWbl9ONXh5dE9MYUUzTElUTTRySTE4eFgzZXZqanUxdWczRVVoVEEyNDAwdVZ3UnlScEl2dVJjbXo3X3lsUjFwckZ3NldINnd5ZlZQdWNqeWNtc3NjN3dLTFpUWXVFMFVDTGdtTXZ2ZE9BckVUT0hWcldab3Vn?oc=5",
+   "published": "2026-10-26",
+   "vec": "7xgY7xMtCs/5E+PlDFEMTStsEM8n5mZj5OvXf1NA3BiCXA3xtgdARQUFp0D0L/oXOpo="
+  },
+  {
+   "real": true,
+   "h2": "Kütahya, Turkey: 4,000-year-old [] prints found in mud brick at Tavşanlı Höyük dig",
+   "ans": [
+    "paw",
+    "paws",
+    "dog",
+    "dogs",
+    "animal",
+    "pawprints",
+    "footprint",
+    "footprints"
+   ],
+   "alt": [],
+   "place": "Tavşanlı, Kütahya, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkVFOVRuNFdWNHFyTkNVWlFIOGlHQ0s2NmVlMDdzaGNQdkpld2JRR2tMSkI4YlY0OThRVUdEZVRUb2NRZ2NNYWpjZ3YxNTVlZVBEWEE2TE5DRldoZ0ZRREFfQTJlM1RuSW1fMVVhZ0h1czFXTUEzTWFISm8xT1pTVmVuQms1SDBmVkFiRHdrazBtaGRfQTI1UFVLRnJtQVlCdlhDTHhMLVlOTGxUcjlvcQ?oc=5",
+   "published": "2026-10-26",
+   "vec": "FvcFyQALy6lJ0QEbCsKxEv8Q7yOx6hDa/+SaVQCBCwPxX/oS688V3APxuvv7q0bKHcY="
+  },
+  {
+   "real": true,
+   "h2": "Police break up ayahuasca [] in Daleszyce, Poland, seizing litres of hallucinogenic brew",
+   "ans": [
+    "ritual",
+    "rituals",
+    "ceremony"
+   ],
+   "alt": [],
+   "place": "Daleszyce, Poland",
+   "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcDBWWW9IU1dUSlpXU19hX055ZV9IRDFJM0dFeUIyeUlPQ2xkZWlKMVFic0I4XzBRanBZamZVTW5uaVJUNEVhLUdxSTNJWnQ0RF9qVFU0bUR4YzRtZmptMkVKUi1LanJfR1dQREhDSkxLYmNzcUdOLUY5b0JkMWtQS1JMcjcxbTdfOVVOY0R2ZjRFVDlTMVhvMUpHeGJWTGNvSVI3bW1jYWFjbE1aVHlfbF9iTlVBMGx5dGl6TmZPVUE2RjhPekxWZjFVRm1vQ01XeUotWUVYdEx1REZfU29HM1V3?oc=5",
+   "published": "2026-10-27",
+   "vec": "FyCB7UAVIvYOKu7zLAsl9en36AQlCPnyCuzV8CPzWxTS+fUsH+nuS9bkzUYw+g729dQ="
+  },
+  {
+   "real": true,
+   "h2": "Former NASA contractor, 28, from Bossier City, Louisiana, offers a stolen moon rover [] for $2,000 on Facebook Marketplace",
+   "ans": [
+    "wheel",
+    "wheels",
+    "tire",
+    "tyre"
+   ],
+   "alt": [
+    "part",
+    "tread"
+   ],
+   "place": "Bossier City, Louisiana",
+   "src": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkktaGt2YUl5MFZXeGpFNHMwSkdINkRaeDRSZ2ZJRmV3WmN5WXdERHZqbDBHV09QSUM5ZXpaaGU2bllaOFMzSWNDUHV6d0UwMFhOU1I5eGZuVVMzbk15S3R3YkkxcXpaMG1qSlVFWkZLblpRZ3FjTmEzM3czRE1uVUI4eEhzR3dIMXZTLUZwTGdFWlhmNU1yRkE2Umt6bHlqSDFDWnpwZVkwd9IBrwFBVV95cUxNUFFWa0ZVdlpNX1dNS3lLYmxGMzVpVEE5MlBBZDhvZWF5WWNCMUp5c0pLNjI5WDY3dkJSZkQwbHIwYUJHclg0bnpLNTY0Ym12Z1ZZekpTbDlGYkpPcVpFWXJHbXBlcl9tYXhna1k3NXpOSk01bzhQajlGbEt3dlluZjdUb29zRExZVGxxZW9hYmI5TFBzSGFtallRcENILVE4RGtJaWtLVmh0cTFzSDRj?oc=5",
+   "published": "2026-12-08",
+   "vec": "+hMw8+s8AtQYzhMRqjbnKOpL9IMF+NgrLMzfKiIJfw7wRCMQJAT9DBMG3BbnAjrKFNY="
+  },
+  {
+   "real": true,
+   "h2": "Droitwich, England: student sells miniature paintings made by her pet [] for £15 each",
+   "ans": [
+    "rats",
+    "rat",
+    "rodents",
+    "rodent",
+    "mice",
+    "mouse"
+   ],
+   "alt": [],
+   "place": "Droitwich, Worcestershire, England",
+   "src": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPQWRzNkY2Ml9hUDFnOS1IcXY0TGc5b0NYOWIxaEU0NmhBdE9lVFJwRklpc1FtcDNwRVd6NmVObmlxMWVEQ0puRGVObExTTGxQNnhQWjJCb09ZZUtaZHR4RzVwY2U0Sk0wdXhVd3ZoTk5XTzN0LWx0S041RjlGUjBVREV1ZlROcDVlMHFzWWRWWFJod2FCOUIzQkhJbTVXcmxnM2ZBNXhiVkl0bV9hZTY4VEZyZEVSVkh6NzJIU09GWTRFLUtHTUc1NHNuVHE4cDZtNnlwUXhTbU9XV3JvYWlOc0UxNUxyOW00ZmxBM1AyVkNmQkNDbWNaOVhIMDVUczRleUM0Mm50QXN3S2RibGc3a2lvUkk2elV5dzh4ZkNEcUtXUmhqQzh5XzN0LXcxbkHSAbQCQVVfeXFMUHZodDF6R3NleDNJVmdKY1p5NHQxV0ZiLV9ZTGlWUUZLQWlEYUF6Sl8tQnJTcjZaLTdHZDRGWDVRVk1LZ3NUVTNlZkdydTA0YVZZWEVrcmtFdnA5VUNiUkQ1cFhtS3R4OE1pTUdQcmNYTnM0VGdNUTZLdWZDcHp2ZU1Bd2RBUFFnNjZnR3pndWUwYVJJSW41NU9jUXMzYWU4TF9DU0ZJSFZObTU0M2hZZ1VWYlJYeU41X3RvaFRQU1NWQm9QSXM2V3R6MG56WWVVX1pLR0IyaUh5aklaSHpzNHdSSXRUN0l4cVNjOUx5VlI4eHlhNkIyOEV0UkxvbkdsWjg2bktNbDVrN1RzZHZhZzNyM1pEcjBxV1dtUFdEdG9RUE1vQzRXbzgzMHozQW1kdHd0RXQ?oc=5",
+   "published": "2026-10-28",
+   "vec": "Tqv8ruYp8LNL+EEGWwsQRStAkALg7H8VA9XJEvLFTTX8wfQvEA5O+rkC41to5CesCfo="
+  }
+ ]
+}
