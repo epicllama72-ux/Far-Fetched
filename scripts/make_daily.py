@@ -1665,10 +1665,13 @@ def write_fakes(reals, model):
 _FAKE_STOP = {"about", "after", "their", "which", "while", "there", "where", "other", "found", "first", "years", "metres", "hours", "week", "weeks", "again", "being", "could", "since", "three", "under", "village", "villagers", "woman", "women", "police", "arrested", "arrests", "report", "reports", "claims", "claim", "finds", "find"}
 
 
-def recent_fake_headlines(n_days=14):
-    """Headlines of the fakes printed in the last two weeks (from the dated papers), newest first."""
+def recent_fake_headlines(n_days=14, skip_day=None):
+    """Headlines of the fakes printed in the last two weeks (from the dated papers), newest first.
+    skip_day leaves out that day's own paper, so a rebuild is not compared with its own earlier fakes."""
     out = []
     for path in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(FEEDBACK_PATH)), "20??-??-??.json")), reverse=True)[:n_days]:
+        if skip_day and os.path.basename(path) == f"{skip_day}.json":
+            continue
         try:
             for x in json.load(open(path, encoding="utf-8")).get("call", []):
                 if not x.get("real") and x.get("h"):
@@ -2240,11 +2243,14 @@ def main():
         for k in ("_title", "_summary", "_text"):
             r.pop(k, None)
     fresh_fakes = []
+    recent_pf = recent_fake_headlines(30, skip_day=day)
     for f in picks.get("fake", []):
-        if valid_fake(f):
-            fresh_fakes.append(f)
-        else:
+        if not valid_fake(f):
             print(f"  drop fake (tell too obvious): {f.get('h')}", file=sys.stderr)
+        elif repeats_recent_fake(f.get("h", ""), recent_pf):
+            print(f"  drop fake (repeats a recent fake's premise): {f.get('h')}", file=sys.stderr)
+        else:
+            fresh_fakes.append(f)
     if not args.picks:
         try:
             print(f"  fake stats: {refresh_fake_stats(day)} recent fakes measured", file=sys.stderr)
@@ -2277,7 +2283,7 @@ def main():
     bank_old = [r for r in bank.get("real", []) if not r.get("hold") and not r.get("blank_only") and r.get("rules", 1) >= RULES and keep_from <= r.get("banked", "") < real_oldest
                 and r.get("src") not in used and r.get("src") not in fresh_src and r.get("h2")]
     bank_fake = [f for f in bank.get("fake", []) if f.get("rules", 1) >= RULES and (f.get("banked", "") >= oldest or f.get("hand")) and f.get("banked") != day and valid_fake(f)]   # hand-written fakes never expire
-    recent_f = recent_fake_headlines(30)
+    recent_f = recent_fake_headlines(30, skip_day=day)
     for f in list(bank_fake):
         if repeats_recent_fake(f["h"], recent_f):
             print(f"  drop banked fake (repeats a fake from the last month): {f['h']}", file=sys.stderr)
