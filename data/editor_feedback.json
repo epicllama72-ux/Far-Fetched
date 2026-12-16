@@ -51,7 +51,8 @@
   "NEVER REUSE A HINT: a hint must not repeat or closely echo any earlier hint (daily papers, Unlimited, bank) — no second 'birthplace of Pope Francis' or 'Hawa Mahal, Palace of Winds'. Use a different landmark, person or fact for a place seen before.",
   "WHEN THE OWNER ASKS FOR A NEW HINT, write a completely different hint built on a different fact or landmark — never a rewording of the old one.",
   "FAKES MUST BE ABSURD AND WEIRD, NOT JUST PLAUSIBLE. The owner (Dec 2) says the fakes still don't always fit the game. A fake should read like the strangest real story in the paper: a surreal, specific, deadpan event or thing (an odd object, a baffling plan, a ridiculous ritual, an animal doing something it should not, a town doing something bizarre). It can be about ANYTHING, not only a person; be creative and surprising. A sensible-sounding record, voyage, auction or discovery with a factual slip (a canoe trip on the wrong river, an aged fresh cheese) is too dull: it reads like real news, not like Far-Fetched. Still keep one quiet tell a careful reader can catch.",
-  "HINTS MUST WORK FOR A CASUAL PLAYER, NOT A WELL-READ MODEL. Real Dec 3 pin data: hints built on a named artist or a nickname (Botero's sculptures, the Land of Smiles) or an obscure local product (betel leaves) left most players on the wrong continent, while a recognisable old name or landmark (Salonica, Burj Khalifa, Petronas Towers) put them in the right region. Prefer famous landmarks, airports, stadiums and household-name facts, and avoid 'northeast of X' positions."
+  "HINTS MUST WORK FOR A CASUAL PLAYER, NOT A WELL-READ MODEL. Real Dec 3 pin data: hints built on a named artist or a nickname (Botero's sculptures, the Land of Smiles) or an obscure local product (betel leaves) left most players on the wrong continent, while a recognisable old name or landmark (Salonica, Burj Khalifa, Petronas Towers) put them in the right region. Prefer famous landmarks, airports, stadiums and household-name facts, and avoid 'northeast of X' positions.",
+  "FAKES MUST FIT THE GAME: if it were true, it must be the kind of weird news story we would actually run (people or institutions doing something absurd: arrests, excuses, rules, thefts, lawsuits, festivals, records). Never a nature or animal-behaviour curiosity or trivia dressed up as news; the owner rejected 'pet sloth crosses a six-lane motorway in 40 seconds' and 'ranger films a polar bear stalking penguins'."
  ],
  "edits": [
   {
@@ -979,6 +980,10 @@
    "before": "the city of the Petronas Towers",
    "after": "the capital that is the home hub of budget airline AirAsia",
    "why": "owner (Dec 5): harder hints made easier; most early players pinned Europe, and the airline ties in with the airport story"
+  },
+  {
+   "before": "Man in {} is fined after his pet sloth crosses a six-lane motorway in 40 seconds, holding up traffic",
+   "after": "Driver caught doing 80 mph in a 30 zone in {} tells police he was racing home to watch a solar eclipse due at midnight"
   }
  ],
  "retired_fakes": [
