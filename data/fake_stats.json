@@ -746,15 +746,15 @@
    "i": 1,
    "h": "Bakery in {} bakes tomato-and-chocolate pies for a feast from a monk's recipe diary dated 1471",
    "tell": "Tomatoes and chocolate reached Europe from the Americas after 1492, so not in a 1471 recipe.",
-   "n": 1282,
-   "pct": 72.8
+   "n": 1283,
+   "pct": 72.7
   },
   {
    "day": "2026-12-14",
    "i": 5,
    "h": "Diver in {} lands a 2-metre piranha from a village pond",
    "tell": "Piranhas are small fish that top out around half a metre, never two metres.",
-   "n": 1282,
+   "n": 1283,
    "pct": 22.6
   },
   {
@@ -762,16 +762,16 @@
    "i": 3,
    "h": "Hiker in {} camps on a clifftop for four nights to watch the North Star set",
    "tell": "Polaris sits almost over the north pole and never sets from the northern hemisphere.",
-   "n": 165,
-   "pct": 44.2
+   "n": 1267,
+   "pct": 46.2
   },
   {
    "day": "2026-12-15",
    "i": 6,
    "h": "Trader in {} is arrested for selling hikers water drained from his neighbour's camel humps",
    "tell": "Camel humps store fat, not water, so nothing could be drained from them.",
-   "n": 165,
-   "pct": 26.7
+   "n": 1267,
+   "pct": 27.9
   }
  ]
 }
