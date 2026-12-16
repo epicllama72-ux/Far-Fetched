@@ -15,7 +15,7 @@
   },
   {
    "real": true,
-   "h": "Thief hides on the second floor of a department store in {} until closing time, then makes off with 8.5 million in gold jewellery",
+   "h": "Thief hides on the second floor of a department store in {} until closing time, then makes off with millions in gold jewellery",
    "hint": "a central city on the island once called Formosa",
    "lat": 24.1632,
    "lng": 120.6478,
@@ -37,8 +37,8 @@
   },
   {
    "real": false,
-   "h": "Piano tuner in {} finds a library copy of Dracula inside a piano, borrowed in 1949 by a schoolgirl now 62",
-   "tell": "A schoolgirl in 1949 would be well into her 80s now, not 62."
+   "h": "Tuner in {} finds a library copy of Dracula in a piano, borrowed in 1949 by a girl now 62",
+   "tell": "A girl who borrowed a book in 1949 would be in her 80s now, not 62."
   },
   {
    "real": true,
@@ -53,8 +53,8 @@
   },
   {
    "real": false,
-   "h": "Thief flees with a 1961 jukebox in {}; its original Bohemian Rhapsody single is still inside",
-   "tell": "Bohemian Rhapsody was released in 1975, fourteen years after that jukebox was made."
+   "h": "Ranger in {} films a polar bear stalking a penguin colony",
+   "tell": "Polar bears live in the Arctic and penguins in the south, so they never meet in the wild."
   },
   {
    "real": true,
@@ -81,7 +81,12 @@
     "casks",
     "beer"
    ],
-   "alt": [],
+   "alt": [
+    "bottle",
+    "bottles",
+    "crate",
+    "case"
+   ],
    "place": "Schwarzenstein hut, South Tyrol, Italy",
    "src": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU29TcGIxUUFuXzgyYlMyMjVyWTZiTnZZc1dPclFTQVMxajk5ZmUyalNWazZpdElyWlQ2MGpLS3NOQXZ0NEtQMy1nUnN0cHVmUldqdmRCbjU1NC1acnFMMUJvbTludW9oT1piZUhxWUoxTXBiLXVSb2lWbl9ONXh5dE9MYUUzTElUTTRySTE4eFgzZXZqanUxdWczRVVoVEEyNDAwdVZ3UnlScEl2dVJjbXo3X3lsUjFwckZ3NldINnd5ZlZQdWNqeWNtc3NjN3dLTFpUWXVFMFVDTGdtTXZ2ZE9BckVUT0hWcldab3Vn?oc=5",
    "published": "2026-10-26",
@@ -100,7 +105,13 @@
     "footprint",
     "footprints"
    ],
-   "alt": [],
+   "alt": [
+    "foot",
+    "hand",
+    "finger",
+    "hoof",
+    "cat"
+   ],
    "place": "Tavşanlı, Kütahya, Turkey",
    "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkVFOVRuNFdWNHFyTkNVWlFIOGlHQ0s2NmVlMDdzaGNQdkpld2JRR2tMSkI4YlY0OThRVUdEZVRUb2NRZ2NNYWpjZ3YxNTVlZVBEWEE2TE5DRldoZ0ZRREFfQTJlM1RuSW1fMVVhZ0h1czFXTUEzTWFISm8xT1pTVmVuQms1SDBmVkFiRHdrazBtaGRfQTI1UFVLRnJtQVlCdlhDTHhMLVlOTGxUcjlvcQ?oc=5",
    "published": "2026-10-26",
@@ -114,7 +125,12 @@
     "rituals",
     "ceremony"
    ],
-   "alt": [],
+   "alt": [
+    "party",
+    "gathering",
+    "retreat",
+    "session"
+   ],
    "place": "Daleszyce, Poland",
    "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcDBWWW9IU1dUSlpXU19hX055ZV9IRDFJM0dFeUIyeUlPQ2xkZWlKMVFic0I4XzBRanBZamZVTW5uaVJUNEVhLUdxSTNJWnQ0RF9qVFU0bUR4YzRtZmptMkVKUi1LanJfR1dQREhDSkxLYmNzcUdOLUY5b0JkMWtQS1JMcjcxbTdfOVVOY0R2ZjRFVDlTMVhvMUpHeGJWTGNvSVI3bW1jYWFjbE1aVHlfbF9iTlVBMGx5dGl6TmZPVUE2RjhPekxWZjFVRm1vQ01XeUotWUVYdEx1REZfU29HM1V3?oc=5",
    "published": "2026-10-27",
@@ -149,7 +165,12 @@
     "mice",
     "mouse"
    ],
-   "alt": [],
+   "alt": [
+    "hamsters",
+    "hamster",
+    "gerbils",
+    "hedgehogs"
+   ],
    "place": "Droitwich, Worcestershire, England",
    "src": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPQWRzNkY2Ml9hUDFnOS1IcXY0TGc5b0NYOWIxaEU0NmhBdE9lVFJwRklpc1FtcDNwRVd6NmVObmlxMWVEQ0puRGVObExTTGxQNnhQWjJCb09ZZUtaZHR4RzVwY2U0Sk0wdXhVd3ZoTk5XTzN0LWx0S041RjlGUjBVREV1ZlROcDVlMHFzWWRWWFJod2FCOUIzQkhJbTVXcmxnM2ZBNXhiVkl0bV9hZTY4VEZyZEVSVkh6NzJIU09GWTRFLUtHTUc1NHNuVHE4cDZtNnlwUXhTbU9XV3JvYWlOc0UxNUxyOW00ZmxBM1AyVkNmQkNDbWNaOVhIMDVUczRleUM0Mm50QXN3S2RibGc3a2lvUkk2elV5dzh4ZkNEcUtXUmhqQzh5XzN0LXcxbkHSAbQCQVVfeXFMUHZodDF6R3NleDNJVmdKY1p5NHQxV0ZiLV9ZTGlWUUZLQWlEYUF6Sl8tQnJTcjZaLTdHZDRGWDVRVk1LZ3NUVTNlZkdydTA0YVZZWEVrcmtFdnA5VUNiUkQ1cFhtS3R4OE1pTUdQcmNYTnM0VGdNUTZLdWZDcHp2ZU1Bd2RBUFFnNjZnR3pndWUwYVJJSW41NU9jUXMzYWU4TF9DU0ZJSFZObTU0M2hZZ1VWYlJYeU41X3RvaFRQU1NWQm9QSXM2V3R6MG56WWVVX1pLR0IyaUh5aklaSHpzNHdSSXRUN0l4cVNjOUx5VlI4eHlhNkIyOEV0UkxvbkdsWjg2bktNbDVrN1RzZHZhZzNyM1pEcjBxV1dtUFdEdG9RUE1vQzRXbzgzMHozQW1kdHd0RXQ?oc=5",
    "published": "2026-10-28",
