@@ -37,6 +37,41 @@
    "rules": 2
   },
   {
+   "id": 17,
+   "h": "Referee defends himself with a ballpoint pen when players confront him after a regional cup match in {}",
+   "h2": "Referee defends himself with a ballpoint [] when players confront him after a regional cup match in Busoga, Uganda",
+   "ans": [
+    "pen",
+    "pens",
+    "biro"
+   ],
+   "alt": [
+    "pencil",
+    "marker",
+    "whistle",
+    "flag",
+    "stick",
+    "card"
+   ],
+   "place": "Busoga, Uganda",
+   "geocode": "Jinja, Uganda",
+   "lat": 0.5751567,
+   "lng": 33.2805299,
+   "country": "Uganda",
+   "cc": "UG",
+   "hint": "",
+   "clue": "kingdom-run regional cup + pen fight = East Africa",
+   "clue_strength": 2,
+   "jargon_only": false,
+   "mappable": 1,
+   "unbelievable": 4,
+   "theme": "referee",
+   "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVZ1RzVTN2ZveXlxeGQ4WkFUUEJsLUM2MXowRUU3dDhkVjBDLVVBcFFlZXFzaFVjOGowZ01uSzhwTExMRmI0cmpvY0FFQUZiUHk3bmpqaXhUWXM1blV4VzRJbm9JeGpBTUhJRDYzcm9neXBuUlRvcEtwOHU4dnQxdUtUeFM0TDBlNWc?oc=5",
+   "published": "2026-12-14",
+   "banked": "2026-12-17",
+   "rules": 2
+  },
+  {
    "id": 13,
    "h": "Passenger in pilot-style uniform barred from the business toilet says he commands the plane; police meet it in {}",
    "h2": "Passenger in pilot-style uniform barred from the business [] says he commands the plane; police meet it in Boston, Massachusetts",
