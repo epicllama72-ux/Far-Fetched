@@ -4,19 +4,19 @@
  "call": [
   {
    "real": true,
-   "h": "Referee defends himself with a ballpoint pen when players confront him after a regional cup match in {}",
-   "hint": "the kingdom at the source of the Nile",
-   "lat": 0.5751567,
-   "lng": 33.2805299,
-   "place": "Busoga, Uganda",
-   "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVZ1RzVTN2ZveXlxeGQ4WkFUUEJsLUM2MXowRUU3dDhkVjBDLVVBcFFlZXFzaFVjOGowZ01uSzhwTExMRmI0cmpvY0FFQUZiUHk3bmpqaXhUWXM1blV4VzRJbm9JeGpBTUhJRDYzcm9neXBuUlRvcEtwOHU4dnQxdUtUeFM0TDBlNWc?oc=5",
-   "published": "2026-12-14",
-   "clue": "kingdom-run regional cup + pen fight = East Africa"
+   "h": "Property tycoon in {} proposes making a share of all condoms defective to lift the birth rate",
+   "hint": "home of the airline Cathay Pacific",
+   "lat": 22.3492,
+   "lng": 114.1858,
+   "place": "Hong Kong",
+   "src": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UQ0lqQ0ZjYkZVdGN0cnU0MUZBVlVYUWxZeHJCLUh1VHBkZmsyS1pmV2FWRzB4bHlsX01sbEFqUUJiT2JRUVVvYWozZmlRRHNmR19CWDBMWjBDemJVVm1FRVBiRjRFZWp40gFuQVVfeXFMT1hJNFFzTGhvRXdHSUxtT0U5UFVGeXM3YTdUUjVLYUxLeklzeHNITnU5LVVLSGN5U2ZCMHF2RE0ybzRra0pVNlRxVURpS0FFU3JjakFsS0kwVlBiSjc4dEFEMm9VZTUzZEpwMTNIcnc?oc=5",
+   "published": "2026-10-16",
+   "clue": "property tycoon + sky-high housing costs = Hong Kong"
   },
   {
    "real": false,
-   "h": "Man in {} is fined after his pet sloth crosses a six-lane motorway in 40 seconds, holding up traffic",
-   "tell": "A sloth manages about 4 metres a minute on the ground, so six lanes would take it around five minutes, not 40 seconds."
+   "h": "Woman, 58, returns a book borrowed in 1971 to a library in {}, a pressed dandelion still inside",
+   "tell": "Born around 1968, she would have been three when she borrowed it."
   },
   {
    "real": true,

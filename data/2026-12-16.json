@@ -4,14 +4,14 @@
  "call": [
   {
    "real": true,
-   "h": "Club colours white balls orange with a marker pen so a snowy cup tie can go ahead in {}",
-   "hint": "a Moldavian city beneath the Ceahlău massif",
-   "lat": 46.932,
-   "lng": 26.3695,
-   "place": "Piatra Neamț, Romania",
-   "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjhxNldJMTlqZE1aTjZPTkZabXdWMGNWb2F3bU5lb0NnVFIyTnpoSjZpcGQwTzZILWlPVi1zM2JQclJOcUFTM3ZLS2JhMjlNSDVLY29lV3ZScmhxeFFoM0pxXzJMT0l4bXoyUmJXQnp0VzBWUjhPUm5DTlVYa3htN1VTVGJ0bXhoR3Z2cDdyMlNSeDJOY2k1VGtoU1J4bHhpZUpF0gGgAUFVX3lxTFBGZktnbnZQTmg0bmtmZ0UwTkZMWktFR05fbXhtMkNQcVJoWE9OZmFoUC1VWTJSRGVZdFgzeW1DNmMtVWRlaEtMazRMNDM0VG1tcjhSb3pmckNRSDJYZlZIa201czRiT25Wa3dlVHdwSFgyRG9qdy1MRHNWdmZ5QVlRY1V0S2VCbHlRci11T1lhb0xvQm94U2RZOUxoS01yQk8?oc=5",
-   "published": "2026-12-05",
-   "clue": "snowy winter football + Carpathians = Eastern Europe"
+   "h": "Referee defends himself with a ballpoint pen when players confront him after a regional cup match in {}",
+   "hint": "the kingdom at the source of the Nile",
+   "lat": 0.5751567,
+   "lng": 33.2805299,
+   "place": "Busoga, Uganda",
+   "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVZ1RzVTN2ZveXlxeGQ4WkFUUEJsLUM2MXowRUU3dDhkVjBDLVVBcFFlZXFzaFVjOGowZ01uSzhwTExMRmI0cmpvY0FFQUZiUHk3bmpqaXhUWXM1blV4VzRJbm9JeGpBTUhJRDYzcm9neXBuUlRvcEtwOHU4dnQxdUtUeFM0TDBlNWc?oc=5",
+   "published": "2026-12-14",
+   "clue": "kingdom-run regional cup + pen fight = East Africa"
   },
   {
    "real": true,
@@ -53,8 +53,8 @@
   },
   {
    "real": false,
-   "h": "Ranger in {} films a polar bear stalking a penguin colony",
-   "tell": "Polar bears live in the Arctic and penguins in the south, so they never meet in the wild."
+   "h": "Man in {} is fined after his pet sloth crosses a six-lane motorway in 40 seconds, holding up traffic",
+   "tell": "A sloth manages about 4 metres a minute on the ground, so six lanes would take it around five minutes, not 40 seconds."
   },
   {
    "real": true,
