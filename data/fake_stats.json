@@ -762,16 +762,32 @@
    "i": 3,
    "h": "Hiker in {} camps on a clifftop for four nights to watch the North Star set",
    "tell": "Polaris sits almost over the north pole and never sets from the northern hemisphere.",
-   "n": 1267,
-   "pct": 46.2
+   "n": 1269,
+   "pct": 46.3
   },
   {
    "day": "2026-12-15",
    "i": 6,
    "h": "Trader in {} is arrested for selling hikers water drained from his neighbour's camel humps",
    "tell": "Camel humps store fat, not water, so nothing could be drained from them.",
-   "n": 1267,
+   "n": 1269,
    "pct": 27.9
+  },
+  {
+   "day": "2026-12-16",
+   "i": 3,
+   "h": "Tuner in {} finds a library copy of Dracula in a piano, borrowed in 1949 by a girl now 62",
+   "tell": "A girl who borrowed a book in 1949 would be in her 80s now, not 62.",
+   "n": 1162,
+   "pct": 35.2
+  },
+  {
+   "day": "2026-12-16",
+   "i": 5,
+   "h": "Driver caught doing 80 mph in a 30 zone in {} tells police he was racing home to watch a solar eclipse due at midnight",
+   "tell": "A solar eclipse can only be seen in daytime: at midnight the Sun is below the horizon.",
+   "n": 1162,
+   "pct": 49.7
   }
  ]
 }

@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-17T06:30:55+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Teacher hopefuls in {} view the education minister's photo, not the moon, through a sieve on Karva Chauth",
+   "hint": "the city of the Bara Imambara and Awadhi kebabs",
+   "lat": 26.8381,
+   "lng": 80.9346,
+   "place": "Lucknow, Uttar Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uNW9Zd0FOZlJxelJ3NUxRN0JsYXRURGtRNldtckZTc1lCUVk2QU43Yi1CS3loNXhDNXA0Y0NSd2VWZ2QwLUtDSGhKT2RpM19VN2RfMkZR?oc=5",
+   "published": "2026-10-30",
+   "clue": "Karva Chauth moon-sieve ritual + teacher recruitment protest = North India"
+  },
+  {
+   "real": true,
+   "h": "Magistrate race ends in a 91-91 tie and is settled with a coin flip in {}",
+   "hint": "a tiny county in Colonel Sanders's bourbon-making state",
+   "lat": 38.5306,
+   "lng": -84.0405,
+   "place": "Robertson County, Kentucky",
+   "src": "https://www.wesh.com/article/coin-flip-kentucky-election-tie-robertson-county/74370129",
+   "published": "2026-11-08",
+   "clue": "tied county magistrate race, state board recommends a coin flip"
+  },
+  {
+   "real": true,
+   "h": "Door stolen from a famous Hundertwasser public toilet in {} is returned hours after a public plea",
+   "hint": "a small town on the road to the Bay of Islands",
+   "lat": -35.38,
+   "lng": 174.0672,
+   "place": "Kawakawa, Northland",
+   "src": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcDJYS1JDR0sxblVNVjdmR2h0Y21pbzlDNm5zb19sX2QxVjgyeDdJUFJZOUwxYXRFckkzQ0lzZ2VwSk43SmNqdGYxdUZPVEVBaEdHN3ZIQVlGbjFrVTZzV2JBQndiVzVNcWxDSUtuUGQyeWdOSUpacndYb0ZIdGZjMnlubHpqZDc4WFU0V2FuYS1KWnctQ3d0TnNiSWZQdkt3M3czVll0d3JJM212d09CVzJ4SU1BWThWeWhqMjYxSlVqenBrN1dtOE80LVc4Z21KTzlPbk1qVjdHZ0JveXVYWTlreTc?oc=5",
+   "published": "2026-12-09",
+   "clue": "Hundertwasser toilets = Kawakawa"
+  },
+  {
+   "real": false,
+   "h": "Developer in {} sells 36 plots around an oak hit by lightning, swearing it never strikes twice",
+   "tell": "Lightning often strikes the same spot repeatedly, so the 'never twice' claim is a myth."
+  },
+  {
+   "real": true,
+   "h": "Dad and daughter from {} travel thousands of miles photographing 'impressive' bins",
+   "hint": "the county of Jodrell Bank's giant radio telescope",
+   "lat": 53.2141,
+   "lng": -2.4718,
+   "place": "Cheshire",
+   "src": "https://metro.co.uk/2026/12/08/i-take-pictures-bins-cheshire-favourite-29839820/",
+   "published": "2026-12-08",
+   "clue": "Congleton man + bins = England"
+  },
+  {
+   "real": false,
+   "h": "After 340 residents were bitten in a week, a council in {} pays 7 cents per male mosquito",
+   "tell": "Only female mosquitoes bite, so killing males would not help."
+  },
+  {
+   "real": true,
+   "h": "17-metre log floats up to temple steps in {}, and lottery fans flock to a medium for lucky numbers",
+   "hint": "a town in the east of the Bridge on the River Kwai country",
+   "lat": 13.9895,
+   "lng": 101.7227,
+   "place": "Kabin Buri, Prachinburi, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zUDhRVXRIVl9zUWVQTDNsR2o4eFFvQzNZU3RtMVYyRHh4a1FLQ3d1dHo1OW9wakpaWGpNNFB4dEVlYVpGUmZqb2JZeEtPZTNhRHA4ZVZR?oc=5",
+   "published": "2026-12-17",
+   "clue": "spirit tree, temple medium and lottery superstition = Thailand"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Rare Coca-Cola [] is stolen from outside a deli in Nagareyama, Chiba; one phone call leads to an unexpected turn",
+   "ans": [
+    "bench",
+    "benches",
+    "seat",
+    "seats",
+    "vending",
+    "machine"
+   ],
+   "alt": [
+    "chair",
+    "sofa",
+    "stool",
+    "sign",
+    "table"
+   ],
+   "place": "Nagareyama, Chiba",
+   "src": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UVDhnd2kzRHZZc1oxbmZRVXRtYW5haVoxVkw5ZV8yVWpmV01tajR6RWcycEplVWdrNTdDb1JlNWs0Z1gxcWVrakhJM2FrRGR0QXp0MzdWTQ?oc=5",
+   "published": "2026-11-23",
+   "vec": "wPnl40Ll6C3J7f0UzSIUAgjcybXVA/vx28hNMPDbfxcF1SokQCIx4eUozTnRLRHq9+k="
+  },
+  {
+   "real": true,
+   "h2": "Lawyer in Thessaloniki, Greece sentenced after a courthouse X-ray finds a [] in his briefcase; he calls it a family heirloom",
+   "ans": [
+    "revolver",
+    "revolvers",
+    "gun",
+    "guns",
+    "pistol",
+    "pistols",
+    "handgun",
+    "firearm",
+    "weapon",
+    "rifle"
+   ],
+   "alt": [
+    "knife",
+    "sword",
+    "dagger",
+    "bomb"
+   ],
+   "place": "Thessaloniki, Greece",
+   "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTXZodDczLVllbGNxUlRJMEo0UXRaRnVDRmVMSGM3dURFcVZ4aUxMVl9kVjdkeHVNVThGX2gwUTRvMTNmclZ4M0ROTlNTVjQtMGdHTXRUZlJHdlY3SzQtVGdHc0tzeGR0cXRuc01OSi1SWEx0S3lRLU84MzFiMGk3Rl91RG5SMV9sTlk2ZHlfVkF2QmZlTVpid0JtVWRmeHVSaHFxVTB4Wnl4UE1wMGEtV0Z6c1l5MUwtNmZWREpkTXV4ZE1PWHFwcVNseUp0T0dJd3QxSGhoeDRVSkhuak1GbHpR?oc=5",
+   "published": "2026-12-15",
+   "vec": "x9giohxi9NQE+Rn7tyDj0uA+o94aKPfiuMDWOEDDCbPaXCsqWeHuAX/k4wILsCQU0Ps="
+  },
+  {
+   "real": true,
+   "h2": "Woman lugs a dead [] to a village court in Muzaffarpur, Bihar, accuses her sister-in-law of killing it; a postmortem follows",
+   "ans": [
+    "goat",
+    "goats",
+    "sheep"
+   ],
+   "alt": [
+    "kid",
+    "cow",
+    "buffalo",
+    "animal",
+    "hen"
+   ],
+   "place": "Muzaffarpur, Bihar",
+   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFZjTUdxaW8yS19tbUcwODlOZzdXZHE5dmlfVzgydGFNT2dmWmZadV94cTg1b3l6RDJnNnNVWTVJZGVYUGNEMEdycWlYTUlZWDMyczdmYTVyM2xqM19KamtNS1dYeWlSdDlmeWtsS1VXeGsyOHZodHUtVm5jallDcWNRNVF1X2ttNDVzNk16YmlJR1RyU3NVMC01OHQ0VjE0TTdta19rSGY3Q2dnb2dpa3hfMHAwMGJpZEhHbzRrVWZZS25ZYUZaZTRTeFlZcmVoS1E?oc=5",
+   "published": "2026-12-16",
+   "vec": "CeCWzDZtu9Ed7A/8cPQPBy823/nP1yUvDunbRC3TRQbffwEc3xI43/0G0ABjFQvmLNY="
+  },
+  {
+   "real": true,
+   "h2": "Thief in Hajipur, Bihar prays to Lord Shiva for blessings at a temple, then makes off with its brass []",
+   "ans": [
+    "snake",
+    "snakes",
+    "cobra",
+    "cobras",
+    "serpent",
+    "serpents",
+    "naga",
+    "idol"
+   ],
+   "alt": [
+    "statue",
+    "bell",
+    "trident",
+    "lingam",
+    "figure"
+   ],
+   "place": "Hajipur, Bihar",
+   "src": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOGI0QU9HTUl2NXNFRXduNDhJOVJwcmlpbXhJWUpDN0F3cFEzXzBHSkY5TGhvTVpXaTRYa3JqUEx6RUpsWGFPajRfVklGWTI5TnpQcmptY1VXVUt2OEZDMEdIcDdqY0JLSlFxNlZIWnkzVVdzdkg2ZEFRak96WTNHeGZZZElnRTVUSlJJQ1ludGRqVVRxdkFaQURDamcyWExvLUNfUzdHNnVienYyUHJ2blRGdlJhYkt3V2cyd2FhRnlUaGhDQ2tWdUI1dk9lUk5qd3Z1U1ltNWpaX00ycmhpaGdzQ2p4SnNOc29JXzZuUzhVdDBhVWExb21wZUJneDFKamVMZ1ZsTldZY1dmQ1Y3Q1hxU204eXPSAZwCQVVfeXFMUFNSUE1lVkxlTkZzMXFNYklxMi1JODRjT1FYd1pxT3RUa3hfbnUydlJJenhkLTVzdjFEM2Ric3lmS1RlcXNMZ2M4Q180T2Jma08zTE1TdGRNQTZKVXVEcGY5WHRta1hoVkFuZ2p4Sk9fc2IxQVY5WFNXRzNiMW1vVFJtSTlSYlA4dHo3UncwVnBjc2ZiU2JTdG1IVi1OWWI0ZGMwVUFpQ3B2ckJDSlBDVnNuNHo0emVqSFVfUDVNTVpFSEpBcWFWbXNhUmk3bG1BQ3hVdFY3TnBuSzNSM1UyQ21ma25zUGpRVGZVZGdiMlNmQ2V4WVVOd0VKajc2X0NWVWppdFVQV1k2WkpPaVBCRXBLRWJqMUZLeTZZZk0?oc=5",
+   "published": "2026-12-15",
+   "vec": "K+vVGQ81Eu9S9ulVWzTXCTVimebA12EYKo7NTwjLYbX0Te8Jt7Qp7dUd1VNB7SmBCso="
+  },
+  {
+   "real": true,
+   "h2": "Police in Blaine, Washington find a stolen green [] from a gas station and call a tow truck to haul it back",
+   "ans": [
+    "dinosaur",
+    "dinosaurs",
+    "dino",
+    "dinos",
+    "statue"
+   ],
+   "alt": [
+    "dragon",
+    "lizard",
+    "mascot",
+    "sculpture",
+    "figure"
+   ],
+   "place": "Blaine, Washington",
+   "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHc5andOd2llaDFHbE9Ya1hUSE9wYjktWTIyUko4T01OalJxNGxZUV92STFmeHRoNnh2V0x2SFk5Uk1Qbm5KNFhLMWNnVUEwRE04Tnk3Q3FjSXlZWmZHOGh2SzB3c0xnaFZKNkVWbU9LXy1BOGtRdFRqZUxwUHc5T3JKUHlERDhYWmtR?oc=5",
+   "published": "2026-12-08",
+   "vec": "Uwj5GUEgvbU69u0DLkkbDCcd0znDsQrXIvCBDOW5JJYp/vUT/BQV8pWy7z9NBBbc6+U="
+  }
+ ]
+}
