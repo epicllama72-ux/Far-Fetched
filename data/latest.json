@@ -4,19 +4,19 @@
  "call": [
   {
    "real": true,
-   "h": "Teacher hopefuls in {} view the education minister's photo, not the moon, through a sieve on Karva Chauth",
-   "hint": "the city of the Bara Imambara and Awadhi kebabs",
-   "lat": 26.8381,
-   "lng": 80.9346,
-   "place": "Lucknow, Uttar Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uNW9Zd0FOZlJxelJ3NUxRN0JsYXRURGtRNldtckZTc1lCUVk2QU43Yi1CS3loNXhDNXA0Y0NSd2VWZ2QwLUtDSGhKT2RpM19VN2RfMkZR?oc=5",
-   "published": "2026-10-30",
-   "clue": "Karva Chauth moon-sieve ritual + teacher recruitment protest = North India"
+   "h": "Guests at a restaurant run by elderly home cooks in {} are quizzed on why they left their onions",
+   "hint": "the city whose twin-spired cathedral survived WWII bombing",
+   "lat": 50.938361,
+   "lng": 6.959974,
+   "place": "Cologne, North Rhine-Westphalia",
+   "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2dYc3dTWHFSZnBpNEdIOGVOMlhsZXV3ckgyY0xrZnRXMTNFTVNfd1kxS1BrSW1jR0ZPM0JrREtnMUN4Nml1MDNIcEVXZE5ZbTBmNHdncE93VEpyOVFuVlNQRmxSamdKU2FPbGFLdnVYQlNpZDUtdktxYUdrT3RNdmpOTnF5X1E2Vk51ang4R0hLcDROS3ZGR2Fn?oc=5",
+   "published": "2026-12-08",
+   "clue": "Omagerichte grandma restaurant"
   },
   {
    "real": true,
    "h": "Magistrate race ends in a 91-91 tie and is settled with a coin flip in {}",
-   "hint": "a tiny county in Colonel Sanders's bourbon-making state",
+   "hint": "a tiny county in the state of horse-racing's Derby",
    "lat": 38.5306,
    "lng": -84.0405,
    "place": "Robertson County, Kentucky",
@@ -37,8 +37,8 @@
   },
   {
    "real": false,
-   "h": "Developer in {} sells 36 plots around an oak hit by lightning, swearing it never strikes twice",
-   "tell": "Lightning often strikes the same spot repeatedly, so the 'never twice' claim is a myth."
+   "h": "Boatman in {} sells tourists iceberg ice, saying it is saltier than the sea",
+   "tell": "Icebergs are frozen fresh water from glaciers, so they are not salty."
   },
   {
    "real": true,
@@ -85,7 +85,11 @@
     "sofa",
     "stool",
     "sign",
-    "table"
+    "table",
+    "fridge",
+    "cooler",
+    "bottle",
+    "crate"
    ],
    "place": "Nagareyama, Chiba",
    "src": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UVDhnd2kzRHZZc1oxbmZRVXRtYW5haVoxVkw5ZV8yVWpmV01tajR6RWcycEplVWdrNTdDb1JlNWs0Z1gxcWVrakhJM2FrRGR0QXp0MzdWTQ?oc=5",
@@ -111,7 +115,10 @@
     "knife",
     "sword",
     "dagger",
-    "bomb"
+    "bomb",
+    "grenade",
+    "bullet",
+    "ammunition"
    ],
    "place": "Thessaloniki, Greece",
    "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTXZodDczLVllbGNxUlRJMEo0UXRaRnVDRmVMSGM3dURFcVZ4aUxMVl9kVjdkeHVNVThGX2gwUTRvMTNmclZ4M0ROTlNTVjQtMGdHTXRUZlJHdlY3SzQtVGdHc0tzeGR0cXRuc01OSi1SWEx0S3lRLU84MzFiMGk3Rl91RG5SMV9sTlk2ZHlfVkF2QmZlTVpid0JtVWRmeHVSaHFxVTB4Wnl4UE1wMGEtV0Z6c1l5MUwtNmZWREpkTXV4ZE1PWHFwcVNseUp0T0dJd3QxSGhoeDRVSkhuak1GbHpR?oc=5",
@@ -131,7 +138,10 @@
     "cow",
     "buffalo",
     "animal",
-    "hen"
+    "hen",
+    "lamb",
+    "calf",
+    "camel"
    ],
    "place": "Muzaffarpur, Bihar",
    "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFZjTUdxaW8yS19tbUcwODlOZzdXZHE5dmlfVzgydGFNT2dmWmZadV94cTg1b3l6RDJnNnNVWTVJZGVYUGNEMEdycWlYTUlZWDMyczdmYTVyM2xqM19KamtNS1dYeWlSdDlmeWtsS1VXeGsyOHZodHUtVm5jallDcWNRNVF1X2ttNDVzNk16YmlJR1RyU3NVMC01OHQ0VjE0TTdta19rSGY3Q2dnb2dpa3hfMHAwMGJpZEhHbzRrVWZZS25ZYUZaZTRTeFlZcmVoS1E?oc=5",
@@ -171,14 +181,21 @@
     "dinosaurs",
     "dino",
     "dinos",
-    "statue"
+    "statue",
+    "t-rex",
+    "trex",
+    "tyrannosaurus",
+    "brontosaurus"
    ],
    "alt": [
     "dragon",
     "lizard",
     "mascot",
     "sculpture",
-    "figure"
+    "figure",
+    "triceratops",
+    "raptor",
+    "rex"
    ],
    "place": "Blaine, Washington",
    "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHc5andOd2llaDFHbE9Ya1hUSE9wYjktWTIyUko4T01OalJxNGxZUV92STFmeHRoNnh2V0x2SFk5Uk1Qbm5KNFhLMWNnVUEwRE04Tnk3Q3FjSXlZWmZHOGh2SzB3c0xnaFZKNkVWbU9LXy1BOGtRdFRqZUxwUHc5T3JKUHlERDhYWmtR?oc=5",
