@@ -16,7 +16,7 @@
   {
    "real": true,
    "h": "Communities blockade oil platforms in {} because they are unhappy with their Christmas presents",
-   "hint": "home of the Caño Limón pipeline, a rebel bombing target",
+   "hint": "a department of cowboys and oil wells on the Orinoco plains",
    "lat": 6.6667,
    "lng": -71.0,
    "place": "Arauca, Colombia",
@@ -26,8 +26,8 @@
   },
   {
    "real": false,
-   "h": "Patients at an arthritis clinic in {} are stung by 260 male drone bees a session",
-   "tell": "Drone bees are male and have no stinger."
+   "h": "Zookeeper in {} proudly counts 14 neck bones in the new giraffe",
+   "tell": "Giraffes have seven neck bones, the same as humans and almost all mammals."
   },
   {
    "real": true,
@@ -42,7 +42,7 @@
   },
   {
    "real": true,
-   "h": "120 runners complete a full 26.2-mile marathon inside an Ikea store in {}",
+   "h": "Runners complete a full 26.2-mile marathon inside an Ikea store in {}",
    "hint": "home of Big Ben and the Abbey Road zebra crossing",
    "lat": 51.5074,
    "lng": -0.1278,
@@ -83,7 +83,10 @@
     "cat",
     "child",
     "baby",
-    "kid"
+    "kid",
+    "rabbit",
+    "toddler",
+    "kitten"
    ],
    "place": "Soest, Netherlands",
    "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXl3bXhEYmdEbnN4N0k4eVFPbnJpVVdCRzZWSDVmVjAyenE0bXN2RFRMWFlvNkoxZ2FFczBiN2Z3dFdrendVaHA1X0ZtbzJXbmN2Um11ZHNBeW1xRnAzWnRBaEJvUFBydFY4LW1QejJZTk5aMjA4UkxuWUhvT1BGTzlSd08tdkQwMFBHdVE4U3c4SHM5Y29HS2FlNA?oc=5",
@@ -122,7 +125,13 @@
     "predator",
     "vulpine"
    ],
-   "alt": [],
+   "alt": [
+    "wolf",
+    "cat",
+    "dog",
+    "jackal",
+    "bird"
+   ],
    "place": "Mut, Mersin, Turkey",
    "src": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ua2JnTWNQS1U2NllSSU56SDEzQVNKNTFSNmx5VlJmcWVDT1VGaHp2RlVJclhGYjBhN3d4anY2b0xEWXlWV3gwRVJORjREemdYMzRhRkptbHBlRThSZjBCenVjSDE3SjltOWhHbtIBckFVX3lxTE16YjU4dGJKWmdoZ0wtYXd1a0wtTXZ0U1JQcWlTYV9oZzVKM1Qxek9PWXRvYklNTUkwdFl1QlFEa0hRd19GYTVzNVlNWHJHWERzYWg3M01RS2M2VV9oa0J5emlNamNhQkgwdlB5SGtlOGRYZw?oc=5",
    "published": "2026-10-28",
