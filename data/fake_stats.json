@@ -778,16 +778,32 @@
    "i": 3,
    "h": "Tuner in {} finds a library copy of Dracula in a piano, borrowed in 1949 by a girl now 62",
    "tell": "A girl who borrowed a book in 1949 would be in her 80s now, not 62.",
-   "n": 1162,
-   "pct": 35.2
+   "n": 1165,
+   "pct": 35.1
   },
   {
    "day": "2026-12-16",
    "i": 5,
    "h": "Driver caught doing 80 mph in a 30 zone in {} tells police he was racing home to watch a solar eclipse due at midnight",
    "tell": "A solar eclipse can only be seen in daytime: at midnight the Sun is below the horizon.",
-   "n": 1162,
-   "pct": 49.7
+   "n": 1165,
+   "pct": 49.8
+  },
+  {
+   "day": "2026-12-17",
+   "i": 1,
+   "h": "Teacher in {} shows pupils a live dodo kept in the school pond",
+   "tell": "The dodo went extinct in the 1600s, so no live one could be kept in a pond.",
+   "n": 1352,
+   "pct": 25.5
+  },
+  {
+   "day": "2026-12-17",
+   "i": 5,
+   "h": "Guide in {} refunds tour group after the sun fails to rise in the west as promised",
+   "tell": "The sun always rises in the east, so it can never rise in the west.",
+   "n": 1352,
+   "pct": 27.4
   }
  ]
 }

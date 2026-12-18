@@ -1,206 +1,185 @@
 {
- "date": "2026-12-18",
- "generated": "2026-12-17T06:30:55+00:00",
+ "date": "2026-12-19",
+ "generated": "2026-12-18T05:50:52+00:00",
  "call": [
   {
    "real": true,
-   "h": "Guests at a restaurant run by elderly home cooks in {} are quizzed on why they left their onions",
-   "hint": "the city whose twin-spired cathedral survived WWII bombing",
-   "lat": 50.938361,
-   "lng": 6.959974,
-   "place": "Cologne, North Rhine-Westphalia",
-   "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2dYc3dTWHFSZnBpNEdIOGVOMlhsZXV3ckgyY0xrZnRXMTNFTVNfd1kxS1BrSW1jR0ZPM0JrREtnMUN4Nml1MDNIcEVXZE5ZbTBmNHdncE93VEpyOVFuVlNQRmxSamdKU2FPbGFLdnVYQlNpZDUtdktxYUdrT3RNdmpOTnF5X1E2Vk51ang4R0hLcDROS3ZGR2Fn?oc=5",
-   "published": "2026-12-08",
-   "clue": "Omagerichte grandma restaurant"
+   "h": "Santa Clauses in boxing gloves go wild at a Christmas event in {}",
+   "hint": "home of the museum of Ötzi the Iceman",
+   "lat": 46.4985,
+   "lng": 11.3547,
+   "place": "Bolzano, Italy",
+   "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUt1NFNnUkwxQjNkdHI1d0V3TlhHb2RDb1hzbXRzeU5WclZlOE1tV3I5R1lwRnBHS3UxTjEwYWpaSFg2WFBCeFBCaVlXa3ZqMWx4MDVTdnNZbk51djdJNXE1aE5NQXNVenBlb19vNV9JUjhfeVBUUHRHZDZsdnhDU01razd4ck9pRzdKcndKanJUVlNZMGc0bEhpUTZiNml0?oc=5",
+   "published": "2026-12-16",
+   "clue": "German-language headline + Ötzi museum = South Tyrol"
   },
   {
    "real": true,
-   "h": "Magistrate race ends in a 91-91 tie and is settled with a coin flip in {}",
-   "hint": "a tiny county in the state of horse-racing's Derby",
-   "lat": 38.5306,
-   "lng": -84.0405,
-   "place": "Robertson County, Kentucky",
-   "src": "https://www.wesh.com/article/coin-flip-kentucky-election-tie-robertson-county/74370129",
-   "published": "2026-11-08",
-   "clue": "tied county magistrate race, state board recommends a coin flip"
-  },
-  {
-   "real": true,
-   "h": "Door stolen from a famous Hundertwasser public toilet in {} is returned hours after a public plea",
-   "hint": "a small town on the road to the Bay of Islands",
-   "lat": -35.38,
-   "lng": 174.0672,
-   "place": "Kawakawa, Northland",
-   "src": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcDJYS1JDR0sxblVNVjdmR2h0Y21pbzlDNm5zb19sX2QxVjgyeDdJUFJZOUwxYXRFckkzQ0lzZ2VwSk43SmNqdGYxdUZPVEVBaEdHN3ZIQVlGbjFrVTZzV2JBQndiVzVNcWxDSUtuUGQyeWdOSUpacndYb0ZIdGZjMnlubHpqZDc4WFU0V2FuYS1KWnctQ3d0TnNiSWZQdkt3M3czVll0d3JJM212d09CVzJ4SU1BWThWeWhqMjYxSlVqenBrN1dtOE80LVc4Z21KTzlPbk1qVjdHZ0JveXVYWTlreTc?oc=5",
-   "published": "2026-12-09",
-   "clue": "Hundertwasser toilets = Kawakawa"
+   "h": "Communities blockade oil platforms in {} because they are unhappy with their Christmas presents",
+   "hint": "home of the Caño Limón pipeline, a rebel bombing target",
+   "lat": 6.6667,
+   "lng": -71.0,
+   "place": "Arauca, Colombia",
+   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRk15YWZOVU0wQlFLN3E1T1RCaTJ3Q3VIOEkxc0dzbkNYX01WZkVDWGZzMmFxZTQ5UDJycVh1SlZKbUE2ZDRfWHhib3ZBSWZlTlJnYlhDZ2xRdzZoNGZ5QmJmN05TM1BpUW1Hcm1WZnNaQUZsTHhPV1FGMWoxWElkWHN1TjBTNXJFVDMwZGdfRjZJMnJtU3NtUjZtZG1zLVFwU2xMMDNZQ0NJMXNFM2lCWEtuR2I5djNHUVRVNE1qenJiOXRHWkpTYWRVWHJsUkRnYjBV?oc=5",
+   "published": "2026-12-16",
+   "clue": "Spanish-language story + oil platforms + plains = Colombia's Llanos"
   },
   {
    "real": false,
-   "h": "Boatman in {} sells tourists iceberg ice, saying it is saltier than the sea",
-   "tell": "Icebergs are frozen fresh water from glaciers, so they are not salty."
+   "h": "Patients at an arthritis clinic in {} are stung by 260 male drone bees a session",
+   "tell": "Drone bees are male and have no stinger."
   },
   {
    "real": true,
-   "h": "Dad and daughter from {} travel thousands of miles photographing 'impressive' bins",
-   "hint": "the county of Jodrell Bank's giant radio telescope",
-   "lat": 53.2141,
-   "lng": -2.4718,
-   "place": "Cheshire",
-   "src": "https://metro.co.uk/2026/12/08/i-take-pictures-bins-cheshire-favourite-29839820/",
-   "published": "2026-12-08",
-   "clue": "Congleton man + bins = England"
+   "h": "Woman back from the store finds a mountain lion camped on the stairs to her front door in {}",
+   "hint": "setting of the sitcom Mork & Mindy",
+   "lat": 40.015,
+   "lng": -105.2705,
+   "place": "Boulder, Colorado",
+   "src": "https://www.upi.com/Odd_News/2026/12/10/mountain-lion-boulder-colorado-stairs/9591796922724/",
+   "published": "2026-12-10",
+   "clue": "Colorado apartment complex mountain lion"
+  },
+  {
+   "real": true,
+   "h": "120 runners complete a full 26.2-mile marathon inside an Ikea store in {}",
+   "hint": "home of Big Ben and the Abbey Road zebra crossing",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "place": "London, England",
+   "src": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
+   "published": "2026-12-15",
+   "clue": "miles + Ikea marathon = UK capital"
   },
   {
    "real": false,
-   "h": "After 340 residents were bitten in a week, a council in {} pays 7 cents per male mosquito",
-   "tell": "Only female mosquitoes bite, so killing males would not help."
+   "h": "Visitors pay a fee to shake peanuts from the trees of an orchard in {}, then take home a bagful",
+   "tell": "Peanuts grow underground on low plants, not on trees, so they cannot be shaken down."
   },
   {
    "real": true,
-   "h": "17-metre log floats up to temple steps in {}, and lottery fans flock to a medium for lucky numbers",
-   "hint": "a town in the east of the Bridge on the River Kwai country",
-   "lat": 13.9895,
-   "lng": 101.7227,
-   "place": "Kabin Buri, Prachinburi, Thailand",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zUDhRVXRIVl9zUWVQTDNsR2o4eFFvQzNZU3RtMVYyRHh4a1FLQ3d1dHo1OW9wakpaWGpNNFB4dEVlYVpGUmZqb2JZeEtPZTNhRHA4ZVZR?oc=5",
-   "published": "2026-12-17",
-   "clue": "spirit tree, temple medium and lottery superstition = Thailand"
+   "h": "Bizarre trend of donkey thefts hits an island in {}: the animals are stolen, used, then dumped",
+   "hint": "a car-free old town in Barack Obama's father's homeland",
+   "lat": -2.2675,
+   "lng": 40.901,
+   "place": "Lamu, Kenya",
+   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0dXTDd6aEhoNGd3M3VkY3lwX1VabDZEN3dicGFES0ZDX3poQXN1eWcxcGxwVkgzUUdtMzF4MkM1dmdVclg2Vkx1U0JPRXpDYUI4WmNGQ1FoeEFfS2JNSlk2X3h3eE1zdFNnYmpENm4tVl9Vbi13ZGM4NEVDckFiNDBoUkEwTHI5TXlsRjNFRm1VWmpEQl9POU51STdwUVFmTFdKMGwxbw?oc=5",
+   "published": "2026-12-14",
+   "clue": "donkey transport + Swahili island hint = East African coast"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Rare Coca-Cola [] is stolen from outside a deli in Nagareyama, Chiba; one phone call leads to an unexpected turn",
+   "h2": "Thief in Soest, Netherlands steals a cargo bike with a [] sitting in it; the pet is reunited with its owners hours later",
    "ans": [
-    "bench",
-    "benches",
-    "seat",
-    "seats",
-    "vending",
-    "machine"
+    "dog",
+    "dogs",
+    "puppy",
+    "pup",
+    "pooch"
    ],
    "alt": [
-    "chair",
-    "sofa",
-    "stool",
-    "sign",
-    "table",
-    "fridge",
-    "cooler",
-    "bottle",
-    "crate"
+    "cat",
+    "child",
+    "baby",
+    "kid"
    ],
-   "place": "Nagareyama, Chiba",
-   "src": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UVDhnd2kzRHZZc1oxbmZRVXRtYW5haVoxVkw5ZV8yVWpmV01tajR6RWcycEplVWdrNTdDb1JlNWs0Z1gxcWVrakhJM2FrRGR0QXp0MzdWTQ?oc=5",
-   "published": "2026-11-23",
-   "vec": "wPnl40Ll6C3J7f0UzSIUAgjcybXVA/vx28hNMPDbfxcF1SokQCIx4eUozTnRLRHq9+k="
-  },
-  {
-   "real": true,
-   "h2": "Lawyer in Thessaloniki, Greece sentenced after a courthouse X-ray finds a [] in his briefcase; he calls it a family heirloom",
-   "ans": [
-    "revolver",
-    "revolvers",
-    "gun",
-    "guns",
-    "pistol",
-    "pistols",
-    "handgun",
-    "firearm",
-    "weapon",
-    "rifle"
-   ],
-   "alt": [
-    "knife",
-    "sword",
-    "dagger",
-    "bomb",
-    "grenade",
-    "bullet",
-    "ammunition"
-   ],
-   "place": "Thessaloniki, Greece",
-   "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTXZodDczLVllbGNxUlRJMEo0UXRaRnVDRmVMSGM3dURFcVZ4aUxMVl9kVjdkeHVNVThGX2gwUTRvMTNmclZ4M0ROTlNTVjQtMGdHTXRUZlJHdlY3SzQtVGdHc0tzeGR0cXRuc01OSi1SWEx0S3lRLU84MzFiMGk3Rl91RG5SMV9sTlk2ZHlfVkF2QmZlTVpid0JtVWRmeHVSaHFxVTB4Wnl4UE1wMGEtV0Z6c1l5MUwtNmZWREpkTXV4ZE1PWHFwcVNseUp0T0dJd3QxSGhoeDRVSkhuak1GbHpR?oc=5",
+   "place": "Soest, Netherlands",
+   "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXl3bXhEYmdEbnN4N0k4eVFPbnJpVVdCRzZWSDVmVjAyenE0bXN2RFRMWFlvNkoxZ2FFczBiN2Z3dFdrendVaHA1X0ZtbzJXbmN2Um11ZHNBeW1xRnAzWnRBaEJvUFBydFY4LW1QejJZTk5aMjA4UkxuWUhvT1BGTzlSd08tdkQwMFBHdVE4U3c4SHM5Y29HS2FlNA?oc=5",
    "published": "2026-12-15",
-   "vec": "x9giohxi9NQE+Rn7tyDj0uA+o94aKPfiuMDWOEDDCbPaXCsqWeHuAX/k4wILsCQU0Ps="
+   "vec": "COTX7DMnsuNT1wAmLiIj8w1CqtblGDc2IYG1Hx7PcRTULvobCeASy/oR0Txa2wPBMxw="
   },
   {
    "real": true,
-   "h2": "Woman lugs a dead [] to a village court in Muzaffarpur, Bihar, accuses her sister-in-law of killing it; a postmortem follows",
+   "h2": "Tax collectors at the home of a big tax debtor in Seoul, South Korea find a stash of cash hidden in the dirty-laundry []",
    "ans": [
-    "goat",
-    "goats",
-    "sheep"
+    "basket",
+    "hamper",
+    "bin",
+    "tub"
    ],
    "alt": [
-    "kid",
-    "cow",
-    "buffalo",
+    "bag",
+    "drawer",
+    "box",
+    "machine",
+    "pile"
+   ],
+   "place": "Seoul, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94TU40WWdyUmp0TkR4NkN1U1hvOHJzVzdDU0V1bjBacy1iQ3h0OXotRk5pOFhXc0NVU3ByX21OTDFvYU0wWHNLdF8wSmQ1MndtNnZlTldyZzJVUQ?oc=5",
+   "published": "2026-12-15",
+   "vec": "rebkAW3h3tPdJwYP6RwS7iXGytsmrf7q29U8PmOefyEKSxE0xEw3IfkhBQDv3E4JSMk="
+  },
+  {
+   "real": true,
+   "h2": "[] chasing birds climbs minaret of Karatahta Mosque in Mut, Mersin, Turkey",
+   "ans": [
+    "fox",
+    "foxes",
+    "vixen",
     "animal",
-    "hen",
-    "lamb",
-    "calf",
-    "camel"
+    "predator",
+    "vulpine"
    ],
-   "place": "Muzaffarpur, Bihar",
-   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFZjTUdxaW8yS19tbUcwODlOZzdXZHE5dmlfVzgydGFNT2dmWmZadV94cTg1b3l6RDJnNnNVWTVJZGVYUGNEMEdycWlYTUlZWDMyczdmYTVyM2xqM19KamtNS1dYeWlSdDlmeWtsS1VXeGsyOHZodHUtVm5jallDcWNRNVF1X2ttNDVzNk16YmlJR1RyU3NVMC01OHQ0VjE0TTdta19rSGY3Q2dnb2dpa3hfMHAwMGJpZEhHbzRrVWZZS25ZYUZaZTRTeFlZcmVoS1E?oc=5",
-   "published": "2026-12-16",
-   "vec": "CeCWzDZtu9Ed7A/8cPQPBy823/nP1yUvDunbRC3TRQbffwEc3xI43/0G0ABjFQvmLNY="
+   "alt": [],
+   "place": "Mut, Mersin, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ua2JnTWNQS1U2NllSSU56SDEzQVNKNTFSNmx5VlJmcWVDT1VGaHp2RlVJclhGYjBhN3d4anY2b0xEWXlWV3gwRVJORjREemdYMzRhRkptbHBlRThSZjBCenVjSDE3SjltOWhHbtIBckFVX3lxTE16YjU4dGJKWmdoZ0wtYXd1a0wtTXZ0U1JQcWlTYV9oZzVKM1Qxek9PWXRvYklNTUkwdFl1QlFEa0hRd19GYTVzNVlNWHJHWERzYWg3M01RS2M2VV9oa0J5emlNamNhQkgwdlB5SGtlOGRYZw?oc=5",
+   "published": "2026-10-28",
+   "vec": "HwQLQg0Rj8fo7+kf+CQfDvX9xRwEFDgX8LL6HA7Wfxvq1snU1M/Qy/03udbI5N3i9Ws="
   },
   {
    "real": true,
-   "h2": "Thief in Hajipur, Bihar prays to Lord Shiva for blessings at a temple, then makes off with its brass []",
+   "h2": "Escaped [] crashes into a car in Longtan, Taoyuan, Taiwan, and police and its keeper corner it and send it back to the farm",
    "ans": [
-    "snake",
-    "snakes",
-    "cobra",
-    "cobras",
-    "serpent",
-    "serpents",
-    "naga",
-    "idol"
+    "ostrich",
+    "ostriches",
+    "emu",
+    "emus",
+    "rhea",
+    "bird",
+    "birds",
+    "cassowary"
    ],
    "alt": [
-    "statue",
-    "bell",
-    "trident",
-    "lingam",
-    "figure"
+    "cow",
+    "pig",
+    "goat",
+    "horse",
+    "turkey",
+    "peacock",
+    "chicken",
+    "deer"
    ],
-   "place": "Hajipur, Bihar",
-   "src": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOGI0QU9HTUl2NXNFRXduNDhJOVJwcmlpbXhJWUpDN0F3cFEzXzBHSkY5TGhvTVpXaTRYa3JqUEx6RUpsWGFPajRfVklGWTI5TnpQcmptY1VXVUt2OEZDMEdIcDdqY0JLSlFxNlZIWnkzVVdzdkg2ZEFRak96WTNHeGZZZElnRTVUSlJJQ1ludGRqVVRxdkFaQURDamcyWExvLUNfUzdHNnVienYyUHJ2blRGdlJhYkt3V2cyd2FhRnlUaGhDQ2tWdUI1dk9lUk5qd3Z1U1ltNWpaX00ycmhpaGdzQ2p4SnNOc29JXzZuUzhVdDBhVWExb21wZUJneDFKamVMZ1ZsTldZY1dmQ1Y3Q1hxU204eXPSAZwCQVVfeXFMUFNSUE1lVkxlTkZzMXFNYklxMi1JODRjT1FYd1pxT3RUa3hfbnUydlJJenhkLTVzdjFEM2Ric3lmS1RlcXNMZ2M4Q180T2Jma08zTE1TdGRNQTZKVXVEcGY5WHRta1hoVkFuZ2p4Sk9fc2IxQVY5WFNXRzNiMW1vVFJtSTlSYlA4dHo3UncwVnBjc2ZiU2JTdG1IVi1OWWI0ZGMwVUFpQ3B2ckJDSlBDVnNuNHo0emVqSFVfUDVNTVpFSEpBcWFWbXNhUmk3bG1BQ3hVdFY3TnBuSzNSM1UyQ21ma25zUGpRVGZVZGdiMlNmQ2V4WVVOd0VKajc2X0NWVWppdFVQV1k2WkpPaVBCRXBLRWJqMUZLeTZZZk0?oc=5",
+   "place": "Longtan, Taoyuan",
+   "src": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxOMktmenhDWG5rc09IY0hkRjhvbW9wb2dqMEd3VjVUVDh6NmpKY09KZlR6aGU1NXZ5b1NNeERUS21rYUEzNU5Sc01hTTFUb2YyOVptZHg3WjQ5aWRKekdnT25kN3Y3dEE0dUtLMEFfdVFISmY0bmFJRWdDcmw2OElHdU9sRDlHbDM5ZHRaelM0LW15OVhGdlVjYmZUNDZaSG9JdTZpYmJULWVSY3Y5Y0IyTEp0SGtwY09BN0N2MEZIemFqMWc3WEl0Z214YUdnNXQ0T2VnRlJLYjNzaF9qdFVjNnYtZXZWRTNyNkR6VkF5OXFkU2phclpsdW9MMFlpb3NLRjZLUWVtU0phUHg1ZzRNOGU3LVIwdU1mX0RQY0RJWHBEc01QN2NFbFhfZW5oWHhEeGhIdUVUbXRrUmFNSkN3V2tQWmlNMzZQckpJTUFnTmhEb0MtYnJXeFQyd1pvdXV2MWVRUy1CSDhXOGFQOXp4bGhiWUc1dGFibGZPUlBxTTNFZnR1NzJLUHNsVGdib1U1aERPc0p0ZnB6d0dtazNISkZMZ05FZi1TY2tIVHZoandvN2ZmZFQtdFM3WmVpZGhOa19iTGI2ZkY2b2pjbFk1bHJlN0FjaU14WFVnWWRFdTZqS3BEVDBRNGE4c2pyR1pOdlAyU19ZZnBfNTM3Wk1mdVh5al9BbENYM3hTNW5RQ1IwelNMazVRODY3YndDWG8wRjdPOWJLQ3NuYmdwNWtpZHo2OXlaczZyS3BHSmFpdjQ3bEkxOUtLSWJIX2xSd0hoS1luSEc3UjNxOFZodzA2R2tVSnZPRXF1MV92OXB4MG9nN1A2?oc=5",
+   "published": "2026-08-10",
+   "vec": "8t6T3gtmyqNCzR36biMEOFg31sj11f3l7vrqVhPuFBkCf9X91Asc++UHHStq3PUS++o="
+  },
+  {
+   "real": true,
+   "h2": "Passenger in pilot-style uniform barred from the business [] says he commands the plane; police meet it in Boston, Massachusetts",
+   "ans": [
+    "toilet",
+    "loo",
+    "restroom",
+    "bathroom",
+    "lavatory",
+    "washroom",
+    "lav",
+    "cockpit"
+   ],
+   "alt": [
+    "cabin",
+    "seat",
+    "lounge",
+    "galley",
+    "class"
+   ],
+   "place": "Boston, Massachusetts",
+   "src": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUJiUkV2RS1Cc05XQ0U1cThSNUV2aWJra2V2MHJQa1pOR1pfS1ZJZ2hPanFQNWFFZWpPeFVvWWhsM2hiU3d1blVJUHBIQUQ0TU9rQ0gzU1lTbzdIWllNejQ5RHBKT2gzSENFT3o5U1RRTnh3OUo2UmNDUTc1anZ4MDlocEpjUQ?oc=5",
    "published": "2026-12-15",
-   "vec": "K+vVGQ81Eu9S9ulVWzTXCTVimebA12EYKo7NTwjLYbX0Te8Jt7Qp7dUd1VNB7SmBCso="
-  },
-  {
-   "real": true,
-   "h2": "Police in Blaine, Washington find a stolen green [] from a gas station and call a tow truck to haul it back",
-   "ans": [
-    "dinosaur",
-    "dinosaurs",
-    "dino",
-    "dinos",
-    "statue",
-    "t-rex",
-    "trex",
-    "tyrannosaurus",
-    "brontosaurus"
-   ],
-   "alt": [
-    "dragon",
-    "lizard",
-    "mascot",
-    "sculpture",
-    "figure",
-    "triceratops",
-    "raptor",
-    "rex"
-   ],
-   "place": "Blaine, Washington",
-   "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHc5andOd2llaDFHbE9Ya1hUSE9wYjktWTIyUko4T01OalJxNGxZUV92STFmeHRoNnh2V0x2SFk5Uk1Qbm5KNFhLMWNnVUEwRE04Tnk3Q3FjSXlZWmZHOGh2SzB3c0xnaFZKNkVWbU9LXy1BOGtRdFRqZUxwUHc5T3JKUHlERDhYWmtR?oc=5",
-   "published": "2026-12-08",
-   "vec": "Uwj5GUEgvbU69u0DLkkbDCcd0znDsQrXIvCBDOW5JJYp/vUT/BQV8pWy7z9NBBbc6+U="
+   "vec": "+goY0u3zKeUx6dr6IzENN9tiDOFGKRMDBLbpSj8BWRrnJth/Uzg75knu9nQtL+zVLN0="
   }
  ]
 }

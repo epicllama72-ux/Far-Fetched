@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-18T05:50:52+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Santa Clauses in boxing gloves go wild at a Christmas event in {}",
+   "hint": "home of the museum of Ötzi the Iceman",
+   "lat": 46.4985,
+   "lng": 11.3547,
+   "place": "Bolzano, Italy",
+   "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUt1NFNnUkwxQjNkdHI1d0V3TlhHb2RDb1hzbXRzeU5WclZlOE1tV3I5R1lwRnBHS3UxTjEwYWpaSFg2WFBCeFBCaVlXa3ZqMWx4MDVTdnNZbk51djdJNXE1aE5NQXNVenBlb19vNV9JUjhfeVBUUHRHZDZsdnhDU01razd4ck9pRzdKcndKanJUVlNZMGc0bEhpUTZiNml0?oc=5",
+   "published": "2026-12-16",
+   "clue": "German-language headline + Ötzi museum = South Tyrol"
+  },
+  {
+   "real": true,
+   "h": "Communities blockade oil platforms in {} because they are unhappy with their Christmas presents",
+   "hint": "home of the Caño Limón pipeline, a rebel bombing target",
+   "lat": 6.6667,
+   "lng": -71.0,
+   "place": "Arauca, Colombia",
+   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRk15YWZOVU0wQlFLN3E1T1RCaTJ3Q3VIOEkxc0dzbkNYX01WZkVDWGZzMmFxZTQ5UDJycVh1SlZKbUE2ZDRfWHhib3ZBSWZlTlJnYlhDZ2xRdzZoNGZ5QmJmN05TM1BpUW1Hcm1WZnNaQUZsTHhPV1FGMWoxWElkWHN1TjBTNXJFVDMwZGdfRjZJMnJtU3NtUjZtZG1zLVFwU2xMMDNZQ0NJMXNFM2lCWEtuR2I5djNHUVRVNE1qenJiOXRHWkpTYWRVWHJsUkRnYjBV?oc=5",
+   "published": "2026-12-16",
+   "clue": "Spanish-language story + oil platforms + plains = Colombia's Llanos"
+  },
+  {
+   "real": false,
+   "h": "Patients at an arthritis clinic in {} are stung by 260 male drone bees a session",
+   "tell": "Drone bees are male and have no stinger."
+  },
+  {
+   "real": true,
+   "h": "Woman back from the store finds a mountain lion camped on the stairs to her front door in {}",
+   "hint": "setting of the sitcom Mork & Mindy",
+   "lat": 40.015,
+   "lng": -105.2705,
+   "place": "Boulder, Colorado",
+   "src": "https://www.upi.com/Odd_News/2026/12/10/mountain-lion-boulder-colorado-stairs/9591796922724/",
+   "published": "2026-12-10",
+   "clue": "Colorado apartment complex mountain lion"
+  },
+  {
+   "real": true,
+   "h": "120 runners complete a full 26.2-mile marathon inside an Ikea store in {}",
+   "hint": "home of Big Ben and the Abbey Road zebra crossing",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "place": "London, England",
+   "src": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
+   "published": "2026-12-15",
+   "clue": "miles + Ikea marathon = UK capital"
+  },
+  {
+   "real": false,
+   "h": "Visitors pay a fee to shake peanuts from the trees of an orchard in {}, then take home a bagful",
+   "tell": "Peanuts grow underground on low plants, not on trees, so they cannot be shaken down."
+  },
+  {
+   "real": true,
+   "h": "Bizarre trend of donkey thefts hits an island in {}: the animals are stolen, used, then dumped",
+   "hint": "a car-free old town in Barack Obama's father's homeland",
+   "lat": -2.2675,
+   "lng": 40.901,
+   "place": "Lamu, Kenya",
+   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0dXTDd6aEhoNGd3M3VkY3lwX1VabDZEN3dicGFES0ZDX3poQXN1eWcxcGxwVkgzUUdtMzF4MkM1dmdVclg2Vkx1U0JPRXpDYUI4WmNGQ1FoeEFfS2JNSlk2X3h3eE1zdFNnYmpENm4tVl9Vbi13ZGM4NEVDckFiNDBoUkEwTHI5TXlsRjNFRm1VWmpEQl9POU51STdwUVFmTFdKMGwxbw?oc=5",
+   "published": "2026-12-14",
+   "clue": "donkey transport + Swahili island hint = East African coast"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Thief in Soest, Netherlands steals a cargo bike with a [] sitting in it; the pet is reunited with its owners hours later",
+   "ans": [
+    "dog",
+    "dogs",
+    "puppy",
+    "pup",
+    "pooch"
+   ],
+   "alt": [
+    "cat",
+    "child",
+    "baby",
+    "kid"
+   ],
+   "place": "Soest, Netherlands",
+   "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXl3bXhEYmdEbnN4N0k4eVFPbnJpVVdCRzZWSDVmVjAyenE0bXN2RFRMWFlvNkoxZ2FFczBiN2Z3dFdrendVaHA1X0ZtbzJXbmN2Um11ZHNBeW1xRnAzWnRBaEJvUFBydFY4LW1QejJZTk5aMjA4UkxuWUhvT1BGTzlSd08tdkQwMFBHdVE4U3c4SHM5Y29HS2FlNA?oc=5",
+   "published": "2026-12-15",
+   "vec": "COTX7DMnsuNT1wAmLiIj8w1CqtblGDc2IYG1Hx7PcRTULvobCeASy/oR0Txa2wPBMxw="
+  },
+  {
+   "real": true,
+   "h2": "Tax collectors at the home of a big tax debtor in Seoul, South Korea find a stash of cash hidden in the dirty-laundry []",
+   "ans": [
+    "basket",
+    "hamper",
+    "bin",
+    "tub"
+   ],
+   "alt": [
+    "bag",
+    "drawer",
+    "box",
+    "machine",
+    "pile"
+   ],
+   "place": "Seoul, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94TU40WWdyUmp0TkR4NkN1U1hvOHJzVzdDU0V1bjBacy1iQ3h0OXotRk5pOFhXc0NVU3ByX21OTDFvYU0wWHNLdF8wSmQ1MndtNnZlTldyZzJVUQ?oc=5",
+   "published": "2026-12-15",
+   "vec": "rebkAW3h3tPdJwYP6RwS7iXGytsmrf7q29U8PmOefyEKSxE0xEw3IfkhBQDv3E4JSMk="
+  },
+  {
+   "real": true,
+   "h2": "[] chasing birds climbs minaret of Karatahta Mosque in Mut, Mersin, Turkey",
+   "ans": [
+    "fox",
+    "foxes",
+    "vixen",
+    "animal",
+    "predator",
+    "vulpine"
+   ],
+   "alt": [],
+   "place": "Mut, Mersin, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ua2JnTWNQS1U2NllSSU56SDEzQVNKNTFSNmx5VlJmcWVDT1VGaHp2RlVJclhGYjBhN3d4anY2b0xEWXlWV3gwRVJORjREemdYMzRhRkptbHBlRThSZjBCenVjSDE3SjltOWhHbtIBckFVX3lxTE16YjU4dGJKWmdoZ0wtYXd1a0wtTXZ0U1JQcWlTYV9oZzVKM1Qxek9PWXRvYklNTUkwdFl1QlFEa0hRd19GYTVzNVlNWHJHWERzYWg3M01RS2M2VV9oa0J5emlNamNhQkgwdlB5SGtlOGRYZw?oc=5",
+   "published": "2026-10-28",
+   "vec": "HwQLQg0Rj8fo7+kf+CQfDvX9xRwEFDgX8LL6HA7Wfxvq1snU1M/Qy/03udbI5N3i9Ws="
+  },
+  {
+   "real": true,
+   "h2": "Escaped [] crashes into a car in Longtan, Taoyuan, Taiwan, and police and its keeper corner it and send it back to the farm",
+   "ans": [
+    "ostrich",
+    "ostriches",
+    "emu",
+    "emus",
+    "rhea",
+    "bird",
+    "birds",
+    "cassowary"
+   ],
+   "alt": [
+    "cow",
+    "pig",
+    "goat",
+    "horse",
+    "turkey",
+    "peacock",
+    "chicken",
+    "deer"
+   ],
+   "place": "Longtan, Taoyuan",
+   "src": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxOMktmenhDWG5rc09IY0hkRjhvbW9wb2dqMEd3VjVUVDh6NmpKY09KZlR6aGU1NXZ5b1NNeERUS21rYUEzNU5Sc01hTTFUb2YyOVptZHg3WjQ5aWRKekdnT25kN3Y3dEE0dUtLMEFfdVFISmY0bmFJRWdDcmw2OElHdU9sRDlHbDM5ZHRaelM0LW15OVhGdlVjYmZUNDZaSG9JdTZpYmJULWVSY3Y5Y0IyTEp0SGtwY09BN0N2MEZIemFqMWc3WEl0Z214YUdnNXQ0T2VnRlJLYjNzaF9qdFVjNnYtZXZWRTNyNkR6VkF5OXFkU2phclpsdW9MMFlpb3NLRjZLUWVtU0phUHg1ZzRNOGU3LVIwdU1mX0RQY0RJWHBEc01QN2NFbFhfZW5oWHhEeGhIdUVUbXRrUmFNSkN3V2tQWmlNMzZQckpJTUFnTmhEb0MtYnJXeFQyd1pvdXV2MWVRUy1CSDhXOGFQOXp4bGhiWUc1dGFibGZPUlBxTTNFZnR1NzJLUHNsVGdib1U1aERPc0p0ZnB6d0dtazNISkZMZ05FZi1TY2tIVHZoandvN2ZmZFQtdFM3WmVpZGhOa19iTGI2ZkY2b2pjbFk1bHJlN0FjaU14WFVnWWRFdTZqS3BEVDBRNGE4c2pyR1pOdlAyU19ZZnBfNTM3Wk1mdVh5al9BbENYM3hTNW5RQ1IwelNMazVRODY3YndDWG8wRjdPOWJLQ3NuYmdwNWtpZHo2OXlaczZyS3BHSmFpdjQ3bEkxOUtLSWJIX2xSd0hoS1luSEc3UjNxOFZodzA2R2tVSnZPRXF1MV92OXB4MG9nN1A2?oc=5",
+   "published": "2026-08-10",
+   "vec": "8t6T3gtmyqNCzR36biMEOFg31sj11f3l7vrqVhPuFBkCf9X91Asc++UHHStq3PUS++o="
+  },
+  {
+   "real": true,
+   "h2": "Passenger in pilot-style uniform barred from the business [] says he commands the plane; police meet it in Boston, Massachusetts",
+   "ans": [
+    "toilet",
+    "loo",
+    "restroom",
+    "bathroom",
+    "lavatory",
+    "washroom",
+    "lav",
+    "cockpit"
+   ],
+   "alt": [
+    "cabin",
+    "seat",
+    "lounge",
+    "galley",
+    "class"
+   ],
+   "place": "Boston, Massachusetts",
+   "src": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUJiUkV2RS1Cc05XQ0U1cThSNUV2aWJra2V2MHJQa1pOR1pfS1ZJZ2hPanFQNWFFZWpPeFVvWWhsM2hiU3d1blVJUHBIQUQ0TU9rQ0gzU1lTbzdIWllNejQ5RHBKT2gzSENFT3o5U1RRTnh3OUo2UmNDUTc1anZ4MDlocEpjUQ?oc=5",
+   "published": "2026-12-15",
+   "vec": "+goY0u3zKeUx6dr6IzENN9tiDOFGKRMDBLbpSj8BWRrnJth/Uzg75knu9nQtL+zVLN0="
+  }
+ ]
+}
