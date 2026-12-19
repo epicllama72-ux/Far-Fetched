@@ -1,6 +1,42 @@
 {
  "real": [
   {
+   "id": 8,
+   "h": "Police at a roadside check find seven reindeer in a van in {}",
+   "h2": "Police at a roadside check find seven [] in a van in Denmark",
+   "ans": [
+    "reindeer",
+    "reindeers",
+    "deer",
+    "caribou"
+   ],
+   "alt": [
+    "elk",
+    "moose",
+    "goats",
+    "sheep",
+    "animals"
+   ],
+   "place": "Denmark",
+   "geocode": "Denmark",
+   "lat": 55.670249,
+   "lng": 10.3333283,
+   "country": "Denmark",
+   "cc": "DK",
+   "hint": "home of Lego bricks",
+   "clue": "reindeer in a van + police check = northern Europe",
+   "clue_strength": 1,
+   "jargon_only": false,
+   "mappable": 1,
+   "unbelievable": 4,
+   "theme": "reindeer",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2dvdWg3c2t0SVRzS0ZfbVVWTUVRbTdBQ2swY2ZjLUY4QV80ZEI4OVlSQUs1NF82RHIxbVlaNUFtSlg5YUVGdU80SnVuR00wQ1h0WHRjcF9rMnU4V1NqekdKRWJpMmtmWVV0TTlLdTFFb0V3X2pfY21DNWk2aHJ5aFJMX1BfaFdsZlg3LUtyZ2YyZE8tOWJCZkJyUTFuelNqRGFLNFdlQkNON0VaMldUdg?oc=5",
+   "published": "2026-12-17",
+   "banked": "2026-12-20",
+   "rules": 2,
+   "taste": 4.0
+  },
+  {
    "id": 19,
    "h": "Driver who mistakes the accelerator for the brake sends his SUV backing up and onto a minivan's roof in {}",
    "h2": "Driver who mistakes the accelerator for the brake sends his [] backing up and onto a minivan's roof in Shijiazhuang, China",
@@ -389,92 +425,193 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 13,
-   "h": "Christmas tree stolen from the main square in {} is unexpectedly returned the next day",
-   "place": "Szombathely, Hungary",
-   "geocode": "Szombathely, Hungary",
-   "lat": 47.2291184,
-   "lng": 16.6187625,
-   "country": "Hungary",
-   "cc": "HU",
-   "hint": "a western city in Rubik's Cube and goulash country",
-   "clue": "Christmas tree theft + saint's birthplace = central Europe",
+   "id": 34,
+   "h": "Masked man climbs a floodlight pylon during a top football club's training session in {}, and police and firefighters are called",
+   "place": "Munich, Germany",
+   "geocode": "Munich, Bavaria, Germany",
+   "lat": 48.1371079,
+   "lng": 11.5753822,
+   "country": "Germany",
+   "cc": "DE",
+   "hint": "the city where BMW has its headquarters and a four-cylinder tower",
+   "clue": "football club training + beer festival = Bavarian capital",
    "mappable": 3,
    "unbelievable": 4,
-   "theme": "theft",
-   "clue_strength": 1,
-   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXF6VUxvcjVRSVZfRmNRYzlDSEkxX0N1U0c4MWNtTWhGZ1dwOGJ1dHZtbXRobFNWSjhEdE5lVnB6V2s2enNfcG8xc0pDSkJ5MmZNZnRtWUtreE9VUUQ4dE83Q0hnVTBOXzlkdDFvaHdVM3lWV0otTjRidkdiWG54eE9uQU5hQldnOW45aWJzTEFHUHI1RDZXaGsxbHBjTTFCVFNmQTVEbzhvc2h1TTZFbFo1d2dNd3hma1pGM0xWaDRVQjVGSG8yaW9SR2RRSFlONjF3eG9BMHB5aHBCRzR1OFFvRjQyajg?oc=5",
-   "published": "2026-12-17",
-   "banked": "2026-12-19",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 5,
-   "h": "Train shaped like a giant sandworm from a desert sci-fi saga, inspired by a fan's AI image, rolls out in {}",
-   "place": "Abu Dhabi, United Arab Emirates",
-   "geocode": "Abu Dhabi, United Arab Emirates",
-   "lat": 24.4538352,
-   "lng": 54.3774014,
-   "country": "United Arab Emirates",
-   "cc": "AE",
-   "hint": "host of a Formula One season finale at Yas Marina",
-   "clue": "desert sandworm + F1 finale venue = Gulf",
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "train",
+   "theme": "intruder",
    "clue_strength": 2,
-   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1daU2ozTllOQjFmOVZhLXBaclpWaER6MFVCV0VlOHg4R3FtM0hDMndwT28xX3BaQWU5b2F3WVRUdnhkaEFiRFljQ0EwWTRxSUdCWGFsVmNZc1pLMnZMQldLZWt0TTJzaXNuM0RXaUZFOHNyZERhSmtEZmhfYU5lLVFpRjhFUkEwZ3VmX3pOWFJ0dUpJaTcwd1lyQi13Y0VsbW9UQ1FsN3FtSkZQWHVfVHdEWVpQdEnSAb8BQVVfeXFMUHE2TVBhUDFwY1REcjYwVEltMU9JSS1IWG9EVUd4WGlGems5Z3llcVRQd01ncTVWYThXS2NORTRGVGVSNHd0TkNiZ1FDQ0ZJYjFyZjcyNDdscFdGTmdZQVBhVFBCUHpfNUVRWE1DQjJyM2p2OU9ncFExNGFtV21jY3FUdGx3LVZQYkNvaGxYR2dUbi0zdy13cDB0cnlHMGtraGFJdVlLLWtHSXFnNG54VktEOXk1c1AzRFNFWDA5dTA?oc=5",
+   "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2FVSEhzWWFvSzJ0dG1YQkFwVUpJaVBESGRsRVQyeUdPTjc2VzduLU0zUjlnVjFXUkdoQ1d4bkVkc2lpd0NyaGxWcUlyUkdmNE5DUW1HZmllY1RoRXQzb0YzeUZuenpiTm9NVHBQcGZCRjUwUDFKVXhHZjVCUnFQN19GVDF0T3d0dkxub0hHenZ2ZUpZVGJRTmJnZ3JJOGc5cjk4MkhWN2g4NkR4UE80YTNYM0VvWHNBNWhQN0E2a2ZGMmdodjVCTTdOQkJiRGdjMXNBY2h5RTFyTzgyVkE?oc=5",
    "published": "2026-12-17",
-   "banked": "2026-12-19",
+   "banked": "2026-12-20",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 10,
-   "h": "Motorcyclist in {} helps push a broken-down car by sticking out his foot while still riding",
-   "place": "Medan, Indonesia",
-   "geocode": "Medan, North Sumatra, Indonesia",
-   "lat": 3.5894617,
-   "lng": 98.6741623,
-   "country": "Indonesia",
-   "cc": "ID",
-   "hint": "the gateway city to Lake Toba, the world's largest volcanic lake",
-   "clue": "scooter culture + Lake Toba gateway = Sumatra",
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "traffic",
-   "clue_strength": 1,
-   "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU1QxelU4TU1Ed1ZhMzBNdVpqVC11d3NkX3BlcjRKTGlyR242NXhKRzRwZV9NMXBFZ3h4ekpMS3VLTE1XRGNKWTNxWjduTVNfdG5ISVhDaU1ERENUbFhVZ3ZVRy10WFlzQUd5VmtOcldBU2FKTEtYczhxdkh6Qmp6aHhtNXVCeGVrUl9nRWx4ZkFvUXEzOWJWNWhWaEh3SnpmVS04djNoZ1duUjZYUE5WNlhtNFBWMFdJZHpEOEFLMWxKa3ppSHhPdk00NC05SUJMNGVPWU1EcGw1NVE?oc=5",
-   "published": "2026-12-17",
-   "banked": "2026-12-19",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 22,
-   "h": "Ride-hailing app lends out 1,100 free umbrellas in {} and gets only 94 back",
+   "id": 37,
+   "h": "Ride-hailing firm gives away 1,100 free umbrellas in {}, and only 94 of them come back",
    "place": "Singapore",
    "geocode": "Singapore",
    "lat": 1.357107,
    "lng": 103.8194992,
    "country": "Singapore",
    "cc": "SG",
-   "hint": "home of the Merlion and Marina Bay Sands",
-   "clue": "umbrellas in the rain + gum-ban city-state = Southeast Asia",
+   "hint": "where the Raffles Hotel's famous gin cocktail was born",
+   "clue": "umbrellas + gin sling cocktail = tropical city-state",
    "mappable": 3,
    "unbelievable": 3,
-   "theme": "umbrellas",
-   "clue_strength": 3,
+   "theme": "giveaway",
+   "clue_strength": 2,
    "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaXMxalM4Nzk1OF9BR2FqWlU2Nk5CV2lidkhsYzlBSXRqb1JhN1ZIUVNWU3BxdFFSemZwTS1TbGxiSGNKTjJINUcyeXNQY3RUMl9BcjNLeXZiUjlBWVZBNUVJYzdvVDI5NmxMU0YwQVVyd191RmhYUWhUUlB2UWt4VDhnUzNyOUItUDRFelJtWG94UmJuWVFaWUQyQ2pYakhEX3hCUWk2VGlOSElJZDJ2ck1PaE1wTWpxWGRsWlNPdEhLc0FIcmQ0YzJCVjNsVHJiU0JlUA?oc=5",
    "published": "2026-12-17",
-   "jargon_only": false,
-   "banked": "2026-12-19",
+   "banked": "2026-12-20",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Snake charmer in {} is arrested after feeding his six cobras nothing but saucers of milk for a year",
+   "tell": "Snakes are strict carnivores; milk is a myth and cannot sustain them.",
+   "obvious": 3,
+   "unbelievable": 4,
+   "theme": "snakes",
+   "taste": 4.0,
+   "pred": 20.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Burglar in {} is caught when the 2003 iPhone he stole uploads his selfies to the owner's cloud",
+   "tell": "The iPhone did not exist until 2007.",
+   "obvious": 3,
+   "unbelievable": 3,
+   "theme": "phone",
+   "taste": 3.0,
+   "pred": 12.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Neighbours in {} sue a beekeeper after his drone bees sting nine people at a barbecue",
+   "tell": "Male drone bees have no stinger and cannot sting.",
+   "obvious": 3,
+   "unbelievable": 3,
+   "theme": "bees",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Man in {} steals a coach and drives it 410 km to his mother's birthday on one 25-litre tank",
+   "tell": "A coach burns far more than 25 litres over 410 km; it would run dry.",
+   "obvious": 2,
+   "unbelievable": 4,
+   "theme": "coach-theft",
+   "taste": 6.0,
+   "pred": 33.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Every streetlight in {} is switched off for a night so 5,240 residents can admire a new moon",
+   "tell": "A new moon is the unlit face turned toward Earth, so there is no bright moon to admire.",
+   "obvious": 3,
+   "theme": "astronomy",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Restaurant in {} spoons sweet courses onto the tongue tip and bitter ones onto the back",
+   "tell": "The tongue taste map is a myth; every taste is detected across the whole tongue.",
+   "obvious": 3,
+   "theme": "tongue",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Bowling club in {} opens a time capsule sealed in 1911 and finds four tins of Spam",
+   "tell": "Spam was not invented until 1937.",
+   "obvious": 3,
+   "theme": "capsule",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Police in {} can't tell which identical twin robbed a jeweller; their fingerprints match",
+   "tell": "Identical twins share DNA but have different fingerprints.",
+   "obvious": 3,
+   "theme": "twins",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Chocolatier in {} carves the mayor from 410 kg of white chocolate, rich in cocoa solids",
+   "tell": "White chocolate contains cocoa butter but no cocoa solids.",
+   "obvious": 3,
+   "theme": "chocolate",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "A lost 1741 Bach concerto for saxophone, found in a church attic, is premiered in {}",
+   "tell": "The saxophone was not invented until the 1840s, a century after 1741.",
+   "obvious": 2,
+   "theme": "music",
+   "taste": 3.0,
+   "pred": 8.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Pensioners in {} paddle a bathtub west through the Panama Canal, Atlantic to Pacific",
+   "tell": "The Pacific end of the canal lies southeast of the Atlantic end, so the trip heads east, not west.",
+   "obvious": 4,
+   "theme": "canal",
+   "taste": 5.0,
+   "pred": 35.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Museum in {} insures Queen Victoria's chamber pot, used on her 1908 visit, for 83,500 euros",
+   "tell": "Queen Victoria died in 1901, so she could not visit anywhere in 1908.",
+   "obvious": 3,
+   "theme": "royalty",
+   "taste": 3.0,
+   "pred": 10.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "Scouts in {} stitch an 11-by-7-metre Swiss flag from 1,960 bedsheets to hang on a dam",
+   "tell": "The Swiss flag is square, so it cannot be 11 by 7 metres.",
+   "obvious": 3,
+   "theme": "flag",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
+  {
+   "h": "School in {} gives its worst maths pupil an Einstein trophy, honouring a man who failed maths",
+   "tell": "Einstein never failed maths; he excelled at it as a teenager, so the premise is a myth.",
+   "obvious": 3,
+   "theme": "school",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-20",
+   "rules": 2
+  },
   {
    "h": "Man in {} frees 40 male mosquitoes in a neighbour's flat so they will bite her, police say",
    "tell": "Only female mosquitoes bite; males feed on nectar.",
@@ -561,16 +698,6 @@
    "rules": 2
   },
   {
-   "h": "Sommelier academy in {} fails students who taste bitter coffee on the tip of the tongue",
-   "tell": "The tongue map is a myth; bitterness can be tasted all over the tongue.",
-   "obvious": 3,
-   "theme": "taste",
-   "taste": 4.0,
-   "pred": 30.0,
-   "banked": "2026-12-19",
-   "rules": 2
-  },
-  {
    "h": "A 1981 school time capsule opened in {} holds a USB stick with the headmaster's confession",
    "tell": "USB sticks did not exist until around 2000, so none could be sealed in 1981.",
    "obvious": 3,
@@ -606,16 +733,6 @@
    "obvious": 3,
    "theme": "hedge",
    "taste": 4.0,
-   "pred": 35.0,
-   "banked": "2026-12-19",
-   "rules": 2
-  },
-  {
-   "h": "Volunteers in {} hang a 340-metre net under a cliff to catch suicidal lemmings",
-   "tell": "Lemmings do not commit mass suicide; that myth came from a staged 1958 film.",
-   "obvious": 3,
-   "theme": "lemmings",
-   "taste": 6.0,
    "pred": 35.0,
    "banked": "2026-12-19",
    "rules": 2
@@ -814,132 +931,21 @@
    "pred": 22.0,
    "banked": "2026-12-16",
    "rules": 2
-  },
-  {
-   "h": "Honeymooners in {} sue a tour firm after an Arctic cruise sold for penguin photos finds none",
-   "tell": "Penguins live in the Southern Hemisphere; there are none in the Arctic.",
-   "unbelievable": 4,
-   "obvious": 3,
-   "theme": "cruise",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-16",
-   "rules": 2
-  },
-  {
-   "h": "Forger in {} sells a dentist 14 pages of a Gutenberg Bible dated 1389, framed in his garage",
-   "tell": "Gutenberg was not born until about 1400, so no Gutenberg Bible can date from 1389.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "forgery",
-   "taste": 5.0,
-   "pred": 28.0,
-   "banked": "2026-12-16",
-   "rules": 2
-  },
-  {
-   "h": "Diner in {} demands a year of free sushi after finding a pearl inside a slice of salmon",
-   "tell": "Pearls form in molluscs like oysters, never inside fish such as salmon.",
-   "obvious": 3,
-   "theme": "sushi",
-   "taste": 5.0,
-   "pred": 18.0,
-   "banked": "2026-12-15",
-   "rules": 2
-  },
-  {
-   "h": "Villagers in {} hold their four-yearly cabbage-throwing contest on 29 February 2027",
-   "tell": "2027 is not a leap year, so there is no 29 February.",
-   "obvious": 2,
-   "theme": "leap-day",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-15",
-   "rules": 2
-  },
-  {
-   "h": "Burglar who posted vault selfies on Facebook in 2001 is jailed for three years in {}",
-   "tell": "Facebook did not exist until 2004, so nobody posted there in 2001.",
-   "obvious": 3,
-   "theme": "selfies",
-   "taste": 3.0,
-   "pred": 10.0,
-   "banked": "2026-12-15",
-   "rules": 2
-  },
-  {
-   "h": "Man, 68, in {} admits stealing 41 collection plates since 1961 to use as bird baths",
-   "tell": "A 68-year-old would have been a toddler in 1961.",
-   "obvious": 3,
-   "theme": "theft",
-   "taste": 5.0,
-   "pred": 22.0,
-   "banked": "2026-12-14",
-   "rules": 2
-  },
-  {
-   "h": "Stolen 1993 camcorder posts a burglar's face on YouTube before he leaves the street in {}",
-   "tell": "YouTube launched in 2005, and a 1993 camcorder couldn't connect to the internet.",
-   "obvious": 3,
-   "theme": "technology",
-   "taste": 4.0,
-   "pred": 12.0,
-   "banked": "2026-12-14",
-   "rules": 2
-  },
-  {
-   "h": "Choir director in {} serenades an oak for 26 hours, from 8 am Friday until 6 am Saturday",
-   "tell": "8 am Friday to 6 am Saturday is only 22 hours.",
-   "obvious": 3,
-   "theme": "singing",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-12-14",
-   "rules": 2
-  },
-  {
-   "h": "Three students set off from {} on a swan pedalo to cross the Strait of Gibraltar to Algeria",
-   "tell": "The Strait of Gibraltar leads to Morocco, not Algeria.",
-   "obvious": 3,
-   "theme": "boating",
-   "taste": 4.0,
-   "pred": 15.0,
-   "banked": "2026-12-14",
-   "rules": 2
-  },
-  {
-   "h": "Villagers in {} stomp 3,140 kilos of grapes barefoot to make the town's first tequila",
-   "tell": "Tequila is distilled from blue agave, not grapes.",
-   "obvious": 2,
-   "theme": "alcohol",
-   "taste": 3.0,
-   "pred": 10.0,
-   "banked": "2026-12-14",
-   "rules": 2
-  },
-  {
-   "h": "Student, 37, in {} asks for a tenth of the tuition because he says he only uses 10% of his brain",
-   "tell": "The idea that humans use only 10% of their brains is a myth.",
-   "obvious": 2,
-   "theme": "education",
-   "taste": 4.0,
-   "pred": 20.0,
-   "banked": "2026-12-14",
-   "rules": 2
-  },
-  {
-   "h": "Family in {} guards a toothbrush they say Napoleon used on St Helena, nylon bristles included",
-   "tell": "Nylon wasn't invented until the 1930s, over a century after Napoleon died.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "toothbrush",
-   "taste": 3.0,
-   "pred": 15.0,
-   "banked": "2026-12-13",
-   "rules": 2
   }
  ],
  "pol": [
+  {
+   "id": 36,
+   "h": "City in {} honours its patron saint on the 50th anniversary of her appointment as 'honorary mayor'",
+   "place": "Logroño, La Rioja, Spain",
+   "geocode": "Logroño, La Rioja",
+   "lat": 42.4661196,
+   "lng": -2.4396676,
+   "clue": "saint as 'honorary mayor' + famous red-wine region capital = Logroño",
+   "src": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVTNDZ2p2Uy1JRERfY0xrb3FqY3B4YW5oYkRBVWVOd1BTU2Ywd3ZEcHRCNU8zZ1QyMkJUNHNTdWl3dnpuWFk1SWV2dTlIbThBZ01aQ3o5M3U2SEtLR2w1WEpWQ0Q4RHhCU3AxaDNmTzFkX3E1bnJXOGUyTmJiNkdtNEZqVnZiaV9SQ0YwbncxeU50Y09GOVoyWEFEUWVoeTFLN1I0a0hHbGdIcHhrLTZoeG5PdnlOd1BWd3VIMUlxWXFERldCYjhiWnNSWW1tSE9rY0VDNi10eElqQTk2a3pvalQ1MV9GY25pdmZXeFpZWHVWWHVaVExFZUt2UjZNUlZOV25PNlVvYWw2OFk1dElNLU9QNmpET3cwYmkxbzFB?oc=5",
+   "published": "2026-12-13",
+   "banked": "2026-12-20"
+  },
   {
    "id": 45,
    "h": "Chair of the Nobel Peace Prize committee is replaced in an unusual move days before the ceremony in {}",
@@ -954,6 +960,30 @@
   }
  ],
  "polfake": [
+  {
+   "h": "New library in {} opens with the scissors that opened the town's telephone exchange in 1794",
+   "banked": "2026-12-20"
+  },
+  {
+   "h": "Mayor in {} serves tea boiled on a 3,174-metre summit, saying the thin air makes it hotter",
+   "banked": "2026-12-20"
+  },
+  {
+   "h": "Man hides in a cupboard at a town hall in {} for 11 days without water to dodge a parking fine",
+   "banked": "2026-12-20"
+  },
+  {
+   "h": "Councillor in {} brings his camel to a budget meeting and offers colleagues water from its hump",
+   "banked": "2026-12-20"
+  },
+  {
+   "h": "Festival in {} sells tickets to watch a full moon rise over the harbour at dawn",
+   "banked": "2026-12-20"
+  },
+  {
+   "h": "Taxpayer in {} tries to settle his council tax in Bitcoin he says he mined on a 1985 home computer",
+   "banked": "2026-12-20"
+  },
   {
    "h": "Mayor in {} orders every streetlight painted red to stop bats flying into windows, saying bats are blind",
    "banked": "2026-12-19"
@@ -1009,30 +1039,6 @@
   {
    "h": "Burglar in {} robs a bakery after tunnelling 2.7 kilometres from his house in one weekend",
    "banked": "2026-12-16"
-  },
-  {
-   "h": "Thief in {} steals a 2.3-tonne church bell and carries it home on his bicycle in a single trip",
-   "banked": "2026-12-16"
-  },
-  {
-   "h": "Parliament in {} holds a blackout vote by candlelight, and the clerk types the result on an electric typewriter",
-   "banked": "2026-12-16"
-  },
-  {
-   "h": "A statue in {} shows the medieval founder holding a potato and a tomato, and locals are fined for touching them",
-   "banked": "2026-12-16"
-  },
-  {
-   "h": "Mayor in {} schedules a town vote for a full moon so residents can view the far side of the moon from the square",
-   "banked": "2026-12-16"
-  },
-  {
-   "h": "Man in {} is arrested for voting twice after growing a full beard between two visits to the same polling station",
-   "banked": "2026-12-15"
-  },
-  {
-   "h": "Mayor in {} switches off every streetlamp on the night of the new moon so residents can admire it",
-   "banked": "2026-12-15"
   }
  ]
 }

@@ -804,6 +804,22 @@
    "tell": "The sun always rises in the east, so it can never rise in the west.",
    "n": 1352,
    "pct": 27.4
+  },
+  {
+   "day": "2026-12-18",
+   "i": 3,
+   "h": "Boatman in {} sells tourists iceberg ice, saying it is saltier than the sea",
+   "tell": "Icebergs are frozen fresh water from glaciers, so they are not salty.",
+   "n": 1027,
+   "pct": 32.7
+  },
+  {
+   "day": "2026-12-18",
+   "i": 5,
+   "h": "After 340 residents were bitten in a week, a council in {} pays 7 cents per male mosquito",
+   "tell": "Only female mosquitoes bite, so killing males would not help.",
+   "n": 1027,
+   "pct": 35.3
   }
  ]
 }
