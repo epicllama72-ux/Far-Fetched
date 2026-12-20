@@ -1353,6 +1353,25 @@ def place_keys(r):
     return set(parts[:-1]) if len(parts) >= 3 else set(parts[:1])
 
 
+def country_key(r):
+    """The country a story is from: its cc or country field when it has one, else the last part of its place ('Hof, Bavaria, Germany' gives germany)."""
+    k = r.get("cc") or r.get("country") or (r.get("place") or "").split(",")[-1]
+    return k.strip().lower()
+
+
+def spread_countries(rows, n):
+    """First n stories in order, at most one per country; if that leaves fewer than n, the skipped ones fill the gaps in their original order."""
+    seen, picked, skipped = set(), [], []
+    for r in rows:
+        k = country_key(r)
+        if k and k in seen:
+            skipped.append(r)
+        else:
+            seen.add(k)
+            picked.append(r)
+    return (picked + skipped)[:n] if len(picked) < n else picked[:n]
+
+
 def recent_cities(day, days=3):
     """Towns used in the Daily Dig or Fill the Blank of the last few papers, so one city doesn't run in several papers in a row."""
     out = set()
@@ -2494,7 +2513,7 @@ def main():
         n_add = top_up_blank(blank_pool, blank_src, call_real, prior, used, vecs, N_BLANK, day)
         print(f"  Fill the Blank was short: loosened the checks and the practice archive, {n_add} more stories", file=sys.stderr)
     new_town = [r for r in blank_pool if r not in call_real and not (place_keys(r) & recent_cities(day)) and not any(place_keys(r) & place_keys(q) for q in call_real)]
-    blank = (new_town if len(new_town) >= N_BLANK else [r for r in blank_pool if r not in call_real])[:N_BLANK]      # no town from the Dig or the last 3 papers, unless that leaves too few
+    blank = spread_countries(new_town if len(new_town) >= N_BLANK else [r for r in blank_pool if r not in call_real], N_BLANK)      # no town from the Dig or the last 3 papers, unless that leaves too few
     try:
         widen_answers(blank, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
     except Exception as e:
