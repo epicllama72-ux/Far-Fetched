@@ -26,8 +26,8 @@
   },
   {
    "real": false,
-   "h": "Crew in {} wins a regatta in a 6-metre canoe carved from one banana-tree trunk, then cooks it for dinner",
-   "tell": "Banana plants have no real trunk, only a soft pseudostem of leaf sheaths, which cannot be carved into a racing hull."
+   "h": "Chef in {} serves guests eggs laid by his pet kangaroos",
+   "tell": "Kangaroos are mammals, which give birth to live young rather than laying eggs."
   },
   {
    "real": true,
@@ -53,12 +53,12 @@
   },
   {
    "real": false,
-   "h": "Volunteers in {} hang a 340-metre net under a cliff to catch suicidal lemmings",
+   "h": "Ranger in {} hangs a 340-metre net under a cliff to catch suicidal lemmings",
    "tell": "Lemmings do not commit mass suicide; that myth came from a staged 1958 film."
   },
   {
    "real": true,
-   "h": "Jobless man, 32, filmed by a pet camera stealing four tissues from a friend's flat in {}; he says he can't recall it",
+   "h": "Man, 32, filmed by a pet camera stealing four tissues from a friend's flat in {} says he can't recall it",
    "hint": "the port city facing the smoking Sakurajima volcano",
    "lat": 31.5216,
    "lng": 130.5474,
@@ -177,7 +177,10 @@
     "rocks",
     "teeth",
     "bones",
-    "kidney"
+    "kidney",
+    "pearls",
+    "beads",
+    "marbles"
    ],
    "place": "Pingtung, Taiwan",
    "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0JEdzU2NEhKaXFxd0cwcU1TRC1aYm1CLWE2LUw0YUJCb0pjaW4xRXJhck1HUC11X0gtY2d1dFRGSGNQcXNMc0xEMGhuTFJrV3dRanA4cXNDY2d2amRLQ3NCVUlsbWp2alZXZGhqeXYzR1oxV2FpSG9ybVRYN0hudU9ReV8tS1FWT2NtLWtfYUF4Y0I1amtUTFZUdkFwUkloNE1kdVNkVjBoVjQ1emdVc0xWaDR3aEJyVmNIVWR30gHDAUFVX3lxTE92TlNpM0xOeDNIRjkwY25OdGZKN0tFZFRxVjdtNHZweVNsNk1tSDhveTVCdmhuZy1nTHZVa0NnYzE4RE9heUtWR1JsZzQzb1VRRTFPNW52ZXhac1BwUW1zTFJKWXZBN3VjRGxhbjNSRC13MHptaTE0Tnh6WFFoeHV3WlhBZW1BNW40VTBaQS10OGp3RzVMbFU4OTRWbWs0M2cxYUpKZkN1empGR05KUlE3RnNueVAxMk1kVGZRMkVYTmhrZw?oc=5",
