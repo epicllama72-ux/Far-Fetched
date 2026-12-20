@@ -820,6 +820,22 @@
    "tell": "Only female mosquitoes bite, so killing males would not help.",
    "n": 1027,
    "pct": 35.3
+  },
+  {
+   "day": "2026-12-19",
+   "i": 2,
+   "h": "Zookeeper in {} proudly counts 14 neck bones in the new giraffe",
+   "tell": "Giraffes have seven neck bones, the same as humans and almost all mammals.",
+   "n": 788,
+   "pct": 32.1
+  },
+  {
+   "day": "2026-12-19",
+   "i": 5,
+   "h": "Visitors pay a fee to shake peanuts from the trees of an orchard in {}, then take home a bagful",
+   "tell": "Peanuts grow underground on low plants, not on trees, so they cannot be shaken down.",
+   "n": 788,
+   "pct": 41.0
   }
  ]
 }

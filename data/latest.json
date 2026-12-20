@@ -1,191 +1,180 @@
 {
- "date": "2026-12-20",
- "generated": "2026-12-19T05:40:34+00:00",
+ "date": "2026-12-21",
+ "generated": "2026-12-20T05:34:56+00:00",
  "call": [
   {
    "real": true,
-   "h": "Train shaped like a giant sandworm from a desert sci-fi saga, inspired by a fan's AI image, rolls out in {}",
-   "hint": "host of a Formula One season finale at Yas Marina",
-   "lat": 24.4538,
-   "lng": 54.3774,
-   "place": "Abu Dhabi, United Arab Emirates",
-   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1daU2ozTllOQjFmOVZhLXBaclpWaER6MFVCV0VlOHg4R3FtM0hDMndwT28xX3BaQWU5b2F3WVRUdnhkaEFiRFljQ0EwWTRxSUdCWGFsVmNZc1pLMnZMQldLZWt0TTJzaXNuM0RXaUZFOHNyZERhSmtEZmhfYU5lLVFpRjhFUkEwZ3VmX3pOWFJ0dUpJaTcwd1lyQi13Y0VsbW9UQ1FsN3FtSkZQWHVfVHdEWVpQdEnSAb8BQVVfeXFMUHE2TVBhUDFwY1REcjYwVEltMU9JSS1IWG9EVUd4WGlGems5Z3llcVRQd01ncTVWYThXS2NORTRGVGVSNHd0TkNiZ1FDQ0ZJYjFyZjcyNDdscFdGTmdZQVBhVFBCUHpfNUVRWE1DQjJyM2p2OU9ncFExNGFtV21jY3FUdGx3LVZQYkNvaGxYR2dUbi0zdy13cDB0cnlHMGtraGFJdVlLLWtHSXFnNG54VktEOXk1c1AzRFNFWDA5dTA?oc=5",
-   "published": "2026-12-17",
-   "clue": "desert sandworm + F1 finale venue = Gulf"
-  },
-  {
-   "real": true,
-   "h": "Motorcyclist in {} helps push a broken-down car by sticking out his foot while still riding",
-   "hint": "the city nearest the giant Toba supervolcano lake",
-   "lat": 3.5895,
-   "lng": 98.6742,
-   "place": "Medan, Indonesia",
-   "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU1QxelU4TU1Ed1ZhMzBNdVpqVC11d3NkX3BlcjRKTGlyR242NXhKRzRwZV9NMXBFZ3h4ekpMS3VLTE1XRGNKWTNxWjduTVNfdG5ISVhDaU1ERENUbFhVZ3ZVRy10WFlzQUd5VmtOcldBU2FKTEtYczhxdkh6Qmp6aHhtNXVCeGVrUl9nRWx4ZkFvUXEzOWJWNWhWaEh3SnpmVS04djNoZ1duUjZYUE5WNlhtNFBWMFdJZHpEOEFLMWxKa3ppSHhPdk00NC05SUJMNGVPWU1EcGw1NVE?oc=5",
-   "published": "2026-12-17",
-   "clue": "scooter culture + Lake Toba gateway = Sumatra"
-  },
-  {
-   "real": false,
-   "h": "Chef in {} serves guests eggs laid by his pet kangaroos",
-   "tell": "Kangaroos are mammals, which give birth to live young rather than laying eggs."
-  },
-  {
-   "real": true,
-   "h": "Christmas tree stolen from the main square in {} is unexpectedly returned the next day",
-   "hint": "a western city in Rubik's Cube and goulash country",
-   "lat": 47.2291,
-   "lng": 16.6188,
-   "place": "Szombathely, Hungary",
-   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXF6VUxvcjVRSVZfRmNRYzlDSEkxX0N1U0c4MWNtTWhGZ1dwOGJ1dHZtbXRobFNWSjhEdE5lVnB6V2s2enNfcG8xc0pDSkJ5MmZNZnRtWUtreE9VUUQ4dE83Q0hnVTBOXzlkdDFvaHdVM3lWV0otTjRidkdiWG54eE9uQU5hQldnOW45aWJzTEFHUHI1RDZXaGsxbHBjTTFCVFNmQTVEbzhvc2h1TTZFbFo1d2dNd3hma1pGM0xWaDRVQjVGSG8yaW9SR2RRSFlONjF3eG9BMHB5aHBCRzR1OFFvRjQyajg?oc=5",
-   "published": "2026-12-17",
-   "clue": "Christmas tree theft + saint's birthplace = central Europe"
-  },
-  {
-   "real": true,
-   "h": "Ride-hailing app lends out 1,100 free umbrellas in {} and gets only 94 back",
-   "hint": "the home of the Merlion statue and Marina Bay Sands",
-   "lat": 1.3571,
-   "lng": 103.8195,
-   "place": "Singapore",
-   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaXMxalM4Nzk1OF9BR2FqWlU2Nk5CV2lidkhsYzlBSXRqb1JhN1ZIUVNWU3BxdFFSemZwTS1TbGxiSGNKTjJINUcyeXNQY3RUMl9BcjNLeXZiUjlBWVZBNUVJYzdvVDI5NmxMU0YwQVVyd191RmhYUWhUUlB2UWt4VDhnUzNyOUItUDRFelJtWG94UmJuWVFaWUQyQ2pYakhEX3hCUWk2VGlOSElJZDJ2ck1PaE1wTWpxWGRsWlNPdEhLc0FIcmQ0YzJCVjNsVHJiU0JlUA?oc=5",
-   "published": "2026-12-17",
-   "clue": "umbrellas in the rain + gum-ban city-state = Southeast Asia"
-  },
-  {
-   "real": false,
-   "h": "Ranger in {} hangs a 340-metre net under a cliff to catch suicidal lemmings",
-   "tell": "Lemmings do not commit mass suicide; that myth came from a staged 1958 film."
-  },
-  {
-   "real": true,
-   "h": "Man, 32, filmed by a pet camera stealing four tissues from a friend's flat in {} says he can't recall it",
-   "hint": "the port city facing the smoking Sakurajima volcano",
-   "lat": 31.5216,
-   "lng": 130.5474,
-   "place": "Kagoshima, Japan",
-   "src": "https://news.google.com/rss/articles/CBMioANBVV95cUxQckhIWXBXQTBzekpsTk90UTd0MEc3dnFCVXprckpJTzF3WUR5dENNNHhUV3pmOVdpak9JcGxkRjhDbi1KVzlJUElLcFBBTXpDQW90emhSSDVVTGc4ejlhejNWbHBqcWg2OFlzUnQ1NG9RM0VwcG9wa01YMGxkdzZQa0J6RFhMcDlfZC1yVkhEampuemt1TTlZREtKQUlHUFpxYjRUS1YwY0x4WjExNWRsTzhXUmE3bGhndmZnenYtMGFFT3Rub3pOQ1dFS0JnY29ZbVpINFZ0Y1liZUZvcnZmQ2RpQ1hPZW4tc2JUS0dCbHJzd1RicndMQnpWaW1rbkZPOHV4V0ZvY0U3aHBBZmZlbnFuX1B0Wmo2YzBKaU5JS3QtX1NGYmtBN2RhNVZsVHJRcUoxYngxMm95TUNITmszcmFhWGg1ZUY1bHpDSmtBd3NMbnZ6cGt5Q29XbVg1RUxMQ0ZZeVdJdVcwOS1zNVdaSWx5MDBFak4tSEppYnJaYUVkaFl3QXNHbENWWFFQOURadnJoN0QtTGQ4OTdVVmZLbg?oc=5",
+   "h": "Balloons carrying 3,000 packs of smuggled cigarettes from over the eastern border hit a parked Ryanair plane at an airport in {}",
+   "hint": "where Chiune Sugihara wrote visas that saved thousands of Jewish refugees",
+   "lat": 54.8982,
+   "lng": 23.9045,
+   "place": "Kaunas, Lithuania",
+   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2duVk5FcWY0S3RxVHBDeVg4cndqN1lENV9aT01ZVEJRdjFGZmhnU0xRS21yXzVqZG1EZkVmOTJvTGZKU0I5NTYxeTJIM25jQTR3TEZuR3NOVUFTcTlUZGdVZU4tN1NYMUlpdHY4WkFJM1VmMEdvejhGeFFnNmdzdV8zdm1tcHlSSUpZY1hUcmt4M2U1clprQ1A2aGxzTGdDMUJkOVNtOUtsdGs?oc=5",
    "published": "2026-12-19",
-   "clue": "volcano city + a tiny-theft arrest = southern Japan"
+   "clue": "Ryanair + smuggling balloons across an eastern border = Baltic state"
+  },
+  {
+   "real": true,
+   "h": "Restaurant in {} bans diners from four countries, then bites back at one-star reviews",
+   "hint": "the castle city near Mount Aso's giant volcano crater",
+   "lat": 32.8319,
+   "lng": 130.7809,
+   "place": "Kumamoto, Japan",
+   "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWZKMWlKZGVVT054ejEyX3FlMlB3UmVzbXY5N0xHT3VFeVlaYWkwT01tSUZMV3VCQXd0V1oyUVU5Vi02VUl6cjNLMThBazlUNzB3MzhoMHBwUXhoVldVRlJWTm5Wc3lxNEFhRW5PSlgzS09YTDJTWFVUcEY5QTUydDFoV0ppTFFUem9WTmxNcXNzYm9XazR2Z1Nmb04xdDk2RFdOOGdfMmRBWnhIVjFEbkFTM2RuYXVaem9zX3EtQ3g2WHo3MS1iQVFlRmVwdExFbGUzNGhZOGRWdVhpRkQxeUJ5WE1IYkE?oc=5",
+   "published": "2026-12-18",
+   "clue": "Kyushu city + foreign diners banned = Japan"
+  },
+  {
+   "real": true,
+   "h": "Men who dumped rifle parts in a chase are caught at a petrol station near {}; next day, relatives rip out its CCTV",
+   "hint": "a Galilee hillside town in the north of the Holy Land",
+   "lat": 32.9682,
+   "lng": 35.5438,
+   "place": "Rosh Pina, Israel",
+   "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QakNUaUpfMllzMXRfMUJja1FCQzI5N3dFREhFLTZFYUJYRUk3NHo0Vl9VdTU0aERVTEtwZlZtSFJBenVHRDFPT3VGZ2dzaE9JMGdzeGJUYVA?oc=5",
+   "published": "2026-11-30",
+   "clue": "M-16 parts + petrol-station chase + a lake town = northern Israel"
+  },
+  {
+   "real": false,
+   "h": "Mayor in {} greets a Beijing delegation with 640 fortune cookies as an ancient Chinese custom",
+   "tell": "Fortune cookies were developed in California and Japan, not in ancient China."
+  },
+  {
+   "real": true,
+   "h": "Masked man climbs a floodlight pylon during a top football club's training session in {}, and police and firefighters are called",
+   "hint": "host of the 1972 Olympics and Oktoberfest",
+   "lat": 48.1371,
+   "lng": 11.5754,
+   "place": "Munich, Germany",
+   "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2FVSEhzWWFvSzJ0dG1YQkFwVUpJaVBESGRsRVQyeUdPTjc2VzduLU0zUjlnVjFXUkdoQ1d4bkVkc2lpd0NyaGxWcUlyUkdmNE5DUW1HZmllY1RoRXQzb0YzeUZuenpiTm9NVHBQcGZCRjUwUDFKVXhHZjVCUnFQN19GVDF0T3d0dkxub0hHenZ2ZUpZVGJRTmJnZ3JJOGc5cjk4MkhWN2g4NkR4UE80YTNYM0VvWHNBNWhQN0E2a2ZGMmdodjVCTTdOQkJiRGdjMXNBY2h5RTFyTzgyVkE?oc=5",
+   "published": "2026-12-17",
+   "clue": "football club training + beer festival = Bavarian capital"
+  },
+  {
+   "real": false,
+   "h": "Burglar in {} hides in a grandfather clock for three hours, then is found when it strikes 15",
+   "tell": "A clock face has twelve hours, so a clock cannot strike 15."
+  },
+  {
+   "real": true,
+   "h": "Police find a diaper-wearing spider monkey hanging around town in {}",
+   "hint": "a small city south of Prince's hometown",
+   "lat": 43.648,
+   "lng": -93.3683,
+   "place": "Albert Lea, Minnesota",
+   "src": "https://www.upi.com/Odd_News/2026/11/16/albert-lea-minnesota-spider-monkey/5631794844324/",
+   "published": "2026-11-16",
+   "clue": "Minnesota police report"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Old Beetle and an SUV race on a [] in Florianópolis, Brazil; a patrol car needs 150 km/h to catch them and both drivers say sorry",
+   "h2": "Police stopping a van at a checkpoint in Denmark find seven [] inside",
    "ans": [
-    "highway",
-    "road",
-    "motorway",
-    "freeway",
-    "expressway",
-    "motorroad"
+    "reindeer",
+    "reindeers",
+    "caribou"
    ],
    "alt": [
-    "street",
-    "track",
-    "circuit",
-    "bridge",
-    "avenue"
+    "deer",
+    "elk",
+    "moose",
+    "goats",
+    "sheep",
+    "horses",
+    "animals"
    ],
-   "place": "Florianópolis, Brazil",
-   "src": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2MtUHJ5ZEhpNVhNbjRieWlicnZCeEJJZjczSXV5bGN0eEJrMnMzczBiNzYySld4SXFTV2tZTDBtZVdfOVFxdklrWnQ4VXhRUE1VUmNDTlVtQmhBdGl1OUtXY2p1a3QzRUh5bEVfOWVqZk1VeDY0T0xpbWQtNG55V01PN1RlbEg3X1llYVR2T3VHZFF5T0VtQ1dlR1lHMkkxeWlSOUpueUlCWmhseWkyazQwS2l0am52M2FKX0E2WTRCOENHZU9UTVNaQ2NReGVSbzZqVXZZWENsc0xVY1RxRnd0LUROZw?oc=5",
-   "published": "2026-12-13",
-   "vec": "BCdH/bwG6eEpwLfm6+PE7AIq9AsF9/YlIL4cNCrVf98JAjjtF9TmQsQCMdifEfTYPPo="
-  },
-  {
-   "real": true,
-   "h2": "Four people are held in Orange County, California on suspicion of stealing 12 [] from freight trains",
-   "ans": [
-    "horns",
-    "horn",
-    "klaxons",
-    "hooters",
-    "trumpets"
-   ],
-   "alt": [
-    "whistles",
-    "bells",
-    "wheels",
-    "lights",
-    "sirens"
-   ],
-   "place": "Orange County, California",
-   "src": "https://news.google.com/rss/articles/CBMinARBVV95cUxQdDhWRjNieEI2TENTMUlOOXM5V0trTkpjZGRnLWt1Y2kydlBLTzE5WUgyU3V3cVFvZFc0RkVkZGdDNENtZVdnbXRGVkFDX1NLVnJzUEZBNVd3TlFoelpDMmZSR1JjajZBcEVpSlZManhzY2NvdlZubWU0ck5HeFFVcXdFSEhPbnpZbnJMNEVLbm9GX1hJYllMQTJ5aWItUklnc0ZjcTZyZVlseEpNWEYySURPZFZtam55TjF3MkI1ZFdpZnVnZWxjcjhWOHhLOGdRS3JBTHJadjg3bENXZUhiT3k5V3htR2xkTE9FOVRfTG80VHlFVjMwYUpqTDdmdEhUV3dTM2Vfcm1XbzlBclJjZGJpNGEwRHc4M0pGM1cwaDcyWjBGVF9HT3c0a2N0X2hTNF8xbm02RnVSckVVQ29oSU0zSllHS0paNHFvU2hrZFl4Rm9wczRGNGJLMUpxQVI5cTV5a3dfdjNHbXdVUng3aDlnSFlGUDRMVFkzZHUwVjVGRG9SRHdTUTJIS3JZOUhMREh1YUVON055eVFuTFVJU0RCVkswNHRnbnI3TDg4bE1sTWFwamUzNkh1Q2YwamR2bktORjZsUzhucFB2c282eEtvY1RueWF0cWptbmlqNGNfa0RpRm9aOHFWbm45YXZiR181czNlbUpZNVlEeTV3RTVJU0lndVd3V0NjU0RUcW9zQ1JIY1gwUXllNkPSAaIEQVVfeXFMUHZSZXc0MEZqOXJHT2RiVF9ZeFNKcnBWU21EU2NTaS1XNklHaWZHcG9nem9hZml0ZlpobW03TkswQTFUZ3JVUHF3eXJib3JoTF9xVFFDd0pEdUNMNXQzOHcyRks3dExiX18yNHhGSHl6ZFpVSGNOOEV0VVJKa3o0b05rZHlkX21Xc25wb3ZITmlBR1NxcTFEUmxSU2c0TGJYZXoxWm1XNTBXcUNIeDdqc0JzclI1TmxmaDE5cl8xQVdVX1kwZ25lZkppRDZxcTJSclA5NDFNbTRTRV9ncEVQRmZwN2RBSzV0WUdra0NXSUpIUDZSUGl2Y0lqcGtQWW1ESXdIUjVkbjZFWHRFdlpzT0lvalh4N1dfY0JmaUw4TmV5d1I1SWZUc3I3WUQweHpST0llMmdoM0t4UHZITGxIZ04xWmlXQ0RWRVV3STJma2l5RlRrR0ZZMk05WkwteTlGTkhfZks2RGlKZHVIWF9uTXBENmRJUm10S0g3MGdYSkFEamsxMFFVdS14SGE5YjVVb2J1YnM1blRvclFCcHZzWkV2a2FNaHpTQVpEelAtbk52T1NldlNta0VjRU51UkFxMzdSaHpiYmRoSmk4eDhaNkQ0WGVUWUwzYnhmZldPbnVXVk1EYjlvanl3ZmFyTVNEWHVqdFVIZWtGdGozSGRpbWZ4eGRENk1RdEdLRndLOGZ0RjhKX3FUVmZWOTM0cWtOYkpB?oc=5",
-   "published": "2026-12-16",
-   "vec": "7NzwwPosCeTaIhL9Jh6t9PgOvYHW0/MQGOP7U/6CZFcaPyn7RILnQesky9JePRnl9Ko="
-  },
-  {
-   "real": true,
-   "h2": "Man, 68, aims a rifle from a van at a block of flats in Hof, Germany, says he was only scaring off []",
-   "ans": [
-    "birds",
-    "bird",
-    "pigeons",
-    "pigeon",
-    "crows",
-    "gulls",
-    "magpies"
-   ],
-   "alt": [
-    "animals",
-    "squirrels",
-    "cats",
-    "rats",
-    "pests"
-   ],
-   "place": "Hof, Bavaria, Germany",
-   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3FqREM1a1dzUEVxMG5fcWhxUnJxZjBUTkd1TmhoZHoxY0NHcGVkeHlpVUhNQmQ5ZzZObHFINlpDLTlLZW9Pa0dvQi1uMjM1bXVfYlZpWGZkR2NZS3dNQmVCQ0hRc3ZMbV9ubUNmREdxNVoydnVpRFY2WGd4c3IzSVBkZ1dJZEhWYWlfRjI2b1pCYV82c1BNaUpqMWhadjFLMEJXdWxSSXk2cS04dTE5Q0ZYck9IZW5BU1lRUGgzWlpNRUF2Z1NkTQ?oc=5",
-   "published": "2026-10-30",
-   "vec": "UPjT0h4SvcY82hISfx8YECPvnO2+3zz/J/MOHBDYeREx7uUEEurMBdrzOTpgFubf2vs="
-  },
-  {
-   "real": true,
-   "h2": "Retiree, 65, in Catanduva, Brazil finds on an X-ray an 18-centimetre surgical [] he suspects was left in his belly in 2008",
-   "ans": [
-    "clamp",
-    "clamps",
-    "forceps",
-    "pincers",
-    "instrument",
-    "tool"
-   ],
-   "alt": [
-    "scissors",
-    "scalpel",
-    "tweezers",
-    "pliers",
-    "needle",
-    "sponge"
-   ],
-   "place": "Catanduva, São Paulo, Brazil",
-   "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVGVjTlE3YmVkdmlmRS1vR1Zua3M5Vi1iRXdHSHZucVduTENITndmTDc3cjdQTFNFeGx0MndLTzZMc01tSmQ1RnlpRVJMdTBrTU52Z0tzMGk0UVVwY2ZsWTJNZWxmQ2pPaW1GX0g2Vm9rbmE4WmtiX3NrMGVBQnlsVGZtSTFpRWEtMzBkd2x4b1dMOEl1ZEtnT0VEU3d5aXlRVmRWTGxWRktsaWxuVkh4X1hHUGNyRHdtTzlwOXBOZzcxcTJnSnpEYXl1aE5ueUFRVUtwaFhOdVVFR1pRMUE?oc=5",
+   "place": "Denmark",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2dvdWg3c2t0SVRzS0ZfbVVWTUVRbTdBQ2swY2ZjLUY4QV80ZEI4OVlSQUs1NF82RHIxbVlaNUFtSlg5YUVGdU80SnVuR00wQ1h0WHRjcF9rMnU4V1NqekdKRWJpMmtmWVV0TTlLdTFFb0V3X2pfY21DNWk2aHJ5aFJMX1BfaFdsZlg3LUtyZ2YyZE8tOWJCZkJyUTFuelNqRGFLNFdlQkNON0VaMldUdg?oc=5",
    "published": "2026-12-17",
-   "vec": "5YFTtI0mdt81MewltECxb0+tePxnogEfzIFtHhzIawPL7qU1AsKrCAcn4glOkU7fJ54="
+   "vec": "IcWV2gVgiJL6xzPqcvY2AUJFtRC3u+wWUQfOMSyBBGnNfNox2x30Uc4n6ApJwSQqFNk="
   },
   {
    "real": true,
-   "h2": "Surgeon at a hospital in Pingtung, Taiwan turns 3,000 [] he removed from patients into a Christmas tree pyramid",
+   "h2": "Driver steers his [] into an underground tram tunnel in Stuttgart, Germany and walks away, leaving it there",
    "ans": [
-    "gallstones",
-    "gallstone",
-    "stones",
-    "stone",
-    "calculi"
+    "car",
+    "cars",
+    "auto",
+    "automobile",
+    "vehicle"
    ],
    "alt": [
-    "pebbles",
-    "rocks",
-    "teeth",
-    "bones",
-    "kidney",
-    "pearls",
-    "beads",
-    "marbles"
+    "van",
+    "truck",
+    "bus",
+    "suv",
+    "taxi"
    ],
-   "place": "Pingtung, Taiwan",
-   "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0JEdzU2NEhKaXFxd0cwcU1TRC1aYm1CLWE2LUw0YUJCb0pjaW4xRXJhck1HUC11X0gtY2d1dFRGSGNQcXNMc0xEMGhuTFJrV3dRanA4cXNDY2d2amRLQ3NCVUlsbWp2alZXZGhqeXYzR1oxV2FpSG9ybVRYN0hudU9ReV8tS1FWT2NtLWtfYUF4Y0I1amtUTFZUdkFwUkloNE1kdVNkVjBoVjQ1emdVc0xWaDR3aEJyVmNIVWR30gHDAUFVX3lxTE92TlNpM0xOeDNIRjkwY25OdGZKN0tFZFRxVjdtNHZweVNsNk1tSDhveTVCdmhuZy1nTHZVa0NnYzE4RE9heUtWR1JsZzQzb1VRRTFPNW52ZXhac1BwUW1zTFJKWXZBN3VjRGxhbjNSRC13MHptaTE0Tnh6WFFoeHV3WlhBZW1BNW40VTBaQS10OGp3RzVMbFU4OTRWbWs0M2cxYUpKZkN1empGR05KUlE3RnNueVAxMk1kVGZRMkVYTmhrZw?oc=5",
+   "place": "Stuttgart, Germany",
+   "src": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOG00Nk8wbm9yQ21ZQllzbXFPaE0wYUsyVkxubmg5OXgxSXhqRjVvc19qUWRIbXMzWUJ3MlJlR0p5allHcWtRRW5DUEctQnh4YnV5ZUdFTUhtX0cyU0VIdjJOMW9GdmhwUU5IZHhEWFVHMzE1Q2tGd1ZyWVBlNExLUG5GTFJrWlh2dGoyZ0xzck5sR3Voa3lJTG9ZV0xiUjkzekxPWmdIb2gxbThSYm4tM2lLMFNXRU5vVVE?oc=5",
+   "published": "2026-12-19",
+   "vec": "GPxJAgcZw/UK8Qrcrgkl/d9F3qgdDcMpBazgIDgIfwzzEEEMH/n5DvoHBOEX8fXkOO4="
+  },
+  {
+   "real": true,
+   "h2": "547 [] with kids' letters to Saint Lucy are released in Levico Terme, Italy and land in a hamlet named Santa Lucia",
+   "ans": [
+    "balloons",
+    "balloon",
+    "ballons"
+   ],
+   "alt": [
+    "kites",
+    "lanterns",
+    "drones",
+    "planes",
+    "pigeons"
+   ],
+   "place": "Levico Terme, Italy",
+   "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWREQlJwLV9QcDZPS0pGSHhScFM5Sl8wYkt4ZXFiY0RxMzVzMWNJdWhRQ2poLW01ODhCMm5FcHJEVlJZcEt4VkE4a2VJS25pWTFVb21jT3hOdkhEbG5BSTI5VlJaZmZjV203RHVyR290TC1aVXpLQlJWUWEtSXhZQ3d3blE1T0pOVTJxVE9pelBFcXBhaGF0MTdINVpvTFk?oc=5",
+   "published": "2026-12-13",
+   "vec": "LRkpwQgP3sAAJATyWmXX7tIDgZ8o+DeR8OLRaCS8MkbQCcr/KenBCxn6BBY/2+jq5bQ="
+  },
+  {
+   "real": true,
+   "h2": "Robed monk-lookalike on a motorbike wears a police [] past a police station in Kalasin, Thailand; web calls him a spy",
+   "ans": [
+    "helmet",
+    "helmets"
+   ],
+   "alt": [
+    "hat",
+    "cap",
+    "badge",
+    "uniform",
+    "mask"
+   ],
+   "place": "Kalasin, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSlRwdVFVTXlza1pNSlNfSHBKeGZjT19idHMwNDF6ZTB3ZkdROGM1VDVyZzhuTFRmRDU5clozUklTQ0pNdE5wbEctQ1pNWDN1VmozQTJn?oc=5",
+   "published": "2026-12-15",
+   "vec": "iwL74g4u+r0MsEY+0y/wIMIco5+b96yp84HgSFPPSBXbJRBnXePlAg8W908F0CrUB8E="
+  },
+  {
+   "real": true,
+   "h2": "Bidder meant to offer 400 million but bids 4.1 billion for a 600 million [] at a court auction in Gimpo, South Korea",
+   "ans": [
+    "apartment",
+    "apartments",
+    "flat",
+    "flats",
+    "condo",
+    "condominium",
+    "unit"
+   ],
+   "alt": [
+    "house",
+    "home",
+    "villa",
+    "building",
+    "office"
+   ],
+   "place": "Gimpo, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTFySmFERk50YVFIY21ncG5ZVV9DUTNwUEFMUjlsRjFpV0FtMVlsa0VhQW51Rkc1S2NhRC1xSzlRMEpueGNWYUFFajA4NWNCb0JCek95NGhKMU5DbGxCNHEzTHRjM0JaSkY3Q3cxNlpVV0xYbkh1UEdqVl9aZTBpNg?oc=5",
    "published": "2026-12-18",
-   "vec": "N+8OvtB/Xjb5BgbqTOUPSdf4STHT62qxAAorLRnvygvtBRNGQjwyFs4B6SVf8Oof3ds="
+   "vec": "bik43EXutQjT/r+u9Bw1IdQeExFLQ58tyLYGPDXjf9Qn4TFCIhRI+OsXJBEG7OeLKP0="
   }
  ]
 }

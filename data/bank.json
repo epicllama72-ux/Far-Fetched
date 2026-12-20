@@ -1,78 +1,6 @@
 {
  "real": [
   {
-   "id": 8,
-   "h": "Police at a roadside check find seven reindeer in a van in {}",
-   "h2": "Police at a roadside check find seven [] in a van in Denmark",
-   "ans": [
-    "reindeer",
-    "reindeers",
-    "deer",
-    "caribou"
-   ],
-   "alt": [
-    "elk",
-    "moose",
-    "goats",
-    "sheep",
-    "animals"
-   ],
-   "place": "Denmark",
-   "geocode": "Denmark",
-   "lat": 55.670249,
-   "lng": 10.3333283,
-   "country": "Denmark",
-   "cc": "DK",
-   "hint": "home of Lego bricks",
-   "clue": "reindeer in a van + police check = northern Europe",
-   "clue_strength": 1,
-   "jargon_only": false,
-   "mappable": 1,
-   "unbelievable": 4,
-   "theme": "reindeer",
-   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2dvdWg3c2t0SVRzS0ZfbVVWTUVRbTdBQ2swY2ZjLUY4QV80ZEI4OVlSQUs1NF82RHIxbVlaNUFtSlg5YUVGdU80SnVuR00wQ1h0WHRjcF9rMnU4V1NqekdKRWJpMmtmWVV0TTlLdTFFb0V3X2pfY21DNWk2aHJ5aFJMX1BfaFdsZlg3LUtyZ2YyZE8tOWJCZkJyUTFuelNqRGFLNFdlQkNON0VaMldUdg?oc=5",
-   "published": "2026-12-17",
-   "banked": "2026-12-20",
-   "rules": 2,
-   "taste": 4.0
-  },
-  {
-   "id": 19,
-   "h": "Driver who mistakes the accelerator for the brake sends his SUV backing up and onto a minivan's roof in {}",
-   "h2": "Driver who mistakes the accelerator for the brake sends his [] backing up and onto a minivan's roof in Shijiazhuang, China",
-   "ans": [
-    "suv",
-    "suvs",
-    "jeep",
-    "offroader"
-   ],
-   "alt": [
-    "car",
-    "van",
-    "truck",
-    "vehicle",
-    "lorry",
-    "tank"
-   ],
-   "place": "Shijiazhuang, Hebei",
-   "geocode": "Shijiazhuang, Hebei, China",
-   "lat": 38.0429742,
-   "lng": 114.5088385,
-   "country": "China",
-   "cc": "CN",
-   "hint": "a northern city in the land of pandas and the Great Wall",
-   "clue": "dashcam of a pile-up + minivan = urban China",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "crash",
-   "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUFqYXZobk91aFZUMDNnc1VYc096dE5uN1M5SWxIXzVaVjJCYjRHV2NSX216Wi1haXpmZk1JeklLX2M1R2hHYjZXVWVZc1JOVlpVaGJMZGhVTE1naTc5dzZKcGFkVnRnM1ZpR3JoWnlYbDVKenYza2g0Nl96NzBaVnZzM19sUlNpRVByYmJB?oc=5",
-   "published": "2026-12-13",
-   "banked": "2026-12-17",
-   "rules": 2
-  },
-  {
    "id": 37,
    "h": "Thieves drag a giant 20ft inflatable Santa across the car park of a remote-control car centre hours before its grotto opens in {}",
    "h2": "Thieves drag a giant 20ft inflatable [] across the car park of a remote-control car centre hours before its grotto opens in Chichester, England",
@@ -126,28 +54,6 @@
    "theme": "animals",
    "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlljbzhXMGUwY0NTVHdUcjJaZXpwZ045eHBqaHdTYVFUaThsbi1OMWkwXzNCOW50dFlpRTRZMjNQMW1nZWE5WFNrejRzX2ZYZHZ6MnZla2poSVRXblNJQ1hMNzZkZThyWkFyQ09sVF9PbGRGNFZuaDRJbVJhOTVDMjl0Y09iaHhtMjl1d01hSllKRkRDMFFhaFNiVzU?oc=5",
    "published": "2026-12-09",
-   "banked": "2026-12-10",
-   "rules": 2,
-   "daily_only": true
-  },
-  {
-   "id": 72,
-   "h": "Police find a diaper-wearing spider monkey hanging around town in {}",
-   "place": "Albert Lea, Minnesota",
-   "geocode": "Albert Lea, Minnesota, USA",
-   "lat": 43.6480127,
-   "lng": -93.3682656,
-   "country": "United States",
-   "cc": "US",
-   "hint": "a lake city where two interstates cross, home to Fountain Lake",
-   "clue": "Minnesota police report",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "animals",
-   "src": "https://www.upi.com/Odd_News/2026/11/16/albert-lea-minnesota-spider-monkey/5631794844324/",
-   "published": "2026-11-16",
    "banked": "2026-12-10",
    "rules": 2,
    "daily_only": true
@@ -425,49 +331,293 @@
    "hint": "where Napoleon's retreat began"
   },
   {
-   "id": 34,
-   "h": "Masked man climbs a floodlight pylon during a top football club's training session in {}, and police and firefighters are called",
-   "place": "Munich, Germany",
-   "geocode": "Munich, Bavaria, Germany",
-   "lat": 48.1371079,
-   "lng": 11.5753822,
-   "country": "Germany",
-   "cc": "DE",
-   "hint": "the city where BMW has its headquarters and a four-cylinder tower",
-   "clue": "football club training + beer festival = Bavarian capital",
+   "id": 30,
+   "h": "Giant balloons carrying smuggled cigarettes collide with a Ryanair plane near an airport in {}",
+   "place": "Vilnius, Lithuania",
+   "geocode": "Vilnius, Lithuania",
+   "lat": 54.6870458,
+   "lng": 25.2829111,
+   "country": "Lithuania",
+   "cc": "LT",
+   "hint": "the Baltic capital of a once-vast Grand Duchy",
+   "clue": "cigarette-smuggling balloons + Baltic EU border = Vilnius",
    "mappable": 3,
-   "unbelievable": 4,
-   "theme": "intruder",
+   "unbelievable": 5,
+   "theme": "smuggling",
    "clue_strength": 2,
-   "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2FVSEhzWWFvSzJ0dG1YQkFwVUpJaVBESGRsRVQyeUdPTjc2VzduLU0zUjlnVjFXUkdoQ1d4bkVkc2lpd0NyaGxWcUlyUkdmNE5DUW1HZmllY1RoRXQzb0YzeUZuenpiTm9NVHBQcGZCRjUwUDFKVXhHZjVCUnFQN19GVDF0T3d0dkxub0hHenZ2ZUpZVGJRTmJnZ3JJOGc5cjk4MkhWN2g4NkR4UE80YTNYM0VvWHNBNWhQN0E2a2ZGMmdodjVCTTdOQkJiRGdjMXNBY2h5RTFyTzgyVkE?oc=5",
-   "published": "2026-12-17",
-   "banked": "2026-12-20",
+   "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDJyNXdfeG5ubEdWUGptX3VxdEFnX2hmTzBaVGlaTG9lUzdDYzhMNzJEaldWY0ZsbjZmTzB3VVJXX1E4Vjc1d2Q4b3BuZVpETjU0Q0dfYS1vWnhRNk8xcnE0cU1YRTFiMVBWUThOdHJWZW9sX0pWYjVWTHdBUWRkNzdRUHNxaExwR2h3a0VJeUJ6dENTcHRwNFhOWWo2eUFmSGpqdzA0XzNBR0c4YUhvTU4wNE1OVklFbkZvdEtpQkZRRTUxNzh0WFk1TVgtd9IB0wFBVV95cUxOUVpfOThTb2NqLVZoSkpoLTI2aGU5TW82Njh5c0NMR2tkMzZhdXpCUS0zUzlMd2N0Rks4MTI1VTNBRUpSX0Yya3dyYWl6RlFLUWNHZHY0QmtOMDVWNUZDNFkyV2libUl3cTE2NEVwX1NEZ3JmVjBrTjNPRzRwQmVRMjEzbFNRYjlsY2FCX0xHWlBIVHo1Q3BZSFpFeXItOFRFX0J1Z1lNMU1LWm1YSjlWSXB0SFhTaEFoY0NVVl9TNHJkYzBGeVQwZlBCcUJKanp2d2tn?oc=5",
+   "published": "2026-12-19",
+   "banked": "2026-12-21",
    "rules": 2,
    "daily_only": true
   },
   {
-   "id": 37,
-   "h": "Ride-hailing firm gives away 1,100 free umbrellas in {}, and only 94 of them come back",
-   "place": "Singapore",
-   "geocode": "Singapore",
-   "lat": 1.357107,
-   "lng": 103.8194992,
-   "country": "Singapore",
-   "cc": "SG",
-   "hint": "where the Raffles Hotel's famous gin cocktail was born",
-   "clue": "umbrellas + gin sling cocktail = tropical city-state",
+   "id": 31,
+   "h": "Burglar in {} makes off with a haul of coffee grinders and gold teeth",
+   "place": "Prachatice, Czechia",
+   "geocode": "Prachatice, Czech Republic",
+   "lat": 49.0129091,
+   "lng": 13.997772,
+   "country": "Czechia",
+   "cc": "CZ",
+   "hint": "a South Bohemian town on the old Golden Path salt route",
+   "clue": "Czech press + South Bohemia = Prachatice district",
    "mappable": 3,
-   "unbelievable": 3,
-   "theme": "giveaway",
+   "unbelievable": 4,
+   "theme": "burglary",
+   "clue_strength": 1,
+   "src": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaXpycTlXOXlIOG1xX1RrbkZUUmtncGF6MUo4S0R0TnlnZjVWNmxRWFBIaVZsLXl3Vzg4Z3cyX0xkT3pvaFM2dU91dEpyOFlfOEt2NENvT0tJb3VGdzhjdVJUQkU3VTl1VFJnczd3d19QLVMwejlsRHdrYWV0cHRSdkIwM3NjNDUwOWtwQXRtTWt0UWRRUG43ZDFuNldDYUpYcEdYNFBBeEgzTkNDd3RhaTdPSmcyVmFmV3RUU29ubGdMRVNqenc?oc=5",
+   "published": "2026-12-19",
+   "banked": "2026-12-21",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 33,
+   "h": "Influencer in {} turns her forehead into a billboard for brands, saying 'rent is due'",
+   "place": "New York City, New York",
+   "geocode": "New York City, New York, USA",
+   "lat": 40.7127281,
+   "lng": -74.0060152,
+   "country": "United States",
+   "cc": "US",
+   "hint": "home of Broadway and Wall Street",
+   "clue": "sky-high rent + influencers + brand ads = New York",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "advertising",
    "clue_strength": 2,
-   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaXMxalM4Nzk1OF9BR2FqWlU2Nk5CV2lidkhsYzlBSXRqb1JhN1ZIUVNWU3BxdFFSemZwTS1TbGxiSGNKTjJINUcyeXNQY3RUMl9BcjNLeXZiUjlBWVZBNUVJYzdvVDI5NmxMU0YwQVVyd191RmhYUWhUUlB2UWt4VDhnUzNyOUItUDRFelJtWG94UmJuWVFaWUQyQ2pYakhEX3hCUWk2VGlOSElJZDJ2ck1PaE1wTWpxWGRsWlNPdEhLc0FIcmQ0YzJCVjNsVHJiU0JlUA?oc=5",
-   "published": "2026-12-17",
-   "banked": "2026-12-20",
+   "src": "https://timesofindia.indiatimes.com/life-style/people/rent-is-due-new-york-influencer-turns-her-forehead-into-an-advertising-billboard-to-earn-extra-money-as-rising-city-costs-push-her-to-find-an-unusual-business-idea-attracting-brands-and-creators/articleshow/136872465.cms",
+   "published": "2026-12-19",
+   "banked": "2026-12-21",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 15,
+   "h": "Rugby club in {} finally solves the mystery of why kicks keep scoring: the goalposts are too wide",
+   "place": "Ossun, France",
+   "geocode": "Ossun, Hautes-Pyrénées, France",
+   "lat": 43.1831715,
+   "lng": -0.0268132,
+   "country": "France",
+   "cc": "FR",
+   "hint": "a Pyrenean town in rugby-loving wine-and-cheese country",
+   "clue": "rugby village + French press = Pyrenees foothills",
+   "mappable": 3,
+   "unbelievable": 4,
+   "theme": "rugby",
+   "clue_strength": 2,
+   "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR1MtMTI4V0xEeThQUXk0cjMxR2loMlE3UXR3aFBIMlhjR09iZlF6bzZpeVJlQld0M09JWnpPbjJrclRqOWJiSGF1VlJFTFFGaXRKUVNpT0p0Nk0zMUc1TTZDN1JscG9SVjZ3eHBHTWZoamlhWWEzREt2SUpWdmlXMG85cG9saldGejdRYm1kNWEtTXpTUThLN1VGZlFZS2NKM1FDZS1iQV9jOXNYXzM4YlRJYUlYb3FwODR0Sy0zRGt0eXpuN05fZXlNV29HMXoyQk5nQTlqWTFEOV9Ma2RwZmVJM1dtcEcxbFVaUGhmVDBUX2syVlJ0WW1YNWhsdw?oc=5",
+   "published": "2026-12-19",
+   "banked": "2026-12-21",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 21,
+   "h": "Two suspects surrender after police in {} send them Christmas cards reading 'All we want for Christmas is you'",
+   "place": "Bedford, England",
+   "geocode": "Bedford, England, UK",
+   "lat": 52.1363806,
+   "lng": -0.4675041,
+   "country": "United Kingdom",
+   "cc": "GB",
+   "hint": "where John Bunyan wrote The Pilgrim's Progress",
+   "clue": "constabulary + Christmas cards = England",
+   "mappable": 2,
+   "unbelievable": 3,
+   "theme": "christmas",
+   "clue_strength": 2,
+   "src": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
+   "published": "2026-12-19",
+   "banked": "2026-12-21",
+   "rules": 2,
+   "daily_only": true
+  },
+  {
+   "id": 32,
+   "h": "Dentist sets a Guinness record by performing a stand-up comedy show atop a mountain in {}",
+   "place": "Mount Kilimanjaro, Tanzania",
+   "geocode": "Mount Kilimanjaro, Tanzania",
+   "lat": -3.3811721,
+   "lng": 37.3344225,
+   "country": "Tanzania",
+   "cc": "TZ",
+   "hint": "the land of the Serengeti wildebeest migration",
+   "clue": "Africa's highest peak + record attempt = Kilimanjaro",
+   "mappable": 2,
+   "unbelievable": 3,
+   "theme": "comedy",
+   "clue_strength": 2,
+   "src": "https://www.hindustantimes.com/trending/us-dentist-sets-guinness-world-record-for-stand-up-comedy-show-atop-mount-kilimanjaro-101797693026913.html",
+   "published": "2026-12-19",
+   "banked": "2026-12-21",
    "rules": 2,
    "daily_only": true
   }
  ],
  "fake": [
+  {
+   "h": "Man, 49, is arrested in {} for taking a church bell in 1974 and wheeling it home in a barrow",
+   "tell": "A 49-year-old today was not yet born in 1974.",
+   "obvious": 3,
+   "theme": "bell",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Retiree in {} tracks a TV stolen in 1983 by its Wi-Fi to a flat where it is still being watched",
+   "tell": "TVs in 1983 had no Wi-Fi, which did not exist yet.",
+   "obvious": 3,
+   "theme": "television",
+   "taste": 4.0,
+   "pred": 15.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Newlyweds in {} cover 190 kilometres to their honeymoon by horse and cart in three hours",
+   "tell": "That is over 60 km/h; a horse and cart cannot keep that pace.",
+   "obvious": 3,
+   "theme": "honeymoon",
+   "taste": 3.0,
+   "pred": 20.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "A 38-kilo ball of mozzarella is locked in a bank vault in {} to age for 11 years",
+   "tell": "Mozzarella is a fresh cheese that spoils within days or weeks; it is never aged.",
+   "obvious": 3,
+   "theme": "cheese",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Plantation in {} hires 212 students to pollinate its bananas with paintbrushes",
+   "tell": "Commercial bananas are seedless and grow without pollination, so nobody needs to hand-pollinate them.",
+   "obvious": 3,
+   "theme": "farming",
+   "taste": 4.0,
+   "pred": 30.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Waiters in {} use tweezers to put sweet bites on the tongue tip and bitter ones at the back",
+   "tell": "The tongue map is a myth: every taste can be sensed across the whole tongue.",
+   "obvious": 3,
+   "theme": "tasting",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Pupils in {} open a time capsule sealed in 1881 and find an unopened bottle of Coca-Cola",
+   "tell": "Coca-Cola was not invented until 1886, so it could not be in an 1881 capsule.",
+   "obvious": 3,
+   "theme": "capsule",
+   "taste": 3.0,
+   "pred": 12.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Football body in {} hands a posthumous yellow card to a defender for a foul in 1934",
+   "tell": "Yellow cards were not introduced until 1970, so none existed in 1934.",
+   "obvious": 3,
+   "theme": "football",
+   "taste": 4.0,
+   "pred": 25.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Developer in {} sells 38 plots on a lightning-struck hill, promising it cannot strike twice",
+   "tell": "Lightning often strikes the same spot repeatedly, especially hilltops.",
+   "obvious": 3,
+   "theme": "lightning",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Flying school in {} feeds trainee pilots 1.6 kilos of carrots a day for sharper night vision",
+   "tell": "Carrots do not improve night vision; that was wartime propaganda.",
+   "obvious": 3,
+   "theme": "carrots",
+   "taste": 3.0,
+   "pred": 30.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "63 passengers sue a cruise firm in {} over the penguins it promised on an Arctic voyage",
+   "tell": "Penguins live in the Southern Hemisphere; there are none in the Arctic.",
+   "obvious": 2,
+   "theme": "cruise",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "School in {} returns a Game Boy confiscated in 1986 to the pupil, now a 49-year-old dentist",
+   "tell": "The Game Boy was not released until 1989, so it could not be confiscated in 1986.",
+   "obvious": 3,
+   "theme": "console",
+   "taste": 3.0,
+   "pred": 18.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Mathematician in {} spends her Nobel Prize money on two ice-cream vans and a lighthouse",
+   "tell": "There is no Nobel Prize in mathematics.",
+   "obvious": 3,
+   "theme": "prize",
+   "taste": 3.0,
+   "pred": 15.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Clinic in {} signs up 340 volunteers to unlock the 90% of the brain they never use",
+   "tell": "The idea that we use only 10% of the brain is a myth; we use virtually all of it.",
+   "obvious": 2,
+   "theme": "brain",
+   "taste": 3.0,
+   "pred": 25.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Restaurant in {} adds a vomitorium so guests can purge between courses, as the Romans did",
+   "tell": "A vomitorium was a passage that let crowds exit an arena, not a room for vomiting.",
+   "obvious": 3,
+   "theme": "romans",
+   "taste": 5.0,
+   "pred": 30.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
+  {
+   "h": "Festival in {} burns 19 straw witches a year to recreate the Salem executions of 1692",
+   "tell": "The Salem victims were hanged, not burned at the stake.",
+   "obvious": 3,
+   "theme": "witches",
+   "taste": 4.0,
+   "pred": 35.0,
+   "banked": "2026-12-21",
+   "rules": 2
+  },
   {
    "h": "Snake charmer in {} is arrested after feeding his six cobras nothing but saucers of milk for a year",
    "tell": "Snakes are strict carnivores; milk is a myth and cannot sustain them.",
@@ -519,16 +669,6 @@
    "theme": "astronomy",
    "taste": 4.0,
    "pred": 25.0,
-   "banked": "2026-12-20",
-   "rules": 2
-  },
-  {
-   "h": "Restaurant in {} spoons sweet courses onto the tongue tip and bitter ones onto the back",
-   "tell": "The tongue taste map is a myth; every taste is detected across the whole tongue.",
-   "obvious": 3,
-   "theme": "tongue",
-   "taste": 4.0,
-   "pred": 30.0,
    "banked": "2026-12-20",
    "rules": 2
   },
@@ -779,158 +919,6 @@
    "pred": 12.0,
    "banked": "2026-12-18",
    "rules": 2
-  },
-  {
-   "h": "Woman, 29, in {} collected her late neighbour's pension for 18 years, a scam she began at 14",
-   "tell": "At 29, eighteen years of claims would have started at age 11, not 14.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "benefits",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Instagram selfies with a stolen grandfather clock, posted in 2006, get a burglar jailed in {}",
-   "tell": "Instagram did not launch until 2010, so nothing could be posted there in 2006.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "burglary",
-   "taste": 3.0,
-   "pred": 12.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Pensioner in {} sues a bank for refusing to swap a suitcase of 1958 euro notes found in a cow shed",
-   "tell": "The euro only entered circulation in 2002, so no 1958 euro notes exist.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "inheritance",
-   "taste": 3.0,
-   "pred": 10.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Registrar in {} books 41 couples for a mass wedding in a balloon field on 29 February 2027",
-   "tell": "2027 is not a leap year, so 29 February 2027 does not exist.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "wedding",
-   "taste": 3.0,
-   "pred": 20.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Free schnapps is poured at lift stations in {} to treat hypothermia, 2,380 shots in a week",
-   "tell": "Alcohol widens blood vessels and speeds heat loss, so it worsens hypothermia.",
-   "obvious": 3,
-   "theme": "hypothermia",
-   "taste": 5.0,
-   "pred": 38.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "A 1967 time capsule opens in {}; on top, a Post-it note reminds someone to water the fern",
-   "tell": "Post-it notes were not invented until the 1970s, so none could be sealed in 1967.",
-   "obvious": 3,
-   "theme": "capsule",
-   "taste": 4.0,
-   "pred": 22.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "A restaurant in {} flies in 5,240 fortune cookies from Beijing for an authentic New Year menu",
-   "tell": "Fortune cookies are a Californian/Japanese-American invention and are not a Chinese tradition.",
-   "obvious": 3,
-   "theme": "cookies",
-   "taste": 5.0,
-   "pred": 38.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Audience of 212 camps in a concert hall in {} to hear all 12 Beethoven symphonies in 19 hours",
-   "tell": "Beethoven wrote only nine symphonies.",
-   "obvious": 2,
-   "theme": "music",
-   "taste": 4.0,
-   "pred": 12.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "A tea house at 5,340 metres in {} promises hotter tea, as water boils at 108 degrees there",
-   "tell": "Water boils at a lower temperature at altitude (about 82°C that high), not a higher one.",
-   "obvious": 3,
-   "theme": "altitude",
-   "taste": 4.0,
-   "pred": 25.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "At 97, a monk in {} finishes a hand-copied Bible, 41 years after starting it at age 62",
-   "tell": "62 plus 41 is 103, not 97, so the ages do not add up.",
-   "obvious": 3,
-   "theme": "monk",
-   "taste": 3.0,
-   "pred": 25.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Security firm in {} issues guards 2.7 kilos of carrots a week to sharpen their night vision",
-   "tell": "Carrots improving night vision is a WWII propaganda myth; they do not sharpen it.",
-   "obvious": 3,
-   "theme": "carrots",
-   "taste": 5.0,
-   "pred": 40.0,
-   "banked": "2026-12-18",
-   "rules": 2
-  },
-  {
-   "h": "Burglar in {} hides in a grandfather clock for three hours, then is found when it strikes 15",
-   "tell": "A clock face has twelve hours, so a clock cannot strike 15.",
-   "obvious": 3,
-   "theme": "burglary",
-   "banked": "2026-12-17",
-   "rules": 2
-  },
-  {
-   "h": "Pensioner in {} camps 3 days at a bank until its 1971 cash machine returns his contactless card",
-   "tell": "Contactless cards came decades after 1971, so that machine could not have swallowed one.",
-   "obvious": 3,
-   "theme": "bank",
-   "banked": "2026-12-17",
-   "rules": 2
-  },
-  {
-   "h": "A piece of gum swallowed as a boy stayed in a man's stomach for seven years, he tells a court in {}",
-   "tell": "Swallowed gum passes through the body within days; it does not sit in the stomach for years.",
-   "unbelievable": 3,
-   "obvious": 3,
-   "theme": "gum",
-   "taste": 4.0,
-   "pred": 40.0,
-   "banked": "2026-12-16",
-   "rules": 2
-  },
-  {
-   "h": "Burglar in {} is caught after posting a selfie on Instagram from the victim's sofa in 2007",
-   "tell": "Instagram did not launch until 2010.",
-   "unbelievable": 3,
-   "obvious": 2,
-   "theme": "selfie",
-   "taste": 4.0,
-   "pred": 22.0,
-   "banked": "2026-12-16",
-   "rules": 2
   }
  ],
  "pol": [
@@ -960,6 +948,30 @@
   }
  ],
  "polfake": [
+  {
+   "h": "Officials in {} rerun a vote after ballots are printed on a dot-matrix printer bought in 1958",
+   "banked": "2026-12-21"
+  },
+  {
+   "h": "Voters in {} delay an election a day because the full moon is due to rise in the west",
+   "banked": "2026-12-21"
+  },
+  {
+   "h": "Man in {} tries to pay his council tax with Roman coins stamped with the year 212 AD",
+   "banked": "2026-12-21"
+  },
+  {
+   "h": "Thief in {} steals a mayor's gold chain of office and melts it in a kettle in four minutes",
+   "banked": "2026-12-21"
+  },
+  {
+   "h": "Councillors in {} vote to tap the town's olive trees for syrup and start a pancake festival",
+   "banked": "2026-12-21"
+  },
+  {
+   "h": "Resident in {} tells planners his camel's hump holds a week of water, so it needs no trough",
+   "banked": "2026-12-21"
+  },
   {
    "h": "New library in {} opens with the scissors that opened the town's telephone exchange in 1794",
    "banked": "2026-12-20"
@@ -1015,30 +1027,6 @@
   {
    "h": "Mayor in {} switches off all streetlights so residents can watch the full moon rise at dawn",
    "banked": "2026-12-18"
-  },
-  {
-   "h": "Voter in {} is barred from a polling station in a coat knitted from 11 months of her own hair",
-   "banked": "2026-12-18"
-  },
-  {
-   "h": "Man in {} forges a 1950 building permit on a laser printer to save his rooftop pool, police say",
-   "banked": "2026-12-18"
-  },
-  {
-   "h": "A town hall in {} removes its lightning rod after the mayor says lightning never strikes twice",
-   "banked": "2026-12-18"
-  },
-  {
-   "h": "Town in {} unveils a statue of a baker said to have fried the first potato chips in 1320",
-   "banked": "2026-12-18"
-  },
-  {
-   "h": "Sundials are banned in {} after residents miss late buses by reading them at midnight",
-   "banked": "2026-12-16"
-  },
-  {
-   "h": "Burglar in {} robs a bakery after tunnelling 2.7 kilometres from his house in one weekend",
-   "banked": "2026-12-16"
   }
  ]
 }
