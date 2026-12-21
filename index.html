@@ -2252,7 +2252,6 @@ body.pinning #card #headline{font-size:23px}
   </div>
   <div id="endTop"></div>
   <p id="hudNext" hidden><span class="hnL">NEXT PAPER IN</span><span class="hnT" id="hnT">--:--:--</span></p>
-  <button id="hudTry" type="button" hidden>TRY FILL THE BLANK <span aria-hidden="true">→</span></button>
   <div id="log" aria-label="Headline log"><span class="lbl">YOUR HEADLINES</span><ol id="logList"></ol></div>
   </div>
 
@@ -4139,7 +4138,7 @@ function startGame(mode, kind){
   const pack = mode==='practice' ? PACK_NEXT : null; PACK_NEXT=null;   // a themed pack round (startPack) is an Unlimited round drawn from one theme
   if(mode==='practice' && !pack && !isPro() && !freeUnlLeft()){ openPass(); return; }   // Unlimited is part of the Press Pass, with one free round a day
   GlobePin.tryApply();   // a 'try it' game borrows the other pin method for this one game only
-  $('hudNext').hidden=true; $('hudTry').hidden=true; document.body.classList.remove('sumUp');
+  $('hudNext').hidden=true; document.body.classList.remove('sumUp');
   if(typeof Intro!=='undefined' && Intro.planetOn()) Intro.hide(true);
   if(typeof Intro!=='undefined') setTimeout(Intro.check,60);   // a fresh start opens on the planet; a finished day shows it zoomed out   // a finished day has no ready button: drop straight to the room
   if(kind) KIND = kind;
@@ -5362,7 +5361,6 @@ function finish(restored){
   if(daily && todo) $('tryOther').onclick=()=>startGame('daily',todo);
   if(S.mode==='practice' && S.free && !isPro()){ $('comeBack').innerHTML='<button class="linkish" id="freeUp" type="button">'+(S.pack?'That was your free '+escH(S.pack.name)+' round. Get the Press Pass for every themed pack &rarr;':'That was today\'s free Unlimited round. Get the Press Pass to keep playing &rarr;')+'</button>'; $('freeUp').onclick=()=>openPass(); }
   else if(S.pack && isPro()){ const pid=S.pack.id; $('comeBack').innerHTML='<button class="linkish" id="packAgain" type="button">Another '+escH(S.pack.name)+' round &rarr;</button>'; $('packAgain').onclick=()=>startPack(pid); }
-  $('hudTry').hidden=!(daily && S.kind==='call' && todo==='blank'); $('hudTry').onclick=()=>startGame('daily','blank');   // after the Dig, a nudge to the Blank if it isn't played yet
   $('final').hidden=false;
   S.finalM=+inf.m; S.finalZone=inf.zone;
   renderSummary(total,max,+inf.m);
