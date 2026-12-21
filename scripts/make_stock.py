@@ -190,7 +190,7 @@ def source_practice(n, now, day, geocode):
     arch = load("practice.json", {"real": [], "fake": []})
     have = {x.get("src") or x.get("h") or x.get("h2") for x in arch["real"]} | {x.get("h") for x in arch["fake"]}
     used_titles = sorted({urllib.parse.unquote(x["src"].rsplit("/", 1)[-1]).replace("_", " ") for x in arch["real"] if "wikipedia.org" in (x.get("src") or "")})
-    model = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    model = os.environ.get("FF_MODEL", "claude-sonnet-5-6")
     ask = min(300, int(n * 3))      # the editor keeps only a fraction, so propose plenty
     # One call can only list so many titles before it hits the output limit, so go era by era, a few dozen at a time.
     this_year = dt.date.today().year
@@ -312,7 +312,7 @@ def stock_headlines(stock):
 
 def source_politics(n, now, day, geocode):
     stock = load("stock.json", {})
-    model = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    model = os.environ.get("FF_MODEL", "claude-sonnet-5-6")
     pc = md.gather(now, used_links(), md.POL_FEEDS, 60)
     have_src = {r.get("src") for r in stock.get("pol", [])}
     pc = [c for c in pc if c["link"] not in have_src]
@@ -364,7 +364,7 @@ def source_politics(n, now, day, geocode):
 
 def source_blank(n, now, day, geocode):
     stock = load("stock.json", {})
-    model = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    model = os.environ.get("FF_MODEL", "claude-sonnet-5-6")
     cands = md.gather(now, used_links())
     have_src = {r.get("src") for r in stock.get("blank", [])}
     cands = [c for c in cands if c["link"] not in have_src]

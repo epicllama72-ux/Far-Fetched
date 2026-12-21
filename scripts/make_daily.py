@@ -17,7 +17,7 @@ Usage:
 Env:
   ANTHROPIC_API_KEY   required unless --picks is given
   GLOVE               path to glove-wiki-gigaword-50.gz (word vectors for Fill the Blank)
-  FF_MODEL            Claude model for picking/writing/fact-checking (default claude-sonnet-5-5)
+  FF_MODEL            Claude model for picking/writing/fact-checking (default claude-sonnet-5-6)
   FF_SCREEN_MODEL     cheap model that scores every candidate (default claude-haiku-5-5)
 """
 import argparse, atexit, base64, concurrent.futures, datetime as dt, email.utils, glob, gzip, hashlib, html, json, math, os, random, re, sys, time
@@ -458,8 +458,11 @@ def ask_claude(cands, model, prompt=None, avoid=None, strong=None):
     return call_claude(content, model, max_tokens=32000, keys=["real", "fake"])
 
 
-PRICES = {"haiku": (0.10, 0.50), "sonnet": (2.0, 10.0), "opus-5-5": (4.0, 20.0), "opus": (5.0, 25.0)}   # USD per million tokens (in, out)
+PRICES = {"haiku": (0.10, 0.50), "sonnet": (2.0, 10.0), "opus-5-6": (4.0, 20.0), "opus-5-5": (4.0, 20.0), "opus": (5.0, 25.0)}   # USD per million tokens (in, out)
 SPENT = [0.0]
+# If the account may not use a model (not found, or its data-retention rule is not met), the rest of the run uses the one before it, so a paper still prints.
+OLDER_MODEL = {"claude-opus-5-6": "claude-opus-5-5", "claude-sonnet-5-6": "claude-sonnet-5-5"}
+MODEL_REFUSED = set()
 
 
 def note_cost(model, usage):
@@ -545,7 +548,7 @@ class optional_step:
 
 def editor_model(model):
     """The stronger model for the two calls that shape the paper most (picking the stories, the final edit), unless the month is running short."""
-    strong = os.environ.get("FF_EDITOR_MODEL", "claude-opus-5-5")
+    strong = os.environ.get("FF_EDITOR_MODEL", "claude-opus-5-6")
     if not strong or strong == model:
         return model
     b = budget()
@@ -641,11 +644,15 @@ def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None, e
     if keys is None:
         keys = [k for k in ("real", "fake", "s", "checks") if f'{{"{k}":' in content or f'"{k}":[' in content] or ["real", "fake"]
     schema = {"type": "object", "properties": {k: {"type": "array", "items": {}} for k in keys}, "required": keys}
+    if model in MODEL_REFUSED:
+        model = OLDER_MODEL[model]
+    if not effort and "sonnet" in model:          # the newer Sonnet thinks less unless told otherwise; the paper was tuned at "high"
+        effort = "high"
     body = {
         "model": model,
         "max_tokens": max_tokens,
         "tools": [{"name": "submit", "description": "Submit your answer as structured data.", "input_schema": schema}],
-        # Haiku accepts a forced tool call; Sonnet 5.5 refuses forcing, so it gets "auto" plus an instruction
+        # Haiku accepts a forced tool call; Sonnet and Opus refuse forcing, so they get "auto" plus an instruction
         "tool_choice": {"type": "tool", "name": "submit"} if "haiku" in model else {"type": "auto"},
         "messages": [{"role": "user", "content": content + "\n\n(You MUST submit your answer by calling the submit tool once, using exactly the JSON structure described above. Do not write the answer as text.)"}],
     }
@@ -695,6 +702,11 @@ def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None, e
             detail = e.read().decode("utf8", "replace")[:500]
             last = f"HTTP {e.code}: {detail}"
             print(f"  Claude attempt {attempt+1} failed: {last}", file=sys.stderr)
+            if model in OLDER_MODEL and (e.code == 404 or (e.code in (400, 403) and re.search(r"retention|\bmodel\b", detail))):
+                MODEL_REFUSED.add(model)
+                print(f"  {model} is not available to this account; using {OLDER_MODEL[model]} for the rest of this run", file=sys.stderr)
+                model = body["model"] = OLDER_MODEL[model]
+                continue
             if e.code in (401, 403):               # the key itself is refused (expired, revoked, wrong workspace): no retry will fix it, so stop the whole build now
                 sys.exit(f"Claude API key rejected (HTTP {e.code}). Replace the ANTHROPIC_API_KEY secret in the repository settings.")
             if e.code == 400:                     # the request itself was refused (free): adjust it, don't just repeat it
@@ -1158,7 +1170,7 @@ def final_desk(reals, fakes, model, texts, can_reject=True):
               "source": (texts.get(r.get("src")) or r.get("_text") or "")[:1500]} for i, r in enumerate(reals)]
     items += [{"id": len(reals) + j, "kind": "fake", "h": f.get("h", "")} for j, f in enumerate(fakes)]
     res = call_claude(styled(TASTE + "\n\n" + DESK_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False, keys=["items"], effort="medium" if "opus" in model else None)
-    usual = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    usual = os.environ.get("FF_MODEL", "claude-sonnet-5-6")
     if (not res or "items" not in res) and model != usual:
         print(f"  the {model} desk gave no usable answer; asking {usual}", file=sys.stderr)
         res = call_claude(styled(TASTE + "\n\n" + DESK_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), usual, max_tokens=8000, fatal=False, keys=["items"])
@@ -2494,7 +2506,7 @@ def unlimited_extras(day, used, prior, model):
             break
     for r in out:
         r.setdefault("_text", "")
-    out = ensure_hints(out, os.environ.get("FF_MODEL", "claude-sonnet-5-5"))
+    out = ensure_hints(out, os.environ.get("FF_MODEL", "claude-sonnet-5-6"))
     print(f"  Unlimited extras: {len(out)} stories from {len(pool)} runners-up (not kept: {', '.join(f'{k} {v}' for k, v in why.items() if v)})", file=sys.stderr)
     return out
 
@@ -2761,7 +2773,7 @@ def main():
     # links from earlier days are "used"; today's own entry doesn't count, so a re-run rebuilds today's set
     used = {link for d, links in history.items() if d != day for link in links}
 
-    model = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    model = os.environ.get("FF_MODEL", "claude-sonnet-5-6")
     _RECENT_HINTS[:] = recent_hints(day)
     picks, cands = {}, []
     if args.picks:
@@ -3170,7 +3182,7 @@ def main():
             else:
                 pc = pc[:60]
                 with optional_step("politics"):
-                    pol = ask_claude(pc, os.environ.get("FF_MODEL", "claude-sonnet-5-5"), POL_PROMPT, avoid=recent_headlines(day))
+                    pol = ask_claude(pc, os.environ.get("FF_MODEL", "claude-sonnet-5-6"), POL_PROMPT, avoid=recent_headlines(day))
                 pol["candidates"] = pc
         except SystemExit as e:
             print(f"  politics skipped: {e}", file=sys.stderr)
