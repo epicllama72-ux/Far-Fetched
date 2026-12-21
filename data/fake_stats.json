@@ -836,6 +836,22 @@
    "tell": "Peanuts grow underground on low plants, not on trees, so they cannot be shaken down.",
    "n": 788,
    "pct": 41.0
+  },
+  {
+   "day": "2026-12-20",
+   "i": 2,
+   "h": "Chef in {} serves guests eggs laid by his pet kangaroos",
+   "tell": "Kangaroos are mammals, which give birth to live young rather than laying eggs.",
+   "n": 760,
+   "pct": 21.8
+  },
+  {
+   "day": "2026-12-20",
+   "i": 5,
+   "h": "Ranger in {} hangs a 340-metre net under a cliff to catch suicidal lemmings",
+   "tell": "Lemmings do not commit mass suicide; that myth came from a staged 1958 film.",
+   "n": 760,
+   "pct": 47.8
   }
  ]
 }
