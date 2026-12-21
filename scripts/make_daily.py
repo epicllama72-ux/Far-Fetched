@@ -407,7 +407,7 @@ def verify_hints(stories, model_cheap, model_write, rounds=2):
                 i = int(x["id"]); r = stories[i]
             except Exception:
                 continue
-            good = [h.strip().rstrip(".,") for h in (x.get("hints") or []) if isinstance(h, str) and hint_ok(h.strip().rstrip(".,"), r.get("place", ""))]
+            good = [h.strip().rstrip(".,") for h in (x.get("hints") or []) if isinstance(h, str) and hint_ok(h.strip().rstrip(".,"), r.get("place", "")) and not hint_repeats(h)]
             if good:
                 cands[i] = good
         if not cands:
@@ -1139,6 +1139,7 @@ REAL hint ("hint"):
 - TRUE of that place, usually at most 6 words and up to 14 when needed to point to one place, describes the place not the event, starts with "a", "an", "the", "home of", "where", "host of", "setting of" or "site of".
 - Recognisable but not obvious: a well-read player can use it, but it doesn't give the answer away. NEVER write the name of the place, its country, state or province, or of a neighbouring place. The hint must be a TRIVIA FACT, not a statement of where the place lies: "home of Brittany's Blue Nets festival" is good (a region may sit inside the name of a famous thing), "an East Texas town near Louisiana" or "a Brittany fishing port" only say where it is and are wrong. Never something that contains the place or its state in its name ("home of the University of Virginia"). The adjective of a region inside a country is fine for a small place ("a Bavarian moated-castle village"); the adjective of the whole country ("a Turkish town") just names the country and is wrong. If you can't say anything true and useful, set "hint" to "".
 - Not too vague: a bare description with no name or specific fact ("a village with a moated castle") fits thousands of places; add the adjective of its region inside the country, never the whole country ("a Bavarian moated-castle village").
+- "level" (easy, medium or hard) is the difficulty this hint was tuned to against measured player results: an easy one is meant to be solved by most players, a hard one by about one in five. Do NOT make a hint easier or harder; change it only if it is untrue, names the place, or fits two places, and keep the new one at the same level and in the same riddle style.
 - Read the full headline with the hint attached: grammatical, no repeated words. The hint must point to ONE place: reject or rewrite one that fits two places far apart, and never use a superlative, a ranking or a nickname that fits several cities.
 FAKE ("h"): reads exactly like the real ones (same style and length), passes at first glance, no hint. Each fake describes a POSSIBLE event about as strange as the real stories and carries ONE deliberate quiet inconsistency in its details that a careful reader can catch from the headline (numbers that do not add up, an age or date that contradicts the story, one detail contradicting another): keep that inconsistency, and never turn it into an impossible event. Fix only wording that gives it away beyond that slip; reject if it copies a real story's idea.
 If an item has no source text, judge its wording only and don't reject it for accuracy.
@@ -1153,7 +1154,7 @@ Paper:
 
 def final_desk(reals, fakes, model, texts, can_reject=True):
     """A last edit of the printed paper: fix headline wording and hints, reject unfixable stories. Fails open (keeps everything) if the call fails."""
-    items = [{"id": i, "kind": "real", "h": r.get("h", ""), "hint": r.get("hint", ""), "place": r.get("place", ""),
+    items = [{"id": i, "kind": "real", "h": r.get("h", ""), "hint": r.get("hint", ""), "level": r.get("_level", ""), "place": r.get("place", ""),
               "source": (texts.get(r.get("src")) or r.get("_text") or "")[:1500]} for i, r in enumerate(reals)]
     items += [{"id": len(reals) + j, "kind": "fake", "h": f.get("h", "")} for j, f in enumerate(fakes)]
     res = call_claude(styled(TASTE + "\n\n" + DESK_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False, keys=["items"], effort="medium" if "opus" in model else None)
@@ -1188,7 +1189,7 @@ def final_desk(reals, fakes, model, texts, can_reject=True):
                     print(f"  desk headline refused (malformed or names the place): {h}", file=sys.stderr)
             hint = (x.get("hint") or "").strip().rstrip(".,")
             if hint and hint != r.get("hint"):
-                if hint_ok(hint, r.get("place", "")):
+                if hint_ok(hint, r.get("place", "")) and not hint_repeats(hint):
                     print(f"  desk hint: {r.get('hint') or '(none)'}  ->  {hint}", file=sys.stderr)
                     r["hint"] = hint
                 else:
@@ -2161,6 +2162,173 @@ def editor_lineup(reals, model, texts):
     return order + [r for r in reals if r not in order]
 
 
+# ---------------------------------------------------------------- clue difficulty, measured on real players
+CLUE_NEAR_KM = 500
+CLUE_LEVELS = {"easy": (65, 80), "medium": (30, 45), "hard": (15, 30)}     # share of players who should pin within CLUE_NEAR_KM; set by the owner
+CLUE_MIX = ["easy", "medium", "medium", "medium", "hard"]                   # one paper
+_HINT_STOP = set("""home where host city town village capital famous site setting land country region state province north south east west northern southern
+eastern western near nearby with that this from into over once called named known world first only largest biggest oldest great birthplace place island district suburb port""".split())
+
+
+def load_clue_stats():
+    try:
+        return json.load(open(os.path.join(DATA, "clue_stats.json")))
+    except Exception:
+        return {"near_km": CLUE_NEAR_KM, "clues": []}
+
+
+def refresh_clue_stats(day, days=4):
+    """Measure how many players pinned each recent true story within 500 km (best effort; any failure keeps the file as it is).
+    Uses the public clue_solved function, which returns counts only. A clue counts once 100 players have pinned it."""
+    sb = _supabase()
+    if not sb:
+        return 0
+    stats = load_clue_stats(); have = {(x["day"], x["i"]): x for x in stats["clues"]}
+    lo = (dt.date.fromisoformat(day) - dt.timedelta(days=days)).isoformat(); changed = 0
+    for fn in sorted(os.listdir(DATA)):
+        m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.json", fn)
+        if not m or not (lo <= m.group(1) < day):
+            continue
+        try:
+            paper = json.load(open(os.path.join(DATA, fn)))
+            req = urllib.request.Request(sb["url"] + "/rest/v1/rpc/clue_solved", method="POST", headers={"apikey": sb["key"], "Authorization": "Bearer " + sb["key"], "Content-Type": "application/json"},
+                                         data=json.dumps({"p_day": m.group(1)}).encode())
+            rows = json.loads(urllib.request.urlopen(req, timeout=20).read())
+        except Exception:
+            continue
+        call = paper.get("call") or []
+        for row in rows or []:
+            try:
+                i, n, near = int(row["i"]), int(row["n"]), int(row["near"])
+            except Exception:
+                continue
+            if n >= 100 and 0 <= i < len(call) and call[i].get("real") and call[i].get("hint"):
+                have[(m.group(1), i)] = {"day": m.group(1), "i": i, "hint": call[i]["hint"], "place": call[i].get("place", ""), "n": n, "pct": round(100.0 * near / n, 1)}
+                changed += 1
+    if changed:
+        stats["clues"] = sorted(have.values(), key=lambda x: (x["day"], x["i"]))
+        json.dump(stats, open(os.path.join(DATA, "clue_stats.json"), "w"), ensure_ascii=False, indent=1)
+    return changed
+
+
+def clue_calibration():
+    """Plain-text measured results for the clue writers: which clues players solved, and which nobody did."""
+    cs = [x for x in load_clue_stats().get("clues", []) if x.get("n", 0) >= 100][-120:]
+    if not cs:
+        return ""
+    show = lambda xs, k: "\n".join(f'   {x["pct"]:.0f}%  {x["hint"]}  ({x["place"]})' for x in xs[-k:])
+    band = lambda lo, hi: [x for x in cs if lo <= x["pct"] < hi]
+    return ("MEASURED RESULTS: the share of real players who pinned the story within 500 km, given this clue. Players know much less than you do. Trust these numbers over your own sense of what is famous.\n"
+            f"SOLVED BY MOST (60%+):\n{show(band(60, 101), 12)}\nMEDIUM (30-45%):\n{show(band(30, 45), 8)}\nHARD BUT WORKING (15-30%):\n{show(band(15, 30), 8)}\n"
+            f"DEAD, almost nobody got it (under 10%): the fact was local or specialist, however famous it seems to you:\n{show(band(0, 10), 12)}")
+
+
+def _hint_words(h):
+    return {w for w in re.findall(r"[a-z]{4,}", (h or "").lower()) if w not in _HINT_STOP}
+
+
+def recent_hints(day, days=60):
+    """Clues printed in the last two months (today's own paper aside), so the same fact is not used twice."""
+    out, lo = [], (dt.date.fromisoformat(day) - dt.timedelta(days=days)).isoformat()
+    for fn in sorted(os.listdir(DATA), reverse=True):
+        m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.json", fn)
+        if not m or not (lo <= m.group(1) < day):
+            continue
+        try:
+            out += [x["hint"] for x in json.load(open(os.path.join(DATA, fn))).get("call", []) if x.get("real") and x.get("hint")]
+        except Exception:
+            pass
+    return out
+
+
+_RECENT_HINTS = []        # filled once a night by main()
+
+
+def hint_repeats(hint, others=None):
+    """True when a clue leans on the same fact as an earlier one: two distinctive words in common, or half its words."""
+    w = _hint_words(hint)
+    if not w:
+        return False
+    for o in (_RECENT_HINTS if others is None else others):
+        ow = _hint_words(o)
+        if ow and (len(w & ow) >= 2 or len(w & ow) / len(w | ow) >= 0.5):
+            return True
+    return False
+
+
+TUNE_PROMPT = """You set the difficulty of the place clues in "Far-Fetched", a daily game. Players read a true weird-news headline with the place hidden as {}, and a clue follows it ("... in {}, <clue>"). They then drop a pin on a world map. A clue is "solved" when the pin lands within 500 km.
+
+{calib}
+
+TODAY'S PAPER needs exactly this mix across its {n} stories: {mix}.
+ - EASY: about 65-80% of players solve it.
+ - MEDIUM: about 30-45% solve it.
+ - HARD: about 15-30% solve it. Hard never means an obscure fact: under 15% the clue is dead and players are guessing a continent. Hard means a famous fact that takes a step or two to turn into a place.
+Give the easy level to the story whose place has the most famous hook, and the hard level to one that can carry a two-step clue.
+
+For each story: predict the share of players who would solve its CURRENT clue, judged against the measured results above. If that fits the level you gave it, keep the clue. If not, write a new one aimed at the level.
+
+HOW TO WRITE A CLUE: make it a small riddle, like a quiz-show clue. Build it ONLY from things the measured results show players know: world-famous films, shows, books and characters, musicians, global sports events, famous foods, drinks and brands, famous people and legends. Describe the famous thing so the player takes one step themselves ("the city beneath a mountain named after a piece of furniture", "where a preacher wrote The Pilgrim's Progress from a jail cell"), or cross two well-known facts that together fit one place. To make a clue easier, name the famous thing outright; to make it harder, describe it instead of naming it. For a small place nobody knows, clue the famous thing its REGION is known for ("a Transylvanian village in the land of Count Dracula").
+Never use: a volcano, mountain, lake, ski resort, street, local festival, regional dish, film location or anything else of the kind listed as DEAD.
+
+RULES: true of the PLACE, never of the event. Usually at most 8 words, up to 14 when the riddle needs them. Start with "a", "an", "the", "home of", "where", "host of", "setting of" or "site of". Never name the place, its country, state or province, or a neighbouring place, or anything that has the place's name in it. Do not repeat a word of the headline. It must point to ONE place.
+NO REPEATS: never reuse the fact or the wording of a clue in RECENTLY USED, and no two of today's clues may lean on the same kind of fact.
+
+RECENTLY USED:
+{recent}
+
+Reply with ONE JSON object only: {"s":[{"id":0,"level":"easy|medium|hard","current_pct":40,"hint":"the clue to print (the current one if it fits)","alt":"a second, different clue for the same level","pct":40}]}
+
+Stories:
+"""
+
+
+def tune_clues(call_pick, model, day):
+    """Set each true story's clue to a measured difficulty: one easy, three medium, one hard. Returns False if the call gave nothing usable."""
+    reals = [r for r in call_pick if (r.get("hint") or "").strip()]
+    calib = clue_calibration()
+    if len(reals) < 3 or not calib:
+        return False
+    mix = CLUE_MIX[:len(reals)] if len(reals) <= len(CLUE_MIX) else CLUE_MIX + ["medium"] * (len(reals) - len(CLUE_MIX))
+    mix_txt = ", ".join(f"{mix.count(k)} {k}" for k in ("easy", "medium", "hard") if mix.count(k))
+    items = [{"id": i, "h": r.get("h", ""), "place": r.get("place", ""), "current": r.get("hint", "")} for i, r in enumerate(reals)]
+    content = (TUNE_PROMPT.replace("{calib}", calib).replace("{n}", str(len(reals))).replace("{mix}", mix_txt)
+               .replace("{recent}", "\n".join("- " + h for h in _RECENT_HINTS[:150]) or "(none)") + json.dumps(items, ensure_ascii=False))
+    res = call_claude(content, model, max_tokens=8000, fatal=False, keys=["s"], effort="medium" if "opus" in model else None)
+    if not res or not res.get("s"):
+        print("  clue tuning unavailable", file=sys.stderr)
+        return False
+    used = []
+    for x in res["s"]:
+        try:
+            r = reals[int(x["id"])]
+        except Exception:
+            continue
+        level = str(x.get("level") or "medium").lower()
+        r["_level"] = level if level in CLUE_LEVELS else "medium"
+        cur = (r.get("hint") or "").strip()
+        chosen = None
+        for cand in (x.get("hint"), x.get("alt")):
+            cand = (cand or "").strip().rstrip(".,")
+            if not cand:
+                continue
+            fresh_ok = not hint_repeats(cand) and not hint_repeats(cand, used)
+            if fresh_ok and (cand == cur or hint_ok(cand, r.get("place", ""))):
+                chosen = cand
+                break
+            if cand != cur:
+                print(f"  tuned clue refused (names the place, malformed, or repeats a recent clue): {cand}", file=sys.stderr)
+        if chosen and chosen != cur:
+            print(f"  clue [{r['_level']}, about {x.get('pct', '?')}%]: {cur}  ->  {chosen}  ({r.get('place')})", file=sys.stderr)
+            r["hint"] = chosen
+        else:
+            print(f"  clue [{r['_level']}, about {x.get('current_pct', x.get('pct', '?'))}%] kept: {cur}  ({r.get('place')})", file=sys.stderr)
+            if hint_repeats(cur) or hint_repeats(cur, used):
+                print(f"  WARNING: this clue is close to a recent one and no replacement passed: {cur}", file=sys.stderr)
+        used.append(r.get("hint", ""))
+    return True
+
+
 EASY_CLUES = 2      # the owner's rule: in each Daily Dig, this many real stories get a slightly better-known clue than usual
 EASY_PROMPT = """You tune the clues in "Far-Fetched", a daily game where players deduce where a weird news story happened. Each story below has a clue (an appositive attached right after "in {}"). For THESE stories, write a SLIGHTLY MORE WIDELY KNOWN clue than the current one: something a typical well-read person on any continent has heard of (a world-famous film, sports event, festival, landmark, historical event, product or person tied to the place), still true of the PLACE (never the event), still not giving the answer away.
 Rules: usually at most 6 words, up to 14 when needed to point to one place; for an obscure place a direction plus a famous fact about the country is fine ("a town in the south of panda country"); start with "a", "an", "the", "home of", "where" or "host of"; never name the place itself, its country, state or province, or a neighbouring place, and never name something that contains the place's name; do not repeat a word of the headline; keep it a trivia fact, not a bare description. Only slightly easier: a player should still have to think. If you cannot find a better-known TRUE clue, return the current one unchanged.
@@ -2594,6 +2762,7 @@ def main():
     used = {link for d, links in history.items() if d != day for link in links}
 
     model = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    _RECENT_HINTS[:] = recent_hints(day)
     picks, cands = {}, []
     if args.picks:
         picks = json.load(open(args.picks))
@@ -2658,6 +2827,10 @@ def main():
         else:
             fresh_fakes.append(f)
     if not args.picks:
+        try:
+            print(f"  clue stats: {refresh_clue_stats(day)} recent clues measured", file=sys.stderr)
+        except Exception as e:
+            print(f"  clue stats not refreshed ({e})", file=sys.stderr)
         try:
             print(f"  fake stats: {refresh_fake_stats(day)} recent fakes measured", file=sys.stderr)
         except Exception as e:
@@ -2844,8 +3017,6 @@ def main():
     # from a country the paper doesn't have yet, searching the wider pool (older banked stories included) before settling for a repeat.
     wider = [q for q in (pool_all + reals + bank_old + bank_real + fresh) if fit_to_map(q) and not valid_real(q)]
     one_per_country(call_pick, wider)
-    if not args.picks:
-        ease_clues(call_pick, model)          # two of the five get a slightly better-known clue
     per_country = {}
     for q in call_pick:
         per_country[ccode(q)] = per_country.get(ccode(q), 0) + 1
@@ -2860,6 +3031,11 @@ def main():
         still = [r.get("h", "")[:60] for r in call_pick if not (r.get("hint") or "").strip()]
         if still:
             print(f"  WARNING: still no hint for: {still}", file=sys.stderr)
+        tuned = False
+        with optional_step("clue tuning"):
+            tuned = tune_clues(call_pick, editor_model(model), day)       # one easy, three medium, one hard, judged against measured player results
+        if not tuned:
+            ease_clues(call_pick, model)          # the older rule: two of the five get a slightly better-known clue
         try:
             verify_hints(call_pick, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"), model)   # a cheap blind test: does each hint point to ONE place?
         except Exception as e:
@@ -3082,7 +3258,7 @@ def main():
     for r in sorted(pool_all + [r for r in reals if r not in pool_all] + dropped_unfit + bank_old + bank_blank + held, key=lambda r: r.get("banked", ""), reverse=True):
         if r["src"] in used_today or r["src"] in seen_src or r.get("_desk_reject"):
             continue
-        item = {k: v for k, v in r.items() if k not in ("_fresh", "vec")}
+        item = {k: v for k, v in r.items() if k not in ("_fresh", "vec", "_level")}
         if r.get("hold"):
             seen_src.add(r["src"]); keep_real.append(item); continue
         if not bankable(r):
