@@ -792,9 +792,9 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /
 #hp .kicker{color:#ff7aa0}
 /* the Modes page is a small card in the middle of the screen, with the game still visible behind it; a tap outside closes it */
 #hp.popup{background:rgba(5,6,10,.5);align-items:center;padding:16px;box-sizing:border-box}
-#hp.popup .sheetIn{position:relative;width:min(440px,100%);height:auto;max-height:100%;overflow:visible;background:none;padding:0}
-#hp.popup .sheetTop{margin:0 0 10px;align-items:center}
-#hp.popup #hpBody .mdGrid{max-height:calc(100vh - 80px);overflow:auto}
+#hp.popup .sheetIn{position:relative;width:min(456px,100%);height:auto;max-height:100%;overflow:hidden auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:none;padding:0 8px 10px;box-sizing:border-box}
+#hp.popup .sheetIn::-webkit-scrollbar{display:none}
+#hp.popup .sheetTop{margin:0 -8px 10px;padding:6px 8px;align-items:center;position:sticky;top:0;z-index:3;background:rgba(5,6,10,.82)}
 /* the small 'N new briefs' box by the earth (home screen only) */
 #briefBox{all:unset;box-sizing:border-box;position:fixed;z-index:4;display:none;cursor:pointer;background:#a8231a;color:#f7f3e8;border:2px solid #1b1813;box-shadow:3px 3px 0 #000;padding:11px 12px 10px;font:7px/1 var(--px);letter-spacing:.08em;white-space:nowrap;transform:rotate(2deg)}
 body.introIdle #briefBox.on{display:block}
@@ -7467,22 +7467,22 @@ const PackArt=(function(){
       glow(c,176,98,60,12,'#ffd45a',.35);
       /* gold */
       [[128,92],[152,92],[176,92],[200,92],[140,83],[164,83],[188,83],[152,74],[176,74],[164,65]].forEach(([x,y])=>goldbar(c,x,y));
-      coins(c,224,100,7); coins(c,208,105,4); coins(c,112,104,5); coins(c,226,108,2);
+      coins(c,224,100,7); coins(c,208,105,4); coins(c,226,108,2);
       const bag=(x,y)=>{ ell(c,x,y,9,8,'#8a6a34'); ell(c,x-1,y-1,7,6,'#b08a4a'); ell(c,x-3,y-3,3,2,'#c9a45e'); R(c,x-3,y-11,7,3,'#8a6a34'); R(c,x-4,y-9,9,1,'#5a4420'); R(c,x,y-4,1,8,'#3a2c12'); R(c,x-2,y-3,5,1,'#3a2c12'); R(c,x-2,y,5,1,'#3a2c12'); R(c,x-2,y+3,5,1,'#3a2c12'); };
-      bag(96,98);
+      bag(16,99);
       /* the door, swung open on the left */
-      ell(c,54,104,46,4,'#050a08'); const cx=50, cy=52;
+      ell(c,78,104,46,4,'#050a08'); const cx=74, cy=52;
       ell(c,cx,cy,44,44,'#1c2228'); ell(c,cx,cy,42,42,'#55606c'); ell(c,cx-1,cy-1,41,41,'#9aa6b2'); ell(c,cx+1,cy+1,40,40,'#55606c'); ell(c,cx,cy,39,39,'#7d8a96');
       ell(c,cx,cy,33,33,'#3f4954'); ell(c,cx,cy,32,32,'#6d7a86'); ell(c,cx-1,cy-1,31,31,'#8794a0'); ell(c,cx+1,cy+1,30,30,'#6d7a86');
       ell(c,cx,cy,23,23,'#3f4954'); ell(c,cx,cy,22,22,'#5a6672');
       for(let k=0;k<12;k++){ const an=k/12*6.2832, x=cx+Math.cos(an)*36, y=cy+Math.sin(an)*36; ell(c,x,y,2,2,'#2a323a'); P(c,x-1,y-1,'#d5dde4'); }
-      R(c,cx+41,cy-12,9,7,'#3a444e'); R(c,cx+41,cy-12,9,1,'#8a96a2'); R(c,cx+41,cy+5,9,7,'#3a444e'); R(c,cx+41,cy+5,9,1,'#8a96a2');
+      [cy-16,cy+8].forEach(y=>{ R(c,cx+36,y,18,9,'#1c2228'); R(c,cx+37,y+1,16,7,'#4c5762'); R(c,cx+37,y+1,16,1,'#9aa6b2'); R(c,cx+37,y+7,16,1,'#2a323a'); R(c,cx+43,y+1,3,7,'#2a323a'); P(c,cx+39,y+4,'#d5dde4'); P(c,cx+50,y+4,'#d5dde4'); });
     },
     fx(c){
-      const cx=50, cy=52; ell(c,cx,cy,19,19,'#5a6672');
+      const cx=74, cy=52; ell(c,cx,cy,19,19,'#5a6672');
       for(let k=0;k<5;k++){ const an=k/5*6.2832+t*.06; for(let r=4;r<18;r++){ const x=cx+Math.cos(an)*r, y=cy+Math.sin(an)*r; R(c,x-1,y-1,2,2,'#c9d2da'); P(c,x,y,'#eef2f6'); } ell(c,cx+Math.cos(an)*18,cy+Math.sin(an)*18,2,2,'#e8b62e'); P(c,cx+Math.cos(an)*18-1,cy+Math.sin(an)*18-1,'#fff0a0'); }
       ell(c,cx,cy,5,5,'#aab4be'); ell(c,cx-1,cy-1,3,3,'#d5dde4'); P(c,cx,cy,'#3a444e');
-      [[136,90],[170,63],[204,81],[188,72],[230,80],[150,81],[214,100],[118,88]].forEach(([x,y],i)=>{ if((t+i*3)%8<2) spark(c,x,y,'#fff6c0'); });
+      [[32,95],[170,63],[204,81],[188,72],[230,80],[150,81],[214,100],[16,90]].forEach(([x,y],i)=>{ if((t+i*3)%8<2) spark(c,x,y,'#fff6c0'); });
     }
   };
   /* ---------- TECH: a late night in the server room ---------- */
