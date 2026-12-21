@@ -842,16 +842,32 @@
    "i": 2,
    "h": "Chef in {} serves guests eggs laid by his pet kangaroos",
    "tell": "Kangaroos are mammals, which give birth to live young rather than laying eggs.",
-   "n": 760,
-   "pct": 21.8
+   "n": 764,
+   "pct": 21.9
   },
   {
    "day": "2026-12-20",
    "i": 5,
    "h": "Ranger in {} hangs a 340-metre net under a cliff to catch suicidal lemmings",
    "tell": "Lemmings do not commit mass suicide; that myth came from a staged 1958 film.",
-   "n": 760,
-   "pct": 47.8
+   "n": 764,
+   "pct": 47.6
+  },
+  {
+   "day": "2026-12-21",
+   "i": 3,
+   "h": "Angler in {} hooks a 1.9-metre eel heading upstream to spawn in a mountain lake",
+   "tell": "Eels spawn far out in the ocean, so they leave rivers to breed rather than head upstream.",
+   "n": 359,
+   "pct": 25.9
+  },
+  {
+   "day": "2026-12-21",
+   "i": 5,
+   "h": "Skater in {} crosses the harbour on new ice after a night at plus 7 degrees",
+   "tell": "Ice forms near zero degrees Celsius, so a night at plus 7 cannot freeze a harbour.",
+   "n": 359,
+   "pct": 32.0
   }
  ]
 }
