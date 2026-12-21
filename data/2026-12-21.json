@@ -15,7 +15,7 @@
   },
   {
    "real": true,
-   "h": "Restaurant in {} bans diners from four countries, then bites back at one-star reviews",
+   "h": "Restaurant in {} bans diners from four countries, then hits back at one-star reviews",
    "hint": "the castle city near Mount Aso's giant volcano crater",
    "lat": 32.8319,
    "lng": 130.7809,
@@ -26,19 +26,19 @@
   },
   {
    "real": true,
-   "h": "Men who dumped rifle parts in a chase are caught at a petrol station near {}; next day, relatives rip out its CCTV",
-   "hint": "a Galilee hillside town in the north of the Holy Land",
-   "lat": 32.9682,
-   "lng": 35.5438,
-   "place": "Rosh Pina, Israel",
-   "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QakNUaUpfMllzMXRfMUJja1FCQzI5N3dFREhFLTZFYUJYRUk3NHo0Vl9VdTU0aERVTEtwZlZtSFJBenVHRDFPT3VGZ2dzaE9JMGdzeGJUYVA?oc=5",
-   "published": "2026-11-30",
-   "clue": "M-16 parts + petrol-station chase + a lake town = northern Israel"
+   "h": "Hotel adopts the reptile it found in a guest bedroom in {}",
+   "hint": "a Victorian seaside resort in the land of the red dragon",
+   "lat": 52.4143113,
+   "lng": -4.0816846,
+   "place": "Aberystwyth, Ceredigion",
+   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlljbzhXMGUwY0NTVHdUcjJaZXpwZ045eHBqaHdTYVFUaThsbi1OMWkwXzNCOW50dFlpRTRZMjNQMW1nZWE5WFNrejRzX2ZYZHZ6MnZla2poSVRXblNJQ1hMNzZkZThyWkFyQ09sVF9PbGRGNFZuaDRJbVJhOTVDMjl0Y09iaHhtMjl1d01hSllKRkRDMFFhaFNiVzU?oc=5",
+   "published": "2026-12-09",
+   "clue": "Welsh seaside town"
   },
   {
    "real": false,
-   "h": "Mayor in {} greets a Beijing delegation with 640 fortune cookies as an ancient Chinese custom",
-   "tell": "Fortune cookies were developed in California and Japan, not in ancient China."
+   "h": "Angler in {} hooks a 1.9-metre eel heading upstream to spawn in a mountain lake",
+   "tell": "Eels spawn far out in the ocean, so they leave rivers to breed rather than head upstream."
   },
   {
    "real": true,
@@ -53,8 +53,8 @@
   },
   {
    "real": false,
-   "h": "Burglar in {} hides in a grandfather clock for three hours, then is found when it strikes 15",
-   "tell": "A clock face has twelve hours, so a clock cannot strike 15."
+   "h": "Skater in {} crosses the harbour on new ice after a night at plus 7 degrees",
+   "tell": "Ice forms near zero degrees Celsius, so a night at plus 7 cannot freeze a harbour."
   },
   {
    "real": true,
@@ -84,7 +84,10 @@
     "goats",
     "sheep",
     "horses",
-    "animals"
+    "animals",
+    "wolves",
+    "foxes",
+    "dogs"
    ],
    "place": "Denmark",
    "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2dvdWg3c2t0SVRzS0ZfbVVWTUVRbTdBQ2swY2ZjLUY4QV80ZEI4OVlSQUs1NF82RHIxbVlaNUFtSlg5YUVGdU80SnVuR00wQ1h0WHRjcF9rMnU4V1NqekdKRWJpMmtmWVV0TTlLdTFFb0V3X2pfY21DNWk2aHJ5aFJMX1BfaFdsZlg3LUtyZ2YyZE8tOWJCZkJyUTFuelNqRGFLNFdlQkNON0VaMldUdg?oc=5",
@@ -145,7 +148,10 @@
     "cap",
     "badge",
     "uniform",
-    "mask"
+    "mask",
+    "siren",
+    "jacket",
+    "flag"
    ],
    "place": "Kalasin, Thailand",
    "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSlRwdVFVTXlza1pNSlNfSHBKeGZjT19idHMwNDF6ZTB3ZkdROGM1VDVyZzhuTFRmRDU5clozUklTQ0pNdE5wbEctQ1pNWDN1VmozQTJn?oc=5",
@@ -169,7 +175,10 @@
     "home",
     "villa",
     "building",
-    "office"
+    "office",
+    "penthouse",
+    "studio",
+    "room"
    ],
    "place": "Gimpo, South Korea",
    "src": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTFySmFERk50YVFIY21ncG5ZVV9DUTNwUEFMUjlsRjFpV0FtMVlsa0VhQW51Rkc1S2NhRC1xSzlRMEpueGNWYUFFajA4NWNCb0JCek95NGhKMU5DbGxCNHEzTHRjM0JaSkY3Q3cxNlpVV0xYbkh1UEdqVl9aZTBpNg?oc=5",
