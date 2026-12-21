@@ -1,0 +1,998 @@
+{
+ "about": "The owner's editing taste, learned from the changes they make by hand. The nightly editor, hint writer and final desk read this file on every build (scripts/make_daily.py: house_style). Add a new before/after pair to 'edits' whenever the owner changes a headline or clue; the newest ones are shown to the editor first. 'retired_fakes' lists fakes the owner swapped out by hand; the builder treats them as recent fakes so the same joke is not brought back from the bank or the writer.",
+ "rules": [
+  "HEADLINES: cut words that add nothing and keep the funny detail. Concrete and punchy beats complete: drop side details that clutter the sentence.",
+  "HEADLINES: never ambiguous. If a cafe fines the table, say 'pay a fine', not 'pay the bill'.",
+  "HEADLINES: prefer an intriguing, slightly mysterious framing over graphic specifics ('linked to a year-long series of bizarre incidents involving urine' rather than the gory detail).",
+  "HEADLINES: use plain, broad words ('an event' not 'a show').",
+  "HEADLINES: use the place's own lingo and spellings when a general reader can still follow them: 'scoffs chips', 'licence', 'breathalysed', 'at college' (US usage). Replace words only locals know ('ute' becomes 'pickup').",
+  "HEADLINES: when it reads cleaner, put the {} straight after the subject with a who-clause and commas ('Man in {} who posed as blind, drove, gardened and piloted a boat while claiming 571,000 francs in disability benefits').",
+  "HEADLINES: add concrete regional detail the source supports (the kind of benefit, an institution, a currency) because it helps players deduce the place. Never invent it.",
+  "CLUES: never name a country, state or province, a country's adjective ('Turkish', 'German') or a neighbouring place. A region adjective ('Bavarian', 'Franconian') or a region inside a famous thing's name ('Brittany's Blue Nets festival') is fine.",
+  "CLUES: never vague. 'a famed chefs' festival' and 'a village with a moated castle' were rejected; a name, number or region adjective makes a clue specific.",
+  "CLUES: the owner likes simple, recognisable clues. For an obscure place a region-level clue ('a Franconian university town', 'a canton in the Alpine foothills') beats deep trivia ('where Emmy Noether was born'). 'home of the Naval Academy' beat 'where Congress ratified the Revolution's treaty'.",
+  "PAPER: the best true story goes first and a fake is never first. Avoid two stories from the same country when there is a choice; the owner swapped a second Scotland story out for a Swiss one. Aim for variety of countries and settings.",
+  "PAPER: the Daily Dig has priority over Fill the Blank. Sport-rule trivia (a booking, a referee's spray) reads as lame; prefer a vivid, absurd human story with a twist, such as a thief who mails back a luxury watch with an apology.",
+  "FAKES: deadpan wire-story absurd, a clear notch more ridiculous than the real stories, each with ONE slip a reader can catch from the headline alone (an impossible number, an animal acting against its nature, something physically impossible, broken logic). Never a tell that depends on the hidden place.",
+  "SELECTION: chases that just end in a crash or arrest, a driver stuck somewhere, rare-animal sightings and 'just happened' stories are boring; pick a vivid concrete detail plus a twist the reader would repeat to a friend.",
+  "FAKES: a human mishap with one slip catchable from the headline alone (impossible sum, timeline or physics); never animals as the joke, never a headline with no slip.",
+  "FAKES: best when about a person doing a weird crime or something strange (at least half); the rest can be other everyday absurdity. Every fake still needs one inconsistency catchable from the headline alone.",
+  "FAKES: write them like the real ones (vivid, absurd, specific), never dull transactions such as splitting a bill, a fine or a hotel bill; the quiet inconsistency is in a stated number, age, date or duration.",
+  "FAKES: the slip should usually be general knowledge (biology/animal facts, science myths, technology or history anachronisms, food/culture facts), checkable from the headline alone and never dependent on the hidden place; numbers, ages and dates can also be used but not dull bills or fines.",
+  "FAKE DIFFICULTY: each fake should fool 30-35% of players (called real). The builder measures every fake's fooled share from saved scores (data/fake_stats.json) and shows the writer and the judge what landed on target, too easy (<25%) or too hard (>45%).",
+  "FAKES: the person should be unusual in the headline itself (a costume, a strange habit), so the fake is a weird story first and a slip-with-a-headline second.",
+  "BANK: the 32 hand-written fakes from Nov 10 (impossible events, animals as the joke, dull transactions) were removed from the fake bank at the owner's request.",
+  "COUNTRIES: one story per country in a paper (Daily Dig reals). The builder swaps repeats for the best story from a new country.",
+  "CLUES: in every Daily Dig, two of the five real stories (the two with the weakest clues) get a slightly better-known clue than usual: something a well-read person on any continent would know, still true of the place and never naming the country, state or a neighbouring place.",
+  "CLUES: for an obscure place with no regional trivia hook, a direction plus a famous fact about the country (never naming it) is a good clue: 'a town in the south of panda country', 'a village in central wine-and-cheese country'.",
+  "CLUES: for an obscure place a famous fact about its STATE or region (never naming it) plus a compass push works well: 'a town in the east of Pocahontas's state', 'a village in the north of ...'.",
+  "FAKES: never formulaic. They are NOT all '[person] in a [costume] does [thing] in {}'. Fakes can be about anything (objects, places, institutions, discoveries, rules, records, events), with varied sentence shapes and {} positions; at most one per set is a person described by their clothing. Each still copies the real stories' deadpan, specific, numbered style and carries one quiet inconsistency checkable from the headline.",
+  "FAKES: the same high bar as the real stories. A fake must be interesting enough that it would earn a place in the game if it were real; dull surveys, studies, statistics or bland incidents are out however clever the slip.",
+  "Reveal clues must never end mid-word or mid-phrase: scripts/make_daily.py now cuts an overlong clue at its last ';' / ',' / ' = ' / ' + ' (else a whole word) and drops dangling words; 22 existing truncated clues in data/ were repaired.",
+  "HINTS: the owner wants hints a global audience can use. Prefer a world-famous landmark or fact plus a compass direction over local trivia: 'a borough south of Big Ben' beat 'birthplace of supermodel Kate Moss'; 'a northwest city in Troy's homeland' beat 'where the 1999 Marmara quake struck'; 'a suburb of the Civil War's first-shots city' beat 'the setting of Porgy and Bess'. Never name the country, state or province or its adjective. Skip hints that need local knowledge (a regional quake, a model's hometown, an opera's setting); a place's own city may be pointed to through its most famous event or landmark.",
+  "FAKES: write them in the same plain voice as the real stories, not as engineered puzzles. Don't pile up exact quantities (litres, percentages, counts like '58 litres of 4% shandy' or '8,640 drone bees sting him 212 times'); one natural detail and one catchable slip is enough. The real stories read like a news wire about a person doing something odd.",
+  "CLUES: never reuse a clue. Before writing a hint, check every earlier paper's hints (data/<date>.json and practice.json): the same wording, or the same landmark, event or fact for the same city or country, is a repeat even if the phrasing differs ('the sports capital of the land down under' then 'a town southeast of the land down under's sports capital'). Pick a different fact each time.",
+  "HEADLINES: never include a currency or unit that identifies the country in the headline or clue (A$, yen, baht, rupees, lakh, won, pesos with a named country). Use a plain amount ('$1,000', 'a hefty fine') or leave the currency out, unless the place name is already in the text.",
+  "PAPER: place the two fakes so the true-or-false question stays open as long as possible. Once both fakes are found every later story is obviously true, so the second fake sits in slot 6 or 7 and the first in slots 2 to 4; never first, never side by side.",
+  "CLUE TEXT (the line shown after the reveal): make it deduction-focused. Say what in the headline, joined with what the hint adds, lets a player work out the place, as 'A + B = place', in at most 80 characters. Name the real giveaways (a country-only chain or festival, a sport's local form, a famous local fact), never a legal or admin detail like a charge date, and never reuse a clue.",
+  "HINTS (the clue shown before the pin): write each as a riddle-style definition a player can DEDUCE the place from using general knowledge, with no geography needed: 'the capital of the world's largest democracy', 'the city that straddles two continents', 'the city that gave its name to a famous syndrome', 'birthplace of Franz Kafka'. It should point to ONE place by a famous fact, nickname or claim, never name the country, state or a neighbouring place, and never reuse an earlier hint. A hint may run up to 14 words (90 characters) when that is what it takes to point to one place; a longer clue that fits one place beats a short one that fits two.",
+  "HEADLINES: the place token {} must come right after a preposition (in {}, at {}, near {}, outside {}) and never act as an adjective. Before the call the place is hidden, so 'Plane turns back at {} airport' reads 'Plane turns back airport'. Write 'Plane turns back at an airport in {}', 'police in {}', 'a council seat in {}'.",
+  "HINTS MUST POINT TO ONE PLACE: best hint types are a world-famous person/landmark/film/event tied to that place, then a famous product or food of it; never a superlative, ranking, or nickname, and never a description that fits several places far apart (e.g. 'a capital high in the Andes'). The builder blind-tests every hint and rewrites ones that fail.",
+  "HEADLINES MUST READ AS COMPLETE GRAMMATICAL SENTENCES WITH THE PLACE REMOVED: the game shows the headline before the call with the place and its preposition stripped. Never end on a bare noun that needs the place to finish it ('becomes the beloved mascot of {}'); write 'becomes a beloved mascot in {}' so 'becomes a beloved mascot' still stands alone.",
+  "HEADLINE CLARITY (owner, Nov 28: 'those rewordings are much better'): a headline must be understood at first read, with plain who-did-what order. Avoid tangled clauses ('files nominations for one council post as three candidates in three outfits, then wins unopposed' made no sense); write it plainly ('files three nominations for the same council seat, each time in a different outfit, then wins unopposed'). Two short clauses beat one knotted one, and a clause that ends in 'he pays up' should say what he pays for.",
+  "HINT WORDING: keep a hint plain and short; drop years and dates that only a historian knows ('the Mediterranean town where Roman emperor Trajan died', not '... died in 117 AD').",
+  "FAKES MUST DIFFER IN KIND FROM RECENT FAKES: never reuse a trick, object or theme from any fake in the last 14 days (a fortune-cookie fake the day after a fortune-cookie fake was refused), and vary the KIND of trick from day to day: historical anachronism, health or animal myth, physics, astronomy, biology of a species, geography, a cultural fact. Look at the recent fakes before writing a new one.",
+  "FAKES MUST NOT BE TOO EASY: the tell must take one small step of deduction (a fact most readers know, applied to one detail), never a contradiction a reader can see inside the headline itself ('a 24-year-old robs a bank twice, 31 years apart' was far too easy). Aim for about half of careful players to catch it. A fake that sounds like a real quirky news story is better than one that announces itself.",
+  "A REWRITTEN FAKE NEEDS ITS OWN TELL: whenever a fake's headline changes, its reveal sentence must be rewritten to match the new headline.",
+  "FAKES MUST FIT THE GAME (owner, Nov 28: 'catching a fish wouldn't fit'): a fake must read like one of our weird real stories, an absurd, funny human incident (a petty lawsuit, a baffling plan, a dumb crime, a pet causing chaos, an official's strange decision) that a reader would repeat to a friend. An everyday catch, find or sighting (a fisherman lands a big fish, a farmer spots something in a field) is not a story, however clever its tell. The quiet inconsistency rides inside an absurd event; it is never the whole point.",
+  "A RECORD ALONE IS NOT A STORY (owner, Nov 29): an age-group or category record (a 95-year-old's record in the 95-99 class) is mild and does not fit the game, even when the headline sounds surprising. A record story needs an absurd or hard-to-believe detail beyond the record itself. Check what a record actually covers before banking it.",
+  "HINTS MUST START WITH 'a', 'an', 'the', 'where', 'home of', 'host of', 'birthplace of' or 'setting of': the game folds a hint into the headline after the place's preposition ('in the capital of the world's largest democracy'). A hint that starts any other way ('capital of ...', 'gateway to ...', 'Henri IV's homeland') is tacked on after a comma and reads like a detail about something else. Also never repeat a word from the headline in the hint ('a mountain hut in a hut in the Alps', 'a village bakery in a village in ...').",
+  "HEADLINES MUST NEVER END A CLAUSE ON THE PLACE'S PREPOSITION OR A PARTICIPLE THAT NEEDS IT ('raised in {}' reads 'raised' without the place): put the place after a noun or a complete clause ('raised on a farm in {}'), and never use {} as an adjective ('{} council', 'at {} airport').",
+  "NEVER REUSE A HINT: a hint must not repeat or closely echo any earlier hint (daily papers, Unlimited, bank) — no second 'birthplace of Pope Francis' or 'Hawa Mahal, Palace of Winds'. Use a different landmark, person or fact for a place seen before.",
+  "WHEN THE OWNER ASKS FOR A NEW HINT, write a completely different hint built on a different fact or landmark — never a rewording of the old one.",
+  "FAKES MUST BE ABSURD AND WEIRD, NOT JUST PLAUSIBLE. The owner (Dec 2) says the fakes still don't always fit the game. A fake should read like the strangest real story in the paper: a surreal, specific, deadpan event or thing (an odd object, a baffling plan, a ridiculous ritual, an animal doing something it should not, a town doing something bizarre). It can be about ANYTHING, not only a person; be creative and surprising. A sensible-sounding record, voyage, auction or discovery with a factual slip (a canoe trip on the wrong river, an aged fresh cheese) is too dull: it reads like real news, not like Far-Fetched. Still keep one quiet tell a careful reader can catch.",
+  "HINTS MUST WORK FOR A CASUAL PLAYER, NOT A WELL-READ MODEL. Real Dec 3 pin data: hints built on a named artist or a nickname (Botero's sculptures, the Land of Smiles) or an obscure local product (betel leaves) left most players on the wrong continent, while a recognisable old name or landmark (Salonica, Burj Khalifa, Petronas Towers) put them in the right region. Prefer famous landmarks, airports, stadiums and household-name facts, and avoid 'northeast of X' positions.",
+  "FAKES MUST FIT THE GAME: if it were true, it must be the kind of weird news story we would actually run (people or institutions doing something absurd: arrests, excuses, rules, thefts, lawsuits, festivals, records). Never a nature or animal-behaviour curiosity or trivia dressed up as news; the owner rejected 'pet sloth crosses a six-lane motorway in 40 seconds' and 'ranger films a polar bear stalking penguins'."
+ ],
+ "edits": [
+  {
+   "kind": "headline",
+   "before": "Man caught with £14,000 of drugs as lamb named Pablo eats chips on back seat of car stopped near {}",
+   "after": "Man caught with £14,000 of drugs as lamb named Pablo scoffs chips on back seat of car near {}",
+   "why": "cut 'stopped'; British 'scoffs' as a regional clue"
+  },
+  {
+   "kind": "headline",
+   "before": "Professor linked to year-long series of bizarre incidents involving urine at university in {}",
+   "after": "Professor linked to year-long series of bizarre incidents involving urine at college in {}",
+   "why": "'college' is how Americans say it, a regional clue"
+  },
+  {
+   "kind": "headline",
+   "before": "Former professor accused of damaging student's backpack with his urine in {}",
+   "after": "Professor linked to year-long series of bizarre incidents involving urine at university in {}",
+   "why": "intriguing and less graphic; broader than one backpack"
+  },
+  {
+   "kind": "headline",
+   "before": "Man posing as blind with a white cane drove, gardened and piloted a boat while claiming 571,000 francs in {}",
+   "after": "Man in {} who posed as blind, drove, gardened and piloted a boat while claiming 571,000 francs in disability benefits",
+   "why": "place after the subject, cleaner grammar, a concrete benefit detail"
+  },
+  {
+   "kind": "headline",
+   "before": "Coffeehouse bans swearing and makes the whole table pay the bill in {}",
+   "after": "Coffeehouse bans swearing in {}: one curse and the whole table pays a fine",
+   "why": "unambiguous 'fine', punchier colon structure"
+  },
+  {
+   "kind": "headline",
+   "before": "Man jailed six months for attacking ex-colleague from town hall over a cake served without butter 10 years ago in {}",
+   "after": "Man jailed six months for attacking ex-colleague over a cake served without butter 10 years ago in {}",
+   "why": "dropped a clutter detail"
+  },
+  {
+   "kind": "headline",
+   "before": "Colouring book handed out at a show in {} shows Bluey held at knifepoint",
+   "after": "Colouring book handed out at an event in {} shows Bluey held at knifepoint",
+   "why": "plainer, broader word"
+  },
+  {
+   "kind": "headline",
+   "before": "a parked Ute",
+   "after": "a parked pickup",
+   "why": "drop a word only locals know"
+  },
+  {
+   "kind": "clue",
+   "place": "Bolu",
+   "before": "home of a famed chefs' festival",
+   "after": "home of Abant Lake's autumn forests",
+   "why": "'famed chefs festival' was too vague (and 'a Turkish town...' names the country)"
+  },
+  {
+   "kind": "clue",
+   "place": "Burgsinn",
+   "before": "a village with a moated castle",
+   "after": "a Bavarian moated-castle village",
+   "why": "too vague without the region adjective"
+  },
+  {
+   "kind": "clue",
+   "place": "Concarneau",
+   "before": "home of the Blue Nets festival",
+   "after": "home of Brittany's Blue Nets festival",
+   "why": "a region name inside a famous thing's name is fine"
+  },
+  {
+   "kind": "clue",
+   "place": "St. Gallen",
+   "before": "home of an ancient abbey library",
+   "after": "a canton in the Alpine foothills",
+   "why": "a regional word ('canton') and a region adjective beat generic trivia"
+  },
+  {
+   "kind": "clue",
+   "place": "Annapolis",
+   "before": "where Congress ratified the Revolution's treaty",
+   "after": "home of the Naval Academy",
+   "why": "simpler and more recognisable"
+  },
+  {
+   "kind": "clue",
+   "place": "Erlangen",
+   "before": "where Emmy Noether was born",
+   "after": "a Franconian university town",
+   "why": "a region adjective for an obscure town beats deep trivia"
+  },
+  {
+   "kind": "clue",
+   "place": "Mauriceville",
+   "before": "an East Texas town near Louisiana",
+   "after": "(rejected: names the state and a neighbouring state)",
+   "why": "never name where a place is; use a trivia fact or a region adjective"
+  },
+  {
+   "kind": "selection",
+   "before": "two Scotland stories (Glasgow and Edinburgh) in one paper",
+   "after": "Edinburgh swapped out for a Swiss story",
+   "why": "variety of countries"
+  },
+  {
+   "kind": "selection",
+   "before": "Striker booked for using the referee's dropped spray to mark the line himself (football rules trivia)",
+   "after": "Thief mails back a 46 million yen watch with a handwritten apology",
+   "why": "the owner called the striker story lame; crime-with-a-twist and absurd human behaviour beat sport-rule trivia, and the Daily Dig has priority over Fill the Blank when one story suits both"
+  },
+  {
+   "kind": "headline",
+   "before": "First-of-its-kind houseplant hospital opens in {}, where sick plants are put on drips",
+   "after": "Houseplant hospital opens in {}, where sick plants are put on drips and operated on",
+   "why": "cut 'first-of-its-kind' filler; add the second absurd detail (operations) that makes the hospital image land"
+  },
+  {
+   "kind": "headline",
+   "before": "Big rats take over apartment complex in {}",
+   "after": "18 inch rats take over apartment building in {}, evicting sick families",
+   "why": "a vague word ('big') beats a number: use the concrete figure from the source, and add the human consequence that makes the story land"
+  },
+  {
+   "kind": "selection",
+   "before": "Albania AI minister 'pregnant' story as the opener (a year old)",
+   "after": "Kansas City porta-potty story first, Albania last",
+   "why": "the owner moved the freshest, most visual story to the top; an old story should not open the paper"
+  },
+  {
+   "kind": "selection",
+   "before": "Rosario title-celebration story (no source could be found to back the headline)",
+   "after": "Ankara couple who divorce, remarry and divorce again over cheating",
+   "why": "the owner swapped out a story whose claim I could not verify; prefer stories with a named, checkable source over an unreadable news-aggregator link"
+  },
+  {
+   "kind": "fake",
+   "before": "Bees fill a parked taxi in {} with 18 litres of honey in 25 minutes / Tortoise wins a 58-metre sprint at a village fete in {} in 4 seconds, beating 12 hares",
+   "after": "Teen in {} reads all 7 Harry Potter books aloud for charity in 41 minutes / Commuter in {} cycles 470 km to work and back every day for 6 years to save on bus fares",
+   "why": "the owner asked for better fakes that are not about animals; vary the subject away from animal fakes, keep one impossible number as the slip"
+  },
+  {
+   "kind": "fake",
+   "before": "reads all 7 Harry Potter books aloud in 41 minutes / cycles 470 km to work and back every day",
+   "after": "in 9 hours / 190 km a day",
+   "why": "the owner wanted the fakes a little less absurd: keep the slip, but make it a number you have to think about rather than one that is obviously impossible"
+  },
+  {
+   "kind": "fake",
+   "before": "Harry Potter read-aloud in 9 hours / 190 km cycling commute",
+   "after": "burglar stuck in a chimney for 3 weeks / man camps 11 weeks outside a phone shop for an iPhone",
+   "why": "the owner wants fakes about people doing stupid or ridiculous things (like the real stories), with a slip you have to think about"
+  },
+  {
+   "kind": "clue",
+   "place": "DeFuniak Springs",
+   "before": "US bank + police station next door + a stolen excavator",
+   "after": "Panhandle town built around a near-perfectly round lake",
+   "why": "the old clue named the country ('US bank'); a recognisable local landmark instead"
+  },
+  {
+   "kind": "clue",
+   "place": "Oceanside",
+   "before": "sisters at a beach-town rental recognise their own family in an aerial beach pho",
+   "after": "Home of the Top Gun house",
+   "why": "too vague; a famous film location is recognisable"
+  },
+  {
+   "kind": "clue",
+   "place": "Tokyo",
+   "before": "District court convicts over social media likes",
+   "after": "A city of about 14 million people",
+   "why": "the owner chose the city's population as the clue"
+  },
+  {
+   "kind": "clue",
+   "place": "Chuncheon",
+   "before": "District court sentencing for a ridiculous excuse; East Asia",
+   "after": "Lakeside city where the drama Winter Sonata was filmed",
+   "why": "too vague; a famous drama location suits an obscure city"
+  },
+  {
+   "kind": "clue",
+   "place": "Sydney",
+   "before": "'Grandad' and sacred Aboriginal sites = Australia",
+   "after": "Home of 42 Wallaby Way from Finding Nemo",
+   "why": "the old clue named the country; the owner wanted something less obvious than the Opera House"
+  },
+  {
+   "kind": "clue",
+   "before": "edited the clue field",
+   "after": "edited the hint field",
+   "why": "the game shows story.hint after the call; clue is only the builder's note, so clue edits never reach players. Always change hint."
+  },
+  {
+   "kind": "rule",
+   "before": "hints with local trivia (Kyushu's yatai street stalls; a Subcarpathian village)",
+   "after": "birthplace of tonkotsu ramen; a Carpathian foothills village",
+   "why": "a reader wrote that the hints are too specifically local; hints must be known to a well-read person on any continent, use the wider region for obscure places, and still not be obvious"
+  },
+  {
+   "kind": "clue",
+   "before": "a Panhandle town with a perfectly round lake / a city of about 14 million / where the drama Winter Sonata was filmed",
+   "after": "a Deep South town near the Gulf / home of the world's busiest crossing / a lakeside city near the DMZ",
+   "why": "owner picked widely known region-level hints over local trivia (Panhandle, round lake, a regional TV drama) and a bare population figure"
+  },
+  {
+   "kind": "selection",
+   "before": "Sumo wrestler thrown between the referee's legs (Fukuoka; could not be verified)",
+   "after": "Two men jailed for plotting to kill the president with witchcraft and a live chameleon (Zambia)",
+   "why": "the owner said the opener's neighbours were not very good; replaced an unverifiable story with a verified one that has a strong hook, and added a new continent"
+  },
+  {
+   "kind": "selection",
+   "before": "Woman in a bar in {} sips wine while slipping a table lamp into her bag (Matlock)",
+   "after": "Cargo plane's hatch flies open on takeoff, scattering 172 gold and silver bars across the runway (Yakutsk)",
+   "why": "small, low-stakes theft story replaced by a vivid one with no victim; 'sips wine' could not be confirmed"
+  },
+  {
+   "kind": "headline",
+   "before": "Man, 51, flees police in a tiny microcar, rams a patrol car and ends the chase in {}",
+   "after": "Man, 51, rams a patrol car fleeing in a microcar with scrapyard plates, then gets stuck in a field in {}",
+   "why": "add the details that make it funny (plates from a scrapyard, ends stuck in a field) and keep the ending as the punchline"
+  },
+  {
+   "kind": "headline",
+   "before": "Hundreds in {} shove a giant steel sculpture seven inches to free a man rumoured to be trapped inside",
+   "after": "Hundreds in {} shove a 110-ton steel sculpture seven inches to free a 'trapped' man; it doesn't budge",
+   "why": "a concrete weight and the punchline that it did not move"
+  },
+  {
+   "kind": "selection",
+   "before": "Hundreds in {} shove a 110-ton steel sculpture seven inches to free a 'trapped' man; it doesn't budge",
+   "after": "Officials open a passenger's bag on a train from Aswan and find 30 baby crocodiles in {}",
+   "why": "owner found the Chicago Bean push not interesting enough; wants stranger, more vivid true stories"
+  },
+  {
+   "kind": "selection",
+   "before": "Man, 51, rams a patrol car fleeing in a microcar with scrapyard plates, then gets stuck in a field in {}",
+   "after": "Woman, 80, loses 1 million yen to a scammer posing as an astronaut in need of oxygen, police in {} say",
+   "why": "microcar chase judged dull; prefers a strange scam with a surreal hook"
+  },
+  {
+   "kind": "selection",
+   "before": "Ice-cream shop in {} sells 418 scoops of a new flavour before noticing the tub was empty",
+   "after": "Man in {} tries to return a 43-year-old library book, is told the library closed 72 years ago",
+   "why": "ice-cream fake was weak; prefer a human mishap with one catchable arithmetic/logic slip"
+  },
+  {
+   "kind": "clue",
+   "before": "where the Holy Family is said to have stayed longest",
+   "after": "the Nile's ancient \"city of wolves\"",
+   "why": "owner asked for a different clue for the Assiut crocodile story"
+  },
+  {
+   "kind": "selection",
+   "before": "Man in {} tries to return a 43-year-old library book, is told the library closed 72 years ago",
+   "after": "President of {} asks for November 19 off work to play GTA 6",
+   "why": "owner supplied the fake: a head of state asking for the GTA 6 launch day off"
+  },
+  {
+   "kind": "selection",
+   "before": "Hotel guest in {} is billed for 23 nights after checking in on a Monday and out the following Wednesday",
+   "after": "Teenager, 19, is sentenced in {} for stealing a vintage tram in 1996",
+   "why": "fakes should be absurd, vivid stories like the real ones with a quiet inconsistency; bill splitting and hotel billing are dull"
+  },
+  {
+   "kind": "selection",
+   "before": "Four friends in {} split a 7,240-yen restaurant bill evenly, each pays 2,310 yen",
+   "after": "Pensioner, 79, rides a mobility scooter with a 15 km range 240 km to a casino in {}",
+   "why": "fakes should be absurd, vivid stories like the real ones with a quiet inconsistency; bill splitting and hotel billing are dull"
+  },
+  {
+   "kind": "selection",
+   "before": "Teenager, 19, is sentenced in {} for stealing a vintage tram in 1996",
+   "after": "Fisherman in {} hauls up a 1998 Nokia 3310 from a fjord, and it still has 14% battery",
+   "why": "owner's preferred fake style: absurd real-style story exposed by a world-knowledge slip (biology, science myth, anachronism), not arithmetic"
+  },
+  {
+   "kind": "selection",
+   "before": "Pensioner, 79, rides a mobility scooter with a 15 km range 240 km to a casino in {}",
+   "after": "Town bans red patio umbrellas in {} after a bull, enraged by the colour, wrecks three cafés",
+   "why": "owner's preferred fake style: absurd real-style story exposed by a world-knowledge slip (biology, science myth, anachronism), not arithmetic"
+  },
+  {
+   "kind": "selection",
+   "before": "Fisherman in {} hauls up a 1998 Nokia 3310 from a fjord, and it still has 14% battery",
+   "after": "Alpine village in {} introduces mandatory yodel licences to curb avalanche-triggering noise",
+   "why": "owner chose fakes 1 and 2 from their own example set (yodel licences, penguin sunglasses)"
+  },
+  {
+   "kind": "selection",
+   "before": "Town bans red patio umbrellas in {} after a bull, enraged by the colour, wrecks three cafés",
+   "after": "Retired captain, 68, fined in {} for teaching little penguins to steal tourists' sunglasses",
+   "why": "owner chose fakes 1 and 2 from their own example set (yodel licences, penguin sunglasses)"
+  },
+  {
+   "kind": "selection",
+   "before": "(only 4 Fill the Blank headlines)",
+   "after": "[] steps onto an icy driveway, slides out into the street and is caught on a home security camera in Alaska",
+   "why": "Fill the Blank always has 5 headlines; added the Alaska moose from the bank"
+  },
+  {
+   "kind": "selection",
+   "before": "Doctors in {} prescribe Diet Coke to a woman with a stomach mass",
+   "after": "Man, 58, is convicted of stealing a bus to drive pub regulars to the next village; it ends up in a canal in {}",
+   "why": "owner wanted a new country in tomorrow's paper; Diet Coke saved in the bank for another day"
+  },
+  {
+   "kind": "selection",
+   "before": "Myrtle Beach detective was headline 4",
+   "after": "Myrtle Beach detective moved to headline 1",
+   "why": "owner wanted it to open the paper"
+  },
+  {
+   "kind": "clue",
+   "before": "the Grand Strand's mini-golf capital",
+   "after": "a self-styled beach golf capital",
+   "why": "owner asked for new clues to test (Nov 15)"
+  },
+  {
+   "kind": "clue",
+   "before": "a town near the Drava River",
+   "after": "a Pannonian-plain county town",
+   "why": "owner asked for new clues to test (Nov 15)"
+  },
+  {
+   "kind": "clue",
+   "before": "a village in Hadrian's Wall country",
+   "after": "a village in Geordie country",
+   "why": "owner asked for new clues to test (Nov 15)"
+  },
+  {
+   "kind": "clue",
+   "before": "a Pannonian-plain county town",
+   "after": "a town in the cravat's homeland",
+   "why": "owner asked for a better clue for Virovitica (Nov 15)"
+  },
+  {
+   "kind": "clue",
+   "before": "a village in Geordie country",
+   "after": "a village in Hadrian's Wall country",
+   "why": "owner went back to the original Ponteland clue"
+  },
+  {
+   "kind": "selection",
+   "before": "Antiques dealer, 58, in {} pays €9,200 for a 10th-century Viking helmet with two curved horns",
+   "after": "Burglar in {} wearing a bridal gown is caught when his 2008 crime-scene selfie hits Instagram",
+   "why": "owner chose the Instagram-selfie and 31-November fakes, each with an unusual man (bridal gown, lighthouse costume): a weird premise plus one knowledge slip"
+  },
+  {
+   "kind": "selection",
+   "before": "Office in {} installs 84 sun lamps so staff can produce vitamin C from light during winter",
+   "after": "Man dressed as a lighthouse is jailed in {} for a burglary police say happened on 31 November",
+   "why": "owner chose the Instagram-selfie and 31-November fakes, each with an unusual man (bridal gown, lighthouse costume): a weird premise plus one knowledge slip"
+  },
+  {
+   "kind": "headline",
+   "before": "Man dressed as a lighthouse is jailed in {} for a burglary police say happened on 31 November",
+   "after": "Man covered in feces is jailed in {} for a burglary police say happened on 31 November",
+   "why": "owner's choice of the unusual detail for fake #6"
+  },
+  {
+   "kind": "headline",
+   "before": "Burglar in {} wearing a bridal gown is caught when his 2008 crime-scene selfie hits Instagram",
+   "after": "Burglar in {} wearing a bridal gown is caught when his crime-scene Instagram selfie from 2008 is unearthed",
+   "why": "owner's wording for fake #5"
+  },
+  {
+   "kind": "headline",
+   "before": "Man covered in feces is jailed in {} for a burglary police say happened on 31 November",
+   "after": "Man covered in feces is jailed in {} for a bank robbery police say took place on 31 November",
+   "why": "owner wanted a different crime than burglary for fake #6 (the other fake is a burglar)"
+  },
+  {
+   "kind": "headline",
+   "before": "Man covered in feces is jailed in {} for a bank robbery police say took place on 31 November",
+   "after": "Town council in {} bans red umbrellas after angry bull charges outdoor café patio",
+   "why": "owner found the two Nov 15 fakes too similar (both burglar/crime with a date or time slip); swapped fake #6 for the red-umbrella bull"
+  },
+  {
+   "kind": "selection",
+   "before": "Chicago bean statue / Diet Coke / Aurora fart police (4 of 5 true stories were US)",
+   "after": "Lima tarantulas / Kiruna church / Thailand coffin",
+   "why": "owner: limit one story per country a day; the Chicago story had already been rejected once"
+  },
+  {
+   "kind": "headline",
+   "before": "Man missing for years is told by the National Insurance Institute in Jerusalem, Israel to pay back []",
+   "after": "Man missing for years is told by the National Insurance Institute in Jerusalem to pay back []",
+   "why": "owner: drop the country name when the city already points to it (Fill the Blank)"
+  },
+  {
+   "kind": "headline",
+   "before": "A whole 113-year-old wooden church is loaded onto trailers and rolled across {} to escape a mine",
+   "after": "A whole 113-year-old wooden church is loaded onto trailers to be moved 5 kilometers away in {}",
+   "why": "owner: say how far it was moved (5 kilometers, spelled out)"
+  },
+  {
+   "kind": "headline",
+   "before": "Email outage blocks a pool chlorine warning at a theme-park hotel's sauna; 40 firefighters treat 15 in {}",
+   "after": "Email outage blocks a pool chlorine warning at a theme-park hotel's sauna in {}",
+   "why": "owner: cut the 'firefighters treat 15' tail"
+  },
+  {
+   "kind": "headline",
+   "before": "Two Germans and a Pole are held at {}'s airport with over 3,000 tarantulas stuffed in dirty socks",
+   "after": "Two Germans and a Pole are held at the airport in {} with over 3,000 tarantulas stuffed in dirty socks",
+   "why": "owner: 'held at the airport in {}' reads better than \"{}'s airport\""
+  },
+  {
+   "kind": "selection",
+   "before": "Daily Dig 2: Mokpo fake-cash speaker; Fill the Blank 2: Ilfracombe pensioners",
+   "after": "Daily Dig 2: Ilfracombe pensioners; Fill the Blank 2: Mokpo fake-cash speaker",
+   "why": "owner swapped them (the pensioners and the traffic-light sensors read better as a Daily Dig story)"
+  },
+  {
+   "kind": "headline",
+   "before": "Woman in {} fights 8 years of noisy upstairs neighbours with a steel pot and an iPad that reflect the sound",
+   "after": "Woman in {} fights 8 years of noisy upstairs neighbours with an iPad mounted on a steel pot to reflect the sound",
+   "why": "owner: describe the device as one thing, an iPad mounted on a steel pot"
+  },
+  {
+   "kind": "order",
+   "before": "fakes at Daily Dig positions 3 and 4 side by side",
+   "after": "fakes at positions 3 and 6",
+   "why": "owner: spread the two fakes out"
+  },
+  {
+   "kind": "clue",
+   "before": "host of the 1956 Summer Olympics",
+   "after": "the sports capital of the land down under",
+   "why": "owner: Melbourne's clue should read as the sports capital of the land down under"
+  },
+  {
+   "kind": "clue",
+   "before": "host of the annual ASEAN Expo / a village in Puy lentil country",
+   "after": "a southern city in panda country / a village in central wine-and-cheese country",
+   "why": "owner: obscure places can use a direction plus a fact about the country"
+  },
+  {
+   "kind": "headline",
+   "before": "Woman in {} fights 8 years of noisy upstairs neighbours with an iPad mounted on a steel pot to reflect the sound",
+   "after": "Woman in {} fights 8 years of noisy upstairs neighbours with an iPad mounted on a steel pot",
+   "why": "owner: cut the explanatory tail 'to reflect the sound'"
+  },
+  {
+   "kind": "selection",
+   "before": "Daily Dig 1: San Sebastián flat with squatters",
+   "after": "Daily Dig 1: Castelfidardo 9-year-old's AI python in a toilet",
+   "why": "owner: swapped in a fresher, funnier story (UPI, Nov 17); the displaced story went back to the bank"
+  },
+  {
+   "kind": "selection",
+   "before": "Nov 18 Daily Dig 1: Castelfidardo AI python (second Italian story)",
+   "after": "Nov 18 Daily Dig 1: Brazilian man marries himself; the python story is a priority for Nov 19",
+   "why": "owner: one story per country, and keep the python story for the next day"
+  },
+  {
+   "kind": "clue",
+   "before": "a coastal town in Carnival country",
+   "after": "a northeast-coast surf town in Pelé's homeland",
+   "why": "owner: easier (Pelé) plus where on the coast it falls"
+  },
+  {
+   "kind": "clue",
+   "before": "the self-styled Center of the Universe",
+   "after": "the self-styled Center of the Universe, in Pocahontas country",
+   "why": "owner: add a fact a global audience knows (Pocahontas)"
+  },
+  {
+   "kind": "clue",
+   "before": "the self-styled Center of the Universe, in Pocahontas country",
+   "after": "a town in the east of Pocahontas's state",
+   "why": "owner: for an obscure place use a well-known fact about the state (never naming it) plus a north/south/east/west push"
+  },
+  {
+   "kind": "headline",
+   "before": "Man declared dead after a crash wakes in a morgue, walks home in white powder and asks for a cigarette in {}",
+   "after": "Man declared dead after a crash wakes in a morgue, walks home covered in white powder and asks for a cigarette in {}",
+   "why": "owner: 'covered in', not 'in'"
+  },
+  {
+   "kind": "fake",
+   "before": "Fraudster in a silk robe sells 52 'Han dynasty fortune cookies' to collectors in {}",
+   "after": "All 61 church windows surveyed in {} are thicker at the bottom, as the glass has flowed down",
+   "why": "owner wanted a better fake that copies the real stories' format (a person, a vivid concrete chain with numbers, deadpan) with one quiet inconsistency checkable from the headline: here the arithmetic of a unicycle getaway"
+  },
+  {
+   "kind": "fake-style",
+   "before": "Man in a pirate hat robs a bank in {}... / Twin brothers in matching tutus walk free in {}...",
+   "after": "(varied shapes and subjects)",
+   "why": "owner: the fakes read as the same 'blank in a blank does blank' template; they can be about anything"
+  },
+  {
+   "kind": "fake",
+   "before": "Man in a pirate hat robs a bank in {} with a toy cutlass, flees 9 km by unicycle in 4 minutes",
+   "after": "All 61 church windows surveyed in {} are thicker at the bottom, as the glass has flowed down",
+   "why": "owner: the pirate-hat fake was the old 'person in a costume' formula; rewritten about an object/survey with a science-myth slip (glass does not flow)"
+  },
+  {
+   "kind": "fake-style",
+   "before": "All 61 church windows surveyed in {} are thicker at the bottom, as the glass has flowed down",
+   "after": "(a fake must be something we would run if it were real)",
+   "why": "owner: fakes should be interesting enough to be put in the game if they were real; we have a high bar for real stories"
+  },
+  {
+   "kind": "fake",
+   "before": "All 61 church windows surveyed in {} are thicker at the bottom, as the glass has flowed down",
+   "after": "Couple, both 98, marry in {} after a 79-year engagement that began on 29 February 1947",
+   "why": "the window-glass survey would be too dull to run as a real story; replaced by a heartwarming long engagement with a calendar slip (no 29 February in 1947)"
+  },
+  {
+   "kind": "hint",
+   "before": "a village in Nollywood's homeland",
+   "after": "a village in the home of Nollywood, the 2nd-largest continent's film hub",
+   "why": "owner: few players know Nollywood, so the clue must also place it by continent; pair a niche term with the continent's rank or a well-known fact"
+  },
+  {
+   "kind": "clue-cleanup",
+   "before": "clues hard-cut at 80 characters (e.g. '...haircut agreement for 3,000 bah')",
+   "after": "clean_clue() in the builder; existing papers and practice.json repaired",
+   "why": "critic review found clues ending mid-word in the reveal"
+  },
+  {
+   "kind": "hint",
+   "place": "Croydon",
+   "before": "birthplace of supermodel Kate Moss",
+   "after": "a borough south of Big Ben",
+   "why": "owner (Nov 19): hints should lean on world-famous landmarks or events plus a direction, not local trivia"
+  },
+  {
+   "kind": "hint",
+   "place": "Adapazarı",
+   "before": "where the 1999 Marmara quake struck",
+   "after": "a northwest city in Troy's homeland",
+   "why": "owner (Nov 19): hints should lean on world-famous landmarks or events plus a direction, not local trivia"
+  },
+  {
+   "kind": "hint",
+   "place": "West Ashley",
+   "before": "the setting of Porgy and Bess",
+   "after": "a suburb of the Civil War's first-shots city",
+   "why": "owner (Nov 19): hints should lean on world-famous landmarks or events plus a direction, not local trivia"
+  },
+  {
+   "kind": "fake",
+   "before": "Flames from 58 litres of 4% shandy singe the ceiling as a chef flambés a trifle in {}",
+   "after": "Chef sets restaurant ceiling alight flambéing a trifle with shandy in {}, evacuating 11 diners",
+   "why": "owner (Nov 19): the fakes read as engineered next to the real stories; reworded in the plain voice, slip kept"
+  },
+  {
+   "kind": "fake",
+   "before": "Burglar flees a shed in {} after 8,640 drone bees sting him 212 times, says the beekeeper, 61",
+   "after": "Burglar flees beekeeper's shed in {} after drone bees sting him more than 200 times, owner says",
+   "why": "owner (Nov 19): the fakes read as engineered next to the real stories; reworded in the plain voice, slip kept"
+  },
+  {
+   "kind": "blank",
+   "before": "YouTuber's ₹15-crore showroom heist via scaffolding and a lift shaft is solved by his arm [] in Madurai, India",
+   "after": "YouTuber robs a ₹15-crore showroom in Madurai, India, via scaffolding and a lift shaft, but police identify him by the [] on his arm",
+   "why": "owner (Nov 19): a player said the first fill-in-the-blank was unreadable. Keep one plain clause order (who did what, then the twist) with the blank in a natural noun slot; don't stack a possessive, a method and a 'solved by' clause."
+  },
+  {
+   "kind": "fake",
+   "before": "Magnets dragged across a lake in {} recover 214 gold bars from a 1944 plane wreck",
+   "after": "Magnets dragged across a lake in {} recover dozens of gold bars from a 1944 plane wreck",
+   "why": "owner (Nov 20): no exact counts in fakes; 'dozens of' keeps it natural and the slip (gold isn't magnetic) intact"
+  },
+  {
+   "kind": "hint",
+   "place": "Bangkok",
+   "before": "setting of The Hangover Part II",
+   "after": "the city with the world's longest ceremonial name",
+   "why": "owner (Nov 20): the Hangover clue was already used on Nov 18; a world-famous fact about the city instead"
+  },
+  {
+   "kind": "hint",
+   "place": "New Delhi",
+   "before": "capital of the world's largest democracy",
+   "after": "a capital north of the Taj Mahal",
+   "why": "owner (Nov 20): better clues; a world-famous landmark plus a direction"
+  },
+  {
+   "kind": "hint",
+   "place": "Nyergesújfalu",
+   "before": "a Danube town in goulash country",
+   "after": "a northwest Danube town in goulash country",
+   "why": "owner (Nov 20): add a compass direction to a well-known fact about the country"
+  },
+  {
+   "kind": "hint",
+   "place": "Kriva Palanka",
+   "before": "a town in Mother Teresa's homeland",
+   "after": "a northeast town in Mother Teresa's homeland",
+   "why": "owner (Nov 20): add a compass direction to a well-known fact"
+  },
+  {
+   "kind": "hint",
+   "place": "Bangkok",
+   "before": "the city with the world's longest ceremonial name",
+   "after": "the Asian capital nicknamed the City of Angels",
+   "why": "owner (Nov 20): chose the City of Angels option, reworded to sound better; the continent keeps it fair for a global audience"
+  },
+  {
+   "kind": "real",
+   "before": "Prime minister's office summons the telecom secretary after 129 betting sites were blocked on forged court orders in {}",
+   "after": "Prime minister's office in {} summons the telecom secretary after 129 betting sites were blocked on forged court orders",
+   "why": "owner (Nov 20): reword to sound better; the {} goes right after the subject and the sentence ends on the scandal, not a trailing 'in {}'"
+  },
+  {
+   "kind": "hint",
+   "place": "Bangkok",
+   "before": "the Asian capital nicknamed the City of Angels",
+   "after": "the world's most-visited city",
+   "why": "owner (Nov 20): chose the most-visited-city clue; a world-famous superlative a global audience knows"
+  },
+  {
+   "kind": "hint",
+   "place": "New Delhi",
+   "before": "a capital north of the Taj Mahal",
+   "after": "capital of the world's largest democracy",
+   "why": "owner (Nov 20): went back to the original clue; 'world's largest democracy' is a well-known fact a global audience gets at once"
+  },
+  {
+   "kind": "swap",
+   "before": "Goalkeeper's volley from his own goal area knocks the referee to the ground within 2 minutes of an international in {} (Budapest)",
+   "after": "Man, 38, caught trying to steal a mountain bike from the yard of a police substation in {}, then tries to flee over the fence (Cipolletti, Argentina)",
+   "why": "owner (Nov 20): swap Daily Dig story 5 for a better one; a sport-rule trivia story reads as lame next to a vivid, absurd human story"
+  },
+  {
+   "kind": "hint",
+   "place": "New Delhi",
+   "before": "(none: the builder left it blank)",
+   "after": "a capital north of the Taj Mahal",
+   "why": "owner (Nov 20): every true story needs a clue; use a world-famous landmark plus a direction, and never repeat the previous day's clue for the same city"
+  },
+  {
+   "kind": "hint",
+   "place": "New Delhi",
+   "before": "a capital north of the Taj Mahal",
+   "after": "capital of the world's largest democracy",
+   "why": "owner (Nov 20): the Taj Mahal clue was already shown on Nov 20 (briefly live); use 'capital of the world's largest democracy' for the Nov 21 New Delhi story"
+  },
+  {
+   "kind": "hint",
+   "place": "New Delhi",
+   "before": "capital of the world's largest democracy",
+   "after": "host of the 2010 Commonwealth Games",
+   "why": "owner (Nov 20): the Nov 21 New Delhi clue must differ from both clues already shown for the city (Taj Mahal and largest democracy); a world-famous event the city hosted, in the style of 'host of the 1996 Olympics'"
+  },
+  {
+   "kind": "order",
+   "before": "fakes were stories 2 and 3 (back to back)",
+   "after": "fakes are stories 2 and 5",
+   "why": "owner (Nov 20): space the two fakes apart; the second fake moves to story 5 so they are never back to back"
+  },
+  {
+   "kind": "fake",
+   "before": "Postman, 58, retires in {} after 47 years delivering mail by unicycle, since his first day at 14",
+   "after": "Postman retires in {} at 58 after 47 years on the same village round",
+   "why": "owner (Nov 21): make the fakes better; plainer and more believable, no whimsical gimmick (unicycle, snorkel mask) and no stacked numbers, one catchable slip"
+  },
+  {
+   "kind": "fake",
+   "before": "Chef in a snorkel mask in {} plates by tongue map, sweet on the tip and bitter at the back",
+   "after": "Chef in {} has diners taste each course on a different part of the tongue, sweet at the tip and bitter at the back",
+   "why": "owner (Nov 21): make the fakes better; plainer and more believable, no whimsical gimmick (unicycle, snorkel mask) and no stacked numbers, one catchable slip"
+  },
+  {
+   "kind": "fake",
+   "before": "Postman retires in {} at 58 after 47 years on the same village round",
+   "after": "Postman retires in {} at 58 after 47 years delivering mail by unicycle",
+   "why": "owner (Nov 21): keep the unicycle; the single quirky detail is fine as long as the numbers aren't stacked"
+  },
+  {
+   "kind": "real",
+   "before": "Man in {} reports a vote-buying beer crate to claim a reward, but only bought the beer after making the call",
+   "after": "Man in {} reports a crate of beer as vote-buying to claim a reward, but only bought the beer after making the report",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "real",
+   "before": "Fans in {} block their own team's bus to protest being unable to attend a derby, which is then postponed",
+   "after": "Fans in {} block their own team's bus to protest being unable to attend a derby, and the match is then postponed",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "real",
+   "before": "Man is arrested after mailing a peanut-butter-smeared greeting card to a woman with a deadly peanut allergy in {}",
+   "after": "Man in {} is arrested after mailing a peanut-butter-smeared greeting card to a woman with a deadly peanut allergy",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "fake",
+   "before": "A one-cent coin dropped from a 380-metre tower in {} smashes the windscreen of a parked taxi",
+   "after": "A one-cent coin dropped from a tower in {} smashes a parked taxi's windscreen",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "real",
+   "before": "Community college apologises for asking students to dress disabled in {}",
+   "after": "Community college in {} apologises for asking students to dress as if disabled",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "real",
+   "before": "A village shop and a bar in Aviré, France organise a 4.5 km run in [], handed out at the start",
+   "after": "Runners in Aviré, France are handed [] at the start of a 4.5 km run organised by a village shop and a bar",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "real",
+   "before": "Couple sue town in Ogunquit, Maine over fines for 6-foot metal [] that comfort their daughter; town sees restaurant ads",
+   "after": "Couple sue Ogunquit, Maine over fines for 6-foot metal [] that comfort their daughter; the town calls them restaurant ads",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "real",
+   "before": "Women posing as customers slip ₹1.75 crore of gold into a girl's [] at a Diwali-rush jewellers in Jagdalpur, India",
+   "after": "Women posing as customers hide ₹1.75 crore of gold in a girl's [] at a jeweller's in Jagdalpur, India during the Diwali rush",
+   "why": "owner (Nov 21): reword for clarity; keep the place next to the subject and make clear who did what"
+  },
+  {
+   "kind": "hint",
+   "place": "Tyabb",
+   "before": "(none: the builder left it blank)",
+   "after": "a town southeast of the land down under's sports capital",
+   "why": "owner (Nov 21): every true story needs a clue; a region fact plus a compass push, never naming the country or state"
+  },
+  {
+   "kind": "order",
+   "before": "Yilan beer story 1, Plantation peanut card 5",
+   "after": "peanut card first, beer story fifth",
+   "why": "owner (Nov 21): the peanut-card story is the stronger opener"
+  },
+  {
+   "kind": "swap",
+   "before": "All four stewards at a racecourse in {} are sacked after calling off races on a rain-soaked turf track (Madrid)",
+   "after": "Pigeon carrying cocaine and cannabis in a pouch is caught landing at a prison in {} (Alajuela, Costa Rica)",
+   "why": "owner (Nov 21): story 2 was boring; a vivid, absurd animal-and-crime story beats a sports-admin story"
+  },
+  {
+   "kind": "swap",
+   "before": "Man in {} reports a crate of beer as vote-buying to claim a reward, but only bought the beer after making the report (Yilan)",
+   "after": "Man spends about 2 million yen on a lifelike collie costume and lives as a dog in {} (Japan)",
+   "why": "owner (Nov 21): the beer/vote-buying story didn't make sense to readers even reworded; replace rather than reword, and prefer stories that are instantly clear"
+  },
+  {
+   "kind": "hint",
+   "place": "Tyabb",
+   "before": "a town southeast of the land down under's sports capital",
+   "after": "a town in the south of Ned Kelly's state",
+   "why": "owner (Nov 21): the Melbourne 'sports capital of the land down under' wording was already used on Nov 17; a fresh fact about the state plus a compass push"
+  },
+  {
+   "kind": "fake",
+   "before": "Treasure hunters in {} dig up a field for 9 days using a 1672 pirate map drawn in ballpoint pen",
+   "after": "Boy, 9, in {} digs up a Roman coin stamped with the year 44 BC while planting beans in his school garden",
+   "why": "owner (Nov 22): make new, better fakes; plain voice, one natural detail, no stacked numbers, a slip a careful reader can catch from general knowledge"
+  },
+  {
+   "kind": "fake",
+   "before": "Gravediggers in {} open a 1932 coffin and find nails that grew 30 cm after burial",
+   "after": "Zoo in {} opens an Arctic exhibit where polar bears and penguins swim in neighbouring pools",
+   "why": "owner (Nov 22): make new, better fakes; plain voice, one natural detail, no stacked numbers, a slip a careful reader can catch from general knowledge"
+  },
+  {
+   "kind": "swap",
+   "before": "Chinese maker reports Chinese rival for copying at a motorcycle show in {}; financial police seize the bikes (Milan)",
+   "after": "Man fakes his own death, then lands at his funeral in a helicopter to teach his family a lesson in {} (Belgium)",
+   "why": "owner (Nov 22): swap the Chinese motorcycle story; it named a country adjective twice and was a business story. A vivid human story with a famous hint is better"
+  },
+  {
+   "kind": "hint",
+   "place": "Belgium",
+   "before": "the birthplace of Tintin",
+   "after": "home of the Atomium",
+   "why": "a Tintin clue ('home of Tintin's creator') was already used for a Belgian story on Oct 27 (practice pool); never reuse a clue, so a different fact"
+  },
+  {
+   "kind": "order",
+   "before": "Romania VAR story first, Scottsdale cocaine story sixth",
+   "after": "cocaine story first, VAR story sixth (fakes stay at 2 and 4)",
+   "why": "owner (Nov 22): the cocaine story is the stronger opener"
+  },
+  {
+   "kind": "real",
+   "before": "Fans in {} topple the VAR monitor mid-match, then dunk its plug in a glass of beer",
+   "after": "Fans in {} topple a VAR monitor mid-match, then dunk its plug in a glass of beer",
+   "why": "owner (Nov 23): 'a VAR monitor' not 'the': the fans toppled one monitor, not a known one; use the indefinite article unless the story names a specific thing"
+  },
+  {
+   "kind": "order",
+   "before": "Nov 24: Jhansi 1, fakes 2 and 3 back to back, Largo 7",
+   "after": "Largo first, fakes at 2 and 5",
+   "why": "owner (Nov 23): lead with the fart story and never put the two fakes back to back"
+  },
+  {
+   "kind": "real",
+   "before": "Two tourists in {} wake up with a penguin stolen from a theme park after a beach party; each is fined A$1,000",
+   "after": "Two tourists in {} wake up with a penguin stolen from a theme park after a beach party; each is fined $1,000",
+   "why": "owner (Nov 23): a currency code like A$ gives the country away; drop it. Never print currency symbols or units that identify the country (A$, yen, baht, rupees, lakh, won)"
+  },
+  {
+   "kind": "hint",
+   "place": "Jhansi",
+   "before": "(none: the builder left it blank)",
+   "after": "a city northwest of the Khajuraho temples",
+   "why": "owner (Nov 24): every true story needs a clue; a world-famous landmark plus a compass direction, never naming the country or state (Taj Mahal was off the table: already used for India)"
+  },
+  {
+   "kind": "real",
+   "before": "Police in {} invite a shaman on Halloween to cleanse their station; she traces the evil eye to the archives",
+   "after": "Police in {} invite a shaman to cleanse their station on Halloween, and she traces the evil eye to the archives",
+   "why": "owner (Nov 24): make headline 1 read better; the date belongs to the cleansing ('on Halloween'), not to the invitation, and 'and' joins the two clauses more smoothly than a semicolon"
+  },
+  {
+   "kind": "order",
+   "before": "Nov 25: Lourdes 1, Glendale 2, fakes 4 and 5 back to back",
+   "after": "Glendale 1, Lourdes 2, fakes at 3 and 6",
+   "why": "owner (Nov 24): lead with the Minecraft ads story and never put the two fakes back to back"
+  },
+  {
+   "kind": "hint",
+   "place": "Istanbul",
+   "before": "host of Liverpool's 2005 comeback final",
+   "after": "the city that straddles two continents",
+   "why": "owner (Nov 24): better clue; a world-famous fact about the city (two continents; Stockholm syndrome) instead of a sports or banquet reference"
+  },
+  {
+   "kind": "hint",
+   "place": "Stockholm",
+   "before": "home of the Nobel banquet",
+   "after": "the city that gave its name to a famous syndrome",
+   "why": "owner (Nov 24): better clue; a world-famous fact about the city (two continents; Stockholm syndrome) instead of a sports or banquet reference"
+  },
+  {
+   "kind": "headline",
+   "place": "Deeg",
+   "before": "Woman in {} files nominations for one council post as three candidates in three outfits, then wins unopposed",
+   "after": "Woman in {} files three nominations for the same council seat, each time in a different outfit, then wins unopposed",
+   "why": "owner (Nov 28): the first wording made no sense; the plain rewrite is much better"
+  },
+  {
+   "kind": "headline",
+   "place": "Gazipasa",
+   "before": "Man dumps his tyre-biting dog at an industrial estate in {}, where it bursts a stranger's tyre and he pays up",
+   "after": "Man abandons his tyre-biting dog at an industrial estate in {}; it bursts a stranger's tyre and he has to pay for it",
+   "why": "owner (Nov 28): worded better; also hint 'where Roman emperor Trajan died in 117 AD' became 'the Mediterranean town where Roman emperor Trajan died'"
+  },
+  {
+   "kind": "fake",
+   "place": "-",
+   "before": "Man, 24, in {} is arrested for robbing the same bank twice, 31 years apart, in the same stocking mask",
+   "after": "Fisherman in {} lands a 214-centimetre male sturgeon and finds 3.7 kilograms of caviar inside it",
+   "why": "owner (Nov 28): the first fake was way too easy; the replacement needs one small step of deduction (caviar is eggs; males have none)"
+  },
+  {
+   "kind": "fake",
+   "place": "-",
+   "before": "Fisherman in {} lands a 214-centimetre male sturgeon and finds 3.7 kilograms of caviar inside it",
+   "after": "Couple in {} sue their neighbour over a garden shed that blocks the sunrise from their west-facing balcony",
+   "why": "owner (Nov 28): a fish catch does not fit the game; fakes must be absurd, funny human incidents like the real stories"
+  },
+  {
+   "kind": "hint",
+   "place": "Deeg",
+   "before": "a district in the east of the Pink City's state",
+   "after": "a fountain-palace town in the Thar Desert's state",
+   "why": "owner (Nov 29): better clue; a recognisable regional cue (the Thar Desert's state) plus a place type, not a position relative to another city"
+  },
+  {
+   "kind": "hint",
+   "place": "Mannheim",
+   "before": "where Bertha Benz began her famous first long car trip",
+   "after": "the city where Karl Benz built his first car",
+   "why": "owner (Nov 29): better clue; a household name (Karl Benz, Mercedes-Benz) instead of a trip few players know"
+  },
+  {
+   "kind": "hint",
+   "place": "Jaipur",
+   "before": "the city of maharajas and the giant stone Jantar Mantar observatory",
+   "after": "the home city of the first IPL cricket champions",
+   "why": "owner (Dec 2): a new hint means a whole new fact, never a reworded or reused one; pick something people might know"
+  },
+  {
+   "kind": "story",
+   "place": "Bernal",
+   "before": "Gunmen rob a woman in {} but the thieves cannot work out how to start her car",
+   "after": "Black Labrador rides the city bus by herself to the dog park in {}",
+   "why": "owner (Dec 2): the Bernal carjacking story had already run on Dec 2; never repeat a story used in the last few days"
+  },
+  {
+   "kind": "hint",
+   "place": "Bogotá",
+   "before": "the capital of Shakira's and Gabriel García Márquez's homeland",
+   "after": "the Andean capital of Botero's plump sculptures",
+   "why": "owner (Dec 2): new hint needed, a different fact from the old one"
+  },
+  {
+   "kind": "hint",
+   "place": "Essex",
+   "before": "a county northeast of Big Ben",
+   "after": "the county of Stansted Airport and Southend Pier",
+   "why": "owner (Dec 5): improve hints; a relative position tells a casual player nothing"
+  },
+  {
+   "kind": "hint",
+   "place": "Ballari",
+   "before": "an iron-ore city near the Vijayanagara Empire's ruined capital",
+   "after": "the iron-ore city near the Hampi ruins, a famous World Heritage Site",
+   "why": "owner (Dec 5): improve hints; use the name casual travellers know (Hampi), not the empire"
+  },
+  {
+   "kind": "hint",
+   "place": "Hong Kong",
+   "before": "home of the Peak Tram and the Star Ferry",
+   "after": "the harbour city handed back in 1997, famed for dim sum",
+   "why": "owner (Dec 5): harder hints made easier; early pin data put most players in Europe and the US, so the old landmarks meant nothing to them; use a fact every adult knows"
+  },
+  {
+   "kind": "hint",
+   "place": "Kuala Lumpur",
+   "before": "the city of the Petronas Towers",
+   "after": "the capital that is the home hub of budget airline AirAsia",
+   "why": "owner (Dec 5): harder hints made easier; most early players pinned Europe, and the airline ties in with the airport story"
+  },
+  {
+   "before": "Man in {} is fined after his pet sloth crosses a six-lane motorway in 40 seconds, holding up traffic",
+   "after": "Driver caught doing 80 mph in a 30 zone in {} tells police he was racing home to watch a solar eclipse due at midnight"
+  }
+ ],
+ "retired_fakes": [
+  "Gravediggers in {} exhume a mayor buried in 1991 and find his beard has grown to 1.3 metres",
+  "Gravediggers in {} exhume a mayor after 6 years and find his beard has grown 38 cm",
+  "Orchardist in {} grafts 43 apple varieties onto an oak, which now bears fruit every autumn",
+  "Vicar in {} turns 14 medieval church windows upside down so their glass can slowly flow back",
+  "Brewers in {} revive a 1320 monk's recipe for potato beer, found hidden inside a church organ pipe",
+  "Burglar trapped in a bakery in {} bakes 41 sourdough loaves from a starter he began at midnight",
+  "A horned Viking helmet with a 1,130-year-old bird's nest inside is dug from a bog in {}"
+ ]
+}
