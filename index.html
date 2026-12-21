@@ -734,7 +734,6 @@ body.introIdle #btnStart:not([hidden]) ~ #homeBtns{display:flex}
 :is(#homeBtns,#finalBtns) .hdot:empty{display:none}
 :is(#homeBtns,#finalBtns) .hdot.ban{top:-6px;bottom:auto;left:50%;right:auto;translate:-50% 0;text-align:center;white-space:nowrap;background:#ffcc4d;color:#2b2000;border:1px solid #2b2000;padding:3px 6px 2px}
 #finalBtns{display:flex;flex-direction:column;margin:18px 0 0;padding:0 2px calc(110px + env(safe-area-inset-bottom,0px))}
-#final[hidden]+#finalBtns{display:none}   /* the same buttons, under the summary of a finished round */
 body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /* Settings > Calm mode */
 /* one-time notice over the earth: pin on the globe or the map */
 /* MODES page: the menu's paper objects, one per game */
@@ -1396,7 +1395,7 @@ body.pinDone #mapToggle{display:block}
 /* the summary scrolls to its end exactly when the tiles sit just above the bottom bar: no dead space under them */
 @media not all and (min-width:1100px) and (min-height:600px){
   .app:has(#final:not([hidden])){padding-bottom:0}
-  #finalBtns{padding-bottom:calc(var(--barH,62px) + 10px)}
+  #final{margin-bottom:calc(var(--barH,62px) + 10px)}
 }
 
 #summary canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;background:#0b0e14;border:1px solid #232a38}
@@ -1694,7 +1693,6 @@ body.intro #ausBar{display:none}
   #feedback .more{display:block}
   #feedback .why{display:none}
   .rcol #final{order:2}
-  .rcol #finalBtns{order:2;padding-bottom:6px}   /* desktop: the tiles follow the newspaper, above the sticky end buttons */
   .rcol #bar{order:3;position:sticky;left:auto;bottom:0;z-index:6;background:var(--bg,#0b0e14);padding-top:6px}   /* the end buttons stay in view even when the summary is taller than the window */
   #tiers li:not(.me) .tl{display:none}   /* desktop: only your own tier gets its description, so the summary fits */
   .rcol #blankUI{order:4}
@@ -2019,18 +2017,15 @@ body.peek #hudTry:not([hidden]),body.sumUp #hudTry:not([hidden]){display:block}
 #bar:has(#endBtns:not([hidden])){background:#ece5d1;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.045) 0 1px,transparent 1px 3px);border-top:3px double #1b1813;box-shadow:0 -4px 0 rgba(0,0,0,.3)}
 #bar:has(#endBtns:not([hidden])){padding-top:6px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}   /* a slimmer strip, tucked right at the bottom so the summary stays readable */
 #endBtns{gap:8px}
-/* once the summary is up, Share, Standings and Unlimited take the place of the jaw, headline and score boxes.
+/* once the summary is up, the eight home tiles take the place of the jaw, headline and score boxes.
    On a phone they follow the screen as it scrolls and stop when the top of the summary reaches them (#endTop is a rail that ends there; endTopFit sizes it). */
 #endTop{display:none;position:relative;z-index:5;pointer-events:none}
 body.ended:not(.planetview):not(.recap) #endTop{display:block}
 body.ended:not(.planetview):not(.recap) .hud{display:none}
-body.ended #bar{display:none}
-#endTop #endBtns{position:sticky;top:calc(54px + env(safe-area-inset-top,0px));pointer-events:auto;background:#ece5d1;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.045) 0 1px,transparent 1px 3px);border:1px solid #1b1813;padding:7px 9px 9px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.45))}
-#endTop #endBtns[hidden]{display:none}
+#endTop #finalBtns{position:sticky;top:calc(54px + env(safe-area-inset-top,0px));pointer-events:auto;margin:0;padding:0 2px}
 @media (min-width:1100px) and (min-height:600px){
   body.ended:not(.planetview):not(.recap) .lcol{position:sticky;top:76px}
-  #endTop #endBtns{position:static;flex-direction:column;gap:12px;padding:12px 14px 16px}
-  #endTop #endBtns button{flex:none;min-height:46px;font-size:11px}
+  #endTop #finalBtns{position:static;padding:0}
 }
 #endBtns button{flex:1 1 0;min-width:0;min-height:38px;padding:6px 6px;margin:0;font:9px/1.2 var(--px);letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;
   background:#1b1813;color:#f7f3e8;border:2px solid #1b1813;box-shadow:3px 3px 0 #5a5043;transform:none}
@@ -2233,13 +2228,7 @@ body.pinning #card #headline{font-size:23px}
     <div class="mid"><div id="dots"></div><p id="roundLbl">HEADLINE 1/10</p></div>
     <div class="panel r"><span class="lbl">SCORE</span><span class="val sv"><span id="delta"></span><span id="score">0</span></span></div>
   </div>
-  <div id="endTop">
-  <div class="btns" id="endBtns" hidden>
-    <button class="primary" id="btnShare">Share ↗</button>
-    <button class="primary" id="btnBoard">Standings</button>
-    <button class="ghost" id="btnPractice">Unlimited</button>
-  </div>
-  </div>
+  <div id="endTop"></div>
   <p id="hudNext" hidden><span class="hnL">NEXT PAPER IN</span><span class="hnT" id="hnT">--:--:--</span></p>
   <button id="hudTry" type="button" hidden>TRY FILL THE BLANK <span aria-hidden="true">→</span></button>
   <div id="log" aria-label="Headline log"><span class="lbl">YOUR HEADLINES</span><ol id="logList"></ol></div>
@@ -2285,6 +2274,11 @@ body.pinning #card #headline{font-size:23px}
       </div>
       <button class="primary" type="submit">GUESS</button>
     </form>
+  </div>
+  <div class="btns" id="endBtns" hidden>
+    <button class="primary" id="btnShare">Share ↗</button>
+    <button class="primary" id="btnBoard">Standings</button>
+    <button class="ghost" id="btnPractice">Unlimited</button>
   </div>
   </div>
 
@@ -4313,7 +4307,7 @@ function aim(f){
   requestAnimationFrame(()=>{
     if(!S) return;
     if(isDesk()){ Scene.setSafeTop(document.querySelector('.topline').getBoundingClientRect().bottom+6); Scene.setFocus(f||0.6); return; }
-    { const et=$('endBtns'), hb=(et.getClientRects().length?et:document.querySelector('.hud')).getBoundingClientRect().bottom; Scene.setSafeTop(hb+4); }
+    { const et=$('finalBtns'), hb=(et&&et.getClientRects().length?et:document.querySelector('.hud')).getBoundingClientRect().bottom; Scene.setSafeTop(hb+4); }
     if(f){ Scene.setFocus(f); return; }
     let top=0;
     ['card','feedback','blankUI','final'].forEach(id=>{
@@ -7151,7 +7145,7 @@ function homeBtnGo(b){
   hpOpen(k);
 }
 document.querySelectorAll('#homeBtns .ht').forEach(b=>b.onclick=()=>homeBtnGo(b));
-/* the same eight buttons again under the summary of a finished round: a copy of the home grid, kept in step with it */
+/* the same eight buttons again beside the summary of a finished round: a copy of the home grid, kept in step with it */
 function syncFinalBtns(){
   const c=$('finalBtns'); if(!c) return;
   c.querySelectorAll('[data-src]').forEach(e=>{ const o=$(e.dataset.src); if(!o) return; if(!e.children.length) e.textContent=o.textContent; e.hidden=o.hidden; });
@@ -7162,7 +7156,7 @@ function ensureFinalBtns(){
     c=$('homeBtns').cloneNode(true); c.id='finalBtns'; c.removeAttribute('style'); delete c.dataset.folded; c.setAttribute('aria-label','Quick links');
     c.querySelectorAll('[id]').forEach(e=>{ e.dataset.src=e.id; e.removeAttribute('id'); });
     c.querySelectorAll('.ht').forEach(b=>b.onclick=()=>homeBtnGo(b));
-    $('final').after(c);      // below the newspaper, at the very bottom of the page
+    $('endTop').appendChild(c);      // in the slot of the jaw and score boxes, once the summary is up
   }
   syncFinalBtns();
 }
@@ -8403,7 +8397,7 @@ function endTopFit(){
   const clear=()=>{ if(e.style.height){ e.style.height=''; e.style.marginBottom=''; } };
   if(isDesk() || !e.getClientRects().length || !f || f.hidden){ clear(); return; }
   // the rail's extra height is taken back by its bottom margin, so neither measurement below depends on the rail's own size
-  const nat=$('endBtns').offsetHeight, h=Math.floor(f.getBoundingClientRect().top - e.getBoundingClientRect().top - 8);
+  const fb=$('finalBtns'), nat=fb?fb.offsetHeight:0, h=Math.floor(f.getBoundingClientRect().top - e.getBoundingClientRect().top - 8);
   if(h<=nat){ clear(); return; }
   if(e.style.height!==h+'px'){ e.style.height=h+'px'; e.style.marginBottom=(nat-h)+'px'; }
 }
