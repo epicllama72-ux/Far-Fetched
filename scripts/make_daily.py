@@ -1065,10 +1065,10 @@ def cut_hint(hint, limit=None):
     return (cut.rsplit(" ", 1)[0] if " " in cut else cut).rstrip(" ,;:-")
 
 
-def hint_ok(hint, place):
+def hint_ok(hint, place, riddle=False):
     """A hint is shown after the call, so it must be short, must not carry the {} token, and must not NAME the hidden place, its country, state or province, or a neighbouring place, or just say where it lies (a region adjective such as \"Bavarian\", or a region inside a famous thing's name, is fine; \"Turkish\" or \"German\" is not)."""
     hint = (hint or "").strip()
-    return bool(hint) and len(hint) <= HINT_MAX_CHARS and len(hint.split()) <= HINT_MAX_WORDS and "{}" not in hint and not leaks(hint, place) and not geo_name(hint) and not vague_hint(hint)      # no place, state, region, country, nationality or neighbour: a hint works by trivia, never by naming where
+    return bool(hint) and len(hint) <= HINT_MAX_CHARS and len(hint.split()) <= HINT_MAX_WORDS and "{}" not in hint and not leaks(hint, place) and not geo_name(hint) and (riddle or not vague_hint(hint))      # riddle=True: a clue that describes a famous thing without naming it ("a mountain named after a piece of furniture") is allowed; no place, state, region, country, nationality or neighbour: a hint works by trivia, never by naming where
 
 
 _REJECTED_HINTS = {}      # story -> hints the checks refused, so a retry is told what NOT to write again (the same refused hint came back four times for Shimla)
@@ -1189,7 +1189,7 @@ def final_desk(reals, fakes, model, texts, can_reject=True):
                     print(f"  desk headline refused (malformed or names the place): {h}", file=sys.stderr)
             hint = (x.get("hint") or "").strip().rstrip(".,")
             if hint and hint != r.get("hint"):
-                if hint_ok(hint, r.get("place", "")) and not hint_repeats(hint):
+                if hint_ok(hint, r.get("place", ""), riddle=True) and not hint_repeats(hint):
                     print(f"  desk hint: {r.get('hint') or '(none)'}  ->  {hint}", file=sys.stderr)
                     r["hint"] = hint
                 else:
@@ -2313,7 +2313,7 @@ def tune_clues(call_pick, model, day):
             if not cand:
                 continue
             fresh_ok = not hint_repeats(cand) and not hint_repeats(cand, used)
-            if fresh_ok and (cand == cur or hint_ok(cand, r.get("place", ""))):
+            if fresh_ok and (cand == cur or hint_ok(cand, r.get("place", ""), riddle=True)):
                 chosen = cand
                 break
             if cand != cur:
@@ -3317,6 +3317,7 @@ def main():
     arch_path = os.path.join(DATA, "practice.json")
     arch = json.load(open(arch_path)) if os.path.exists(arch_path) else {"real": [], "fake": []}
     have = {x.get("src") or x.get("h") or x.get("h2") for x in arch["real"]} | {x.get("h") for x in arch["fake"]}
+    have |= set(arch.get("drop", []))          # stories and fakes removed from Unlimited by hand (a source link or a fake's headline): the back-fill below must not bring them back
     pol_src = {r.get("src") for r in result.get("politics", []) if r.get("real")}
 
     ent = {(x.get("src") or x.get("h") or x.get("h2")): x for x in arch["real"]}
