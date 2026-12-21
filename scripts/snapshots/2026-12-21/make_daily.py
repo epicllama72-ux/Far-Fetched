@@ -263,10 +263,10 @@ FAKE_GUIDE = """WHAT MAKES A GOOD FAKE (the owner's taste):
  - The EVENT must be possible enough for a newsroom to print, however absurd. The fake is exposed only by ONE quiet inconsistency that a careful reader can catch from the headline alone, using general knowledge: a fact about biology or animals (bulls are colour-blind, penguins' habits), a popular science myth (voices cannot cause avalanches, compass needles point to magnetic north), a history or technology anachronism (a product that did not exist yet), a food or culture fact, or numbers, ages, dates and durations that do not add up. Mix the kinds across the set. NEVER an impossible event, magic, physics tricks or an animal acting against its nature. Funny with no catchable inconsistency is NOT good enough. The slip must be fair, checkable by a curious adult, and NEVER depend on knowing the hidden place (not a local transport line, a regional rail company or a national park's wildlife).
  - Believable at first glance, about as strange as the real stories, specific numbers (never round, never "exactly"), no quotes, no puns, no official reaction (fine, ban, apology) as the ending.
  - Examples of the target (never copy them or their topics):
-   "Monks find 18 wax-sealed Parmesan wheels from 1412 in an abbey cellar in {}, certified safe to eat" / tell: "Parmesan isn't wax-sealed, and 600-year-old cheese isn't edible."
+   "Driver caught doing 80 mph in a 30 zone in {} tells police he was racing home to watch a solar eclipse due at midnight" / tell: "A solar eclipse can only be seen in daytime."
+   "Dairy in {} bottles milk from its prize bull, 9 litres a day, and sells out at 18 euros a litre" / tell: "Bulls are male and cannot produce milk."
+   "For 19 days, identical twins swap shifts at a call centre in {}, fooling the fingerprint clock-in scanner" / tell: "Even identical twins have different fingerprints."
    "Town bans red patio umbrellas in {} after a bull, enraged by the colour, wrecks three cafés" / tell: "Bulls are red-green colour-blind; they react to movement, not red."
-   "Collector sues auction house in {} after a 1924 expedition compass points to the South Pole" / tell: "Compass needles point to magnetic north in every hemisphere."
-   "Fisherman in {} hauls up a 1998 Nokia 3310 from a fjord, and it still has 14% battery" / tell: "The 3310 wasn't released until 2000, and batteries don't last decades."
    "Alpine village in {} requires yodel licences after loud tourists set off avalanches" / tell: "A human voice can't trigger an avalanche."
    "Teenager, 19, is sentenced in {} for stealing a vintage tram in 1996" / tell: "A 19-year-old wasn't born in 1996." """
 
@@ -496,19 +496,19 @@ def _cache_put(path, value):
             pass
 
 
-def call_claude(content, model, max_tokens=12000, fatal=True, keys=None):
+def call_claude(content, model, max_tokens=12000, fatal=True, keys=None, effort=None):
     """Same call, but an identical request that already got an answer (an earlier run today that crashed late) is not paid for twice."""
-    path = _cache_file("claude", f"{model}\n{max_tokens}\n{keys}\n{content}")
+    path = _cache_file("claude", f"{model}\n{max_tokens}\n{keys}\n{content}" + (f"\n{effort}" if effort else ""))
     hit = _cache_get(path)
     if hit is not None:
         print("  (reusing a saved Claude answer from an earlier run)", file=sys.stderr)
         return hit
-    out = _call_claude_live(content, model, max_tokens, fatal, keys)
+    out = _call_claude_live(content, model, max_tokens, fatal, keys, effort)
     _cache_put(path, out)
     return out
 
 
-def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None):
+def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None, effort=None):
     """One Claude call. The answer comes back through a forced tool call, so the API hands us
     already-parsed JSON (no broken quotes or stray prose). `keys` are the top-level arrays expected;
     by default they are read from the {"key": ...} names in the prompt's output example."""
@@ -527,6 +527,8 @@ def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None):
         "messages": [{"role": "user", "content": content + "\n\n(You MUST submit your answer by calling the submit tool once, using exactly the JSON structure described above. Do not write the answer as text.)"}],
     }
     body["messages"][0]["content"] = re.sub(r"[\ud800-\udfff]", "", body["messages"][0]["content"])
+    if effort:                                    # how hard the model thinks before answering. Its thinking is paid for and counts against max_tokens
+        body["output_config"] = {"effort": effort}
     last = None
     for attempt in range(4):
         req = urllib.request.Request(
@@ -544,6 +546,14 @@ def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None):
                     body["max_tokens"] = min(32000, int(body["max_tokens"] * 3))      # jump well past the cut-off: each failed try is paid for in full
                     print(f"  retrying with a {body['max_tokens']}-token limit", file=sys.stderr)
                     continue
+                # Cut off even at the ceiling: the model spent the whole allowance thinking. Asking the same way again costs the same and
+                # ends the same (four full-price failures a night, some nights). Ask ONCE more with less thinking, then stop paying.
+                if (body.get("output_config") or {}).get("effort") != "low":
+                    body["output_config"] = {"effort": "low"}
+                    print("  retrying once with less thinking", file=sys.stderr)
+                    continue
+                last = "answer cut off at the output limit twice"
+                break
             for b in res.get("content", []):
                 if b.get("type") == "tool_use" and isinstance(b.get("input"), dict):
                     out = b["input"]
@@ -563,6 +573,8 @@ def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None):
             if e.code == 400:                     # the request itself was refused (free): adjust it, don't just repeat it
                 if "tool_choice" in detail and body.get("tool_choice", {}).get("type") != "auto":
                     body["tool_choice"] = {"type": "auto"}
+                elif "output_config" in body and ("output_config" in detail or "effort" in detail):
+                    body.pop("output_config")          # this model does not take an effort setting
                 elif body["max_tokens"] > 12000:
                     body["max_tokens"] = 12000
                 elif "tools" in body:
@@ -1651,34 +1663,129 @@ def taste_judge(reals, fakes, model):
     return n
 
 
-FAKE_WRITER_PROMPT = """You write the invented headlines for "Far-Fetched", a daily game where players decide whether a deadpan wire-style headline (place hidden as {}) is real or fake. The true stories already in today's paper are listed so you match their tone, length and kind of detail but NEVER copy their topics.
+FAKE_WRITER_PROMPT = """You write the invented headlines for "Far-Fetched", a daily game where players decide whether a deadpan wire-style headline (place hidden as {}) is real or fake.
 
-Write 14 fakes aimed at the target below. Every one must be a story we would be glad to run if it were TRUE: the same high bar as the real stories (vivid, funny, hard to believe). Drop and replace any that would be too dull to run as a real story. Each has {} exactly once, is at most 95 characters, and carries a "tell": one sentence explaining the single slip that proves it fake (the slip must be visible in the headline alone).
+The MODEL STORIES below are TRUE stories that were printed in the game. They are your guide: they show exactly what KIND of story belongs here, how it is worded and how much detail it carries. A fake is a story of the same kind that never happened, with one inconsistency built in.
 
-""" + "{guide}\n\n{calib}\n\n" + """Variety: different settings, different countries' currencies and units, different kinds of slip (biology or animal fact, science myth, anachronism, food or culture fact, arithmetic, timeline). No two fakes may open with the same words. No two fakes may share a sentence shape or the same kind of subject; at most one fake may be a person described by their clothing; the rest can be about anything (objects, places, institutions, discoveries, rules, records, events). If the set reads like "blank in a blank does blank", rewrite it. No quotes, puns, round numbers, "exactly", official reactions, or animals as the main joke.
+HOW TO WRITE EACH FAKE (do this for every one):
+1. Take ONE model story. Name to yourself what KIND of story it is (a dumb getaway, a ridiculous excuse given to police, an absurd council or school rule, a wedding or festival gone wrong, a bizarre theft, a court case over something petty, a contest mishap, a baffling plan, a mix-up at a shop, hotel or airport) and who stands behind it (police, a court, a council, a business, a club, an organiser).
+2. Invent a NEW story of that same kind: different people, a different object, a different setting and a different twist. It must read as if it came off the same weird-news page as the models. Never retell, tweak or continue a model story or one of today's true stories, and share no distinctive noun with them.
+3. Build in ONE quiet inconsistency: a detail that general knowledge proves cannot be true (a fact of biology, astronomy, geography, history, technology, food, sport or the calendar, or numbers, ages and dates that do not add up). The story must DEPEND on that detail: fix the detail and the headline falls apart. Nothing else in the headline may be wrong.
+4. Test it: with the inconsistency set aside, would this be printed next to the model stories? If it is a nature moment, an animal just behaving oddly, a find, a record or a piece of trivia with no person or institution doing something absurd, throw it away and start again from another model.
 
-Reply with ONE JSON object only: {"fake":[{"h":"...","tell":"...","obvious":3,"theme":"one lowercase word"}]}
+Write {n} fakes, each from a DIFFERENT model story, and give that story's number as "like". Each headline has {} exactly once (where the model stories have it: the place the story happened), is between 70 and 120 characters like the models, and carries a "tell": one plain sentence stating the fact that proves it fake. "obvious" is 1-5: how quickly a careful adult would catch it (aim for 2-4). "theme" is one lowercase word.
 
-Today's true stories:
+""" + "{guide}\n\n{calib}\n\n" + """Variety across the set: different kinds of story, different kinds of inconsistency, different countries' currencies and units, different sentence shapes and opening words. At most one fake may have an animal in it at all. No quotes, puns, round numbers, "exactly" or official reactions (fine, ban, apology) as the ending.
+
+Reply with ONE JSON object only: {"fake":[{"h":"...","tell":"...","obvious":3,"theme":"word","like":7}]}
+
+"""
+
+FAKE_BATCHES, FAKE_PER_BATCH, FAKE_MODELS = 2, 8, 12      # two short answers instead of one long one: a long answer was cut off and paid for twice, every night
+
+
+def printed_reals(n_days=30, skip_day=None):
+    """True headlines that actually ran in the game (from the dated papers), newest first: the models the fake writer imitates."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(FEEDBACK_PATH)), "20??-??-??.json")), reverse=True)[:n_days + 1]:
+        if skip_day and os.path.basename(path) == f"{skip_day}.json":
+            continue
+        try:
+            out += [x["h"] for x in json.load(open(path, encoding="utf-8")).get("call", []) if x.get("real") and x.get("h")]
+        except Exception:
+            pass
+    return out
+
+
+def _too_close(h, others, n=3):
+    """A fake that shares three distinctive words with a true headline is that story retold, not a new one."""
+    w = lambda t: {x for x in re.findall(r"[a-z]{5,}", t.lower()) if x not in _FAKE_STOP}
+    mine = w(h)
+    return any(len(mine & w(o)) >= n for o in others)
+
+
+def write_fakes(reals, model, day=""):
+    """The dedicated fake writer. Each fake is modelled on a true story that ran in the game (same kind of story, new events) with one
+    inconsistency built in. Written in two short batches, each with its own models; the second is told what the first wrote."""
+    recent = recent_fake_headlines()
+    today = [r.get("h", "") for r in reals if r.get("h")]
+    pool = printed_reals(skip_day=day) or today
+    random.Random("fakes-" + day).shuffle(pool)             # the same models on a same-day retry, so a saved answer is reused, not paid for again
+    recent_note = ("RECENT FAKES (the last two weeks): do NOT reuse the object, the theme or the kind of inconsistency of any of these:\n"
+                   + "\n".join("- " + h for h in recent) + "\n\n") if recent else ""
+    head = FAKE_WRITER_PROMPT.replace("{n}", str(FAKE_PER_BATCH)).replace("{guide}", FAKE_GUIDE).replace("{calib}", fake_calibration())
+    out = []
+    for b in range(FAKE_BATCHES):
+        models = pool[b * FAKE_MODELS:(b + 1) * FAKE_MODELS] or pool[:FAKE_MODELS]
+        if not models:
+            break
+        done = ("ALREADY WRITTEN TODAY (write nothing with the same subject, inconsistency or sentence shape):\n" + "\n".join("- " + f["h"] for f in out) + "\n\n") if out else ""
+        content = (head + recent_note + done + "TODAY'S TRUE STORIES (never write a fake on the same subject as one of these):\n" + json.dumps(today, ensure_ascii=False)
+                   + "\n\nMODEL STORIES (true, printed in the game):\n" + "\n".join(f"{i + 1}. {h}" for i, h in enumerate(models)))
+        res = call_claude(content, model, max_tokens=24000, fatal=False, keys=["fake"], effort="medium")
+        got = 0
+        for f in (res or {}).get("fake", []):
+            if not (isinstance(f, dict) and f.get("h") and f.get("tell") and valid_fake(f)):
+                continue
+            f["theme"] = str(f.get("theme") or "").strip().lower()[:40]
+            try:
+                f["obvious"] = max(1, min(5, int(f.get("obvious", 3))))
+            except Exception:
+                f["obvious"] = 3
+            like = f.pop("like", None)
+            if f["obvious"] >= 5:
+                continue
+            if repeats_recent_fake(f["h"], recent + [x["h"] for x in out]):
+                print(f"  drop fake (repeats a recent fake's theme): {f['h']}", file=sys.stderr)
+                continue
+            if _too_close(f["h"], models + today):
+                print(f"  drop fake (retells a true story): {f['h']}", file=sys.stderr)
+                continue
+            if isinstance(like, int) and 1 <= like <= len(models):
+                f["like"] = models[like - 1]              # kept in the bank for the record; papers only print h and tell
+            out.append(f)
+            got += 1
+        print(f"  fake writer batch {b + 1}: {got} kept of {len((res or {}).get('fake', []))} written", file=sys.stderr)
+    return out
+
+
+FAKE_CHECK_PROMPT = """You are the fact-checker for the invented headlines in "Far-Fetched", a daily game of weird true news and invented fakes. Each fake below is meant to be a story that never happened, exposed by ONE inconsistency ("tell") that general knowledge can catch. The place is hidden as {}.
+
+Judge each fake on four points, strictly:
+- fit: 1 if, were it true, it would belong on a weird-news page next to stories like the SAMPLE TRUE STORIES below: people or an institution (police, a court, a council, a business, a school, a club, an organiser) doing or facing something absurd. 0 for a nature moment, an animal simply behaving oddly, a find, a record, a statistic or a piece of trivia dressed up as news.
+- true: 1 only if the fact stated in the tell is correct and settled general knowledge. 0 if it is wrong, disputed, outdated or only usually true.
+- fatal: 1 only if that fact makes the headline impossible AS WRITTEN. 0 if the story could still have happened (an exception exists, the wording leaves room, or the detail is merely unlikely).
+- fair: 1 if a curious adult could catch it from the headline alone, without knowing the hidden place and without specialist knowledge. 0 if it needs the place or expert knowledge, or if the headline simply contradicts itself so that no knowledge is needed at all.
+
+Reply with ONE JSON object only: {"checks":[[index,fit,true,fatal,fair,"a few words on any 0"]]} covering every index.
+
 """
 
 
-def write_fakes(reals, model):
-    """A dedicated call for fakes (the main call writes 8 while also picking 16 stories; quality is better when it is the only job)."""
-    recent = recent_fake_headlines()
-    recent_note = ("RECENT FAKES (the last two weeks): do NOT reuse the object, the theme or the kind of trick of any of these, and vary the kind from day to day "
-                   "(anachronism, health or animal myth, physics, astronomy, biology of a species, geography, a cultural fact). The tell must take one small step of deduction, "
-                   "never a contradiction visible inside the headline itself:\n" + "\n".join("- " + h for h in recent) + "\n\n") if recent else ""
-    res = call_claude(FAKE_WRITER_PROMPT.replace("{guide}", FAKE_GUIDE).replace("{calib}", fake_calibration()) + recent_note + "TODAY'S TRUE HEADLINES:\n" + json.dumps([r.get("h", "") for r in reals], ensure_ascii=False), model, max_tokens=16000, fatal=False, keys=["fake"])
-    out = []
-    for f in (res or {}).get("fake", []):
-        if not (isinstance(f, dict) and f.get("h") and valid_fake(f)):
+def check_fakes(fakes, model):
+    """A second pair of eyes on every new fake: does it belong in the game, and is its tell both correct and fatal? Failures are dropped.
+    If the check itself fails, every fake is kept (the taste judge and the desk still read them)."""
+    if not fakes:
+        return fakes
+    sample = printed_reals()[:10]
+    items = [{"i": i, "h": f.get("h", ""), "tell": f.get("tell", "")} for i, f in enumerate(fakes)]
+    res = call_claude(FAKE_CHECK_PROMPT + "SAMPLE TRUE STORIES:\n" + "\n".join("- " + h for h in sample) + "\n\nFAKES:\n" + json.dumps(items, ensure_ascii=False),
+                      model, max_tokens=16000, fatal=False, keys=["checks"], effort="medium")
+    bad = {}
+    for c in (res or {}).get("checks", []):
+        try:
+            i, marks = int(c[0]), [int(x) for x in c[1:5]]
+        except Exception:
             continue
-        if repeats_recent_fake(f["h"], recent):
-            print(f"  drop fake (repeats a recent fake's theme): {f['h']}", file=sys.stderr)
-            continue
-        out.append(f)
-    return out
+        if 0 <= i < len(fakes) and len(marks) == 4 and not all(marks):
+            why = [n for n, m in zip(("does not fit the game", "tell is not a settled fact", "tell does not rule the story out", "tell is not fair"), marks) if not m]
+            bad[i] = "; ".join(why) + (f" ({c[5]})" if len(c) > 5 and c[5] else "")
+    if len(bad) == len(fakes):                   # a checker that rejects everything has misread the job
+        print("  fake check rejected every fake; ignoring it", file=sys.stderr)
+        return fakes
+    for i, why in sorted(bad.items()):
+        print(f"  drop fake ({why}): {fakes[i].get('h')}", file=sys.stderr)
+    return [f for i, f in enumerate(fakes) if i not in bad]
 
 
 _FAKE_STOP = {"about", "after", "their", "which", "while", "there", "where", "other", "found", "first", "years", "metres", "hours", "week", "weeks", "again", "being", "could", "since", "three", "under", "village", "villagers", "woman", "women", "police", "arrested", "arrests", "report", "reports", "claims", "claim", "finds", "find"}
@@ -2275,9 +2382,12 @@ def main():
             print(f"  fake stats: {refresh_fake_stats(day)} recent fakes measured", file=sys.stderr)
         except Exception as e:
             print(f"  fake stats not refreshed ({e})", file=sys.stderr)
-        extra_fakes = write_fakes(fresh, model)
+        extra_fakes = write_fakes(fresh, model, day)
         print(f"  dedicated fake writer: {len(extra_fakes)} more fakes", file=sys.stderr)
         fresh_fakes += extra_fakes
+        n_before = len(fresh_fakes)
+        fresh_fakes = check_fakes(fresh_fakes, model)
+        print(f"  fake check: {len(fresh_fakes)} of {n_before} new fakes passed", file=sys.stderr)
         for r_ in fresh:
             r_["_judge_text"] = (src_text.get(r_["src"]) or "")
         scored = taste_judge(fresh, fresh_fakes, model)
