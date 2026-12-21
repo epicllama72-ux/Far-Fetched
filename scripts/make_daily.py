@@ -2897,7 +2897,12 @@ def main():
             return abs(float(f.get("obvious", 2.5)) - 2.5) + 0.6 * abs(float(f.get("unbelievable", fake_target)) - fake_target) - 1.0 * (float(f.get("taste", 5)) - 5) + 0.06 * (abs(float(f["pred"]) - sum(FAKE_TARGET) / 2) if f.get("pred") is not None else 0)
         except Exception:
             return 1.0
-    chosen_fakes = pick_fakes(fakes, call_real, day, N_CALL_FAKE, lambda f: fake_rank(f) + (0 if f.get("banked") == day or f.get("hand") else 0.3))   # the owner's hand-written fakes compete with fresh ones
+    recent_all = recent_fake_headlines(30, skip_day=day)       # last check: a fake that repeats a recent premise is not printed if enough others remain
+    unrepeated = [f for f in fakes if not repeats_recent_fake(f.get("h", ""), recent_all)]
+    for f in fakes:
+        if f not in unrepeated:
+            print(f"  skip fake (repeats a fake from the last month): {f.get('h')}", file=sys.stderr)
+    chosen_fakes = pick_fakes(unrepeated if len(unrepeated) >= N_CALL_FAKE else fakes, call_real, day, N_CALL_FAKE, lambda f: fake_rank(f) + (0 if f.get("banked") == day or f.get("hand") else 0.3))   # the owner's hand-written fakes compete with fresh ones
     if len(chosen_fakes) < N_CALL_FAKE:
         print(f"  only {len(chosen_fakes)} fakes pass the tell checks; keeping yesterday's set.", file=sys.stderr)
         sys.exit(0)

@@ -37,8 +37,8 @@
   },
   {
    "real": false,
-   "h": "Pub in {} sells whisky for 870 euros a glass, claiming it spent 60 years ageing in its bottle",
-   "tell": "Whisky only matures in the cask; it stops ageing once bottled."
+   "h": "Beekeeper in {} boasts that each of his 37 bees makes a litre of honey every day",
+   "tell": "A single bee makes only a tiny fraction of a teaspoon of honey in its whole life."
   },
   {
    "real": true,
@@ -71,23 +71,22 @@
  "blank": [
   {
    "real": true,
-   "h2": "Cairo: [] runs onto pitch and stops Egyptian Premier League match at Cairo Stadium",
+   "h2": "Town in Firozabad, Uttar Pradesh opens an 8-crore [] full of dinosaurs, an Eiffel Tower and a war-memorial arch built from waste",
    "ans": [
-    "dog",
-    "dogs",
-    "stray",
-    "puppy",
-    "hound",
-    "pooch",
-    "canine",
-    "mutt",
-    "cur"
+    "park",
+    "parks",
+    "garden",
+    "playground"
    ],
-   "alt": [],
-   "place": "Cairo, Egypt",
-   "src": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlFacElIaU1HMUcyVktBTTBNWldaZ284QTlfV1JuVjFWbTVvOTc1YWpaUkFkQ0NNdmZPaUFPNkhLU2NydGwzTlQwLVM5c2dlTWdXNzBKSWF0Q19UVnlHanR3QjhYV1FnWlE3U2NZNzh4a2lHaVIxdnBDeVdRRHdMdXNmOEx5bUlacTZOdjRNM0RYU3dWNnRRRVhWYnpOUXNnRzRtZl9MUGpSdw?oc=5",
-   "published": "2026-10-28",
-   "vec": "COTX7DMnsuNT1wAmLiIj8w1CqtblGDc2IYG1Hx7PcRTULvobCeASy/oR0Txa2wPBMxw="
+   "alt": [
+    "zoo",
+    "museum",
+    "plaza",
+    "square"
+   ],
+   "place": "Firozabad, Uttar Pradesh, India",
+   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjlGdFdCRFhfVDBWV2RzNUlTeHFtbjA3Zkd6RGU3ZFhZbHlZRU01M2Vwa01Sal9wSzE4QVQyeFFfeDBZOURIeE1QVFdpcWFYX2VvUTN1b0daN1kyel9xZzNJaXlJdVZadGtfYzZxTW0xaUQzUy1BOWhhem90NXJsZ3NlMEN6MS1FdTFlQ3ZpRFRvR0JQNXpBUTdPRDIteWRDeWVnQzJTOHFaaEVWdlNRRFRDdUozVDTSAbwBQVVfeXFMUDlkbVFSbGR2QU9ZMkc1RDYwT0xXOWZyUlNJc05DVDhJXy1KNGxPeEJmeXlpd1FzdzFQV1NNSm9IVDR3M0xnVVFBeUhISFNGOHVMNEEtWnp4Z2IxWkhPMXEtaGR3RXI4UFNnT0RYeHRTQWktcmVKTnNRWkJ2bHhDaXA1QkpWZno3X2ZHUDdwYXkxczNaZS16OUktV1B6MDhhUHZCdHlTcmFVZzRmYlpuMGNlSXFrNDdXaG5XOGo?oc=5",
+   "published": "2026-12-20"
   },
   {
    "real": true,
