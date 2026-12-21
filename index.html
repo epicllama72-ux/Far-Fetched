@@ -754,6 +754,7 @@ body.introIdle #btnStart:not([hidden]) ~ #homeBtns{display:flex}
 :is(#homeBtns,#finalBtns) .ht:active{transform:translate(1px,1px);box-shadow:none}
 :is(#homeBtns,#finalBtns) .hdot{z-index:3}
 :is(#homeBtns,#finalBtns) .hdot.ban{top:-11px}
+@media (min-width:1100px) and (min-height:600px){ :is(#homeBtns,#finalBtns) .hr:nth-child(2){flex-wrap:wrap} :is(#homeBtns,#finalBtns) .hr:nth-child(2) .ht{flex:1 1 40%} }   /* the desktop column is narrow: the stubs go two by two */
 #finalBtns{display:flex;flex-direction:column;margin:18px 0 0;padding:0 2px calc(110px + env(safe-area-inset-bottom,0px))}
 body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /* Settings > Calm mode */
 /* one-time notice over the earth: pin on the globe or the map */
