@@ -1,0 +1,1645 @@
+{
+ "near_km": 500,
+ "clues": [
+  {
+   "day": "2026-11-11",
+   "i": 0,
+   "hint": "where the film Psycho begins",
+   "place": "Phoenix, Arizona",
+   "n": 288,
+   "pct": 2.1
+  },
+  {
+   "day": "2026-11-11",
+   "i": 2,
+   "hint": "where James Dean was born",
+   "place": "Marion, Indiana",
+   "n": 291,
+   "pct": 11.7
+  },
+  {
+   "day": "2026-11-11",
+   "i": 3,
+   "hint": "home of pão de queijo",
+   "place": "Minas Gerais, Brazil",
+   "n": 291,
+   "pct": 18.9
+  },
+  {
+   "day": "2026-11-11",
+   "i": 5,
+   "hint": "a Nile Delta Isis-temple village",
+   "place": "Behbeit El Hagar, Egypt",
+   "n": 292,
+   "pct": 54.5
+  },
+  {
+   "day": "2026-11-11",
+   "i": 6,
+   "hint": "cradle of the Minamoto samurai clan",
+   "place": "Kawanishi, Hyogo, Japan",
+   "n": 287,
+   "pct": 58.9
+  },
+  {
+   "day": "2026-11-12",
+   "i": 0,
+   "hint": "a Deep South town near the Gulf",
+   "place": "DeFuniak Springs, Florida",
+   "n": 1558,
+   "pct": 29.3
+  },
+  {
+   "day": "2026-11-12",
+   "i": 1,
+   "hint": "home of the Top Gun house",
+   "place": "Oceanside, California",
+   "n": 1561,
+   "pct": 15.8
+  },
+  {
+   "day": "2026-11-12",
+   "i": 3,
+   "hint": "home of the world's busiest crossing",
+   "place": "Tokyo, Japan",
+   "n": 1548,
+   "pct": 38.0
+  },
+  {
+   "day": "2026-11-12",
+   "i": 4,
+   "hint": "a lakeside city near the DMZ",
+   "place": "Chuncheon, South Korea",
+   "n": 1557,
+   "pct": 22.9
+  },
+  {
+   "day": "2026-11-12",
+   "i": 5,
+   "hint": "home of Finding Nemo's 42 Wallaby Way",
+   "place": "Sydney, Australia",
+   "n": 1563,
+   "pct": 16.8
+  },
+  {
+   "day": "2026-11-13",
+   "i": 0,
+   "hint": "the Nile's ancient \"city of wolves\"",
+   "place": "Assiut, Egypt",
+   "n": 2702,
+   "pct": 52.7
+  },
+  {
+   "day": "2026-11-13",
+   "i": 1,
+   "hint": "home of half of Victoria Falls",
+   "place": "Zambia",
+   "n": 2758,
+   "pct": 3.2
+  },
+  {
+   "day": "2026-11-13",
+   "i": 3,
+   "hint": "where John Denver's country roads lead",
+   "place": "Elkins, West Virginia",
+   "n": 2798,
+   "pct": 21.4
+  },
+  {
+   "day": "2026-11-13",
+   "i": 5,
+   "hint": "host of the 1972 Winter Olympics",
+   "place": "Hokkaido, Japan",
+   "n": 2738,
+   "pct": 4.7
+  },
+  {
+   "day": "2026-11-13",
+   "i": 6,
+   "hint": "the world's coldest major city",
+   "place": "Yakutsk, Russia",
+   "n": 2766,
+   "pct": 2.0
+  },
+  {
+   "day": "2026-11-14",
+   "i": 0,
+   "hint": "the setting of the musical Evita",
+   "place": "San Telmo, Buenos Aires",
+   "n": 1874,
+   "pct": 3.8
+  },
+  {
+   "day": "2026-11-14",
+   "i": 1,
+   "hint": "the capital Gaddafi once ruled from",
+   "place": "Tripoli, Libya",
+   "n": 1843,
+   "pct": 7.3
+  },
+  {
+   "day": "2026-11-14",
+   "i": 3,
+   "hint": "a Gold Rush supply port",
+   "place": "Stockton, California",
+   "n": 1909,
+   "pct": 24.3
+  },
+  {
+   "day": "2026-11-14",
+   "i": 4,
+   "hint": "an East Anglian riverside village",
+   "place": "Horningsea, Cambridgeshire",
+   "n": 1887,
+   "pct": 45.6
+  },
+  {
+   "day": "2026-11-14",
+   "i": 5,
+   "hint": "the setting of Happy Days",
+   "place": "Milwaukee, Wisconsin",
+   "n": 1903,
+   "pct": 6.4
+  },
+  {
+   "day": "2026-11-15",
+   "i": 0,
+   "hint": "a self-styled beach golf capital",
+   "place": "Myrtle Beach, South Carolina",
+   "n": 1492,
+   "pct": 7.2
+  },
+  {
+   "day": "2026-11-15",
+   "i": 1,
+   "hint": "a county in Dracula's Wallachia",
+   "place": "Buzău County, Romania",
+   "n": 1487,
+   "pct": 49.0
+  },
+  {
+   "day": "2026-11-15",
+   "i": 2,
+   "hint": "a town in the cravat's homeland",
+   "place": "Virovitica, Croatia",
+   "n": 1509,
+   "pct": 13.8
+  },
+  {
+   "day": "2026-11-15",
+   "i": 3,
+   "hint": "home of Franconia's Bergkirchweih beer festival",
+   "place": "Erlangen, Germany",
+   "n": 1515,
+   "pct": 75.4
+  },
+  {
+   "day": "2026-11-15",
+   "i": 6,
+   "hint": "a village in Hadrian's Wall country",
+   "place": "Ponteland, Northumberland, England",
+   "n": 1511,
+   "pct": 66.1
+  },
+  {
+   "day": "2026-11-16",
+   "i": 0,
+   "hint": "a desert capital on the Pacific",
+   "place": "Lima, Peru",
+   "n": 1753,
+   "pct": 2.8
+  },
+  {
+   "day": "2026-11-16",
+   "i": 1,
+   "hint": "a city north of the Arctic Circle",
+   "place": "Kiruna, Sweden",
+   "n": 1868,
+   "pct": 22.2
+  },
+  {
+   "day": "2026-11-16",
+   "i": 3,
+   "hint": "where painter Max Ernst was born",
+   "place": "Brühl, Germany",
+   "n": 1903,
+   "pct": 45.0
+  },
+  {
+   "day": "2026-11-16",
+   "i": 4,
+   "hint": "host of the first-in-the-nation caucuses",
+   "place": "Des Moines, Iowa",
+   "n": 1886,
+   "pct": 8.4
+  },
+  {
+   "day": "2026-11-16",
+   "i": 6,
+   "hint": "a city on the Chao Phraya",
+   "place": "Nonthaburi, Thailand",
+   "n": 1902,
+   "pct": 11.8
+  },
+  {
+   "day": "2026-11-17",
+   "i": 0,
+   "hint": "setting of The Blues Brothers",
+   "place": "Chicago, Illinois",
+   "n": 2178,
+   "pct": 18.9
+  },
+  {
+   "day": "2026-11-17",
+   "i": 1,
+   "hint": "home of Damien Hirst's Verity",
+   "place": "Ilfracombe, Devon",
+   "n": 2201,
+   "pct": 18.2
+  },
+  {
+   "day": "2026-11-17",
+   "i": 3,
+   "hint": "a southern city in panda country",
+   "place": "Nanning, Guangxi",
+   "n": 2202,
+   "pct": 23.8
+  },
+  {
+   "day": "2026-11-17",
+   "i": 4,
+   "hint": "the sports capital of the land down under",
+   "place": "Melbourne, Victoria",
+   "n": 2202,
+   "pct": 20.2
+  },
+  {
+   "day": "2026-11-17",
+   "i": 6,
+   "hint": "a village in central wine-and-cheese country",
+   "place": "Lapte, Haute-Loire",
+   "n": 2214,
+   "pct": 56.9
+  },
+  {
+   "day": "2026-11-18",
+   "i": 0,
+   "hint": "a northeast-coast surf town in Pelé's homeland",
+   "place": "Itacaré, Bahia, Brazil",
+   "n": 2024,
+   "pct": 5.4
+  },
+  {
+   "day": "2026-11-18",
+   "i": 1,
+   "hint": "setting of The Hangover Part II",
+   "place": "Bangkok, Thailand",
+   "n": 2014,
+   "pct": 41.3
+  },
+  {
+   "day": "2026-11-18",
+   "i": 2,
+   "hint": "a Calabrian hilltop village",
+   "place": "Belcastro, Calabria",
+   "n": 2030,
+   "pct": 13.8
+  },
+  {
+   "day": "2026-11-18",
+   "i": 3,
+   "hint": "a town in the east of Pocahontas's state",
+   "place": "Ashland, Virginia",
+   "n": 2025,
+   "pct": 16.2
+  },
+  {
+   "day": "2026-11-18",
+   "i": 5,
+   "hint": "a village in the home of Nollywood, the 2nd-largest continent's film hub",
+   "place": "Evwreni, Delta State, Nigeria",
+   "n": 2026,
+   "pct": 13.2
+  },
+  {
+   "day": "2026-11-19",
+   "i": 0,
+   "hint": "home of the accordion industry",
+   "place": "Castelfidardo, Marche",
+   "n": 1717,
+   "pct": 9.0
+  },
+  {
+   "day": "2026-11-19",
+   "i": 1,
+   "hint": "a borough south of Big Ben",
+   "place": "Croydon, London",
+   "n": 1724,
+   "pct": 76.7
+  },
+  {
+   "day": "2026-11-19",
+   "i": 3,
+   "hint": "a northwest city in Troy's homeland",
+   "place": "Adapazarı, Sakarya, Turkey",
+   "n": 1714,
+   "pct": 14.8
+  },
+  {
+   "day": "2026-11-19",
+   "i": 5,
+   "hint": "birthplace of Pope Francis",
+   "place": "Flores, Buenos Aires, Argentina",
+   "n": 1718,
+   "pct": 15.5
+  },
+  {
+   "day": "2026-11-19",
+   "i": 6,
+   "hint": "a suburb of the Civil War's first-shots city",
+   "place": "West Ashley, Charleston, South Carolina",
+   "n": 1719,
+   "pct": 19.4
+  },
+  {
+   "day": "2026-11-20",
+   "i": 0,
+   "hint": "the world's most-visited city",
+   "place": "Bangkok, Thailand",
+   "n": 1501,
+   "pct": 25.2
+  },
+  {
+   "day": "2026-11-20",
+   "i": 1,
+   "hint": "the capital of the world's largest democracy",
+   "place": "New Delhi, India",
+   "n": 1521,
+   "pct": 46.9
+  },
+  {
+   "day": "2026-11-20",
+   "i": 2,
+   "hint": "where colonists dumped tea in 1773",
+   "place": "Boston, Massachusetts",
+   "n": 1519,
+   "pct": 44.8
+  },
+  {
+   "day": "2026-11-20",
+   "i": 4,
+   "hint": "a northwest Danube town in goulash country",
+   "place": "Nyergesújfalu, Hungary",
+   "n": 1517,
+   "pct": 40.0
+  },
+  {
+   "day": "2026-11-20",
+   "i": 6,
+   "hint": "a northeast town in Mother Teresa's homeland",
+   "place": "Kriva Palanka, North Macedonia",
+   "n": 1505,
+   "pct": 16.8
+  },
+  {
+   "day": "2026-11-21",
+   "i": 0,
+   "hint": "a Piedmontese fine-wool town",
+   "place": "Biella, Italy",
+   "n": 1111,
+   "pct": 28.9
+  },
+  {
+   "day": "2026-11-21",
+   "i": 2,
+   "hint": "host of the 2010 Commonwealth Games",
+   "place": "New Delhi, India",
+   "n": 1106,
+   "pct": 7.1
+  },
+  {
+   "day": "2026-11-21",
+   "i": 3,
+   "hint": "a northern Patagonian pear-and-apple city",
+   "place": "Cipolletti, Río Negro, Argentina",
+   "n": 1110,
+   "pct": 5.4
+  },
+  {
+   "day": "2026-11-21",
+   "i": 5,
+   "hint": "host of the 1996 Olympics",
+   "place": "Atlanta, Georgia",
+   "n": 1104,
+   "pct": 9.1
+  },
+  {
+   "day": "2026-11-21",
+   "i": 6,
+   "hint": "the home of Gangnam Style",
+   "place": "Seoul, South Korea",
+   "n": 1100,
+   "pct": 70.5
+  },
+  {
+   "day": "2026-11-22",
+   "i": 0,
+   "hint": "a suburb northwest of Scarface's city",
+   "place": "Plantation, Florida",
+   "n": 1254,
+   "pct": 15.4
+  },
+  {
+   "day": "2026-11-22",
+   "i": 1,
+   "hint": "home of the Poás Volcano",
+   "place": "Alajuela, Costa Rica",
+   "n": 1259,
+   "pct": 5.4
+  },
+  {
+   "day": "2026-11-22",
+   "i": 3,
+   "hint": "the 'Bridge Too Far' battle city",
+   "place": "Arnhem, Netherlands",
+   "n": 1258,
+   "pct": 37.1
+  },
+  {
+   "day": "2026-11-22",
+   "i": 4,
+   "hint": "home of Mount Fuji",
+   "place": "Japan",
+   "n": 1261,
+   "pct": 81.0
+  },
+  {
+   "day": "2026-11-22",
+   "i": 6,
+   "hint": "a town in the south of Ned Kelly's state",
+   "place": "Tyabb, Victoria, Australia",
+   "n": 1264,
+   "pct": 5.1
+  },
+  {
+   "day": "2026-11-23",
+   "i": 0,
+   "hint": "where Frank Lloyd Wright wintered",
+   "place": "Scottsdale, Arizona",
+   "n": 1811,
+   "pct": 35.4
+  },
+  {
+   "day": "2026-11-23",
+   "i": 2,
+   "hint": "home of the Atomium",
+   "place": "Belgium",
+   "n": 1831,
+   "pct": 28.8
+  },
+  {
+   "day": "2026-11-23",
+   "i": 4,
+   "hint": "an Isan town in tom-yum country",
+   "place": "Tha Li, Loei, Thailand",
+   "n": 1827,
+   "pct": 18.3
+  },
+  {
+   "day": "2026-11-23",
+   "i": 5,
+   "hint": "a town in Dracula country's southeast",
+   "place": "Slobozia, Romania",
+   "n": 1832,
+   "pct": 24.6
+  },
+  {
+   "day": "2026-11-23",
+   "i": 6,
+   "hint": "setting of the film Parasite",
+   "place": "Seoul, South Korea",
+   "n": 1830,
+   "pct": 41.2
+  },
+  {
+   "day": "2026-11-24",
+   "i": 0,
+   "hint": "a Gulf-coast city in key-lime-pie country",
+   "place": "Largo, Florida",
+   "n": 1936,
+   "pct": 34.2
+  },
+  {
+   "day": "2026-11-24",
+   "i": 2,
+   "hint": "a city northwest of the Khajuraho temples",
+   "place": "Jhansi, Uttar Pradesh",
+   "n": 1938,
+   "pct": 5.0
+  },
+  {
+   "day": "2026-11-24",
+   "i": 3,
+   "hint": "birthplace of The Merry Widow's composer",
+   "place": "Komárno, Slovakia",
+   "n": 1928,
+   "pct": 16.9
+  },
+  {
+   "day": "2026-11-24",
+   "i": 5,
+   "hint": "a river port in Messi's province",
+   "place": "Santa Fe, Argentina",
+   "n": 1937,
+   "pct": 33.5
+  },
+  {
+   "day": "2026-11-24",
+   "i": 6,
+   "hint": "where Thor: Ragnarok was filmed",
+   "place": "Gold Coast, Queensland",
+   "n": 1928,
+   "pct": 1.9
+  },
+  {
+   "day": "2026-11-25",
+   "i": 0,
+   "hint": "home of DreamWorks Animation",
+   "place": "Glendale, California",
+   "n": 1732,
+   "pct": 25.0
+  },
+  {
+   "day": "2026-11-25",
+   "i": 1,
+   "hint": "where Bernadette saw the Virgin Mary",
+   "place": "Lourdes, France",
+   "n": 1721,
+   "pct": 9.1
+  },
+  {
+   "day": "2026-11-25",
+   "i": 3,
+   "hint": "the city that straddles two continents",
+   "place": "Istanbul, Turkey",
+   "n": 1721,
+   "pct": 32.9
+  },
+  {
+   "day": "2026-11-25",
+   "i": 4,
+   "hint": "home of Haeundae Beach",
+   "place": "Busan, South Korea",
+   "n": 1728,
+   "pct": 26.8
+  },
+  {
+   "day": "2026-11-25",
+   "i": 6,
+   "hint": "the city that gave its name to a famous syndrome",
+   "place": "Stockholm, Sweden",
+   "n": 1723,
+   "pct": 35.7
+  },
+  {
+   "day": "2026-11-26",
+   "i": 0,
+   "hint": "birthplace of Franz Kafka",
+   "place": "Prague, Czechia",
+   "n": 1815,
+   "pct": 53.6
+  },
+  {
+   "day": "2026-11-26",
+   "i": 1,
+   "hint": "a Black Sea port in rose-oil and yogurt country",
+   "place": "Burgas, Bulgaria",
+   "n": 1814,
+   "pct": 25.6
+  },
+  {
+   "day": "2026-11-26",
+   "i": 3,
+   "hint": "where Malala Yousafzai grew up",
+   "place": "Swat, Pakistan",
+   "n": 1832,
+   "pct": 18.8
+  },
+  {
+   "day": "2026-11-26",
+   "i": 4,
+   "hint": "the canal capital of Disney's state",
+   "place": "Cape Coral, Florida",
+   "n": 1835,
+   "pct": 42.1
+  },
+  {
+   "day": "2026-11-26",
+   "i": 5,
+   "hint": "the gateway city to the Ajanta and Ellora cave temples",
+   "place": "Chhatrapati Sambhajinagar, Maharashtra",
+   "n": 1832,
+   "pct": 14.1
+  },
+  {
+   "day": "2026-11-27",
+   "i": 0,
+   "hint": "a small town on the far eastern edge of the Alamo's state",
+   "place": "Mauriceville, Texas",
+   "n": 1583,
+   "pct": 16.9
+  },
+  {
+   "day": "2026-11-27",
+   "i": 2,
+   "hint": "a town in the province with Europe's best-preserved medieval walls",
+   "place": "Cebreros, Ávila, Spain",
+   "n": 1597,
+   "pct": 4.8
+  },
+  {
+   "day": "2026-11-27",
+   "i": 3,
+   "hint": "a border district north of the Sikh Golden Temple",
+   "place": "Manwal village, Pathankot, Punjab",
+   "n": 1598,
+   "pct": 30.2
+  },
+  {
+   "day": "2026-11-27",
+   "i": 4,
+   "hint": "birthplace of Whitney Houston",
+   "place": "Newark, New Jersey",
+   "n": 1600,
+   "pct": 21.9
+  },
+  {
+   "day": "2026-11-27",
+   "i": 6,
+   "hint": "home of the world's largest arts festival",
+   "place": "Edinburgh, Scotland",
+   "n": 1592,
+   "pct": 13.1
+  },
+  {
+   "day": "2026-11-28",
+   "i": 0,
+   "hint": "the eastern terminus of the Orient Express",
+   "place": "Istanbul, Turkey",
+   "n": 1208,
+   "pct": 7.5
+  },
+  {
+   "day": "2026-11-28",
+   "i": 1,
+   "hint": "the port city where Jinnah was born",
+   "place": "Karachi, Pakistan",
+   "n": 1215,
+   "pct": 8.2
+  },
+  {
+   "day": "2026-11-28",
+   "i": 3,
+   "hint": "a post in the state where Coca-Cola was born",
+   "place": "Fort Stewart, Georgia, USA",
+   "n": 1218,
+   "pct": 17.1
+  },
+  {
+   "day": "2026-11-28",
+   "i": 4,
+   "hint": "home of the Hawa Mahal palace of winds",
+   "place": "Jaipur, Rajasthan, India",
+   "n": 1221,
+   "pct": 25.9
+  },
+  {
+   "day": "2026-11-28",
+   "i": 6,
+   "hint": "home of Todaiji temple's Great Buddha",
+   "place": "Nara, Japan",
+   "n": 1221,
+   "pct": 22.1
+  },
+  {
+   "day": "2026-11-29",
+   "i": 0,
+   "hint": "a fountain-palace town in the Thar Desert's state",
+   "place": "Deeg, Rajasthan",
+   "n": 1106,
+   "pct": 9.7
+  },
+  {
+   "day": "2026-11-29",
+   "i": 1,
+   "hint": "the city where Karl Benz built his first car",
+   "place": "Mannheim, Germany",
+   "n": 1126,
+   "pct": 73.0
+  },
+  {
+   "day": "2026-11-29",
+   "i": 2,
+   "hint": "host of the Formula 1 season finale at Yas Marina",
+   "place": "Abu Dhabi, United Arab Emirates",
+   "n": 1118,
+   "pct": 20.7
+  },
+  {
+   "day": "2026-11-29",
+   "i": 4,
+   "hint": "the Mediterranean town where Roman emperor Trajan died",
+   "place": "Gazipaşa, Antalya, Turkey",
+   "n": 1119,
+   "pct": 9.2
+  },
+  {
+   "day": "2026-11-29",
+   "i": 5,
+   "hint": "a Gulf-coast county where visitors swim with manatees",
+   "place": "Citrus County, Florida, USA",
+   "n": 1119,
+   "pct": 30.7
+  },
+  {
+   "day": "2026-11-30",
+   "i": 0,
+   "hint": "the mainland gateway to the Full Moon Party islands",
+   "place": "Surat Thani, Thailand",
+   "n": 1722,
+   "pct": 5.2
+  },
+  {
+   "day": "2026-11-30",
+   "i": 2,
+   "hint": "a town in the state of The Wire's Baltimore",
+   "place": "La Plata, Maryland",
+   "n": 1751,
+   "pct": 32.4
+  },
+  {
+   "day": "2026-11-30",
+   "i": 3,
+   "hint": "a Bohemian glass-jewellery town",
+   "place": "Jablonec nad Nisou, Czechia",
+   "n": 1741,
+   "pct": 25.8
+  },
+  {
+   "day": "2026-11-30",
+   "i": 4,
+   "hint": "the hill station that was the Raj's summer capital",
+   "place": "Shimla, Himachal Pradesh",
+   "n": 1752,
+   "pct": 21.0
+  },
+  {
+   "day": "2026-11-30",
+   "i": 6,
+   "hint": "a village in Chopin's home region",
+   "place": "Ciepielów, Masovian Voivodeship",
+   "n": 1759,
+   "pct": 21.4
+  },
+  {
+   "day": "2026-12-01",
+   "i": 0,
+   "hint": "the capital of tango and Boca Juniors",
+   "place": "Buenos Aires, Argentina",
+   "n": 1868,
+   "pct": 19.0
+  },
+  {
+   "day": "2026-12-01",
+   "i": 1,
+   "hint": "a coal-country village in the homeland of pierogi and Pope John Paul II",
+   "place": "Ożarowice, Poland",
+   "n": 1866,
+   "pct": 36.7
+  },
+  {
+   "day": "2026-12-01",
+   "i": 2,
+   "hint": "a town in the state where the Buddha attained enlightenment",
+   "place": "Bettiah, Bihar",
+   "n": 1885,
+   "pct": 23.8
+  },
+  {
+   "day": "2026-12-01",
+   "i": 4,
+   "hint": "the capital of K-pop and Gangnam Style",
+   "place": "Seoul, South Korea",
+   "n": 1874,
+   "pct": 81.4
+  },
+  {
+   "day": "2026-12-01",
+   "i": 5,
+   "hint": "the Hanseatic city of Thomas Mann's Buddenbrooks",
+   "place": "Lübeck, Germany",
+   "n": 1878,
+   "pct": 31.0
+  },
+  {
+   "day": "2026-12-02",
+   "i": 0,
+   "hint": "a southern suburb of the city with the Obelisk and the world's widest avenue",
+   "place": "Bernal, Quilmes, Buenos Aires Province",
+   "n": 1620,
+   "pct": 3.1
+  },
+  {
+   "day": "2026-12-02",
+   "i": 1,
+   "hint": "the capital once ruled by Idi Amin",
+   "place": "Kampala, Uganda",
+   "n": 1638,
+   "pct": 9.1
+  },
+  {
+   "day": "2026-12-02",
+   "i": 3,
+   "hint": "a coal-and-steel city in the east of Pilsner beer country",
+   "place": "Ostrava, Czechia",
+   "n": 1644,
+   "pct": 37.2
+  },
+  {
+   "day": "2026-12-02",
+   "i": 4,
+   "hint": "the home city of the first IPL cricket champions",
+   "place": "Jaipur, Rajasthan",
+   "n": 1649,
+   "pct": 27.5
+  },
+  {
+   "day": "2026-12-02",
+   "i": 6,
+   "hint": "the city once known as Stalingrad",
+   "place": "Volgograd, Russia",
+   "n": 1646,
+   "pct": 9.6
+  },
+  {
+   "day": "2026-12-03",
+   "i": 0,
+   "hint": "the Aegean port once called Salonica, where Atatürk was born",
+   "place": "Thessaloniki, Greece",
+   "n": 1712,
+   "pct": 27.2
+  },
+  {
+   "day": "2026-12-03",
+   "i": 2,
+   "hint": "a rice-farming province northwest of the Land of Smiles' capital",
+   "place": "Suphan Buri, Thailand",
+   "n": 1718,
+   "pct": 11.3
+  },
+  {
+   "day": "2026-12-03",
+   "i": 3,
+   "hint": "home of the Space Needle",
+   "place": "Seattle, Washington",
+   "n": 1729,
+   "pct": 29.3
+  },
+  {
+   "day": "2026-12-03",
+   "i": 4,
+   "hint": "a Bundelkhand town famed for its betel leaves",
+   "place": "Mahoba, Uttar Pradesh",
+   "n": 1728,
+   "pct": 10.8
+  },
+  {
+   "day": "2026-12-03",
+   "i": 6,
+   "hint": "the Andean capital of Botero's plump sculptures",
+   "place": "Bogotá, Colombia",
+   "n": 1719,
+   "pct": 4.7
+  },
+  {
+   "day": "2026-12-04",
+   "i": 0,
+   "hint": "a lakeside town north of the city with the CN Tower",
+   "place": "Innisfil, Ontario",
+   "n": 1494,
+   "pct": 25.9
+  },
+  {
+   "day": "2026-12-04",
+   "i": 1,
+   "hint": "a Breton village on a scallop-famed bay",
+   "place": "Morieux, Brittany",
+   "n": 1501,
+   "pct": 34.7
+  },
+  {
+   "day": "2026-12-04",
+   "i": 2,
+   "hint": "a town in the northeast of the Full Moon Party's country",
+   "place": "Roi Et, Thailand",
+   "n": 1499,
+   "pct": 8.5
+  },
+  {
+   "day": "2026-12-04",
+   "i": 4,
+   "hint": "the capital of the 2018 World Cup runners-up",
+   "place": "Zagreb, Croatia",
+   "n": 1491,
+   "pct": 32.5
+  },
+  {
+   "day": "2026-12-04",
+   "i": 5,
+   "hint": "a Torrontés wine hub in the northwest of Messi's homeland",
+   "place": "Cafayate, Salta",
+   "n": 1511,
+   "pct": 28.9
+  },
+  {
+   "day": "2026-12-05",
+   "i": 0,
+   "hint": "the county of Stansted Airport and Southend Pier",
+   "place": "Essex, England",
+   "n": 986,
+   "pct": 48.5
+  },
+  {
+   "day": "2026-12-05",
+   "i": 1,
+   "hint": "home of the Burj Khalifa",
+   "place": "Dubai, United Arab Emirates",
+   "n": 972,
+   "pct": 60.9
+  },
+  {
+   "day": "2026-12-05",
+   "i": 2,
+   "hint": "the harbour city handed back in 1997, famed for dim sum",
+   "place": "Hong Kong",
+   "n": 979,
+   "pct": 14.0
+  },
+  {
+   "day": "2026-12-05",
+   "i": 4,
+   "hint": "the capital that is the home hub of budget airline AirAsia",
+   "place": "Kuala Lumpur, Malaysia",
+   "n": 990,
+   "pct": 10.4
+  },
+  {
+   "day": "2026-12-05",
+   "i": 6,
+   "hint": "the iron-ore city near the Hampi ruins, a famous World Heritage Site",
+   "place": "Ballari, Karnataka",
+   "n": 983,
+   "pct": 7.5
+  },
+  {
+   "day": "2026-12-06",
+   "i": 0,
+   "hint": "a city in the home country of the Western Wall",
+   "place": "Ramat Gan, Israel",
+   "n": 1056,
+   "pct": 10.5
+  },
+  {
+   "day": "2026-12-06",
+   "i": 1,
+   "hint": "a town near the Hortobágy puszta, land of horse-riding csikós cowboys",
+   "place": "Hajdúböszörmény, Hungary",
+   "n": 1067,
+   "pct": 43.4
+  },
+  {
+   "day": "2026-12-06",
+   "i": 2,
+   "hint": "where the Lumière brothers invented cinema",
+   "place": "Lyon, France",
+   "n": 1064,
+   "pct": 73.8
+  },
+  {
+   "day": "2026-12-06",
+   "i": 4,
+   "hint": "home of Brâncuși's Endless Column",
+   "place": "Târgu Jiu, Romania",
+   "n": 1068,
+   "pct": 34.7
+  },
+  {
+   "day": "2026-12-06",
+   "i": 5,
+   "hint": "the northern mill town where Quality Street was invented",
+   "place": "Halifax, West Yorkshire, England",
+   "n": 1069,
+   "pct": 47.8
+  },
+  {
+   "day": "2026-12-07",
+   "i": 0,
+   "hint": "the western Bohemian city where the world's first golden lager was brewed",
+   "place": "Plzeň, Czechia",
+   "n": 1550,
+   "pct": 51.4
+  },
+  {
+   "day": "2026-12-07",
+   "i": 1,
+   "hint": "the Yellowstone gateway town founded by a famous Wild West showman",
+   "place": "Cody, Wyoming",
+   "n": 1553,
+   "pct": 36.3
+  },
+  {
+   "day": "2026-12-07",
+   "i": 3,
+   "hint": "home of the Weizmann Institute of Science",
+   "place": "Rehovot, Israel",
+   "n": 1550,
+   "pct": 7.5
+  },
+  {
+   "day": "2026-12-07",
+   "i": 4,
+   "hint": "the city with Baldwin Street, the world's steepest",
+   "place": "Dunedin",
+   "n": 1546,
+   "pct": 4.9
+  },
+  {
+   "day": "2026-12-07",
+   "i": 6,
+   "hint": "a northern district of the city of the Grand Palace and Khao San Road",
+   "place": "Bang Sue, Bangkok, Thailand",
+   "n": 1551,
+   "pct": 18.9
+  },
+  {
+   "day": "2026-12-08",
+   "i": 0,
+   "hint": "the capital whose Maidan Square saw the Orange Revolution",
+   "place": "Kyiv, Ukraine",
+   "n": 1559,
+   "pct": 11.2
+  },
+  {
+   "day": "2026-12-08",
+   "i": 1,
+   "hint": "a town in the far south of the land of the Taj Mahal",
+   "place": "Kovilpatti, Tamil Nadu",
+   "n": 1571,
+   "pct": 19.1
+  },
+  {
+   "day": "2026-12-08",
+   "i": 2,
+   "hint": "the Aegean port once known as Salonica",
+   "place": "Thessaloniki, Greece",
+   "n": 1563,
+   "pct": 40.8
+  },
+  {
+   "day": "2026-12-08",
+   "i": 4,
+   "hint": "a village near the university where Newton and Darwin studied",
+   "place": "Great Abington, Cambridgeshire, England",
+   "n": 1563,
+   "pct": 63.1
+  },
+  {
+   "day": "2026-12-08",
+   "i": 6,
+   "hint": "a western district of the city with the Bund and Pudong skyline",
+   "place": "Qingpu, Shanghai",
+   "n": 1572,
+   "pct": 10.8
+  },
+  {
+   "day": "2026-12-09",
+   "i": 0,
+   "hint": "a planned city built in the 1930s, a generation before Brasilia",
+   "place": "Goiânia, Brazil",
+   "n": 1593,
+   "pct": 23.2
+  },
+  {
+   "day": "2026-12-09",
+   "i": 1,
+   "hint": "a village in the state of the Khajuraho temples",
+   "place": "Bhidawad, Badnagar, Madhya Pradesh",
+   "n": 1610,
+   "pct": 25.5
+  },
+  {
+   "day": "2026-12-09",
+   "i": 3,
+   "hint": "where mapmaker Mercator spent his final decades",
+   "place": "Duisburg, Germany",
+   "n": 1599,
+   "pct": 20.8
+  },
+  {
+   "day": "2026-12-09",
+   "i": 4,
+   "hint": "the city of takoyaki and the Glico running man",
+   "place": "Osaka, Japan",
+   "n": 1608,
+   "pct": 66.7
+  },
+  {
+   "day": "2026-12-09",
+   "i": 5,
+   "hint": "the birthplace of Revolution firebrand Danton",
+   "place": "Arcis-sur-Aube, France",
+   "n": 1605,
+   "pct": 18.6
+  },
+  {
+   "day": "2026-12-10",
+   "i": 0,
+   "hint": "the reputed burial place of King Arthur",
+   "place": "Glastonbury, Somerset, England",
+   "n": 1672,
+   "pct": 81.6
+  },
+  {
+   "day": "2026-12-10",
+   "i": 1,
+   "hint": "the capital with the Lincoln Memorial and the White House",
+   "place": "Washington, D.C.",
+   "n": 1672,
+   "pct": 67.9
+  },
+  {
+   "day": "2026-12-10",
+   "i": 3,
+   "hint": "the puppet-festival town where Rimbaud was born",
+   "place": "Charleville-Mézières",
+   "n": 1673,
+   "pct": 34.0
+  },
+  {
+   "day": "2026-12-10",
+   "i": 4,
+   "hint": "an eastern suburb of the Parthenon's city",
+   "place": "Pallini, Attica, Greece",
+   "n": 1669,
+   "pct": 50.1
+  },
+  {
+   "day": "2026-12-10",
+   "i": 6,
+   "hint": "a town near the famous Pushkar camel fair",
+   "place": "Kekri, Ajmer, India",
+   "n": 1675,
+   "pct": 19.0
+  },
+  {
+   "day": "2026-12-11",
+   "i": 0,
+   "hint": "a litchi-growing city in the land where the Buddha found enlightenment",
+   "place": "Muzaffarpur, Bihar",
+   "n": 1445,
+   "pct": 27.1
+  },
+  {
+   "day": "2026-12-11",
+   "i": 1,
+   "hint": "a suburb of NASA's Mission Control city",
+   "place": "Sugar Land, Texas",
+   "n": 1451,
+   "pct": 23.6
+  },
+  {
+   "day": "2026-12-11",
+   "i": 3,
+   "hint": "a château town in the old duchy of the Bourbon kings",
+   "place": "Lapalisse, Allier",
+   "n": 1454,
+   "pct": 55.0
+  },
+  {
+   "day": "2026-12-11",
+   "i": 4,
+   "hint": "a western Bohemian village in Pilsner-beer country",
+   "place": "Vildštejn, Czechia",
+   "n": 1453,
+   "pct": 67.4
+  },
+  {
+   "day": "2026-12-11",
+   "i": 5,
+   "hint": "the capital where Evita spoke from the Casa Rosada balcony",
+   "place": "Retiro, Buenos Aires",
+   "n": 1457,
+   "pct": 10.2
+  },
+  {
+   "day": "2026-12-12",
+   "i": 0,
+   "hint": "home of Shenzhen's tech giants and Cantonese dim sum",
+   "place": "Guangdong",
+   "n": 932,
+   "pct": 17.2
+  },
+  {
+   "day": "2026-12-12",
+   "i": 1,
+   "hint": "a city that shares its name with a town in Lanarkshire",
+   "place": "Airdrie, Alberta",
+   "n": 930,
+   "pct": 1.4
+  },
+  {
+   "day": "2026-12-12",
+   "i": 3,
+   "hint": "a coastal fortress town in the land of IKEA, ABBA and Volvo",
+   "place": "Varberg, Sweden",
+   "n": 926,
+   "pct": 58.5
+  },
+  {
+   "day": "2026-12-12",
+   "i": 4,
+   "hint": "a riverside capital whose Teatro Colon opera house is among the world's finest",
+   "place": "Buenos Aires, Argentina",
+   "n": 927,
+   "pct": 7.1
+  },
+  {
+   "day": "2026-12-12",
+   "i": 6,
+   "hint": "the city where the Supertech Twin Towers were demolished",
+   "place": "Noida, India",
+   "n": 926,
+   "pct": 2.7
+  },
+  {
+   "day": "2026-12-13",
+   "i": 0,
+   "hint": "an Art Deco planned city in the land of Christ the Redeemer",
+   "place": "Goiânia, Brazil",
+   "n": 940,
+   "pct": 17.2
+  },
+  {
+   "day": "2026-12-13",
+   "i": 1,
+   "hint": "home of Apple's and Google's headquarters",
+   "place": "Santa Clara County, California",
+   "n": 947,
+   "pct": 54.5
+  },
+  {
+   "day": "2026-12-13",
+   "i": 3,
+   "hint": "the city of the 1984 Union Carbide gas disaster",
+   "place": "Bhopal, Madhya Pradesh",
+   "n": 943,
+   "pct": 9.9
+  },
+  {
+   "day": "2026-12-13",
+   "i": 4,
+   "hint": "a Transylvanian village in the land of Count Dracula",
+   "place": "Mintiu Gherlii, Cluj County, Romania",
+   "n": 939,
+   "pct": 68.1
+  },
+  {
+   "day": "2026-12-13",
+   "i": 6,
+   "hint": "home of Koh Samet island and famed fish sauce",
+   "place": "Rayong, Thailand",
+   "n": 942,
+   "pct": 18.3
+  },
+  {
+   "day": "2026-12-14",
+   "i": 0,
+   "hint": "the wine-country city of the Pechanga Resort Casino",
+   "place": "Temecula, California",
+   "n": 1269,
+   "pct": 15.6
+  },
+  {
+   "day": "2026-12-14",
+   "i": 2,
+   "hint": "home of a famed Second World War Spitfire fighter airfield",
+   "place": "Hornchurch, Essex",
+   "n": 1272,
+   "pct": 45.8
+  },
+  {
+   "day": "2026-12-14",
+   "i": 3,
+   "hint": "a Ganges leather-trade city upriver from holy Varanasi",
+   "place": "Maharajpur, Kanpur, Uttar Pradesh",
+   "n": 1275,
+   "pct": 29.6
+  },
+  {
+   "day": "2026-12-14",
+   "i": 4,
+   "hint": "the mangrove city at the tip of the Mekong Delta",
+   "place": "Cà Mau, Vietnam",
+   "n": 1277,
+   "pct": 9.0
+  },
+  {
+   "day": "2026-12-14",
+   "i": 6,
+   "hint": "a port city north of ABBA's home city",
+   "place": "Gävle",
+   "n": 1276,
+   "pct": 55.5
+  },
+  {
+   "day": "2026-12-15",
+   "i": 0,
+   "hint": "the city of Sherlock Holmes's Baker Street",
+   "place": "London, England",
+   "n": 1259,
+   "pct": 82.6
+  },
+  {
+   "day": "2026-12-15",
+   "i": 1,
+   "hint": "birthplace of footballer Carlos Valderrama, famed for his golden afro",
+   "place": "Santa Marta, Colombia",
+   "n": 1262,
+   "pct": 5.7
+  },
+  {
+   "day": "2026-12-15",
+   "i": 2,
+   "hint": "an industrial city on the Hindon river, east of the capital region",
+   "place": "Ghaziabad, Uttar Pradesh",
+   "n": 1251,
+   "pct": 15.3
+  },
+  {
+   "day": "2026-12-15",
+   "i": 4,
+   "hint": "the snowy city of the Palandöken ski resort",
+   "place": "Erzurum, Turkey",
+   "n": 1261,
+   "pct": 3.8
+  },
+  {
+   "day": "2026-12-15",
+   "i": 5,
+   "hint": "where The Star-Spangled Banner was written",
+   "place": "Baltimore, Maryland",
+   "n": 1268,
+   "pct": 43.8
+  },
+  {
+   "day": "2026-12-16",
+   "i": 0,
+   "hint": "the kingdom at the source of the Nile",
+   "place": "Busoga, Uganda",
+   "n": 1145,
+   "pct": 33.5
+  },
+  {
+   "day": "2026-12-16",
+   "i": 1,
+   "hint": "a central city on the island once called Formosa",
+   "place": "Taichung, Taiwan",
+   "n": 1145,
+   "pct": 12.9
+  },
+  {
+   "day": "2026-12-16",
+   "i": 2,
+   "hint": "a rice-milling town near the Mahanadi river's source",
+   "place": "Dhamtari, Chhattisgarh",
+   "n": 1158,
+   "pct": 25.4
+  },
+  {
+   "day": "2026-12-16",
+   "i": 4,
+   "hint": "the setting of the film Crazy Rich Asians",
+   "place": "Singapore",
+   "n": 1156,
+   "pct": 22.8
+  },
+  {
+   "day": "2026-12-16",
+   "i": 6,
+   "hint": "a village in the wild-pony forest William the Conqueror created",
+   "place": "Bransgore, Hampshire, England",
+   "n": 1154,
+   "pct": 50.0
+  },
+  {
+   "day": "2026-12-17",
+   "i": 0,
+   "hint": "home of the airline Cathay Pacific",
+   "place": "Hong Kong",
+   "n": 1337,
+   "pct": 6.0
+  },
+  {
+   "day": "2026-12-17",
+   "i": 2,
+   "hint": "a Costa Blanca city with a famed palm forest and a medieval mystery play",
+   "place": "Elche, Spain",
+   "n": 1335,
+   "pct": 24.0
+  },
+  {
+   "day": "2026-12-17",
+   "i": 3,
+   "hint": "the shoemaking town of Church's brogues and Dr. Martens boots",
+   "place": "Northampton, England",
+   "n": 1332,
+   "pct": 50.2
+  },
+  {
+   "day": "2026-12-17",
+   "i": 4,
+   "hint": "a town on Aquidneck Island, home to the Newport mansions",
+   "place": "Middletown, Rhode Island",
+   "n": 1338,
+   "pct": 17.9
+  },
+  {
+   "day": "2026-12-17",
+   "i": 6,
+   "hint": "the region that raised baseball star Shohei Ohtani",
+   "place": "Morioka, Iwate, Japan",
+   "n": 1340,
+   "pct": 43.9
+  },
+  {
+   "day": "2026-12-18",
+   "i": 0,
+   "hint": "the city whose twin-spired cathedral survived WWII bombing",
+   "place": "Cologne, North Rhine-Westphalia",
+   "n": 1007,
+   "pct": 50.0
+  },
+  {
+   "day": "2026-12-18",
+   "i": 1,
+   "hint": "a tiny county in the state of horse-racing's Derby",
+   "place": "Robertson County, Kentucky",
+   "n": 1018,
+   "pct": 23.6
+  },
+  {
+   "day": "2026-12-18",
+   "i": 2,
+   "hint": "a small town on the road to the Bay of Islands",
+   "place": "Kawakawa, Northland",
+   "n": 1020,
+   "pct": 2.4
+  },
+  {
+   "day": "2026-12-18",
+   "i": 4,
+   "hint": "the county of Jodrell Bank's giant radio telescope",
+   "place": "Cheshire",
+   "n": 1016,
+   "pct": 23.5
+  },
+  {
+   "day": "2026-12-18",
+   "i": 6,
+   "hint": "a town in the east of the Bridge on the River Kwai country",
+   "place": "Kabin Buri, Prachinburi, Thailand",
+   "n": 1019,
+   "pct": 17.1
+  },
+  {
+   "day": "2026-12-19",
+   "i": 0,
+   "hint": "home of the museum of Ötzi the Iceman",
+   "place": "Bolzano, Italy",
+   "n": 779,
+   "pct": 21.2
+  },
+  {
+   "day": "2026-12-19",
+   "i": 1,
+   "hint": "a department of cowboys and oil wells on the Orinoco plains",
+   "place": "Arauca, Colombia",
+   "n": 778,
+   "pct": 3.0
+  },
+  {
+   "day": "2026-12-19",
+   "i": 3,
+   "hint": "setting of the sitcom Mork & Mindy",
+   "place": "Boulder, Colorado",
+   "n": 784,
+   "pct": 12.8
+  },
+  {
+   "day": "2026-12-19",
+   "i": 4,
+   "hint": "home of Big Ben and the Abbey Road zebra crossing",
+   "place": "London, England",
+   "n": 784,
+   "pct": 80.1
+  },
+  {
+   "day": "2026-12-19",
+   "i": 6,
+   "hint": "a car-free old town in Barack Obama's father's homeland",
+   "place": "Lamu, Kenya",
+   "n": 777,
+   "pct": 11.6
+  },
+  {
+   "day": "2026-12-20",
+   "i": 0,
+   "hint": "host of a Formula One season finale at Yas Marina",
+   "place": "Abu Dhabi, United Arab Emirates",
+   "n": 753,
+   "pct": 27.1
+  },
+  {
+   "day": "2026-12-20",
+   "i": 1,
+   "hint": "the city nearest the giant Toba supervolcano lake",
+   "place": "Medan, Indonesia",
+   "n": 756,
+   "pct": 1.9
+  },
+  {
+   "day": "2026-12-20",
+   "i": 3,
+   "hint": "a western city in Rubik's Cube and goulash country",
+   "place": "Szombathely, Hungary",
+   "n": 757,
+   "pct": 38.6
+  },
+  {
+   "day": "2026-12-20",
+   "i": 4,
+   "hint": "the home of the Merlion statue and Marina Bay Sands",
+   "place": "Singapore",
+   "n": 759,
+   "pct": 17.1
+  },
+  {
+   "day": "2026-12-20",
+   "i": 6,
+   "hint": "the port city facing the smoking Sakurajima volcano",
+   "place": "Kagoshima, Japan",
+   "n": 761,
+   "pct": 10.9
+  },
+  {
+   "day": "2026-12-21",
+   "i": 0,
+   "hint": "where Chiune Sugihara wrote visas that saved thousands of Jewish refugees",
+   "place": "Kaunas, Lithuania",
+   "n": 412,
+   "pct": 11.2
+  },
+  {
+   "day": "2026-12-21",
+   "i": 1,
+   "hint": "the castle city near Mount Aso's giant volcano crater",
+   "place": "Kumamoto, Japan",
+   "n": 411,
+   "pct": 3.6
+  },
+  {
+   "day": "2026-12-21",
+   "i": 2,
+   "hint": "a Victorian seaside resort in the land of the red dragon",
+   "place": "Aberystwyth, Ceredigion",
+   "n": 417,
+   "pct": 28.5
+  },
+  {
+   "day": "2026-12-21",
+   "i": 4,
+   "hint": "host of the 1972 Olympics and Oktoberfest",
+   "place": "Munich, Germany",
+   "n": 415,
+   "pct": 72.0
+  },
+  {
+   "day": "2026-12-21",
+   "i": 6,
+   "hint": "a small city south of Prince's hometown",
+   "place": "Albert Lea, Minnesota",
+   "n": 416,
+   "pct": 6.0
+  }
+ ]
+}
