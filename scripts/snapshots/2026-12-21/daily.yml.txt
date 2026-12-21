@@ -1,0 +1,203 @@
+name: Daily headlines + deploy
+
+# Each edition is a US Eastern day and goes live at midnight Eastern (the page won't show a paper dated in the future).
+# GitHub's scheduler often runs late (sometimes by 5+ hours) or drops runs, so the build no longer waits for the evening:
+# whenever ANY attempt fires, it builds tomorrow's paper if that doesn't exist yet (or today's, if somehow missing).
+# Attempts are spread across the whole day; once the paper exists the rest just skip, and only a build spends Claude credit.
+on:
+  schedule:
+    - cron: "17 11 * * *"    # ~6-7 am Eastern
+    - cron: "47 13 * * *"    # ~9 am Eastern
+    - cron: "23 16 * * *"    # ~noon Eastern
+    - cron: "41 19 * * *"    # ~3 pm Eastern
+    - cron: "11 22 * * *"    # ~6 pm Eastern
+    - cron: "41 0 * * *"     # 8:41 pm EDT / 7:41 pm EST
+    - cron: "53 1 * * *"     # retry
+    - cron: "7 3 * * *"      # retry
+    - cron: "37 4 * * *"     # last chance before midnight Eastern (may print a bank-only paper if the editor fails)
+    - cron: "29 5 * * *"     # catch-up after midnight
+  workflow_dispatch:          # "Run workflow" button for a manual refresh
+    inputs:
+      date:
+        description: "Edition date to build, e.g. 2026-10-31 (leave empty for the next paper by the clock)"
+        type: string
+        default: ""
+      force:
+        description: "Rebuild even if the paper already exists (spends Claude credit)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]          # redeploy when you change the game
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Is the next paper already printed?
+        id: check
+        if: github.event_name != 'push'
+        run: |
+          day="${{ inputs.date }}"
+          [ -n "$day" ] || day=$(python3 -c "
+          import datetime as dt, os
+          from zoneinfo import ZoneInfo
+          d = dt.datetime.now(dt.timezone.utc).astimezone(ZoneInfo('America/New_York')).date()
+          print(d.isoformat() if not os.path.exists('data/%s.json' % d.isoformat()) else (d + dt.timedelta(days=1)).isoformat())")
+          echo "$day" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "::error::bad edition date: $day"; exit 1; }
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.force }}" != "true" ]; then
+            if [ -f "data/$day.json" ]; then
+              echo "Paper for $day already exists; nothing to build."
+              echo "build=false" >> "$GITHUB_OUTPUT"
+              # ...but is it on the live site? A failed Pages deploy leaves the paper on main and the site without it.
+              code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 "https://farfetchedgame.com/data/$day.json?x=$RANDOM" || true)
+              if [ "$code" != "200" ]; then
+                echo "The live site has no $day paper (HTTP $code): redeploying it."
+                echo "redeploy=true" >> "$GITHUB_OUTPUT"
+              fi
+              exit 0
+            fi
+          fi
+          if [ "$HAS_KEY" != "true" ]; then
+            echo "::error::ANTHROPIC_API_KEY secret is not set, so no paper can be built."; exit 1
+          fi
+          echo "Building the paper for $day."
+          echo "build=true" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.build == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Cache word vectors
+        if: steps.check.outputs.build == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/glove
+          key: glove-wiki-gigaword-50
+
+      - name: Download word vectors
+        if: steps.check.outputs.build == 'true'
+        run: |
+          mkdir -p ~/glove
+          [ -f ~/glove/g50.gz ] || curl -sSL -o ~/glove/g50.gz \
+            https://github.com/RaRe-Technologies/gensim-data/releases/download/glove-wiki-gigaword-50/glove-wiki-gigaword-50.gz
+
+      # A build that crashes late used to throw away every Claude answer and pay for them again on the next attempt.
+      # Answers and fetched feeds are now saved per edition day (even when the build fails) and reused by the retry.
+      - name: Restore saved answers from earlier attempts
+        if: steps.check.outputs.build == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: .ffcache
+          key: ffcache-${{ steps.check.outputs.day }}-${{ github.run_id }}
+          restore-keys: ffcache-${{ steps.check.outputs.day }}-
+
+      - name: Build the headlines
+        if: steps.check.outputs.build == 'true'
+        env:
+          FF_CACHE_DIR: ${{ github.workspace }}/.ffcache
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # only the last two attempts of the night may print a paper from the bank alone when the editor fails
+          FF_ALLOW_BANK_ONLY: ${{ (github.event.schedule == '37 4 * * *' || github.event.schedule == '29 5 * * *') && '1' || '0' }}
+        run: GLOVE=~/glove/g50.gz python scripts/make_daily.py --date "${{ steps.check.outputs.day }}"
+
+      - name: Save answers for a retry
+        if: always() && steps.check.outputs.build == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .ffcache
+          key: ffcache-${{ steps.check.outputs.day }}-${{ github.run_id }}
+
+      - name: Check the paper is complete
+        if: steps.check.outputs.build == 'true'
+        run: |
+          python3 - "${{ steps.check.outputs.day }}" <<'EOF'
+          import json, sys
+          day = sys.argv[1]
+          d = json.load(open(f"data/{day}.json"))
+          call = d.get("call", [])
+          real = [x for x in call if x.get("real")]
+          mapped = [x for x in real if isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lng"), (int, float))]
+          print(f"{day}: {len(real)} true + {len(call) - len(real)} fake in the Daily Dig, {len(mapped)} pinnable; {len(d.get('blank', []))} Fill the Blank")
+          if d.get("date") != day or len(call) < 7 or len(mapped) < 5:
+              sys.exit("::error::The new paper is incomplete; not publishing it.")
+          EOF
+
+      - name: Commit new data
+        if: steps.check.outputs.build == 'true'
+        run: |
+          git config user.name "far-fetched-bot"
+          git config user.email "far-fetched-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Daily headlines ${{ steps.check.outputs.day }}"
+          git pull --rebase origin main
+          git push
+
+      # Publish the newest main, not the commit this run started from: a deploy queued behind a nightly build
+      # would otherwise put the previous paper back up.
+      - name: Use the newest main
+        if: github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true'
+        run: |
+          git fetch --depth=1 origin main
+          git reset --hard FETCH_HEAD
+          git log -1 --format='Deploying %h %s'
+
+      - uses: actions/configure-pages@v5
+        if: github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true'
+        with:
+          path: .
+      # GitHub Pages sometimes answers "Deployment failed, try again later" (or can't see the artifact yet): try up to three times.
+      - id: deploy
+        if: github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait, then retry the deploy
+        if: (github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true') && steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: (github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true') && steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait, then retry the deploy again
+        if: (github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true') && steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 90
+      - id: deploy3
+        if: (github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true') && steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Fail loudly if no attempt deployed
+        if: (github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true') && steps.deploy.outcome == 'failure' && steps.deploy2.outcome != 'success' && steps.deploy3.outcome != 'success'
+        run: |
+          echo "::error::GitHub Pages refused all three deploy attempts; the site is behind main."
+          exit 1
+      # Check the live site really serves the newest paper before calling the job a success.
+      - name: Verify the live site
+        if: github.event_name == 'push' || steps.check.outputs.build == 'true' || steps.check.outputs.redeploy == 'true'
+        run: |
+          f=$(ls data/20*.json | sort | tail -1)
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 "https://farfetchedgame.com/$f?x=$RANDOM" || true)
+            [ "$code" = "200" ] && { echo "Live: $f is served."; exit 0; }
+            echo "Waiting for $f on the live site (HTTP $code)..."; sleep 20
+          done
+          echo "::error::$f is not on the live site after the deploy."; exit 1
