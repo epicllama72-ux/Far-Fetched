@@ -126,6 +126,19 @@ jobs:
           path: .ffcache
           key: ffcache-${{ steps.check.outputs.day }}-${{ github.run_id }}
 
+      # A build that fails has still spent Claude credit. Its amount is written to data/spend.json; commit just that file,
+      # so the monthly budget guard counts it.
+      - name: Record what a failed build spent
+        if: failure() && steps.check.outputs.build == 'true'
+        run: |
+          git config user.name "far-fetched-bot"
+          git config user.email "far-fetched-bot@users.noreply.github.com"
+          git add data/spend.json || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Record spend of a failed build (${{ steps.check.outputs.day }})"
+          git stash -u || true
+          git pull --rebase origin main && git push || echo "::warning::could not record the failed build's spend"
+
       - name: Check the paper is complete
         if: steps.check.outputs.build == 'true'
         run: |

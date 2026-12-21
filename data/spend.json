@@ -1,0 +1,8 @@
+{
+ "month": "2026-12",
+ "seed": 37.61,
+ "seed_note": "Estimated spend on nightly builds from 1 to 21 December 2026, added up from the build logs before the ledger existed. Manual and failed runs are not included.",
+ "runs": [],
+ "spent": 37.61,
+ "budget": 100.0
+}

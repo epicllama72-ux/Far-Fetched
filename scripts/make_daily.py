@@ -20,7 +20,7 @@ Env:
   FF_MODEL            Claude model for picking/writing/fact-checking (default claude-sonnet-5-5)
   FF_SCREEN_MODEL     cheap model that scores every candidate (default claude-haiku-5-5)
 """
-import argparse, base64, concurrent.futures, datetime as dt, email.utils, glob, gzip, hashlib, html, json, math, os, random, re, sys, time
+import argparse, atexit, base64, concurrent.futures, datetime as dt, email.utils, glob, gzip, hashlib, html, json, math, os, random, re, sys, time
 import urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 
@@ -143,7 +143,7 @@ MAX_AGE_DAYS = 365      # the Daily Dig may use any odd story from the past year
 POL_MAX_AGE_DAYS = 45
 N_POL_REAL, N_POL_FAKE = 5, 2   # Politics: 5 true + exactly 2 fakes
 N_CALL_REAL, N_CALL_FAKE, N_BLANK = 5, 2, 5   # Daily Dig: 5 true + exactly 2 fakes
-SCREEN_TOP = 50
+SCREEN_TOP = 80       # candidates read in full and shown to the editor (was 50)
 SCREEN_PER_COUNTRY = 7  # at most this many shortlisted stories from one country
 # how many screened candidates get their article fetched and go to the editor
 BANK_DAYS, BANK_KEEP, BANK_MAX = 30, 365, 1500   # fakes and politics take banked items up to 30 days old; banked real stories never expire from the Daily Dig (see DAILY_BANK_DAYS)
@@ -438,7 +438,7 @@ def verify_hints(stories, model_cheap, model_write, rounds=2):
         print(f"  WARNING: {len(failing)} hints still fit more than one place after rewriting: {[w['hint'] for w in failing]}", file=sys.stderr)
 
 
-def ask_claude(cands, model, prompt=None, avoid=None):
+def ask_claude(cands, model, prompt=None, avoid=None, strong=None):
     payload = []
     for i, c in enumerate(cands):
         p = {"id": i, "title": c["title"], "summary": c["summary"], "source": c["source"], "published": c["published"]}
@@ -449,10 +449,16 @@ def ask_claude(cands, model, prompt=None, avoid=None):
     if avoid:
         extra = ("\n\nALREADY USED in earlier games. Never pick any of these stories again, even if a candidate tells it "
                  "with different words or comes from a different outlet:\n" + "\n".join("- " + a for a in avoid) + "\n")
-    return call_claude(styled(prompt or (TASTE + "\n\n" + FAKE_GUIDE + "\n\n" + PROMPT), "Candidates:") + json.dumps(payload, ensure_ascii=False) + extra, model, max_tokens=32000, keys=["real", "fake"])
+    content = styled(prompt or (TASTE + "\n\n" + FAKE_GUIDE + "\n\n" + PROMPT), "Candidates:") + json.dumps(payload, ensure_ascii=False) + extra
+    if strong and strong != model:
+        res = call_claude(content, strong, max_tokens=32000, fatal=False, keys=["real", "fake"], effort="medium")
+        if res and res.get("real"):
+            return res
+        print(f"  the {strong} editor gave no usable answer; asking {model}", file=sys.stderr)
+    return call_claude(content, model, max_tokens=32000, keys=["real", "fake"])
 
 
-PRICES = {"haiku": (0.10, 0.50), "sonnet": (2.0, 10.0), "opus": (5.0, 25.0)}   # USD per million tokens (in, out)
+PRICES = {"haiku": (0.10, 0.50), "sonnet": (2.0, 10.0), "opus-5-5": (4.0, 20.0), "opus": (5.0, 25.0)}   # USD per million tokens (in, out)
 SPENT = [0.0]
 
 
@@ -463,7 +469,117 @@ def note_cost(model, usage):
         pin, pout = 0.50, 2.50
     c = usage.get("input_tokens", 0) / 1e6 * pin + usage.get("output_tokens", 0) / 1e6 * pout
     SPENT[0] += c
+    if c >= 0.005:
+        print(f"  [${c:.2f}] {tier}: {usage.get('input_tokens', 0) / 1000:.0f}k in, {usage.get('output_tokens', 0) / 1000:.0f}k out", file=sys.stderr)
     return c
+
+
+# ---------------------------------------------------------------- the budget guard
+# The owner has a fixed amount to spend each calendar month and must never go over it. data/spend.json is the ledger: every run adds what
+# it spent (also a run that fails). Three lines of defence, loosest first:
+#   1. each night has a cap (NIGHT_CAP, less when the month is running short): past it, the OPTIONAL steps are skipped;
+#   2. when the month runs short the editor goes back to the cheaper model (see editor_model);
+#   3. at HARD_STOP dollars below the monthly budget every call is refused, and the paper is printed from the bank.
+# The amounts are estimates from token counts, so the real guarantee is the monthly spend limit set in the Anthropic Console.
+MONTH_BUDGET = float(os.environ.get("FF_MONTH_BUDGET", "100"))
+BUDGET_MARGIN = float(os.environ.get("FF_BUDGET_MARGIN", "7"))      # kept back for manual rebuilds, restocking runs and estimate error
+HARD_STOP = float(os.environ.get("FF_HARD_STOP", "3"))              # no call at all once the month is within this of the budget
+NIGHT_CAP = float(os.environ.get("FF_NIGHT_CAP", "3.00"))
+SPEND_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "spend.json")
+_BUDGET = {}
+_OPTIONAL = [None]        # name of the optional step now running, if any
+
+
+def _pending_path():
+    d = os.environ.get("FF_CACHE_DIR")
+    return os.path.join(d, "spend-pending.json") if d else None
+
+
+def budget():
+    """This month's ledger, loaded once: what was spent before this run, and tonight's cap."""
+    if _BUDGET:
+        return _BUDGET
+    now = dt.datetime.now(dt.timezone.utc)
+    month = now.strftime("%Y-%m")
+    try:
+        led = json.load(open(SPEND_PATH, encoding="utf8"))
+    except Exception:
+        led = {}
+    if led.get("month") != month:
+        led = {"month": month, "seed": 0.0, "runs": []}
+    led.setdefault("runs", [])
+    try:                                          # what earlier failed attempts for this edition spent (their ledger was never committed)
+        pend = json.load(open(_pending_path(), encoding="utf8"))
+        have = {r.get("id") for r in led["runs"]}
+        led["runs"] += [r for r in pend.get("runs", []) if r.get("id") not in have and str(r.get("at", "")).startswith(month)]
+    except Exception:
+        pass
+    before = float(led.get("seed") or 0) + sum(float(r.get("cost") or 0) for r in led["runs"])
+    nxt = (now.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
+    days_left = max(1, (nxt.date() - now.date()).days)
+    per_night = (MONTH_BUDGET - BUDGET_MARGIN - before) / days_left
+    _BUDGET.update(ledger=led, before=before, days_left=days_left, per_night=per_night, cap=max(0.0, min(NIGHT_CAP, per_night)),
+                   id=os.environ.get("GITHUB_RUN_ID") or now.strftime("%Y%m%dT%H%M%S"), at=now.isoformat(timespec="seconds"))
+    print(f"  budget: about ${before:.2f} of ${MONTH_BUDGET:.0f} spent this month, {days_left} days left; tonight's cap ${_BUDGET['cap']:.2f}", file=sys.stderr)
+    return _BUDGET
+
+
+def month_exhausted():
+    b = budget()
+    return b["before"] + SPENT[0] >= MONTH_BUDGET - HARD_STOP
+
+
+def over_night_cap():
+    return SPENT[0] >= budget()["cap"]
+
+
+class optional_step:
+    """Calls made inside `with optional_step("name"):` are skipped once tonight's cap is reached. The paper never depends on them."""
+    def __init__(self, name):
+        self.name = name
+    def __enter__(self):
+        _OPTIONAL[0] = self.name
+    def __exit__(self, *a):
+        _OPTIONAL[0] = None
+
+
+def editor_model(model):
+    """The stronger model for the two calls that shape the paper most (picking the stories, the final edit), unless the month is running short."""
+    strong = os.environ.get("FF_EDITOR_MODEL", "claude-opus-5-5")
+    if not strong or strong == model:
+        return model
+    b = budget()
+    if b["per_night"] < 2.40:
+        print(f"  budget is tight (${b['per_night']:.2f} a night left): the editor uses {model} tonight", file=sys.stderr)
+        return model
+    return strong
+
+
+def save_spend(what=None):
+    """Write this run into the ledger (and into the retry cache, in case the run fails and its ledger is never committed)."""
+    if not _BUDGET or SPENT[0] <= 0:
+        return
+    b = _BUDGET
+    run = {"id": b["id"], "at": b["at"], "cost": round(SPENT[0], 3), "what": what or b.get("what") or os.path.basename(sys.argv[0])}
+    led = b["ledger"]
+    led["runs"] = [r for r in led["runs"] if r.get("id") != run["id"]] + [run]
+    led["spent"] = round(float(led.get("seed") or 0) + sum(float(r.get("cost") or 0) for r in led["runs"]), 2)
+    led["budget"] = MONTH_BUDGET
+    try:
+        with open(SPEND_PATH, "w", encoding="utf8") as f:
+            json.dump(led, f, indent=1)
+    except OSError:
+        pass
+    pp = _pending_path()
+    if pp:
+        try:
+            os.makedirs(os.path.dirname(pp), exist_ok=True)
+            json.dump({"runs": led["runs"][-12:]}, open(pp, "w", encoding="utf8"))
+        except OSError:
+            pass
+
+
+atexit.register(save_spend)
 
 
 CACHE_DIR = os.environ.get("FF_CACHE_DIR")      # set by the workflow; the folder is saved between runs even when a run fails
@@ -503,6 +619,13 @@ def call_claude(content, model, max_tokens=12000, fatal=True, keys=None, effort=
     if hit is not None:
         print("  (reusing a saved Claude answer from an earlier run)", file=sys.stderr)
         return hit
+    stop = ("the monthly budget is used up" if month_exhausted() else
+            f"tonight's budget is used up; skipping the optional step '{_OPTIONAL[0]}'" if _OPTIONAL[0] and over_night_cap() else None)
+    if stop:
+        print(f"  no Claude call: {stop}", file=sys.stderr)
+        if fatal:
+            sys.exit(f"Claude call not made: {stop}")
+        return None
     out = _call_claude_live(content, model, max_tokens, fatal, keys, effort)
     _cache_put(path, out)
     return out
@@ -540,6 +663,10 @@ def _call_claude_live(content, model, max_tokens=12000, fatal=True, keys=None, e
             with urllib.request.urlopen(req, timeout=max(180, 90 + body['max_tokens'] // 40)) as r:
                 res = json.loads(r.read())
             note_cost(model, res.get("usage") or {})
+            if res.get("stop_reason") == "refusal":
+                last = "the model declined the request"
+                print(f"  Claude declined this request ({(res.get('stop_details') or {}).get('category')})", file=sys.stderr)
+                break
             if res.get("stop_reason") == "max_tokens":
                 print("  Claude hit the output limit; the answer is cut short", file=sys.stderr)
                 if body["max_tokens"] < 32000:             # repeating the same request would cut off at the same place: allow a longer answer
@@ -1029,7 +1156,11 @@ def final_desk(reals, fakes, model, texts, can_reject=True):
     items = [{"id": i, "kind": "real", "h": r.get("h", ""), "hint": r.get("hint", ""), "place": r.get("place", ""),
               "source": (texts.get(r.get("src")) or r.get("_text") or "")[:1500]} for i, r in enumerate(reals)]
     items += [{"id": len(reals) + j, "kind": "fake", "h": f.get("h", "")} for j, f in enumerate(fakes)]
-    res = call_claude(styled(TASTE + "\n\n" + DESK_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False, keys=["items"])
+    res = call_claude(styled(TASTE + "\n\n" + DESK_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False, keys=["items"], effort="medium" if "opus" in model else None)
+    usual = os.environ.get("FF_MODEL", "claude-sonnet-5-5")
+    if (not res or "items" not in res) and model != usual:
+        print(f"  the {model} desk gave no usable answer; asking {usual}", file=sys.stderr)
+        res = call_claude(styled(TASTE + "\n\n" + DESK_PROMPT, "Reply with ONE JSON object only") + json.dumps(items, ensure_ascii=False), usual, max_tokens=8000, fatal=False, keys=["items"])
     if not res or "items" not in res:
         print("  desk pass unavailable; printing the paper as it is", file=sys.stderr)
         return [], [], None
@@ -2291,6 +2422,114 @@ def spill_for_unlimited(keep_real, keep_fake, old_bank_fakes, oldest, day):
     return spill_real, spill_fake
 
 
+TEST_PROMPT = """You are a sharp, well-read player of "Far-Fetched", a daily game. Each headline below is either a true weird-news story or an invented one; the place it happened is hidden as {}. An invented one always contains ONE detail that general knowledge proves cannot be true.
+
+For each headline decide: "R" (really happened) or "F" (invented), and how sure you are from 1 (a coin toss) to 5 (certain). Judge each on its own; do not assume any fixed number of fakes.
+
+Reply with ONE JSON object only: {"g":[[index,"R" or "F",confidence],...]} covering every index.
+
+Headlines:
+"""
+TEST_ALTERNATES = 3
+
+
+def test_player(day, call_real, fakes, model):
+    """A cheap model plays the finished Daily Dig before it prints. A printed fake that it confidently calls REAL is too well hidden to be
+    fair, so the best spare fake that it did catch takes its place (fakes is reordered in place). The result is logged and kept in
+    data/paper_tests.json, to compare later with how real players scored. A machine is only a rough stand-in for players."""
+    spare = fakes[N_CALL_FAKE:N_CALL_FAKE + TEST_ALTERNATES]
+    items = [("real", r) for r in call_real] + [("fake", f) for f in fakes[:N_CALL_FAKE]] + [("spare", f) for f in spare]
+    if not call_real or len(fakes) < N_CALL_FAKE:
+        return None
+    order = list(range(len(items)))
+    random.Random("test-" + day).shuffle(order)
+    res = call_claude(TEST_PROMPT + json.dumps([{"i": k, "h": items[j][1].get("h", "")} for k, j in enumerate(order)], ensure_ascii=False),
+                      model, max_tokens=6000, fatal=False, keys=["g"])
+    got = {}
+    for g in (res or {}).get("g", []):
+        try:
+            got[order[int(g[0])]] = (str(g[1]).strip().upper()[:1], max(1, min(5, int(g[2]))))
+        except Exception:
+            continue
+    if len(got) < len(items):
+        print("  test player unavailable; the paper prints untested", file=sys.stderr)
+        return None
+    nr = len(call_real)
+    right_real = sum(1 for j in range(nr) if got[j][0] == "R")
+    fake_idx = list(range(nr, nr + N_CALL_FAKE))
+    caught = [j for j in fake_idx if got[j][0] == "F"]
+    hidden = [j for j in fake_idx if got[j][0] == "R" and got[j][1] >= 4]
+    swaps = []
+    good_spares = sorted((j for j in range(nr + N_CALL_FAKE, len(items)) if got[j][0] == "F" and got[j][1] <= 4), key=lambda j: -got[j][1])
+    for j in hidden:
+        if not good_spares:
+            break
+        k = good_spares.pop(0)
+        a, b = j - nr, k - nr                      # positions in fakes
+        print(f"  test player: fake too well hidden, swapped out: {fakes[a].get('h')}  ->  {fakes[b].get('h')}", file=sys.stderr)
+        swaps.append(fakes[a].get("h", ""))
+        fakes[a], fakes[b] = fakes[b], fakes[a]
+        fakes[b]["obvious"] = 1                  # back to the bank marked as very hard to spot, so it ranks low next time
+        caught.append(j)
+    score = right_real + len(set(caught))
+    total = nr + N_CALL_FAKE
+    sure = sum(got[j][1] for j in range(total)) / total
+    verdict = "too easy" if score == total and sure >= 4.5 else "too hard" if score <= total - 3 else "about right"
+    print(f"  test player: {score}/{total} right ({right_real}/{nr} true stories trusted, {len(set(caught))}/{N_CALL_FAKE} fakes caught), average confidence {sure:.1f}: {verdict}", file=sys.stderr)
+    for j in range(nr):
+        if got[j] == ("F", 5):
+            print(f"    a true story it was certain was fake: {call_real[j].get('h')}", file=sys.stderr)
+    try:
+        path = os.path.join(DATA, "paper_tests.json")
+        log = json.load(open(path)) if os.path.exists(path) else {}
+        log[day] = {"score": score, "of": total, "confidence": round(sure, 1), "verdict": verdict, "swapped": swaps}
+        log = {k: log[k] for k in sorted(log)[-120:]}
+        json.dump(log, open(path, "w"), indent=1)
+    except Exception:
+        pass
+    return verdict
+
+
+SOCIAL_PROMPT = """You write the daily social post for "Far-Fetched" (farfetchedgame.com), a free daily game: 7 weird news headlines, 5 real and 2 fake; players catch the fakes and pin the real ones on a map.
+
+Below is a paper that has already finished, so nothing here is a spoiler. Pick the ONE true story and the ONE fake that would make strangers stop scrolling, and write the post. Plain words, no hype, no emojis except where asked, never invent facts.
+
+Reply with ONE JSON object only: {"s":[{"real_h":"the true headline, with its place filled in","fake_h":"the fake headline, with the place replaced by a plausible vague phrase such as 'a seaside town'","fake_why":"why it is fake, at most 12 words","hook":"on-screen opening line for a short video, at most 7 words","caption":"caption for Reels/TikTok/Shorts, 2 short sentences ending with: Play free at farfetchedgame.com (link in bio)","hashtags":"8 hashtags separated by spaces","reddit_title":"a neutral title for a Reddit post that poses the true headline as real-or-fake, no site name"}]}
+
+The finished paper:
+"""
+
+
+def social_kit(day, model):
+    """Post text for the owner to use on the day BEFORE `day` (the day this build runs, US Eastern). It is made from the paper of the day
+    before that, which has finished, so it gives nothing away. Written to data/social/<post-day>.txt and data/social/latest.txt."""
+    d = dt.date.fromisoformat(day)
+    post_day, src_day = (d - dt.timedelta(days=1)).isoformat(), (d - dt.timedelta(days=2)).isoformat()
+    out_dir = os.path.join(DATA, "social")
+    out = os.path.join(out_dir, post_day + ".txt")
+    src = os.path.join(DATA, src_day + ".json")
+    if os.path.exists(out) or not os.path.exists(src):
+        return
+    call = json.load(open(src, encoding="utf8")).get("call", [])
+    items = [{"real": bool(x.get("real")), "h": x.get("h", ""), "place": x.get("place", ""), "tell": x.get("tell", "")} for x in call]
+    res = call_claude(SOCIAL_PROMPT + json.dumps(items, ensure_ascii=False), model, max_tokens=4000, fatal=False, keys=["s"])
+    k = ((res or {}).get("s") or [None])[0]
+    if not isinstance(k, dict) or not k.get("real_h") or not k.get("fake_h"):
+        print("  social kit: no usable answer", file=sys.stderr)
+        return
+    g = lambda key: " ".join(str(k.get(key) or "").split())
+    text = (f"FAR-FETCHED SOCIAL KIT - post on {post_day}\n(headlines from the {src_day} paper, which has finished: no spoilers)\n\n"
+            f"VIDEO\n  Opening line:  {g('hook')}\n  Headline 1:    {g('real_h')}\n  Reveal:        REAL\n"
+            f"  Headline 2:    {g('fake_h')}\n  Reveal:        FAKE - {g('fake_why')}\n  End card:      7 weird headlines a day. 5 real, 2 fake. farfetchedgame.com\n\n"
+            f"CAPTION (Reels, TikTok, Shorts)\n  {g('caption')}\n  {g('hashtags')}\n\n"
+            f"REDDIT TITLE (check each subreddit's rules on self-promotion first)\n  {g('reddit_title')}\n")
+    os.makedirs(out_dir, exist_ok=True)
+    for name in (post_day + ".txt", "latest.txt"):
+        with open(os.path.join(out_dir, name), "w", encoding="utf8") as f:
+            f.write(text)
+    print(f"  social kit written for {post_day}", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="UTC date to build (default today)")
@@ -2330,9 +2569,9 @@ def main():
             cands = screen(cands, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
             add_text(cands)
             try:
-                picks = ask_claude(cands, model, avoid=recent_headlines(day)) or {}
+                picks = ask_claude(cands, model, avoid=recent_headlines(day), strong=editor_model(model)) or {}
             except SystemExit as e:
-                if os.environ.get("FF_ALLOW_BANK_ONLY") != "1":
+                if os.environ.get("FF_ALLOW_BANK_ONLY") != "1" and not month_exhausted():
                     # fail loudly: the run goes red (GitHub emails the owner) and the next scheduled attempt tries again.
                     # Only the last attempts of the night may print a paper from the bank alone.
                     print(f"ERROR: the editor call failed ({e}); not printing a bank-only paper yet. A later attempt will retry.", file=sys.stderr)
@@ -2386,7 +2625,8 @@ def main():
         print(f"  dedicated fake writer: {len(extra_fakes)} more fakes", file=sys.stderr)
         fresh_fakes += extra_fakes
         n_before = len(fresh_fakes)
-        fresh_fakes = check_fakes(fresh_fakes, model)
+        with optional_step("fake check"):
+            fresh_fakes = check_fakes(fresh_fakes, model)
         print(f"  fake check: {len(fresh_fakes)} of {n_before} new fakes passed", file=sys.stderr)
         for r_ in fresh:
             r_["_judge_text"] = (src_text.get(r_["src"]) or "")
@@ -2661,12 +2901,20 @@ def main():
     if len(chosen_fakes) < N_CALL_FAKE:
         print(f"  only {len(chosen_fakes)} fakes pass the tell checks; keeping yesterday's set.", file=sys.stderr)
         sys.exit(0)
-    fakes = chosen_fakes + [f for f in fakes if f not in chosen_fakes]       # the rest go back to the bank
+    rest_fakes = [f for f in fakes if f not in chosen_fakes]
+    try:                                         # the best spares come next: the test player may swap one in for a fake that is too well hidden
+        alt_fakes = pick_fakes(rest_fakes, call_real, day, TEST_ALTERNATES, fake_rank)
+    except Exception:
+        alt_fakes = []
+    fakes = chosen_fakes + alt_fakes + [f for f in rest_fakes if f not in alt_fakes]       # the rest go back to the bank
     fake_hint = lambda f: f.get("hint") if (f.get("hint") and "{}" not in f["hint"] and len(f["hint"]) <= 48 and len(f["hint"].split()) <= 6) else ""
     # Final desk: one more editor reads the whole paper with the sources, fixes wording and hints, and rejects what can't be fixed.
     best_story = None
     if not args.picks:
-        best_story = run_desk(call_real, fakes, reals + [q for q in pool_all if q not in reals], blank, model, src_text)
+        best_story = run_desk(call_real, fakes, reals + [q for q in pool_all if q not in reals], blank, editor_model(model), src_text)
+    if not args.picks:
+        with optional_step("test player"):
+            test_player(day, call_real, fakes, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
     call = [real_call(r) for r in call_real] + [{"real": False, "h": f["h"], "tell": (f.get("tell") or "")[:160]} for f in fakes[:N_CALL_FAKE]]
     rng.shuffle(call)
     # the best true story opens the paper, so a fake is never #1 (the rest stay shuffled)
@@ -2691,7 +2939,8 @@ def main():
                 print("  politics: too few candidates; using the politics bank", file=sys.stderr)
             else:
                 pc = pc[:60]
-                pol = ask_claude(pc, os.environ.get("FF_MODEL", "claude-sonnet-5-5"), POL_PROMPT, avoid=recent_headlines(day))
+                with optional_step("politics"):
+                    pol = ask_claude(pc, os.environ.get("FF_MODEL", "claude-sonnet-5-5"), POL_PROMPT, avoid=recent_headlines(day))
                 pol["candidates"] = pc
         except SystemExit as e:
             print(f"  politics skipped: {e}", file=sys.stderr)
@@ -2807,7 +3056,8 @@ def main():
                 left = [c for i, c in enumerate(locals().get("cands") or []) if i not in taken]
                 left.sort(key=lambda c: c.get("screen", 0), reverse=True)
                 pool_r = left + [c for c in RUNNERS_UP if c not in left]
-                added = refill_bank(need, pool_r, set(used) | {r_.get("src") for r_ in keep_real}, prior, model)
+                with optional_step("bank refill"):
+                    added = refill_bank(need, pool_r, set(used) | {r_.get("src") for r_ in keep_real}, prior, model)
                 for r_ in added:
                     r_["banked"], r_["rules"] = day, RULES
                     item = {k: v for k, v in r_.items() if k not in ("_fresh", "vec", "_title", "_summary", "_text")}
@@ -2829,7 +3079,8 @@ def main():
     unlimited_extra = []
     if RUNNERS_UP and not args.picks:
         try:
-            unlimited_extra = unlimited_extras(day, used, prior, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
+            with optional_step("unlimited extras"):
+                unlimited_extra = unlimited_extras(day, used, prior, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
         except Exception as e:
             print(f"  Unlimited extras skipped ({e})", file=sys.stderr)
 
@@ -2947,6 +3198,14 @@ def main():
     history = {k: v for k, v in history.items() if k >= cutoff}
     with open(hist_path, "w") as f:
         json.dump(history, f, indent=1)
+    if not args.picks:
+        try:
+            with optional_step("social kit"):
+                social_kit(day, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
+        except Exception as e:
+            print(f"  social kit skipped ({e})", file=sys.stderr)
+    if _BUDGET:
+        _BUDGET["what"] = f"paper {day}"
     print(f"  estimated Claude cost this run: ${SPENT[0]:.2f}", file=sys.stderr)
     print(f"Wrote data/{day}.json: {len(call)} Real-or-Fake, {len(result['blank'])} Fill-the-Blank", file=sys.stderr)
 
