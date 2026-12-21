@@ -4,14 +4,14 @@
  "call": [
   {
    "real": true,
-   "h": "Three men flee when an alarm sounds as they try to steal a swimming pool, water and all, in {}",
-   "hint": "a township near the prison island where Mandela was held",
-   "lat": -33.9917,
-   "lng": 18.6335,
-   "place": "Delft, Cape Town, South Africa",
-   "src": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHYwamZqWmVsNk84dEljblk0dEprbkhlODY1aUxna0dEbDFXeTZrN3E4SWVRZVhacndnc1pOLUNnQzBabVVUNEpBZF9DVzZjWnJ1Y2VUR3VPaTlXZElMWHg5SmNlZ1hBZjQ5MzU1Y0o2ZE9BMkdkLVctZzB3S0xJSGQ2ZmszWlhWeHJ3UENGbWVUWHN6eDVxTllDbnRpS3djSlhNZ2lQYUdES0ktVVl6OWhTM3lWTDBoZ3JV?oc=5",
+   "h": "Two suspects surrender after police in {} send them Christmas cards reading 'All we want for Christmas is you'",
+   "hint": "where John Bunyan wrote The Pilgrim's Progress",
+   "lat": 52.1364,
+   "lng": -0.4675,
+   "place": "Bedford, England",
+   "src": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
    "published": "2026-12-19",
-   "clue": "Table Mountain city's Cape Flats township = South Africa"
+   "clue": "constabulary + Christmas cards = England"
   },
   {
    "real": true,
@@ -42,14 +42,14 @@
   },
   {
    "real": true,
-   "h": "Two suspects surrender after police in {} send them Christmas cards reading 'All we want for Christmas is you'",
-   "hint": "where John Bunyan wrote The Pilgrim's Progress",
-   "lat": 52.1364,
-   "lng": -0.4675,
-   "place": "Bedford, England",
-   "src": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
+   "h": "Three men flee when an alarm sounds as they try to steal a swimming pool, water and all, in {}",
+   "hint": "a township near the prison island where Mandela was held",
+   "lat": -33.9917,
+   "lng": 18.6335,
+   "place": "Delft, Cape Town, South Africa",
+   "src": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHYwamZqWmVsNk84dEljblk0dEprbkhlODY1aUxna0dEbDFXeTZrN3E4SWVRZVhacndnc1pOLUNnQzBabVVUNEpBZF9DVzZjWnJ1Y2VUR3VPaTlXZElMWHg5SmNlZ1hBZjQ5MzU1Y0o2ZE9BMkdkLVctZzB3S0xJSGQ2ZmszWlhWeHJ3UENGbWVUWHN6eDVxTllDbnRpS3djSlhNZ2lQYUdES0ktVVl6OWhTM3lWTDBoZ3JV?oc=5",
    "published": "2026-12-19",
-   "clue": "constabulary + Christmas cards = England"
+   "clue": "Table Mountain city's Cape Flats township = South Africa"
   },
   {
    "real": false,
