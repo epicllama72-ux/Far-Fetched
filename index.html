@@ -733,8 +733,29 @@ body.introIdle #btnStart:not([hidden]) ~ #homeBtns{display:flex}
 :is(#homeBtns,#finalBtns) .hdot{position:absolute;top:-5px;right:-4px;background:#a8231a;color:#fff;font:6px/1 var(--px);padding:3px 4px 2px}
 :is(#homeBtns,#finalBtns) .hdot:empty{display:none}
 :is(#homeBtns,#finalBtns) .hdot.ban{top:-6px;bottom:auto;left:50%;right:auto;translate:-50% 0;text-align:center;white-space:nowrap;background:#ffcc4d;color:#2b2000;border:1px solid #2b2000;padding:3px 6px 2px}
+/* PINNED CLIPPINGS: the top four tiles are paper cards on red pins, the bottom four are ticket stubs */
+:is(#homeBtns,#finalBtns) .hr{gap:7px;margin-bottom:9px;align-items:stretch}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1){padding-top:6px}
+:is(#homeBtns,#finalBtns) .hr .ht{background:#f7f3e8;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.06) 0 1px,transparent 1px 3px);border:1px solid #1b1813;box-shadow:none;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.55));color:#1b1813;padding:0 0 5px;gap:0;justify-content:flex-start;min-height:74px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht:nth-child(odd){rotate:-2deg}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht:nth-child(even){rotate:1.5deg;translate:0 3px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht::before{content:'' !important;position:absolute;left:50%;top:-6px;width:11px;height:11px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e5594d,#a8231a 60%,#5f130e);box-shadow:1px 2px 0 rgba(0,0,0,.4);z-index:2}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .hn{order:-1;align-self:stretch;background:#1b1813;color:#f7f3e8;font:6.5px/1 var(--px);letter-spacing:.06em;padding:9px 1px 5px;white-space:nowrap;overflow:hidden}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) svg{width:34px;height:34px;margin:6px 0 1px;flex:none}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .hs{font:19px/1 var(--vt);color:#a8231a;min-height:0}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht:not(:has(.hs:not(:empty))) svg{width:40px;height:40px;margin-top:8px}
+:is(#homeBtns,#finalBtns) .hr .ht.hot{background-color:#ffe9a8;border-color:#1b1813}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2){gap:6px;margin-bottom:0}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .ht{background:#d9cfb4;min-height:36px;padding:3px 7px;gap:5px;justify-content:center;filter:drop-shadow(2px 3px 0 rgba(0,0,0,.55));border-style:solid dashed}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .ht::before{content:none !important}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) svg{width:18px;height:18px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .hn{color:#1b1813;font-size:5.5px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .hs{color:#a8231a;font-size:15px}
+:is(#homeBtns,#finalBtns) .ht:active{transform:translate(1px,1px);box-shadow:none}
+:is(#homeBtns,#finalBtns) .hdot{z-index:3}
+:is(#homeBtns,#finalBtns) .hdot.ban{top:-11px}
+@media (min-width:1100px) and (min-height:600px){ :is(#homeBtns,#finalBtns) .hr:nth-child(2){flex-wrap:wrap} :is(#homeBtns,#finalBtns) .hr:nth-child(2) .ht{flex:1 1 40%} }   /* the desktop column is narrow: the stubs go two by two */
 #finalBtns{display:flex;flex-direction:column;margin:18px 0 0;padding:0 2px calc(110px + env(safe-area-inset-bottom,0px))}
-#final[hidden]+#finalBtns{display:none}   /* the same buttons, under the summary of a finished round */
 body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /* Settings > Calm mode */
 /* one-time notice over the earth: pin on the globe or the map */
 /* MODES page: the menu's paper objects, one per game */
@@ -1396,7 +1417,7 @@ body.pinDone #mapToggle{display:block}
 /* the summary scrolls to its end exactly when the tiles sit just above the bottom bar: no dead space under them */
 @media not all and (min-width:1100px) and (min-height:600px){
   .app:has(#final:not([hidden])){padding-bottom:0}
-  #finalBtns{padding-bottom:calc(var(--barH,62px) + 10px)}
+  #final{margin-bottom:calc(var(--barH,62px) + 10px)}
 }
 
 #summary canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;background:#0b0e14;border:1px solid #232a38}
@@ -1694,7 +1715,6 @@ body.intro #ausBar{display:none}
   #feedback .more{display:block}
   #feedback .why{display:none}
   .rcol #final{order:2}
-  .rcol #finalBtns{order:2;padding-bottom:6px}   /* desktop: the tiles follow the newspaper, above the sticky end buttons */
   .rcol #bar{order:3;position:sticky;left:auto;bottom:0;z-index:6;background:var(--bg,#0b0e14);padding-top:6px}   /* the end buttons stay in view even when the summary is taller than the window */
   #tiers li:not(.me) .tl{display:none}   /* desktop: only your own tier gets its description, so the summary fits */
   .rcol #blankUI{order:4}
@@ -2019,6 +2039,16 @@ body.peek #hudTry:not([hidden]),body.sumUp #hudTry:not([hidden]){display:block}
 #bar:has(#endBtns:not([hidden])){background:#ece5d1;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.045) 0 1px,transparent 1px 3px);border-top:3px double #1b1813;box-shadow:0 -4px 0 rgba(0,0,0,.3)}
 #bar:has(#endBtns:not([hidden])){padding-top:6px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}   /* a slimmer strip, tucked right at the bottom so the summary stays readable */
 #endBtns{gap:8px}
+/* once the summary is up, the eight home tiles take the place of the jaw, headline and score boxes.
+   On a phone they follow the screen as it scrolls and stop when the top of the summary reaches them (#endTop is a rail that ends there; endTopFit sizes it). */
+#endTop{display:none;position:relative;z-index:5;pointer-events:none}
+body.ended:not(.planetview):not(.recap) #endTop{display:block}
+body.ended:not(.planetview):not(.recap) .hud{display:none}
+#endTop #finalBtns{position:sticky;top:calc(54px + env(safe-area-inset-top,0px));pointer-events:auto;margin:0;padding:0 2px}
+@media (min-width:1100px) and (min-height:600px){
+  body.ended:not(.planetview):not(.recap) .lcol{position:sticky;top:76px}
+  #endTop #finalBtns{position:static;padding:0}
+}
 #endBtns button{flex:1 1 0;min-width:0;min-height:38px;padding:6px 6px;margin:0;font:9px/1.2 var(--px);letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;
   background:#1b1813;color:#f7f3e8;border:2px solid #1b1813;box-shadow:3px 3px 0 #5a5043;transform:none}
 #endBtns #btnShare{background:#a8231a;color:#fff;box-shadow:3px 3px 0 #1b1813}
@@ -2220,6 +2250,7 @@ body.pinning #card #headline{font-size:23px}
     <div class="mid"><div id="dots"></div><p id="roundLbl">HEADLINE 1/10</p></div>
     <div class="panel r"><span class="lbl">SCORE</span><span class="val sv"><span id="delta"></span><span id="score">0</span></span></div>
   </div>
+  <div id="endTop"></div>
   <p id="hudNext" hidden><span class="hnL">NEXT PAPER IN</span><span class="hnT" id="hnT">--:--:--</span></p>
   <button id="hudTry" type="button" hidden>TRY FILL THE BLANK <span aria-hidden="true">→</span></button>
   <div id="log" aria-label="Headline log"><span class="lbl">YOUR HEADLINES</span><ol id="logList"></ol></div>
@@ -4288,7 +4319,7 @@ function setBar(which){
   $('btnStart').hidden = which!=='start';
   $('btnNext').hidden = which!=='next';
   $('blankBar').hidden = which!=='guess';
-  $('endBtns').hidden = which!=='end';
+  $('endBtns').hidden = which!=='end'; document.body.classList.toggle('ended', which==='end');
   if(typeof updateHome==='function') updateHome();
 }
 
@@ -4298,7 +4329,7 @@ function aim(f){
   requestAnimationFrame(()=>{
     if(!S) return;
     if(isDesk()){ Scene.setSafeTop(document.querySelector('.topline').getBoundingClientRect().bottom+6); Scene.setFocus(f||0.6); return; }
-    Scene.setSafeTop(document.querySelector('.hud').getBoundingClientRect().bottom+4);
+    { const et=$('finalBtns'), hb=(et&&et.getClientRects().length?et:document.querySelector('.hud')).getBoundingClientRect().bottom; Scene.setSafeTop(hb+4); }
     if(f){ Scene.setFocus(f); return; }
     let top=0;
     ['card','feedback','blankUI','final'].forEach(id=>{
@@ -7135,8 +7166,24 @@ function homeBtnGo(b){
   if(k==='unlimited'){ try{ Sound.play('menu'); }catch(e){} startGame('practice',KIND==='blank'?'blank':'call'); return; }   // locked players land on the Press Pass page instead
   hpOpen(k);
 }
+/* the tiles' pictures: small multi-colour pixel drawings, one letter per pixel */
+(function(){
+  const K={k:'#1b1813',w:'#fffaf0',c:'#e9e0c6',y:'#ffcc4d',Y:'#c8901a',o:'#ff8a3d',r:'#d8283e',B:'#22408f',g:'#8a93a6',t:'#19b8d8',p:'#f2ead2'};
+  const I={
+  stats:["................","................","...........kkkk.","...........kttk.","...........kttk.","......kkkk.kttk.","......kyyk.kttk.","......kyyk.kttk.",".kkkk.kyyk.kttk.",".krrk.kyyk.kttk.",".krrk.kyyk.kttk.",".krrk.kyyk.kttk.",".krrk.kyyk.kttk.","kkkkkkkkkkkkkkkk","kcccccccccccccck","kkkkkkkkkkkkkkkk"],
+  streak:["................",".......kk.......","......kook......","......koook.....",".....kooook.....","....koorook.kk..","....korrrookook.","...koorryrroook.","...korryyyrrook.","...korryyyyrrok.","...korryywyyrok.","...koryywwyyrok.","....koryywyrok..",".....korryrok...","......kkkkkk....","................"],
+  modes:["................",".kkkkkkkkkkkkk..",".kpppppppppppkk.",".kpkkkkkkkkkpkpk",".kpppppppppppkpk",".kpkkkkk.kkkpkpk",".kpkrrrk.pppkkpk",".kpkrrrk.kkkpkpk",".kpkrrrk.pppkkpk",".kpkkkkk.kkkpkpk",".kpppppppppppkpk",".kpkkkkkkkkkpkpk",".kpppppppppppkpk",".kkkkkkkkkkkkkpk","..kppppppppppppk","..kkkkkkkkkkkkkk"],
+  board:["................","..kkkkkkkkkkkk..",".kkyyyyyyyyyykk.","kykywyyyyyyyykyk","kykywyyyyyyyykyk","kykywyyyyyyyykyk",".kkyyyyyyyyyykk.","..kyyyyyyyyyyk..","...kyyyyyyyyk...","....kyyyyyyk....",".....kkYYkk.....","......kYYk......","......kYYk......","....kkkkkkkk....","....kYYYYYYk....","....kkkkkkkk...."],
+  passport:["................","..kkkkkkkkkkk...","..kBBBBBBBBBkk..","..kBBByyyBBBkk..","..kBByyByyBBkk..","..kByyyByyyBkk..","..kByBByBByBkk..","..kByyyByyyBkk..","..kBByyByyBBkk..","..kBBByyyBBBkk..","..kBBBBBBBBBkk..","..kByyyyyyyBkk..","..kBBBBBBBBBkk..","..kByyyyyBBBkk..","..kBBBBBBBBBkk..","..kkkkkkkkkkk..."],
+  settings:["................","......kkkk......","..kk..kggk..kk..",".kggkkkggkkkggk.",".kgggggggggggk..","..kgggkkkkgggk..","kkkggk....kggkkk","kgggk......kgggk","kgggk......kgggk","kkkggk....kggkkk","..kgggkkkkgggk..",".kggggggggggggk.",".kggkkkggkkkggk.","..kk..kggk..kk..","......kkkk......","................"],
+  account:["................","................","................","..kkkkk.........",".kyyyyyk........","kyykkkyyk.......","kyk...kykkkkkkkk","kyk...kyyyyyyyyk","kyk...kyyyyyyyyk","kyykkkyykkykkykk",".kyyyyyk.kyk.kyk","..kkkkk..kyk.kyk",".........kkk.kkk","................","................","................"],
+  unlimited:["................","................","................","..kkkk....kkkk..",".kttttk..kttttk.","kttkkttkkttkkttk","ktk..kttttk..ktk","ktk...kttk...ktk","ktk..kttttk..ktk","kttkkttkkttkkttk",".kttttk..kttttk.","..kkkk....kkkk..","................","................","................","................"]};
+  const svg=rows=>{ let out=''; rows.forEach((row,y)=>{ let x=0; while(x<row.length){ const ch=row[x]; let n=1; while(x+n<row.length && row[x+n]===ch) n++; if(K[ch]) out+='<rect x="'+x+'" y="'+y+'" width="'+n+'" height="1" fill="'+K[ch]+'"/>'; x+=n; } });
+    return '<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">'+out+'</svg>'; };
+  document.querySelectorAll('#homeBtns .ht').forEach(b=>{ const rows=I[b.dataset.h], old=b.querySelector('svg'); if(rows && old) old.outerHTML=svg(rows); });
+})();
 document.querySelectorAll('#homeBtns .ht').forEach(b=>b.onclick=()=>homeBtnGo(b));
-/* the same eight buttons again under the summary of a finished round: a copy of the home grid, kept in step with it */
+/* the same eight buttons again beside the summary of a finished round: a copy of the home grid, kept in step with it */
 function syncFinalBtns(){
   const c=$('finalBtns'); if(!c) return;
   c.querySelectorAll('[data-src]').forEach(e=>{ const o=$(e.dataset.src); if(!o) return; if(!e.children.length) e.textContent=o.textContent; e.hidden=o.hidden; });
@@ -7147,7 +7194,7 @@ function ensureFinalBtns(){
     c=$('homeBtns').cloneNode(true); c.id='finalBtns'; c.removeAttribute('style'); delete c.dataset.folded; c.setAttribute('aria-label','Quick links');
     c.querySelectorAll('[id]').forEach(e=>{ e.dataset.src=e.id; e.removeAttribute('id'); });
     c.querySelectorAll('.ht').forEach(b=>b.onclick=()=>homeBtnGo(b));
-    $('final').after(c);      // below the newspaper, at the very bottom of the page
+    $('endTop').appendChild(c);      // in the slot of the jaw and score boxes, once the summary is up
   }
   syncFinalBtns();
 }
@@ -8382,6 +8429,19 @@ Scene.onDepth(m=>{ setDepthHud(m); setAusBar(m); });
 Scene.onZone(name=>showToast(name));
 Scene.onBreak(z=>{ Sound.play('crunch'); if(z>=5) Sound.play('core'); });
 Scene.onRumble(l=>Sound.rumble(l));
+/* the rail the end buttons slide along: from their slot at the top down to just above the summary */
+function endTopFit(){
+  const e=$('endTop'), f=$('final'); if(!e) return;
+  const clear=()=>{ if(e.style.height){ e.style.height=''; e.style.marginBottom=''; } };
+  if(isDesk() || !e.getClientRects().length || !f || f.hidden){ clear(); return; }
+  // the rail's extra height is taken back by its bottom margin, so neither measurement below depends on the rail's own size
+  const fb=$('finalBtns'), nat=fb?fb.offsetHeight:0, h=Math.floor(f.getBoundingClientRect().top - e.getBoundingClientRect().top - 8);
+  if(h<=nat){ clear(); return; }
+  if(e.style.height!==h+'px'){ e.style.height=h+'px'; e.style.marginBottom=(nat-h)+'px'; }
+}
+try{ let q=0; const go=()=>{ cancelAnimationFrame(q); q=requestAnimationFrame(endTopFit); };
+  if(window.ResizeObserver){ const ro=new ResizeObserver(go); ro.observe($('final')); ro.observe(document.body); }
+  new MutationObserver(go).observe(document.body,{attributes:true,attributeFilter:['class']}); window.addEventListener('resize',go); window.addEventListener('scroll',go,{passive:true}); }catch(e){}
 function syncBarH(){ const b=$('bar'); if(b) document.documentElement.style.setProperty('--barH',Math.ceil(b.getBoundingClientRect().height)+'px'); }
 try{ if(window.ResizeObserver) new ResizeObserver(syncBarH).observe($('bar')); window.addEventListener('resize',syncBarH); syncBarH(); }catch(e){}
 function renderMute(){ const m=Sound.isMuted(); $('muteBtn').classList.toggle('off',m); $('muteBtn').setAttribute('aria-pressed',String(m)); $('muteBtn').setAttribute('aria-label',m?'Sound off':'Sound on'); }
