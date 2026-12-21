@@ -2019,6 +2019,19 @@ body.peek #hudTry:not([hidden]),body.sumUp #hudTry:not([hidden]){display:block}
 #bar:has(#endBtns:not([hidden])){background:#ece5d1;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.045) 0 1px,transparent 1px 3px);border-top:3px double #1b1813;box-shadow:0 -4px 0 rgba(0,0,0,.3)}
 #bar:has(#endBtns:not([hidden])){padding-top:6px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}   /* a slimmer strip, tucked right at the bottom so the summary stays readable */
 #endBtns{gap:8px}
+/* once the summary is up, Share, Standings and Unlimited take the place of the jaw, headline and score boxes.
+   On a phone they follow the screen as it scrolls and stop when the top of the summary reaches them (#endTop is a rail that ends there; endTopFit sizes it). */
+#endTop{display:none;position:relative;z-index:5;pointer-events:none}
+body.ended:not(.planetview):not(.recap) #endTop{display:block}
+body.ended:not(.planetview):not(.recap) .hud{display:none}
+body.ended #bar{display:none}
+#endTop #endBtns{position:sticky;top:calc(54px + env(safe-area-inset-top,0px));pointer-events:auto;background:#ece5d1;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.045) 0 1px,transparent 1px 3px);border:1px solid #1b1813;padding:7px 9px 9px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.45))}
+#endTop #endBtns[hidden]{display:none}
+@media (min-width:1100px) and (min-height:600px){
+  body.ended:not(.planetview):not(.recap) .lcol{position:sticky;top:76px}
+  #endTop #endBtns{position:static;flex-direction:column;gap:12px;padding:12px 14px 16px}
+  #endTop #endBtns button{flex:none;min-height:46px;font-size:11px}
+}
 #endBtns button{flex:1 1 0;min-width:0;min-height:38px;padding:6px 6px;margin:0;font:9px/1.2 var(--px);letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;
   background:#1b1813;color:#f7f3e8;border:2px solid #1b1813;box-shadow:3px 3px 0 #5a5043;transform:none}
 #endBtns #btnShare{background:#a8231a;color:#fff;box-shadow:3px 3px 0 #1b1813}
@@ -2220,6 +2233,13 @@ body.pinning #card #headline{font-size:23px}
     <div class="mid"><div id="dots"></div><p id="roundLbl">HEADLINE 1/10</p></div>
     <div class="panel r"><span class="lbl">SCORE</span><span class="val sv"><span id="delta"></span><span id="score">0</span></span></div>
   </div>
+  <div id="endTop">
+  <div class="btns" id="endBtns" hidden>
+    <button class="primary" id="btnShare">Share ↗</button>
+    <button class="primary" id="btnBoard">Standings</button>
+    <button class="ghost" id="btnPractice">Unlimited</button>
+  </div>
+  </div>
   <p id="hudNext" hidden><span class="hnL">NEXT PAPER IN</span><span class="hnT" id="hnT">--:--:--</span></p>
   <button id="hudTry" type="button" hidden>TRY FILL THE BLANK <span aria-hidden="true">→</span></button>
   <div id="log" aria-label="Headline log"><span class="lbl">YOUR HEADLINES</span><ol id="logList"></ol></div>
@@ -2265,11 +2285,6 @@ body.pinning #card #headline{font-size:23px}
       </div>
       <button class="primary" type="submit">GUESS</button>
     </form>
-  </div>
-  <div class="btns" id="endBtns" hidden>
-    <button class="primary" id="btnShare">Share ↗</button>
-    <button class="primary" id="btnBoard">Standings</button>
-    <button class="ghost" id="btnPractice">Unlimited</button>
   </div>
   </div>
 
@@ -4288,7 +4303,7 @@ function setBar(which){
   $('btnStart').hidden = which!=='start';
   $('btnNext').hidden = which!=='next';
   $('blankBar').hidden = which!=='guess';
-  $('endBtns').hidden = which!=='end';
+  $('endBtns').hidden = which!=='end'; document.body.classList.toggle('ended', which==='end');
   if(typeof updateHome==='function') updateHome();
 }
 
@@ -4298,7 +4313,7 @@ function aim(f){
   requestAnimationFrame(()=>{
     if(!S) return;
     if(isDesk()){ Scene.setSafeTop(document.querySelector('.topline').getBoundingClientRect().bottom+6); Scene.setFocus(f||0.6); return; }
-    Scene.setSafeTop(document.querySelector('.hud').getBoundingClientRect().bottom+4);
+    { const et=$('endBtns'), hb=(et.getClientRects().length?et:document.querySelector('.hud')).getBoundingClientRect().bottom; Scene.setSafeTop(hb+4); }
     if(f){ Scene.setFocus(f); return; }
     let top=0;
     ['card','feedback','blankUI','final'].forEach(id=>{
@@ -8382,6 +8397,19 @@ Scene.onDepth(m=>{ setDepthHud(m); setAusBar(m); });
 Scene.onZone(name=>showToast(name));
 Scene.onBreak(z=>{ Sound.play('crunch'); if(z>=5) Sound.play('core'); });
 Scene.onRumble(l=>Sound.rumble(l));
+/* the rail the end buttons slide along: from their slot at the top down to just above the summary */
+function endTopFit(){
+  const e=$('endTop'), f=$('final'); if(!e) return;
+  const clear=()=>{ if(e.style.height){ e.style.height=''; e.style.marginBottom=''; } };
+  if(isDesk() || !e.getClientRects().length || !f || f.hidden){ clear(); return; }
+  // the rail's extra height is taken back by its bottom margin, so neither measurement below depends on the rail's own size
+  const nat=$('endBtns').offsetHeight, h=Math.floor(f.getBoundingClientRect().top - e.getBoundingClientRect().top - 8);
+  if(h<=nat){ clear(); return; }
+  if(e.style.height!==h+'px'){ e.style.height=h+'px'; e.style.marginBottom=(nat-h)+'px'; }
+}
+try{ let q=0; const go=()=>{ cancelAnimationFrame(q); q=requestAnimationFrame(endTopFit); };
+  if(window.ResizeObserver){ const ro=new ResizeObserver(go); ro.observe($('final')); ro.observe(document.body); }
+  new MutationObserver(go).observe(document.body,{attributes:true,attributeFilter:['class']}); window.addEventListener('resize',go); window.addEventListener('scroll',go,{passive:true}); }catch(e){}
 function syncBarH(){ const b=$('bar'); if(b) document.documentElement.style.setProperty('--barH',Math.ceil(b.getBoundingClientRect().height)+'px'); }
 try{ if(window.ResizeObserver) new ResizeObserver(syncBarH).observe($('bar')); window.addEventListener('resize',syncBarH); syncBarH(); }catch(e){}
 function renderMute(){ const m=Sound.isMuted(); $('muteBtn').classList.toggle('off',m); $('muteBtn').setAttribute('aria-pressed',String(m)); $('muteBtn').setAttribute('aria-label',m?'Sound off':'Sound on'); }
