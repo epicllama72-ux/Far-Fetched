@@ -733,6 +733,27 @@ body.introIdle #btnStart:not([hidden]) ~ #homeBtns{display:flex}
 :is(#homeBtns,#finalBtns) .hdot{position:absolute;top:-5px;right:-4px;background:#a8231a;color:#fff;font:6px/1 var(--px);padding:3px 4px 2px}
 :is(#homeBtns,#finalBtns) .hdot:empty{display:none}
 :is(#homeBtns,#finalBtns) .hdot.ban{top:-6px;bottom:auto;left:50%;right:auto;translate:-50% 0;text-align:center;white-space:nowrap;background:#ffcc4d;color:#2b2000;border:1px solid #2b2000;padding:3px 6px 2px}
+/* PINNED CLIPPINGS: the top four tiles are paper cards on red pins, the bottom four are ticket stubs */
+:is(#homeBtns,#finalBtns) .hr{gap:7px;margin-bottom:9px;align-items:stretch}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1){padding-top:6px}
+:is(#homeBtns,#finalBtns) .hr .ht{background:#f7f3e8;background-image:repeating-linear-gradient(0deg,rgba(60,45,20,.06) 0 1px,transparent 1px 3px);border:1px solid #1b1813;box-shadow:none;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.55));color:#1b1813;padding:0 0 5px;gap:0;justify-content:flex-start;min-height:74px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht:nth-child(odd){rotate:-2deg}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht:nth-child(even){rotate:1.5deg;translate:0 3px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht::before{content:'' !important;position:absolute;left:50%;top:-6px;width:11px;height:11px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e5594d,#a8231a 60%,#5f130e);box-shadow:1px 2px 0 rgba(0,0,0,.4);z-index:2}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .hn{order:-1;align-self:stretch;background:#1b1813;color:#f7f3e8;font:6.5px/1 var(--px);letter-spacing:.06em;padding:9px 1px 5px;white-space:nowrap;overflow:hidden}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) svg{width:34px;height:34px;margin:6px 0 1px;flex:none}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .hs{font:19px/1 var(--vt);color:#a8231a;min-height:0}
+:is(#homeBtns,#finalBtns) .hr:nth-child(1) .ht:not(:has(.hs:not(:empty))) svg{width:40px;height:40px;margin-top:8px}
+:is(#homeBtns,#finalBtns) .hr .ht.hot{background-color:#ffe9a8;border-color:#1b1813}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2){gap:6px;margin-bottom:0}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .ht{background:#d9cfb4;min-height:36px;padding:3px 7px;gap:5px;justify-content:center;filter:drop-shadow(2px 3px 0 rgba(0,0,0,.55));border-style:solid dashed}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .ht::before{content:none !important}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) svg{width:18px;height:18px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .hn{color:#1b1813;font-size:5.5px}
+:is(#homeBtns,#finalBtns) .hr:nth-child(2) .hs{color:#a8231a;font-size:15px}
+:is(#homeBtns,#finalBtns) .ht:active{transform:translate(1px,1px);box-shadow:none}
+:is(#homeBtns,#finalBtns) .hdot{z-index:3}
+:is(#homeBtns,#finalBtns) .hdot.ban{top:-11px}
 #finalBtns{display:flex;flex-direction:column;margin:18px 0 0;padding:0 2px calc(110px + env(safe-area-inset-bottom,0px))}
 body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /* Settings > Calm mode */
 /* one-time notice over the earth: pin on the globe or the map */
@@ -7144,6 +7165,22 @@ function homeBtnGo(b){
   if(k==='unlimited'){ try{ Sound.play('menu'); }catch(e){} startGame('practice',KIND==='blank'?'blank':'call'); return; }   // locked players land on the Press Pass page instead
   hpOpen(k);
 }
+/* the tiles' pictures: small multi-colour pixel drawings, one letter per pixel */
+(function(){
+  const K={k:'#1b1813',w:'#fffaf0',c:'#e9e0c6',y:'#ffcc4d',Y:'#c8901a',o:'#ff8a3d',r:'#d8283e',B:'#22408f',g:'#8a93a6',t:'#19b8d8',p:'#f2ead2'};
+  const I={
+  stats:["................","................","...........kkkk.","...........kttk.","...........kttk.","......kkkk.kttk.","......kyyk.kttk.","......kyyk.kttk.",".kkkk.kyyk.kttk.",".krrk.kyyk.kttk.",".krrk.kyyk.kttk.",".krrk.kyyk.kttk.",".krrk.kyyk.kttk.","kkkkkkkkkkkkkkkk","kcccccccccccccck","kkkkkkkkkkkkkkkk"],
+  streak:["................",".......kk.......","......kook......","......koook.....",".....kooook.....","....koorook.kk..","....korrrookook.","...koorryrroook.","...korryyyrrook.","...korryyyyrrok.","...korryywyyrok.","...koryywwyyrok.","....koryywyrok..",".....korryrok...","......kkkkkk....","................"],
+  modes:["................",".kkkkkkkkkkkkk..",".kpppppppppppkk.",".kpkkkkkkkkkpkpk",".kpppppppppppkpk",".kpkkkkk.kkkpkpk",".kpkrrrk.pppkkpk",".kpkrrrk.kkkpkpk",".kpkrrrk.pppkkpk",".kpkkkkk.kkkpkpk",".kpppppppppppkpk",".kpkkkkkkkkkpkpk",".kpppppppppppkpk",".kkkkkkkkkkkkkpk","..kppppppppppppk","..kkkkkkkkkkkkkk"],
+  board:["................","..kkkkkkkkkkkk..",".kkyyyyyyyyyykk.","kykywyyyyyyyykyk","kykywyyyyyyyykyk","kykywyyyyyyyykyk",".kkyyyyyyyyyykk.","..kyyyyyyyyyyk..","...kyyyyyyyyk...","....kyyyyyyk....",".....kkYYkk.....","......kYYk......","......kYYk......","....kkkkkkkk....","....kYYYYYYk....","....kkkkkkkk...."],
+  passport:["................","..kkkkkkkkkkk...","..kBBBBBBBBBkk..","..kBBByyyBBBkk..","..kBByyByyBBkk..","..kByyyByyyBkk..","..kByBByBByBkk..","..kByyyByyyBkk..","..kBByyByyBBkk..","..kBBByyyBBBkk..","..kBBBBBBBBBkk..","..kByyyyyyyBkk..","..kBBBBBBBBBkk..","..kByyyyyBBBkk..","..kBBBBBBBBBkk..","..kkkkkkkkkkk..."],
+  settings:["................","......kkkk......","..kk..kggk..kk..",".kggkkkggkkkggk.",".kgggggggggggk..","..kgggkkkkgggk..","kkkggk....kggkkk","kgggk......kgggk","kgggk......kgggk","kkkggk....kggkkk","..kgggkkkkgggk..",".kggggggggggggk.",".kggkkkggkkkggk.","..kk..kggk..kk..","......kkkk......","................"],
+  account:["................","................","................","..kkkkk.........",".kyyyyyk........","kyykkkyyk.......","kyk...kykkkkkkkk","kyk...kyyyyyyyyk","kyk...kyyyyyyyyk","kyykkkyykkykkykk",".kyyyyyk.kyk.kyk","..kkkkk..kyk.kyk",".........kkk.kkk","................","................","................"],
+  unlimited:["................","................","................","..kkkk....kkkk..",".kttttk..kttttk.","kttkkttkkttkkttk","ktk..kttttk..ktk","ktk...kttk...ktk","ktk..kttttk..ktk","kttkkttkkttkkttk",".kttttk..kttttk.","..kkkk....kkkk..","................","................","................","................"]};
+  const svg=rows=>{ let out=''; rows.forEach((row,y)=>{ let x=0; while(x<row.length){ const ch=row[x]; let n=1; while(x+n<row.length && row[x+n]===ch) n++; if(K[ch]) out+='<rect x="'+x+'" y="'+y+'" width="'+n+'" height="1" fill="'+K[ch]+'"/>'; x+=n; } });
+    return '<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">'+out+'</svg>'; };
+  document.querySelectorAll('#homeBtns .ht').forEach(b=>{ const rows=I[b.dataset.h], old=b.querySelector('svg'); if(rows && old) old.outerHTML=svg(rows); });
+})();
 document.querySelectorAll('#homeBtns .ht').forEach(b=>b.onclick=()=>homeBtnGo(b));
 /* the same eight buttons again beside the summary of a finished round: a copy of the home grid, kept in step with it */
 function syncFinalBtns(){
