@@ -56,7 +56,7 @@
    "published": "2026-11-19",
    "banked": "2026-12-10",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 17,
@@ -284,7 +284,7 @@
    "published": "2026-12-19",
    "banked": "2026-12-22",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 12,
@@ -306,7 +306,7 @@
    "published": "2026-12-20",
    "banked": "2026-12-22",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 5,
@@ -328,7 +328,7 @@
    "published": "2026-11-24",
    "banked": "2026-12-22",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 39,
@@ -350,7 +350,7 @@
    "published": "2026-12-18",
    "banked": "2026-12-22",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 32,
@@ -371,7 +371,7 @@
    "published": "2026-12-19",
    "banked": "2026-12-21",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 82,
@@ -393,7 +393,7 @@
    "published": "2026-12-09",
    "banked": "2026-12-10",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   },
   {
    "id": 64,
@@ -437,7 +437,7 @@
    "jargon_only": false,
    "banked": "2026-12-22",
    "rules": 2,
-   "daily_only": true
+   "refill": true
   }
  ],
  "fake": [

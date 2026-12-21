@@ -1804,7 +1804,7 @@ HOW TO WRITE EACH FAKE (do this for every one):
 3. Build in ONE quiet inconsistency: a detail that general knowledge proves cannot be true (a fact of biology, astronomy, geography, history, technology, food, sport or the calendar, or numbers, ages and dates that do not add up). The story must DEPEND on that detail: fix the detail and the headline falls apart. Nothing else in the headline may be wrong.
 4. Test it: with the inconsistency set aside, would this be printed next to the model stories? If it is a nature moment, an animal just behaving oddly, a find, a record or a piece of trivia with no person or institution doing something absurd, throw it away and start again from another model.
 
-Write {n} fakes, each from a DIFFERENT model story, and give that story's number as "like". Each headline has {} exactly once (where the model stories have it: the place the story happened), is between 70 and 120 characters like the models, and carries a "tell": one plain sentence stating the fact that proves it fake. "obvious" is 1-5: how quickly a careful adult would catch it (aim for 2-4). "theme" is one lowercase word.
+Write exactly {n} fakes (never fewer: if an idea fails the test, replace it), each from a DIFFERENT model story, and give that story's number as "like". Each headline has {} exactly once (where the model stories have it: the place the story happened), is between 70 and 120 characters like the models, and carries a "tell": one plain sentence stating the fact that proves it fake. "obvious" is 1-5: how quickly a careful adult would catch it (aim for 2-4). "theme" is one lowercase word.
 
 """ + "{guide}\n\n{calib}\n\n" + """Variety across the set: different kinds of story, different kinds of inconsistency, different countries' currencies and units, different sentence shapes and opening words. At most one fake may have an animal in it at all. No quotes, puns, round numbers, "exactly" or official reactions (fine, ban, apology) as the ending.
 
@@ -1835,9 +1835,10 @@ def _too_close(h, others, n=3):
     return any(len(mine & w(o)) >= n for o in others)
 
 
-def write_fakes(reals, model, day=""):
+def write_fakes(reals, model, day="", fallback=None):
     """The dedicated fake writer. Each fake is modelled on a true story that ran in the game (same kind of story, new events) with one
     inconsistency built in. Written in two short batches, each with its own models; the second is told what the first wrote."""
+    fallback = fallback or model
     recent = recent_fake_headlines()
     today = [r.get("h", "") for r in reals if r.get("h")]
     pool = printed_reals(skip_day=day) or today
@@ -1854,9 +1855,13 @@ def write_fakes(reals, model, day=""):
         content = (head + recent_note + done + "TODAY'S TRUE STORIES (never write a fake on the same subject as one of these):\n" + json.dumps(today, ensure_ascii=False)
                    + "\n\nMODEL STORIES (true, printed in the game):\n" + "\n".join(f"{i + 1}. {h}" for i, h in enumerate(models)))
         res = call_claude(content, model, max_tokens=24000, fatal=False, keys=["fake"], effort="medium")
+        if not (res or {}).get("fake") and model != fallback:
+            print(f"  fake writer: {model} gave nothing for batch {b + 1}; asking {fallback}", file=sys.stderr)
+            res = call_claude(content, fallback, max_tokens=24000, fatal=False, keys=["fake"], effort="medium")
         got = 0
         for f in (res or {}).get("fake", []):
             if not (isinstance(f, dict) and f.get("h") and f.get("tell") and valid_fake(f)):
+                print(f"  drop fake (no tell, no single {{}}, over 130 characters, a round number or 'exactly'): {f.get('h') if isinstance(f, dict) else f}", file=sys.stderr)
                 continue
             f["theme"] = str(f.get("theme") or "").strip().lower()[:40]
             try:
@@ -1865,6 +1870,7 @@ def write_fakes(reals, model, day=""):
                 f["obvious"] = 3
             like = f.pop("like", None)
             if f["obvious"] >= 5:
+                print(f"  drop fake (the writer itself rated it a giveaway): {f['h']}", file=sys.stderr)
                 continue
             if repeats_recent_fake(f["h"], recent + [x["h"] for x in out]):
                 print(f"  drop fake (repeats a recent fake's theme): {f['h']}", file=sys.stderr)
@@ -2024,7 +2030,7 @@ def paper_warnings(result):
 
 
 def valid_blank(r):
-    if r.get("daily_only"):                 # stories banked by hand are for the Daily Dig alone (never Fill the Blank or Politics)
+    if r.get("daily_only") or r.get("refill"):                 # stories banked by hand are for the Daily Dig alone (never Fill the Blank or Politics)
         return False
     h2, ans = r.get("h2", ""), r.get("ans") or []
     if h2.count("[]") != 1 or not ans or not all(re.fullmatch(r"[a-z]+", a) for a in ans):
@@ -2119,6 +2125,41 @@ def top_up_blank(blank_pool, blank_src, call_pick, prior, used, vecs, need, day)
         r = dict(r); r["_archive"] = 1
         have.add(r["h2"]); add(r)
     return added
+
+TASTE_FLOOR = 4          # stories the taste judge scores below this stay out of the Daily Dig; 4s and 5s are left for the editor's lineup to weigh
+LINEUP_POOL = 14
+LINEUP_PROMPT = """You are the editor of "Far-Fetched", a daily game: players read weird headlines with the place hidden as {}, call each REAL or FAKE, then pin the real ones on a world map. Five TRUE stories run each day. The candidates below all passed the checks. Put them in the order you would print them, best first: the code takes them from the top, skipping a story only when its country or city is already in the paper.
+
+Rank by how hard to believe and how entertaining each story is: the ones a reader would swear are invented and would repeat to a friend come first. Then make the top five work as a SET: five different kinds of story (not two thefts, two records or two police mix-ups), spread over different continents, different tones. A story that only "just happened", a quiet record, or one whose best detail is a number goes to the bottom. "u" is the first editor's 1-5 rating for unbelievable, "taste" a harsh second reader's 1-10; "picked" marks stories chosen by the owner, which deserve the benefit of the doubt. Use them, but trust your own reading of the headline and source.
+
+Reply with ONE JSON object only: {"order":[ids, best first, every id once],"why":"one sentence on the top five"}
+
+Candidates:
+"""
+
+
+def editor_lineup(reals, model, texts):
+    """The strong editor orders the stories that survived the checks, so the final five are chosen as a paper rather than by a formula.
+    The country and city rules still apply afterwards. Fails open: the order is unchanged if the call fails."""
+    head = [r for r in reals if not r.get("priority")][:LINEUP_POOL]
+    if len(head) <= N_CALL_REAL:
+        return reals
+    items = [{"id": i, "h": r.get("h", ""), "place": r.get("place", ""), "u": r.get("unbelievable"), "taste": r.get("taste"),
+              "picked": bool(r.get("daily_only")), "source": (texts.get(r.get("src")) or "")[:600]} for i, r in enumerate(head)]
+    res = call_claude(styled(TASTE + "\n\n" + LINEUP_PROMPT, "Candidates:") + json.dumps(items, ensure_ascii=False), model, max_tokens=8000, fatal=False,
+                      keys=["order"], effort="medium" if "opus" in model else None)
+    order = []
+    for i in (res or {}).get("order", []):
+        if isinstance(i, int) and 0 <= i < len(head) and head[i] not in order:
+            order.append(head[i])
+    if len(order) < N_CALL_REAL:
+        print("  lineup unavailable; keeping the scored order", file=sys.stderr)
+        return reals
+    print(f"  editor's lineup: {(res.get('why') or '')[:200]}", file=sys.stderr)
+    for r in order[:N_CALL_REAL + 2]:
+        print(f"    {r.get('h', '')[:90]}", file=sys.stderr)
+    return order + [r for r in reals if r not in order]
+
 
 EASY_CLUES = 2      # the owner's rule: in each Daily Dig, this many real stories get a slightly better-known clue than usual
 EASY_PROMPT = """You tune the clues in "Far-Fetched", a daily game where players deduce where a weird news story happened. Each story below has a clue (an appositive attached right after "in {}"). For THESE stories, write a SLIGHTLY MORE WIDELY KNOWN clue than the current one: something a typical well-read person on any continent has heard of (a world-famous film, sports event, festival, landmark, historical event, product or person tied to the place), still true of the PLACE (never the event), still not giving the answer away.
@@ -2621,7 +2662,7 @@ def main():
             print(f"  fake stats: {refresh_fake_stats(day)} recent fakes measured", file=sys.stderr)
         except Exception as e:
             print(f"  fake stats not refreshed ({e})", file=sys.stderr)
-        extra_fakes = write_fakes(fresh, model, day)
+        extra_fakes = write_fakes(fresh, editor_model(model), day, fallback=model)
         print(f"  dedicated fake writer: {len(extra_fakes)} more fakes", file=sys.stderr)
         fresh_fakes += extra_fakes
         n_before = len(fresh_fakes)
@@ -2669,6 +2710,11 @@ def main():
         r["_fresh"] = 1
     reals = fresh + bank_real
     fakes = fresh_fakes + bank_fake
+    if not args.picks:
+        unjudged = [r for r in bank_real if not r.get("taste") and not r.get("priority")]
+        if unjudged:                       # every story competes on the same scale: a banked story with no score used to outrank a judged fresh one
+            n_j = taste_judge(unjudged, [], model)
+            print(f"  taste judge scored {n_j} banked stories that had no score", file=sys.stderr)
     print(f"  {len(fresh)} fresh real stories + {len(bank_real)} from the bank; {len(fresh_fakes)} fresh fakes + {len(bank_fake)} banked", file=sys.stderr)
     # A thin day must still print a full Daily Dig: top up with older banked stories, then recent stock stories, mappable ones only
     if len([r for r in reals if fit_to_map(r)]) < N_CALL_REAL + 3:
@@ -2721,9 +2767,9 @@ def main():
             break
     # Quality gate: the harsh second editor's verdict. Stories it scored under 5 stay out when the pool is deep enough
     # (the owner no longer has to veto dull picks by hand); hand-banked stories are exempt.
-    keen = [r for r in reals if r.get("daily_only") or r.get("priority") or float(r.get("taste", 6) or 6) >= 5]
+    keen = [r for r in reals if r.get("daily_only") or r.get("priority") or float(r.get("taste", 6) or 6) >= TASTE_FLOOR]
     if len(keen) >= N_CALL_REAL + 2:
-        print(f"  quality gate: {len(reals) - len(keen)} stories the taste judge scored under 5 left out", file=sys.stderr)
+        print(f"  quality gate: {len(reals) - len(keen)} stories the taste judge scored under {TASTE_FLOOR} left out", file=sys.stderr)
         reals = keen
     pool_all = list(reals)       # everything that fits the map: Fill the Blank and the bank draw on this, not just on the theme-spread list below
     if len(lively) >= N_CALL_REAL + 2:
@@ -2767,6 +2813,9 @@ def main():
     if len(fresh_city) >= N_CALL_REAL + 3:       # a town seen in the last 3 papers waits its turn, unless the pool would run too thin
         print(f"  {len(reals) - len(fresh_city)} stories left out: their town ran in the last 3 papers", file=sys.stderr)
         reals = fresh_city
+    if not args.picks:
+        with optional_step("lineup"):
+            reals = editor_lineup(reals, editor_model(model), src_text)
     reals = sorted(reals, key=lambda r: not r.get("priority"))   # stories hand-picked into the bank ("priority") go first; the country spread still applies
     for cap, anglo_cap in ((1, N_CALL_REAL // 2), (1, N_CALL_REAL), (2, N_CALL_REAL // 2), (2, N_CALL_REAL), (3, N_CALL_REAL), (N_CALL_REAL, N_CALL_REAL)):
         call_pick, per_country = pick_call(cap, anglo_cap)
@@ -3066,8 +3115,7 @@ def main():
                 for r_ in added:
                     r_["banked"], r_["rules"] = day, RULES
                     item = {k: v for k, v in r_.items() if k not in ("_fresh", "vec", "_title", "_summary", "_text")}
-                    if not (r_.get("h2") and r_.get("ans")):
-                        item["daily_only"] = True
+                    item["refill"] = True      # a leftover the editor did not pick: it competes on its scores like any story, with no hand-picked bonus
                     keep_real.append(item)
                 try:
                     used.update(r_["src"] for r_ in added)         # Unlimited's extras must not take the same stories
