@@ -767,7 +767,23 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /
 #hpBody .mdBack .lb{display:block;position:relative;z-index:1;background:var(--cardc);border:1px solid var(--ink);padding:8px 10px 9px;margin-top:-4px}
 #hpBody .mdSoon{background:var(--note);padding:18px 12px 14px;margin-top:10px;cursor:default;opacity:.92;box-shadow:2px 3px 0 rgba(27,24,19,.25)}
 #hpBody .mdSoon .ss{color:#4d4320} #hpBody .mdSoon::before{content:'';position:absolute;left:50%;top:-8px;width:44px;height:14px;translate:-50% 0;background:rgba(255,255,255,.5);rotate:-3deg}
-@media (prefers-reduced-motion:reduce){#hpBody .mdT{animation:none}}
+/* THEMED PACKS on the Modes page: one cover per pack, a pixel-art scene over a newspaper front */
+#hpBody .pkHead{margin:26px 2px 14px;text-align:center} #hpBody .pkHead i{display:block;height:2px;margin:0 auto 12px;width:60%;background:repeating-linear-gradient(90deg,#ff5a8a 0 10px,transparent 10px 18px)}
+#hpBody .pkHead b{display:block;font:10px/1.5 var(--px);letter-spacing:.32em;color:#c9d3ff} #hpBody .pkHead small{display:block;margin-top:6px;font:17px/1.1 var(--vt);color:#8f9bc8}
+#hpBody .pkList{display:flex;flex-direction:column;gap:20px}
+#hpBody .pkC{all:unset;box-sizing:border-box;display:block;cursor:pointer;border:3px solid var(--c);box-shadow:0 0 0 2px #0f1522,0 0 0 4px color-mix(in srgb,var(--c) 45%,transparent),0 0 22px color-mix(in srgb,var(--c) 40%,transparent);background:#ece5d1;animation:mDrop .42s cubic-bezier(.3,1.4,.5,1) both;animation-delay:calc(.15s + var(--i,0)*.06s);transition:translate .15s}
+#hpBody .pkC:hover{translate:0 -2px} #hpBody .pkC:focus-visible{outline:3px solid #ffd23f;outline-offset:4px}
+#hpBody .pkArt{display:block;position:relative;line-height:0;border-bottom:3px solid #1b1813}
+#hpBody .pkCv{display:block;width:100%;height:auto;aspect-ratio:128/60;image-rendering:pixelated;image-rendering:crisp-edges}
+#hpBody .pkBadge{position:absolute;right:8px;top:8px;line-height:1;border:2px solid #ffd23f;background:rgba(10,12,24,.78);color:#ffd23f;padding:6px 8px 5px;font:8px/1 var(--px);letter-spacing:.16em}
+#hpBody .pkPaper{display:block;padding:10px 14px 12px;color:#1b1813;background:repeating-linear-gradient(180deg,transparent 0 7px,rgba(27,24,19,.05) 7px 9px),#ece5d1}
+#hpBody .pkMast{display:flex;justify-content:space-between;gap:8px;font:7px/1 var(--px);letter-spacing:.14em;color:#5a5043;padding-bottom:6px;border-bottom:3px double #1b1813}
+#hpBody .pkTitle{display:block;margin:10px 0 2px;font:clamp(30px,9vw,40px)/.95 var(--vt);letter-spacing:.01em;text-wrap:balance}
+#hpBody .pkDeck{display:block;font:18px/1.1 var(--vt);color:#5a5043}
+#hpBody .pkFoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;padding-top:9px;border-top:1px dashed #8a8270}
+#hpBody .pkSt{font:7px/1 var(--px);letter-spacing:.12em;padding:5px 6px 4px;background:#1b1813;color:#ece5d1} #hpBody .pkSt.free{background:#2f6b3a} #hpBody .pkSt.lock{background:#a8231a}
+#hpBody .pkGo{font:8px/1 var(--px);letter-spacing:.16em;color:var(--c);filter:brightness(.8)} #hpBody .pkC:hover .pkGo{filter:none}
+@media (prefers-reduced-motion:reduce){#hpBody .mdT,#hpBody .pkC{animation:none}}
 #hp .pcRow .b2{height:44px;margin:0;display:flex;align-items:center;justify-content:center;padding:0 6px}
 #hp{position:fixed;inset:0;z-index:31;background:rgba(5,6,10,.85);display:flex;align-items:stretch;justify-content:center}
 #hp[hidden]{display:none}
@@ -2587,7 +2603,7 @@ function freshFirst(list,r){
 const _stop=new Set('the and for with that this from have into over after their been were was are his her its who but not you all can had has out one two new off say says said about than them then when what which while will would'.split(' '));
 function evWords(s){ const t=(s.h||'')+' '+(s.h2||'').replace('[]',(s.ans||[''])[0]||''); return new Set((t.toLowerCase().match(/[a-z0-9]{4,}/g)||[]).filter(w=>!_stop.has(w))); }
 function evCity(s){ return (s.place||'').split(',')[0].trim().toLowerCase(); }
-function practicePool(filter,min){
+function practicePool(filter,min,list){
   // never practise today's daily stories (that would spoil the real round), including the same event worded differently
   const td=DAILY ? (DAILY.call||[]).concat(DAILY.blank||[],DAILY.politics||[]).filter(x=>x.real) : [];
   const today=new Set(td.map(storyKey)), srcs=new Set(td.map(x=>x.src).filter(Boolean));
@@ -2599,6 +2615,7 @@ function practicePool(filter,min){
   };
   const cutoff=dayKey()<todayKey()?dayKey():todayKey();   // anything dated today or later may still be someone's daily
   const ok=s=>!s._daily && !today.has(storyKey(s)) && !(s.day && s.day>=cutoff) && !sameEvent(s) && filter(s);
+  if(list) return list.filter(ok);
   const arch=STORIES.filter(s=>s._arch && ok(s));
   return arch.length>=min ? arch : STORIES.filter(ok);
 }
@@ -4087,7 +4104,8 @@ const FAKE_BASE = 50, FOOLED_BASE = 25, TRUE_BASE = 180, JAW_SCALE = 1000;   // 
 let FAKE_PTS = 50;
 
 function startGame(mode, kind){
-  if(mode==='practice' && !isPro() && !freeUnlLeft()){ openPass(); return; }   // Unlimited is part of the Press Pass, with one free round a day
+  const pack = mode==='practice' ? PACK_NEXT : null; PACK_NEXT=null;   // a themed pack round (startPack) is an Unlimited round drawn from one theme
+  if(mode==='practice' && !pack && !isPro() && !freeUnlLeft()){ openPass(); return; }   // Unlimited is part of the Press Pass, with one free round a day
   GlobePin.tryApply();   // a 'try it' game borrows the other pin method for this one game only
   $('hudNext').hidden=true; $('hudTry').hidden=true; document.body.classList.remove('sumUp');
   if(typeof Intro!=='undefined' && Intro.planetOn()) Intro.hide(true);
@@ -4110,7 +4128,8 @@ function startGame(mode, kind){
     const spare=reals.slice(DIG_REAL).filter(s=>s.h2);
     rounds = blank ? spare.slice(0,BLANK_N)
                    : shuffle(reals.slice(0,DIG_REAL).concat(fakes.slice(0,ROUNDS_FAKE)),rng(hash(todayKey()+'o')));
-  } else { rounds = blank ? pickBlankRounds(r) : pickRounds(r,pol); }   // a story counts as seen when the player answers it, not when the round is picked   // practice never uses today's stories
+  } else if(pack){ rounds = pickPackRounds(pack,r); }
+  else { rounds = blank ? pickBlankRounds(r) : pickRounds(r,pol); }   // a story counts as seen when the player answers it, not when the round is picked   // practice never uses today's stories
   if(daily && DAILY && blank && rounds){                 // never show a Real or Fake story again in Fill the Blank
     const seen=new Set((DAILY.call||[]).concat(DAILY.politics||[]).map(x=>x.src).filter(Boolean));
     const fresh=rounds.filter(x=>!x.src||!seen.has(x.src));
@@ -4126,7 +4145,8 @@ function startGame(mode, kind){
        maxScore: blank ? 1000 : Math.round(reals*PK*(CALL_PTS+PIN_PTS+COUNTRY_PTS+PIN_BONUS))+(rounds.length-reals)*FAKE_PTS,
        maxJaw: blank ? 1000 : Math.round(reals*PK*(CALL_PTS+PIN_PTS+COUNTRY_PTS+PIN_BONUS))};
   S.jawK = 1;                                        // one point = the same jaw drop in every mode
-  if(mode==='practice' && !isPro()) S.free=true;     // today's free Unlimited round: spent once the first story is answered
+  if(pack) S.pack=pack;
+  if(mode==='practice' && !isPro()) S.free=true;     // today's free Unlimited round (or this pack's one free round): spent once the first story is answered
   if(mode==='back' && BACK) S.backDate=BACK.date;
   // The save is tied to the paper, not to its exact wording: rewording a headline must not wipe anyone's day.
   // sig is built from the stories' places and sources; older saves used the headline text (sigOld), and a paper that was edited after it went live lists the earlier headline sets in legacySigs.
@@ -4329,7 +4349,7 @@ function showRound(shown,quiet,gate){
   $('blankUI').hidden=true; $('card').hidden=false; $('storyLink').hidden=true; hideHint();
   const st = S.rounds[S.i];
   delete $('card').dataset.truth;   // the REAL / FAKE stamp goes on once the headline is answered
-  $('kicker').textContent = 'Real or fake?'+(S.kind==='pol'?' · Politics':'')+(S.mode==='practice'?' · unlimited':'');
+  $('kicker').textContent = 'Real or fake?'+(S.kind==='pol'?' · Politics':'')+(S.mode==='practice'?' · '+(S.pack?S.pack.name.toLowerCase():'unlimited'):'');
   $('kicker').classList.remove('bad');
   if(gate){
     // nothing is shown, and no clock runs, until the player says they are ready
@@ -4364,7 +4384,7 @@ function showRound(shown,quiet,gate){
 function onCall(saysReal){
   if(S.phase!=='call') return;
   const st = S.rounds[S.i];
-  if(S.mode==='practice'){ markPractised([st]); if(S.free) useFreeUnl(); }
+  if(S.mode==='practice'){ markPractised([st]); if(S.free) S.pack ? usePackFree(S.pack.id) : useFreeUnl(); }
   const callOk = saysReal === st.real;
   const sec=(performance.now()-S.t0)/1000;
   const pts = st.real ? (callOk?speedPts(sec,st):0) : (callOk?FAKE_PTS:FOOLED_PTS);
@@ -5076,7 +5096,7 @@ function toggleMapSize(){
 function paperBtn(b,label,plain){
   b.classList.add('paperBtn');
   const unl=typeof S!=='undefined'&&S&&S.mode==='practice';   // Unlimited has no issue number: the strip just says UNLIMITED
-  b.innerHTML='<span class="pbm"'+(unl?' style="justify-content:center"':'')+'><span>'+(unl?'UNLIMITED':typeof S!=='undefined'&&S&&S.kind==='blank'?'FILL IN THE BLANK':'THE DAILY ODD')+'</span>'+(unl?'':'<span>NO. '+dayNumber()+'</span>')+'</span><span class="pbl"></span>';
+  b.innerHTML='<span class="pbm"'+(unl?' style="justify-content:center"':'')+'><span>'+(unl?(S.pack?escH(S.pack.name.toUpperCase()):'UNLIMITED'):typeof S!=='undefined'&&S&&S.kind==='blank'?'FILL IN THE BLANK':'THE DAILY ODD')+'</span>'+(unl?'':'<span>NO. '+dayNumber()+'</span>')+'</span><span class="pbl"></span>';
   b.querySelector('.pbl').innerHTML=escH(label)+(plain?'':' <i aria-hidden="true">→</i>');
 }
 /* next headline: a paper slip, with the points just won on a green tag */
@@ -5179,7 +5199,7 @@ function renderLetters(){
 function renderFrontPage(inf,total,max){
   const k=tierOf(total,max), t=TIERS[k]||{}, z=String(inf.zone||'');
   const d=new Date(dayKey()+'T12:00:00Z');
-  $('npNo').textContent = S.mode==='daily' ? modeName(S.kind)+' #'+dayNumber() : S.mode==='back' ? 'Back issue #'+dayNumber()+' · '+modeName(S.kind) : 'Unlimited · '+modeName(S.kind);
+  $('npNo').textContent = S.mode==='daily' ? modeName(S.kind)+' #'+dayNumber() : S.mode==='back' ? 'Back issue #'+dayNumber()+' · '+modeName(S.kind) : S.pack ? S.pack.name+' pack' : 'Unlimited · '+modeName(S.kind);
   { const paper=(S.mode==='back'&&typeof BACK!=='undefined'&&BACK)?BACK:DAILY, on=S.mode==='daily'||S.mode==='back', note=on&&paper&&paper.dedication||'', stamp=on&&S.kind==='call'&&paper&&paper.stamp||'', sp=$('npStamp');
     $('npNote').textContent=note; $('npNote').hidden=!note;
     if(stamp){ sp.innerHTML=PAW+'<span></span>'+PAW; sp.querySelector('span').textContent=stamp; sp.hidden=false; } else { sp.hidden=true; sp.textContent=''; } }
@@ -5282,7 +5302,7 @@ function finish(restored){
   const total = sumPts(S.results), max = S.maxScore;
   S.score = total; renderDots();
   const inf = Scene.info();
-  $('finalKicker').textContent = (S.mode==='daily' ? 'Daily #'+dayNumber()+' complete' : S.mode==='back' ? 'Back issue #'+dayNumber()+' complete' : 'Unlimited complete')+' · '+modeName(S.kind);
+  $('finalKicker').textContent = (S.mode==='daily' ? 'Daily #'+dayNumber()+' complete' : S.mode==='back' ? 'Back issue #'+dayNumber()+' complete' : S.pack ? S.pack.name+' pack complete' : 'Unlimited complete')+(S.pack?'':' · '+modeName(S.kind));
   $('finalLine').innerHTML = inf.zone==='NOWHERE' ? 'His jaw stayed <b>shut</b>.' : inf.zone==='BEHIND THE PAPER' ? 'Jaw dropped <b>'+fmtM(inf.m).replace(' ','&nbsp;')+'</b>, still behind the paper.' : 'Jaw dropped <b>'+fmtM(inf.m).replace(' ','&nbsp;')+'</b> to <b>'+inf.zone.replace(/ /g,'&nbsp;')+'</b>.';
   $('finalScoreLine').innerHTML = 'Score <b>'+fmtPts(total)+'</b> / '+max;
   S.total=total; S.max=max;
@@ -5308,7 +5328,8 @@ function finish(restored){
   const todo=others.find(k=>{ const s=load(saveKey(k)); return !(s && s.date===dayKey() && s.results && s.results.length>=need(k)); });
   $('comeBack').innerHTML = daily && todo ? '<button class="linkish" id="tryOther">'+modeName(todo)+' is waiting →</button>' : '';
   if(daily && todo) $('tryOther').onclick=()=>startGame('daily',todo);
-  if(S.mode==='practice' && S.free && !isPro()){ $('comeBack').innerHTML='<button class="linkish" id="freeUp" type="button">That was today\'s free Unlimited round. Get the Press Pass to keep playing &rarr;</button>'; $('freeUp').onclick=()=>openPass(); }
+  if(S.mode==='practice' && S.free && !isPro()){ $('comeBack').innerHTML='<button class="linkish" id="freeUp" type="button">'+(S.pack?'That was your free '+escH(S.pack.name)+' round. Get the Press Pass for every themed pack &rarr;':'That was today\'s free Unlimited round. Get the Press Pass to keep playing &rarr;')+'</button>'; $('freeUp').onclick=()=>openPass(); }
+  else if(S.pack && isPro()){ const pid=S.pack.id; $('comeBack').innerHTML='<button class="linkish" id="packAgain" type="button">Another '+escH(S.pack.name)+' round &rarr;</button>'; $('packAgain').onclick=()=>startPack(pid); }
   $('hudTry').hidden=!(daily && S.kind==='call' && todo==='blank'); $('hudTry').onclick=()=>startGame('daily','blank');   // after the Dig, a nudge to the Blank if it isn't played yet
   $('final').hidden=false;
   S.finalM=+inf.m; S.finalZone=inf.zone;
@@ -5785,6 +5806,28 @@ function freeUnlSync(){
   const d=$('hUnlDot'); if(d) d.hidden = pro || left;
   try{ syncFinalBtns(); }catch(e){}
 }
+/* Themed packs (data/packs.json): a 7-story round (5 true, 2 fake) from one theme, picked on the Modes page.
+   Every player gets one free round of each pack; after that the packs are part of the Press Pass. The free rounds are kept
+   per pack in ff_packs, which follows a signed-in account, and a pack's round is spent once its first story is answered. */
+let PACKS=null, PACKS_P=null, PACK_NEXT=null;
+function loadPacks(){
+  return PACKS_P || (PACKS_P=fetch('data/packs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
+    PACKS=((d&&d.packs)||[]).map(p=>Object.assign({},p,{real:(p.real||[]).map(x=>Object.assign({},x,{real:true})), fake:(p.fake||[]).map(x=>Object.assign({},x,{real:false}))}));
+    return PACKS;
+  }).catch(()=>{ PACKS_P=null; return []; }));
+}
+const packUsed=id=>!!(load('ff_packs')||{})[id];
+function usePackFree(id){ const u=load('ff_packs')||{}; if(u[id]) return; u[id]=dayKey(); store('ff_packs',u); }
+function startPack(id){
+  const p=(PACKS||[]).find(x=>x.id===id); if(!p) return;
+  if(!isPro() && packUsed(id)){ openPass(); return; }
+  PACK_NEXT=p; startGame('practice','call');
+}
+function pickPackRounds(p,r){
+  const reals=freshFirst(practicePool(s=>s.h&&s.lat!=null,0,p.real),r), fakes=freshFirst(p.fake.filter(s=>s.h),r);
+  const nr=Math.min(ROUNDS_REAL,reals.length), count={};
+  return spreadFakes(shuffle(takeMixed(reals,nr,2,count).concat(fakes.slice(0,ROUNDS_FAKE)),r),r);
+}
 const backWindow=()=>{ const all=ISSUES.filter(x=>x && x.date && x.date<dayKey()).sort((a,b)=>a.date<b.date?1:-1); return isPro()?all:all.slice(0,BACK_FREE); };
 /* a past paper counts as played if it was played live (the history) or later as a back issue; the live result wins */
 function backResult(date,kind){ const h=(load('ff_hist')||{})[date+':'+kind]; if(h) return Object.assign({live:true},h); return load('ff_back:'+date+':'+kind); }
@@ -5853,7 +5896,7 @@ function answersOf(results){ return results.map(x=>x.blank ? [x.callOk?1:0, null
 /* the zone his jaw reached, in plain words for the share text: "bedrock", "magma", "core"... */
 function shareZone(z){ return z==='NOWHERE' ? 'jaw shut' : String(z||'').toLowerCase().replace(/^the /,''); }
 async function share(){
-  const label = (S.mode==='daily' ? 'Far-Fetched #'+dayNumber() : S.mode==='back' ? 'Far-Fetched #'+dayNumber()+' (back issue)' : 'Far-Fetched (unlimited)')+(S.kind!=='call'?' · '+modeName(S.kind):'');
+  const label = (S.mode==='daily' ? 'Far-Fetched #'+dayNumber() : S.mode==='back' ? 'Far-Fetched #'+dayNumber()+' (back issue)' : S.pack ? 'Far-Fetched ('+S.pack.name+' pack)' : 'Far-Fetched (unlimited)')+(S.kind!=='call'?' · '+modeName(S.kind):'');
   const text = label+' · 🌎 '+fmtM(S.finalM!=null?S.finalM:0)+'\n'
     + S.shareLines.join('\n')+'  '+TIERS[tierOf(S.total||0,S.max||1000)].name+'\n'      // your rank on the scale (Globalist, Statesman...), not the zone
     + shareUrl();                      // the link also carries the friend challenge
@@ -5934,7 +5977,7 @@ let BOARD_VIEW='all', BOARD_KIND='call', MY_GROUPS=load('ff_groups')||[];
    only read and write their own row). Everything still works signed out; signing in just copies progress to the account. */
 const Cloud=(function(){
   const LIB='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js';
-  const SYNC=['ff_hist','ff_streak','ff_best','ff_life','ff_kit','ff_invites','ff_name','ff_pid','ff_groups','ff_daily','ff_blank','ff_pol','ff_passport','ff_coached','ff_pseen'];   // the Unlimited 'already seen' list follows the account, so a new device carries on with fresh stories
+  const SYNC=['ff_hist','ff_streak','ff_best','ff_life','ff_kit','ff_invites','ff_name','ff_pid','ff_groups','ff_daily','ff_blank','ff_pol','ff_passport','ff_coached','ff_pseen','ff_packs'];   // the Unlimited 'already seen' list follows the account, so a new device carries on with fresh stories
   const synced=k=>SYNC.includes(k) || k.indexOf('ff_back:')===0;
   let sb=null, user=null, ready=false, timer=0, status='', armOut=0;
   const raw=k=>{ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } };
@@ -5961,6 +6004,7 @@ const Cloud=(function(){
       o[c]={n:Math.max(x.n||1,y.n||1), first:later(y.first,x.first)?x.first:y.first, last:later(x.last,y.last)?x.last:y.last, s:ss.slice(-40)}; }); return o; }
     if(k==='ff_pseen') return [...new Set([].concat(b||[],a||[]))].slice(-5000);
     if(k==='ff_coached') return a||b;
+    if(k==='ff_packs') return Object.assign({},b,a);   // a pack's free round used on either device is used
     return a;
   }
   function lib(){ return window.supabase ? Promise.resolve() : new Promise((res,rej)=>{ const sc=document.createElement('script'); sc.src=LIB; sc.onload=res; sc.onerror=rej; document.head.appendChild(sc); }); }
@@ -7186,6 +7230,126 @@ HPAGES.streak={title:'Streak',mon:null,sel:null,
   $('stWard').onclick=()=>{ hpClose(); openWardrobe(); };
 }};
 
+/* Themed pack covers: a small pixel-art scene per pack, drawn on a 128x60 canvas and scaled up with crisp pixels.
+   The scenes tick at a few frames a second while the Modes page is open (stars twinkle, snow falls, sirens flash); calm mode and reduced motion get one still frame. */
+const PackArt=(function(){
+  const W=128,H=60; let timer=0, t=0;
+  const R=(c,x,y,w,h,col)=>{ c.fillStyle=col; c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h)); };
+  const bands=(c,cols,h)=>{ const bh=h/cols.length; cols.forEach((col,i)=>R(c,0,Math.floor(i*bh),W,Math.ceil(bh)+1,col)); };
+  const stars=(c,seed,n,h)=>{ const r=rng(seed); for(let i=0;i<n;i++){ const x=r()*W, y=r()*h, b=r(); const on=((t+i*5)%17)>1; R(c,x,y,1,1,on?(b>.75?'#ffffff':'#aeb9ee'):'#47508a'); } };
+  const disc=(c,cx,cy,rad,col,top)=>{ for(let y=-rad;y<=(top?0:rad);y++){ const w=Math.round(Math.sqrt(rad*rad-y*y)); R(c,cx-w,cy+y,w*2,1,col); } };
+  const glow=(c,x,y,w,h,col,a)=>{   // a soft round halo in three stepped rings, centred on the box given
+    const cx=x+w/2, cy=y+h/2; c.save(); c.globalCompositeOperation='lighter'; c.fillStyle=col;
+    for(let k=3;k>=1;k--){ const rx=w/2*k/3, ry=h/2*k/3; c.globalAlpha=a*0.55; for(let yy=-ry;yy<=ry;yy++){ const ww=Math.round(rx*Math.sqrt(Math.max(0,1-(yy*yy)/(ry*ry)))); c.fillRect(Math.round(cx-ww),Math.round(cy+yy),ww*2,1); } }
+    c.restore(); };
+  const beam=(c,x0,y0,x1,x2,y1,col,a)=>{ c.globalAlpha=a; c.fillStyle=col; c.beginPath(); c.moveTo(x0,y0); c.lineTo(x1,y1); c.lineTo(x2,y1); c.closePath(); c.fill(); c.globalAlpha=1; };
+  const paper=(c,x,y)=>{ R(c,x,y,9,6,'#efe7cf'); R(c,x+1,y+1,7,1,'#1b1813'); R(c,x+1,y+3,3,2,'#8a8270'); R(c,x+5,y+3,3,1,'#8a8270'); R(c,x+5,y+5,3,1,'#b9b09a'); };
+  const S={
+    christmas(c){
+      bands(c,['#0a0e2e','#111845','#1a2358','#25306c','#2f3a7a'],44); stars(c,11,30,36);
+      disc(c,106,10,5,'#f3efd6'); disc(c,108,9,4,'#111845');
+      for(let x=0;x<W;x++){ const y=42+Math.round(2*Math.sin(x/9)+Math.sin(x/4)); R(c,x,y,1,H-y,'#e6edf8'); if(x%7<3) R(c,x,y+5,1,2,'#c3cfe2'); }
+      const cx=38; R(c,cx-2,47,4,5,'#5a3a1e');
+      [[12,10,10],[22,14,14],[32,18,18]].forEach(([top,h,w])=>{ for(let i=0;i<h;i++){ const ww=Math.round(2+i*(w/h)); R(c,cx-ww,top+i,ww*2,1,i%3?'#1f6b44':'#2a8a56'); } });
+      const LC=['#ff4a4a','#ffd23f','#4ad1ff','#ff7ad9']; const lr=rng(4);
+      for(let i=0;i<16;i++){ const row=12+Math.floor(lr()*36), half=Math.max(1,Math.round(2+(row-12)*0.45)); const x=cx-half+Math.floor(lr()*half*2); R(c,x,row,1,1,LC[(i+t)%4]); }
+      R(c,cx-1,7,3,3,'#ffd23f'); R(c,cx,6,1,5,'#ffd23f'); R(c,cx-2,8,5,1,'#ffd23f'); if((t%4)<2){ R(c,cx,3,1,2,'#fff6c0'); R(c,cx,12,1,1,'#fff6c0'); R(c,cx-4,8,2,1,'#fff6c0'); R(c,cx+3,8,2,1,'#fff6c0'); }
+      R(c,86,22,2,26,'#2a2a3a'); R(c,83,20,8,3,'#2a2a3a'); R(c,84,23,6,2,'#ffe08a'); glow(c,76,25,22,22,'#ffe08a',.12);
+      paper(c,62,47); R(c,95,40,14,8,'#7a2a2a'); R(c,95,44,14,1,'#ffd23f'); R(c,101,40,1,8,'#ffd23f');
+      const sr=rng(9); for(let i=0;i<40;i++){ const x=(sr()*W+t*0.3*(i%3))%W, y=(sr()*H+t*(1+i%3))%H; R(c,x,y,1,1,'#ffffff'); }
+    },
+    crime(c){
+      bands(c,['#07080f','#0b0d1a','#10132a','#161a38'],40); stars(c,21,14,20);
+      const br=rng(3); let x=0; while(x<W){ const w=8+Math.floor(br()*10), h=12+Math.floor(br()*22); R(c,x,40-h,w-1,h,'#0e1020'); for(let yy=40-h+2;yy<38;yy+=3) for(let xx=x+1;xx<x+w-2;xx+=3) if(br()>.55) R(c,xx,yy,1,1,br()>.3?'#ffd66b':'#6b7cff'); x+=w; }
+      R(c,0,40,W,20,'#1b1d28'); R(c,0,40,W,2,'#2b2e3d'); for(let i=0;i<W;i+=12) R(c,(i+4)%W,50,6,1,'#3a3d4d');
+      R(c,98,20,16,20,'#e9dfc4'); R(c,99,21,14,3,'#a8231a'); disc(c,106,30,3,'#8a8270'); R(c,101,35,10,1,'#8a8270'); R(c,101,37,8,1,'#b9b09a');
+      const on=t%2===0; const cx=34;
+      R(c,cx,40,40,8,'#f2f2f2'); R(c,cx+6,34,26,7,'#f2f2f2'); R(c,cx+8,35,9,5,'#5d7fb6'); R(c,cx+19,35,11,5,'#5d7fb6'); R(c,cx,44,40,2,'#1a2a6a'); R(c,cx+15,41,8,3,'#1a2a6a');
+      R(c,cx+12,32,7,2,on?'#ff2a2a':'#5a1010'); R(c,cx+19,32,7,2,on?'#102060':'#2a6aff');
+      glow(c,cx-10,22,50,30,on?'#ff2a2a':'#2a6aff',.16);
+      disc(c,cx+8,48,3,'#111'); disc(c,cx+32,48,3,'#111'); R(c,cx+38,41,2,2,'#ffe08a'); glow(c,cx+40,38,24,8,'#ffe08a',.15);
+      for(let x2=0;x2<W;x2++){ const y=53-Math.round(x2*0.04); R(c,x2,y,1,3,'#ffd23f'); if((x2>>2)%2) R(c,x2,y+1,1,1,'#1b1813'); }
+      paper(c,8,45);
+    },
+    animals(c){
+      bands(c,['#2b1b4a','#4a2358','#7a2f5e','#b84a5a','#e2734a','#f2a24a'],40);
+      for(let i=0;i<13;i++){ const y=27+i, w=Math.round(Math.sqrt(169-i*i)); if(i%3!==2) R(c,92-w,y,w*2,1,'#ffd27a'); }
+      R(c,0,40,W,20,'#6b4a22'); R(c,0,40,W,2,'#8a6430'); const gr=rng(5); for(let i=0;i<60;i++) R(c,gr()*W,42+gr()*18,1,2,gr()>.5?'#7d5a2a':'#5a3c1a');
+      R(c,16,22,3,20,'#2a1a2a'); R(c,4,18,28,3,'#2a1a2a'); R(c,8,16,20,2,'#2a1a2a'); R(c,1,21,8,1,'#2a1a2a'); R(c,24,21,9,1,'#2a1a2a');
+      const g='#2a1a2a', gx=62; R(c,gx,30,14,6,g); R(c,gx+1,36,2,8,g); R(c,gx+4,36,2,8,g); R(c,gx+9,36,2,8,g); R(c,gx+12,36,2,8,g);
+      for(let i=0;i<14;i++) R(c,gx+11+Math.round(i*0.4),30-i,3,1,g); R(c,gx+15,14,6,3,g); R(c,gx+16,12,1,2,g); R(c,gx+18,12,1,2,g); R(c,gx-2,31,2,1,g); R(c,gx-3,32,1,3,g);
+      const ex=96; R(c,ex,32,16,9,'#3a2838'); R(c,ex+14,30,7,8,'#3a2838'); R(c,ex+19,36,2,7,'#3a2838'); R(c,ex+1,41,3,3,'#3a2838'); R(c,ex+11,41,3,3,'#3a2838'); R(c,ex+12,31,3,5,'#2a1a2a');
+      const bx=(t*2)%160-20; [[0,0],[6,3],[11,1]].forEach(([dx,dy])=>{ R(c,bx+dx,10+dy,1,1,'#2a1a2a'); R(c,bx+dx+1,11+dy,1,1,'#2a1a2a'); R(c,bx+dx+2,10+dy,1,1,'#2a1a2a'); });
+      paper(c,40,48);
+    },
+    travel(c){
+      bands(c,['#140c30','#22104a','#3c1460','#6a1a70','#a8287a','#e0507a'],38); stars(c,31,16,18);
+      for(let i=0;i<14;i++){ const y=22+i, w=Math.round(Math.sqrt(196-(14-i)*(14-i))); if(!(i>6&&i%3===0)) R(c,64-w,y,w*2,1,i<5?'#ffe26a':i<10?'#ffb05a':'#ff6a8a'); }
+      for(let x=0;x<W;x++){ const h=Math.max(0,6+Math.round(5*Math.sin(x/11)+3*Math.sin(x/5))); R(c,x,38-h,1,h,'#3a1458'); }
+      R(c,0,38,W,22,'#120a24'); const grid='#c43aa8';
+      for(let i=0;i<6;i++){ const y=38+Math.round(Math.pow(1.55,i)+(t%3)*i*0.4); if(y<H) R(c,0,y,W,1,grid); }
+      for(let i=-8;i<=8;i++){ c.strokeStyle=grid; c.globalAlpha=.6; c.beginPath(); c.moveTo(64+i*2,38); c.lineTo(64+i*22,60); c.stroke(); c.globalAlpha=1; }
+      c.fillStyle='#1a1030'; c.beginPath(); c.moveTo(61,38); c.lineTo(67,38); c.lineTo(104,60); c.lineTo(24,60); c.closePath(); c.fill();
+      for(let k=0;k<4;k++){ const p=((k*0.25+t*0.06)%1), y=38+p*p*22, h=1+p*3; R(c,63.5-p*0.5,y,1+p,h,'#ffe26a'); }
+      const cx=50; R(c,cx,48,28,7,'#e03a4a'); R(c,cx+4,43,20,6,'#e03a4a'); R(c,cx+6,44,16,4,'#2a1c48'); R(c,cx+1,50,4,2,'#ff2a2a'); R(c,cx+23,50,4,2,'#ff2a2a'); glow(c,cx-4,47,36,8,'#ff2a2a',.18); R(c,cx+2,55,5,3,'#0a0612'); R(c,cx+21,55,5,3,'#0a0612'); R(c,cx+11,51,6,2,'#f2e9d0');
+      R(c,104,24,2,14,'#888'); R(c,99,18,12,7,'#1f7a3a'); R(c,100,19,10,1,'#f2f2f2'); R(c,100,21,7,1,'#f2f2f2'); R(c,100,23,9,1,'#f2f2f2');
+    },
+    sports(c){
+      bands(c,['#04101a','#061a26','#0a2632','#0e323e'],36); stars(c,41,20,22);
+      const L=(x)=>{ R(c,x,8,2,30,'#2a3440'); R(c,x-4,4,10,5,'#2a3440'); for(let i=0;i<4;i++) for(let j=0;j<2;j++) R(c,x-3+i*2,5+j*2,1,1,'#f8ffe8'); };
+      beam(c,13,8,40,80,46,'#7affb0',.13); beam(c,115,8,48,88,46,'#7affb0',.13); L(12); L(114);
+      R(c,0,28,W,14,'#0a1418'); const cr=rng(7); for(let y=29;y<41;y+=2) for(let x=0;x<W;x+=2) if(cr()>.35) R(c,x,y,1,1,['#e85a4a','#f2d65a','#5ab0e8','#f2f2f2','#2a3a44'][Math.floor(cr()*5)]);
+      for(let y=42;y<H;y++) R(c,0,y,W,1,(Math.floor((y-42)/3)%2)?'#1f7a35':'#238a3c');
+      R(c,0,42,W,1,'#e8f2e0'); R(c,63,42,1,18,'#e8f2e0'); for(let a=0;a<24;a++){ const x=64+Math.round(10*Math.cos(a/24*6.283)), y=51+Math.round(4*Math.sin(a/24*6.283)); R(c,x,y,1,1,'#e8f2e0'); }
+      R(c,2,44,8,8,'#e8f2e0'); R(c,3,45,7,7,'#1f7a35'); R(c,118,44,8,8,'#e8f2e0'); R(c,118,45,7,7,'#1f7a35');
+      const bx=40+((t*3)%48); R(c,bx,53-Math.abs(((t*3)%12)-6),2,2,'#ffffff');
+      R(c,50,10,28,10,'#111'); R(c,51,11,26,8,'#1b1b1b'); R(c,53,13,3,4,'#ffb02a'); R(c,58,15,2,1,'#ffb02a'); R(c,62,13,3,4,'#ffb02a'); R(c,70,13,3,4,(t%2)?'#ff4a2a':'#ffb02a');
+    },
+    money(c){
+      bands(c,['#04100a','#071a10','#0b2416','#0f2e1c','#123622'],60);
+      for(let i=0;i<W;i+=8) R(c,i,0,1,60,'#0a2014');
+      disc(c,32,30,21,'#4a5560'); disc(c,32,30,18,'#6d7a86'); disc(c,32,30,13,'#566270'); disc(c,32,30,4,'#c9d2da');
+      for(let a=0;a<6;a++){ const an=a/6*6.283+t*0.05; for(let r2=4;r2<12;r2++) R(c,32+Math.round(r2*Math.cos(an)),30+Math.round(r2*Math.sin(an)),1,1,'#c9d2da'); }
+      for(let a=0;a<12;a++){ const an=a/12*6.283; R(c,32+Math.round(16*Math.cos(an)),30+Math.round(16*Math.sin(an)),2,2,'#2a3138'); }
+      const bar=(x,y)=>{ R(c,x+1,y,10,1,'#ffe98a'); R(c,x,y+1,12,3,'#e8b830'); R(c,x,y+4,12,1,'#a87a10'); };
+      bar(66,52); bar(79,52); bar(92,52); bar(72,47); bar(85,47); bar(78,42);
+      const coin=(x,y)=>{ for(let i=0;i<5;i++){ R(c,x,y-i*2,8,2,i%2?'#e8b830':'#ffd34a'); R(c,x,y-i*2+1,8,1,'#a87a10'); } };
+      coin(106,54); coin(115,54); coin(110,46);
+      const sp=[[70,40],[95,44],[112,34],[84,38]][t%4]; R(c,sp[0],sp[1]-2,1,5,'#ffffff'); R(c,sp[0]-2,sp[1],5,1,'#ffffff');
+      const nr=rng(13); for(let i=0;i<6;i++){ const x=60+nr()*64, y=((nr()*60+t*(1+i%2))%70)-10; R(c,x,y,7,4,'#5fae6a'); R(c,x+1,y+1,5,2,'#3e8a4a'); R(c,x+3,y+1,1,2,'#cfe8c6'); }
+    },
+    tech(c){
+      bands(c,['#05070f','#080c18','#0b1122','#0e152c'],60);
+      const cr=rng(17); for(let i=0;i<14;i++){ const y=Math.floor(cr()*60), x=Math.floor(cr()*W), w=8+Math.floor(cr()*24); R(c,x,y,w,1,'#10304a'); R(c,x+w,y,1,6,'#10304a'); R(c,x+w-1,y+6,3,2,(t+i)%9===0?'#4ad1ff':'#16405a'); }
+      R(c,40,10,48,32,'#9aa4b4'); R(c,42,12,44,27,'#06121e'); R(c,60,42,8,6,'#7a8494'); R(c,52,48,24,3,'#9aa4b4');
+      const lines=['#4aff9a','#4ad1ff','#ffd23f','#4aff9a','#ff7ad9','#4ad1ff','#4aff9a']; const shown=3+t%12;
+      for(let i=0;i<Math.min(7,shown);i++){ const r2=rng(30+i); R(c,45+Math.floor(r2()*6),14+i*3,10+Math.floor(r2()*24),1,lines[i]); }
+      if(t%2) R(c,46+(shown%7)*4,14+Math.min(6,shown)*3,2,2,'#e8f2ff');
+      glow(c,34,6,60,44,'#4ad1ff',.06);
+      const rx=100; R(c,rx+4,14,1,6,'#9aa4b4'); R(c,rx+3,12,3,3,(t%3)?'#ff3a3a':'#5a1010'); R(c,rx,20,18,14,'#b4bcc8'); R(c,rx+2,22,14,8,'#2a3440'); R(c,rx+4,24,3,3,'#4ad1ff'); R(c,rx+11,24,3,3,'#4ad1ff'); R(c,rx+5,28,8,1,'#4ad1ff'); R(c,rx+3,34,12,10,'#8a94a4'); R(c,rx+5,36,8,2,'#ffd23f');
+      const dy=Math.round(2*Math.sin(t*0.8)); R(c,10,22+dy,12,3,'#c9d2da'); R(c,7,20+dy,6,1,'#e8f2ff'); R(c,19,20+dy,6,1,'#e8f2ff'); R(c,15,25+dy,2,2,'#ff3a3a'); R(c,9,21+dy,1,1,'#555'); R(c,22,21+dy,1,1,'#555');
+      R(c,0,52,W,8,'#141a28'); R(c,0,52,W,1,'#2a3448'); paper(c,8,53);
+    },
+    politics(c){
+      bands(c,['#070b20','#0c1230','#121a42','#1a2454'],44); stars(c,51,18,24);
+      const a1=Math.sin(t*0.15)*18, a2=Math.sin(t*0.15+2)*18; beam(c,30,60,10+a1,34+a1,0,'#ffe8a8',.12); beam(c,98,60,90+a2,114+a2,0,'#ffe8a8',.12);
+      const cx=64; disc(c,cx,24,12,'#e9e2cc',true); R(c,cx-14,24,28,2,'#cfc6ac'); R(c,cx-1,8,2,4,'#e9e2cc'); R(c,cx,2,1,7,'#d0d0d0'); R(c,cx+1,2,5,3,(t%2)?'#c8342a':'#a8231a');
+      for(let i=-12;i<=12;i+=3) R(c,cx+i,15+Math.abs(i)/2,1,8,'#cfc6ac');
+      R(c,cx-30,26,60,3,'#e9e2cc'); for(let i=-28;i<=28;i+=4) R(c,cx+i,29,2,12,'#e9e2cc'); R(c,cx-32,41,64,3,'#d9d1b8'); R(c,cx-36,44,72,3,'#c9c1a8'); R(c,cx-40,47,80,3,'#b9b198');
+      R(c,cx-24,30,48,10,'#1a2040'); for(let i=-28;i<=28;i+=4) R(c,cx+i,29,2,12,'#e9e2cc'); for(let i=-22;i<20;i+=8) R(c,cx+i+3,32,2,3,'#ffe08a');
+      R(c,0,50,W,10,'#14182c');
+      const bx=94; R(c,bx,44,22,14,'#2a3a7a'); R(c,bx,44,22,2,'#3a4a9a'); R(c,bx+7,44,8,1,'#0a0e20'); R(c,bx+4,50,14,2,'#f2f2f2'); const by=34+((t*2)%10); if(by<44) { R(c,bx+8,by,6,7,'#f2f2f2'); R(c,bx+9,by+2,2,2,'#a8231a'); }
+      for(let x=0;x<44;x+=6){ R(c,x+2,50,1,8,'#888'); } const fl=['#a8231a','#f2f2f2','#2a4aa8']; for(let i=0;i<7;i++) R(c,i*6,49+(i%2),5,3,fl[i%3]);
+    }
+  };
+  function draw(cv){ const c=cv.getContext('2d'); c.imageSmoothingEnabled=false; c.clearRect(0,0,W,H); try{ (S[cv.dataset.art]||S.crime)(c); }catch(e){} }
+  function tick(){ const cs=document.querySelectorAll('#hpBody canvas.pkCv'); if(!cs.length || $('hp').hidden){ stop(); return; } t++; cs.forEach(draw); }
+  function stop(){ clearInterval(timer); timer=0; }
+  function start(){ stop(); t=0; document.querySelectorAll('#hpBody canvas.pkCv').forEach(draw);
+    const still=document.body.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches; if(!still) timer=setInterval(tick,220); }
+  return {start, stop, W, H};
+})();
+
 /* FILL THE BLANK */
 let BP_T=0;
 HPAGES.modes={title:'Modes',render(){
@@ -7198,7 +7362,18 @@ HPAGES.modes={title:'Modes',render(){
   const unl=(pro||free)
     ?'<div class="mdT mdUnl" style="--r:-2deg;--i:3">'+(free?'<span class="pt">1/1 FREE</span>':'')+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ch"><button id="mdUnlC" type="button">DIG</button><button id="mdUnlB" type="button">BLANK</button></span></div>'
     :'<button id="mdUnl" type="button" class="mdT mdUnl" style="--r:-2deg;--i:3"><span class="pt">PASS</span>'+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ss" style="text-align:center">Free round used today</span></button>';
-  $('hpBody').innerHTML='<div class="mdGrid">'+daily+blank+back+unl+'</div><p style="text-align:center;margin:14px 0 4px"><button type="button" class="linkish" id="mdHow">How to play</button></p>';
+  if(!PACKS && !PACKS_P) loadPacks().then(p=>{ if(p.length && HP_ID==='modes' && !$('hp').hidden) HPAGES.modes.render(); });
+  const packs=(PACKS&&PACKS.length) ? '<section aria-label="Themed packs"><div class="pkHead"><i></i><b>THEMED PACKS · SPECIAL EDITIONS</b><small>'+(pro?'Every pack is yours. Play as often as you like.':'One free round of each pack, then the Press Pass.')+'</small></div><div class="pkList">'
+    + PACKS.map((p,i)=>{ const used=!pro && packUsed(p.id);
+        const st=pro ? '<span class="pkSt">UNLOCKED</span>' : used ? '<span class="pkSt lock">PRESS PASS</span>' : '<span class="pkSt free">1 FREE ROUND</span>';
+        return '<button type="button" class="pkC" data-p="'+escH(p.id)+'" style="--c:'+escH(p.color||'#5a6aa0')+';--i:'+i+'" aria-label="'+escH(p.name)+' pack: '+escH(p.blurb||'')+(pro?'':used?'. Needs the Press Pass':'. One free round')+'">'
+          +'<span class="pkArt"><canvas class="pkCv" data-art="'+escH(p.id)+'" width="'+PackArt.W+'" height="'+PackArt.H+'" aria-hidden="true"></canvas><span class="pkBadge">'+escH(p.badge||'EXTRA!')+'</span></span>'
+          +'<span class="pkPaper"><span class="pkMast"><span>THE DAILY ODD</span><span>SPECIAL EDITION</span></span><span class="pkTitle">'+escH(p.name)+'</span><span class="pkDeck">'+p.real.length+' true stories · '+escH(p.blurb||'')+'</span>'
+          +'<span class="pkFoot">'+st+'<span class="pkGo">'+(used?'GET THE PASS':'READ THE EDITION')+' &rarr;</span></span></span></button>'; }).join('')
+    + '</div></section>' : '';
+  $('hpBody').innerHTML='<div class="mdGrid">'+daily+blank+back+unl+'</div>'+packs+'<p style="text-align:center;margin:14px 0 4px"><button type="button" class="linkish" id="mdHow">How to play</button></p>';
+  PackArt.start();
+  $('hpBody').querySelectorAll('.pkC').forEach(b=>b.onclick=()=>{ const id=b.dataset.p; if(!isPro() && packUsed(id)){ openPass(); return; } hpClose(); startPack(id); });
   $('mdHow').onclick=()=>hpOpen('howto');
   const go=(id,fn)=>{ const b=$(id); if(b) b.onclick=fn; };
   go('mdDaily',()=>{ hpClose(); startGame('daily','call'); });
@@ -7342,7 +7517,7 @@ HPAGES.pass={title:'Press Pass',render(){
   const head='<div class="pp"><div class="ppHole" aria-hidden="true"></div><div class="ppTop"><b>PRESS PASS</b><span>FAR-FETCHED DAILY ODD</span></div>'
     +'<div class="ppBody"><div class="ppBig">'+(st.pro?'ACTIVE':'FROM $5')+'</div><div class="ppSub">'+(st.pro?'Thank you for backing the paper.':'One payment. No subscription.')+'</div></div></div>';
   const perks='<ul class="ppPerks">'
-    +'<li><i class="pk pk1" aria-hidden="true">'+PK_ICONS.inf()+'</i><span><b>Unlimited</b>Endless rounds of every story the paper has ever run. Nothing counts, so just play.</span></li>'
+    +'<li><i class="pk pk1" aria-hidden="true">'+PK_ICONS.inf()+'</i><span><b>Unlimited</b>Endless rounds of every story the paper has ever run, plus every themed pack. Nothing counts, so just play.</span></li>'
     +'<li><i class="pk pk2" aria-hidden="true">'+PK_ICONS.issues()+'</i><span><b>Every back issue</b>'+(rest?'All '+rest+' older papers, not just the last '+BACK_FREE+'.':'Every past paper, not just the last '+BACK_FREE+'.')+'</span></li>'
     +'<li><i class="pk pk3" aria-hidden="true">'+PK_ICONS.noads()+'</i><span><b>No ads, ever</b>Pass holders never see one, whatever the game does later.</span></li></ul>';
   const signIn=u?'':'<p class="sm ppNote">You will need to sign in with Google when you buy, so your pass follows you to every device.</p>';
