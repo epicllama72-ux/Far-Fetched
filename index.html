@@ -812,7 +812,7 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important}   /
 #hp .sheetIn{width:min(560px,100%);height:100%;max-height:none;overflow:auto;background:#0f1522;background-image:var(--scan);padding:14px max(14px,env(safe-area-inset-left,0px)) calc(28px + env(safe-area-inset-bottom,0px))}
 #hp .kicker{color:#ff7aa0}
 /* the Modes page is a small card in the middle of the screen, with the game still visible behind it; a tap outside closes it */
-#hp.popup{background:rgba(5,6,10,.5);align-items:center;padding:16px;box-sizing:border-box}
+#hp.popup{background:rgba(5,6,10,.5);align-items:flex-start;padding:16px;box-sizing:border-box}   /* pinned to the top, so the card does not jump when the themed packs arrive under it */
 #hp.popup .sheetIn{position:relative;width:min(456px,100%);height:auto;max-height:100%;overflow:hidden auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:none;padding:0 8px 10px;box-sizing:border-box}
 #hp.popup .sheetIn::-webkit-scrollbar{display:none}
 #hp.popup .sheetTop{margin:0 -8px 10px;padding:6px 8px;align-items:center;position:sticky;top:0;z-index:3;background:rgba(5,6,10,.82)}
@@ -5846,6 +5846,7 @@ function loadPacks(){
     return PACKS;
   }).catch(()=>{ PACKS_P=null; return []; }));
 }
+setTimeout(()=>{ try{ loadPacks(); }catch(e){} },1200);   // fetched ahead of time, so the Modes page opens with the packs already in place
 const packUsed=id=>!!(load('ff_packs')||{})[id];
 function usePackFree(id){ const u=load('ff_packs')||{}; if(u[id]) return; u[id]=dayKey(); store('ff_packs',u); }
 function startPack(id){
@@ -7627,7 +7628,7 @@ HPAGES.modes={title:'Modes',render(){
   const unl=(pro||free)
     ?'<div class="mdT mdUnl" style="--r:-2deg;--i:3">'+(free?'<span class="pt">1/1 FREE</span>':'')+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ch"><button id="mdUnlC" type="button">DIG</button><button id="mdUnlB" type="button">BLANK</button></span></div>'
     :'<button id="mdUnl" type="button" class="mdT mdUnl" style="--r:-2deg;--i:3"><span class="pt">PASS</span>'+INF+'<span class="tt" style="text-align:center">UNLIMITED</span><span class="ss" style="text-align:center">Free round used today</span></button>';
-  if(!PACKS && !PACKS_P) loadPacks().then(p=>{ if(p.length && HP_ID==='modes' && !$('hp').hidden) HPAGES.modes.render(); });
+  if(!PACKS) loadPacks().then(p=>{ if(p.length && HP_ID==='modes' && !$('hp').hidden) HPAGES.modes.render(); });
   const packs=(PACKS&&PACKS.length) ? '<section aria-label="Themed packs"><div class="pkHead"><i></i><b>THEMED PACKS · SPECIAL EDITIONS</b><small>'+(pro?'Every pack is yours. Play as often as you like.':'One free round of each pack, then the Press Pass.')+'</small></div><div class="pkList">'
     + PACKS.map((p,i)=>{ const used=!pro && packUsed(p.id);
         const st=pro ? '<span class="pkSt">UNLOCKED</span>' : used ? '<span class="pkSt lock">PRESS PASS</span>' : '<span class="pkSt free">1 FREE ROUND</span>';
