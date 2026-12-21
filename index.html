@@ -7634,7 +7634,7 @@ HPAGES.modes={title:'Modes',render(){
     + PACKS.map((p,i)=>{ const used=!pro && packUsed(p.id);
         const st=pro ? '<span class="pkSt">UNLOCKED</span>' : used ? '<span class="pkSt lock">PRESS PASS</span>' : '<span class="pkSt free">1 FREE ROUND</span>';
         return '<button type="button" class="pkC" data-p="'+escH(p.id)+'" style="--c:'+escH(p.color||'#5a6aa0')+';--i:'+i+'" aria-label="'+escH(p.name)+' pack: '+escH(p.blurb||'')+(pro?'':used?'. Needs the Press Pass':'. One free round')+'">'
-          +'<span class="pkArt"><canvas class="pkCv" data-art="'+escH(p.id)+'" width="'+PackArt.W+'" height="'+PackArt.H+'" aria-hidden="true"></canvas><span class="pkBadge">'+escH(p.badge||'EXTRA!')+'</span></span>'
+          +'<span class="pkArt"><canvas class="pkCv" data-art="'+escH(p.id)+'" width="'+PackArt.W+'" height="'+PackArt.H+'" aria-hidden="true"></canvas></span>'
           +'<span class="pkPaper"><span class="pkMast"><span>THE DAILY ODD</span><span>SPECIAL EDITION</span></span><span class="pkTitle">'+escH(p.name)+'</span><span class="pkDeck">'+p.real.length+' true stories · '+escH(p.blurb||'')+'</span>'
           +'<span class="pkFoot">'+st+'<span class="pkGo">'+(used?'GET THE PASS':'READ THE EDITION')+' &rarr;</span></span></span></button>'; }).join('')
     + '</div></section>' : '';
