@@ -875,8 +875,9 @@ ok=false if:
 ALLOWED, not a reason to fail: rewording, and short added wording that is generically true of that place (local terms like "county sheriff" or "constabulary", local units or currency, climate, wildlife, customs).
 Each item may also carry a "hint" that is attached to the headline. It is NOT part of the story, so it need not appear in the source, but ok=false if the hint is false or doubtful for that place, is about the event instead of the place, or names the hidden place, its state/region/country or a nationality, or is trivia only locals or fans of one country would know (a regional show, a local club, a neighbourhood nickname). A landmark the place is known for, a historical or geographic fact, a different nearby famous city and a film/show/book set there are all fine when true.
 If the source material is too thin to judge but nothing contradicts the headline, ok=true.
+WHO DID IT: for every item fill "who" first: for each person in the headline, the source's OWN words for them (in the source's language) and what they did, e.g. "kızı V.S. = the daughter, called police; annesi = her mother, 91". Then compare the headline's man/woman, he/she, son/daughter, husband/wife, ages and roles (who did it, who it was done to). Many languages (Turkish, Finnish, Hungarian, Chinese, Persian...) leave he/she out, so never assume "man" or "he". If ONLY a person is wrong and the rest of the story is right, keep ok=true and give the corrected headline(s) in "h" and/or "h2", changing nothing but the words about people, and keeping the {} or [] marker. If the source does not say whether someone is a man or a woman, use a neutral word (person, driver, passenger, they only if it is unambiguous).
 
-Reply with ONE JSON object only: {"checks":[{"id":0,"ok":true,"why":"at most 10 words"}]}
+Reply with ONE JSON object only: {"checks":[{"id":0,"who":"...","ok":true,"why":"at most 10 words"}]} ("h" and "h2" only when you correct them)
 
 Items:
 """
@@ -1144,6 +1145,7 @@ DESK_PROMPT = """You are the final desk editor of "Far-Fetched", a daily game: p
 
 REAL headline ("h"):
 - Every fact matches the source: who, what, numbers, outcome. Nothing added or changed. If it can't be made accurate, reject.
+- WHO: check every person against the source's own words: man or woman, he or she, son or daughter, age, and who did it to whom. Many languages leave he/she out, so never assume "man". Fix a mismatch in "h"; if the source doesn't say, use a neutral word (person, driver, passenger).
 - Clear English anywhere, with local lingo where it helps: keep or add the words and spellings people in that place really use (lorry, footy, bairns, takeaway, council, garda; British vs American spelling) because they are regional clues, but replace a term only locals would get ("ute") and anything that can be read two ways ("pay the bill" when it was a fine). The funny part must land on the first read. Keep the source's units and currency (they are clues), spelled out if abbreviated.
 - Exactly one {} and it follows a preposition ("in {}", "at {}"). It must not name the place, its region or country, a demonym, a local team or a landmark that gives it away.
 - At most 110 characters. Don't make it duller: keep the punchline and any wordplay that works.
@@ -1273,6 +1275,24 @@ def run_desk(call_real, fakes, pool, blank, model, texts):
     return best if best in call_real else None
 
 
+def fix_people(r, ch):
+    """Apply the fact-checker's corrected headline when it had the wrong person (a son for a daughter, a man for a woman). A malformed correction is refused."""
+    h, h2 = (ch.get("h") or "").strip(), (ch.get("h2") or "").strip()
+    if h and r.get("h") and h != r["h"]:
+        if h.count("{}") == 1 and len(h) <= 130 and not leaks(h.replace("{}", ""), r.get("place", "")):
+            print(f"  fact-check: who did it: {r['h']}  ->  {h}  ({ch.get('who', '')})", file=sys.stderr)
+            r["h"] = h
+        else:
+            print(f"  fact-check: people fix refused (malformed or names the place): {h}", file=sys.stderr)
+    if h2 and r.get("h2") and h2 != r["h2"]:
+        low = h2.lower()
+        if h2.count("[]") == 1 and len(h2) <= 130 and not any(re.search(r"\b" + re.escape(str(a).lower()) + r"\b", low) for a in r.get("ans") or []):
+            print(f"  fact-check: who did it: {r['h2']}  ->  {h2}  ({ch.get('who', '')})", file=sys.stderr)
+            r["h2"] = h2
+        else:
+            print(f"  fact-check: people fix refused (malformed or gives the answer): {h2}", file=sys.stderr)
+
+
 def fact_check(reals, model):
     items = [{"id": i, "h": r.get("h", ""), "h2": r.get("h2", ""), "hint": r.get("hint", ""), "place": r.get("place", ""),
               "source": {"title": r.get("_title", ""), "summary": r.get("_summary", ""), "text": r.get("_text", "")}}
@@ -1291,6 +1311,8 @@ def fact_check(reals, model):
                     print(f"  fact-check: hint cleared for rewriting ({ch.get('why')}): {reals[i].get('h')}", file=sys.stderr)
                 else:
                     bad[i] = ch.get("why", "")
+            elif 0 <= int(ch["id"]) < len(reals):
+                fix_people(reals[int(ch["id"])], ch)
         except Exception:
             pass
     for i, why in bad.items():
