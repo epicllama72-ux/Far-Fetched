@@ -4413,7 +4413,7 @@ function showRound(shown,quiet,gate){
 function onCall(saysReal){
   if(S.phase!=='call') return;
   const st = S.rounds[S.i];
-  if(S.mode==='practice'){ markPractised([st]); if(S.free) S.pack ? usePackFree(S.pack.id) : useFreeUnl(); }
+  if(S.mode==='practice'){ markPractised([st]); if(S.pack) markPack(S.pack.id,st); if(S.free) S.pack ? usePackFree(S.pack.id) : useFreeUnl(); }
   const callOk = saysReal === st.real;
   const sec=(performance.now()-S.t0)/1000;
   const pts = st.real ? (callOk?speedPts(sec,st):0) : (callOk?FAKE_PTS:FOOLED_PTS);
@@ -5852,10 +5852,21 @@ function startPack(id){
   if(!isPro() && packUsed(id)){ openPass(); return; }
   PACK_NEXT=p; startGame('practice','call');
 }
+/* What a player has seen in each pack (ff_pkseen: pack id -> stories, oldest first). A story is known by its source link, so rewording it does not make it new again. */
+const PKSEEN_KEY='ff_pkseen', packKey=s=>hash(s.src||s.h||'');
+function markPack(id,s){ const all=load(PKSEEN_KEY)||{}, k=packKey(s); all[id]=(all[id]||[]).filter(x=>x!==k).concat(k); store(PKSEEN_KEY,all); }
+/* n stories for a pack round. Stories new to this pack always come first: ones never seen anywhere, then ones met in a daily paper, then in Unlimited or another pack.
+   Only when those run out do seen ones return, longest ago first. Mixing the days happens inside each group, so it can never push out a new story for an old one. */
+function packDraw(p,list,n,r,count){
+  const at=new Map(((load(PKSEEN_KEY)||{})[p.id]||[]).map((k,i)=>[k,i])), done=practiceSeen(), played=paperSeenSet();
+  const seen=s=>at.has(packKey(s)), met=s=>done.has(storyKey(s)), paper=s=>Array.isArray(s.pk)&&s.pk.some(played), fresh=list.filter(s=>!seen(s));
+  const out=[];
+  [fresh.filter(s=>!met(s)&&!paper(s)), fresh.filter(s=>!met(s)&&paper(s)), fresh.filter(met)].forEach(g=>{ if(out.length<n) out.push(...takeMixed(shuffle(g,r),n-out.length,2,count)); });
+  return out.concat(list.filter(seen).sort((a,b)=>at.get(packKey(a))-at.get(packKey(b))).slice(0,n-out.length));
+}
 function pickPackRounds(p,r){
-  const reals=freshFirst(practicePool(s=>s.h&&s.hint&&s.lat!=null,0,p.real),r), fakes=freshFirst(p.fake.filter(s=>s.h),r);
-  const nr=Math.min(ROUNDS_REAL,reals.length), count={};
-  return spreadFakes(shuffle(takeMixed(reals,nr,2,count).concat(fakes.slice(0,ROUNDS_FAKE)),r),r);
+  const count={}, reals=packDraw(p,practicePool(s=>s.h&&s.hint&&s.lat!=null,0,p.real),ROUNDS_REAL,r,count);
+  return spreadFakes(shuffle(reals.concat(packDraw(p,p.fake.filter(s=>s.h),ROUNDS_FAKE,r,count)),r),r);
 }
 const backWindow=()=>{ const all=ISSUES.filter(x=>x && x.date && x.date<dayKey()).sort((a,b)=>a.date<b.date?1:-1); return isPro()?all:all.slice(0,BACK_FREE); };
 /* a past paper counts as played if it was played live (the history) or later as a back issue; the live result wins */
@@ -6006,7 +6017,7 @@ let BOARD_VIEW='all', BOARD_KIND='call', MY_GROUPS=load('ff_groups')||[];
    only read and write their own row). Everything still works signed out; signing in just copies progress to the account. */
 const Cloud=(function(){
   const LIB='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js';
-  const SYNC=['ff_hist','ff_streak','ff_best','ff_life','ff_kit','ff_invites','ff_name','ff_pid','ff_groups','ff_daily','ff_blank','ff_pol','ff_passport','ff_coached','ff_pseen','ff_packs'];   // the Unlimited 'already seen' list follows the account, so a new device carries on with fresh stories
+  const SYNC=['ff_hist','ff_streak','ff_best','ff_life','ff_kit','ff_invites','ff_name','ff_pid','ff_groups','ff_daily','ff_blank','ff_pol','ff_passport','ff_coached','ff_pseen','ff_packs','ff_pkseen'];   // the Unlimited 'already seen' list follows the account, so a new device carries on with fresh stories
   const synced=k=>SYNC.includes(k) || k.indexOf('ff_back:')===0;
   let sb=null, user=null, ready=false, timer=0, status='', armOut=0;
   const raw=k=>{ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } };
@@ -6033,6 +6044,7 @@ const Cloud=(function(){
       o[c]={n:Math.max(x.n||1,y.n||1), first:later(y.first,x.first)?x.first:y.first, last:later(x.last,y.last)?x.last:y.last, s:ss.slice(-40)}; }); return o; }
     if(k==='ff_pseen') return [...new Set([].concat(b||[],a||[]))].slice(-5000);
     if(k==='ff_coached') return a||b;
+    if(k==='ff_pkseen'){ const o={}; new Set(Object.keys(b).concat(Object.keys(a))).forEach(id=>{ o[id]=[...new Set([].concat(b[id]||[],a[id]||[]))]; }); return o; }   // seen in a pack on either device is seen
     if(k==='ff_packs') return Object.assign({},b,a);   // a pack's free round used on either device is used
     return a;
   }
