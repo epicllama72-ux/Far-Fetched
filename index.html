@@ -1186,6 +1186,7 @@ body:has(#menu:not([hidden]))::before{content:'';position:fixed;inset:0;z-index:
 #menu .pass .face{width:44px;height:52px;background:#d9cfb4;border:2px solid #f1e9d2;position:relative;overflow:hidden}
 #menu .pass .face::before{content:'';position:absolute;left:50%;top:9px;width:18px;height:18px;translate:-50% 0;border-radius:50%;background:#5a5043}
 #menu .pass .face::after{content:'';position:absolute;left:50%;bottom:-10px;width:36px;height:24px;translate:-50% 0;border-radius:50% 50% 0 0;background:#5a5043}
+@media (max-width:349px){ #menu .pass .face{display:none} #menu .pass .in{grid-template-columns:1fr} }   /* no room for the photo: the text would spill over the next item */
 #menu .pass .ttl{color:#f1e9d2} #menu .pass small{color:#c9bfa5}
 #menu .bundle{padding:8px 0 0;filter:none}
 #menu .bundle .stack{display:block;position:relative;height:96px}
@@ -1203,9 +1204,14 @@ body:has(#menu:not([hidden]))::before{content:'';position:fixed;inset:0;z-index:
 #menu .card{background:#fff;padding:10px 12px 12px;background-image:linear-gradient(180deg,transparent 26px,rgba(168,35,26,.45) 26px 27px,transparent 27px),repeating-linear-gradient(180deg,transparent 0 21px,rgba(36,50,74,.18) 21px 22px);background-position:0 0,0 6px}
 #menu .card .q{position:absolute;right:10px;top:8px;font:26px/1 var(--px);color:var(--stamp)}
 #menu .card .ttl{padding-right:30px} #menu .card small{margin-top:8px}
-#menu .sticky{background:var(--note);padding:14px 12px 16px;cursor:default;box-shadow:inset 0 -14px 14px -12px rgba(0,0,0,.15)}
-#menu .sticky::before{content:'';position:absolute;left:50%;top:-8px;width:56px;height:16px;translate:-50% 0;rotate:-4deg;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.08)}
-#menu .sticky small{color:#4d4320}
+/* themed packs: a manila folder with a few of the papers sticking out */
+#menu .packs{padding-top:4px}
+#menu .packs .pks{display:block;margin:0 8px;height:51px}
+#menu .packs .pks i{display:block;height:17px;box-sizing:border-box;padding:4px 7px 0;border:1px solid var(--ink);border-bottom:0;font:7px/1 var(--px);letter-spacing:.08em;font-style:normal;color:var(--cardc);white-space:nowrap;overflow:hidden}
+#menu .packs .pks i:nth-child(1){background:#2f6b2f;margin:0 12px 0 0;rotate:-.8deg} #menu .packs .pks i:nth-child(2){background:var(--stamp);margin:0 0 0 10px;rotate:.6deg} #menu .packs .pks i:nth-child(3){background:var(--navy);margin:0 6px 0 2px;height:22px;rotate:-.5deg}
+#menu .packs .flap{display:block;position:relative;background:#d2a562;border:1px solid var(--ink);padding:11px 11px 13px;box-shadow:inset 0 1px 0 #e6c48c,inset 0 -5px 0 #bf914d}
+#menu .packs small{margin-top:5px;color:#3b2c14}
+#menu .packs:hover .pks i{translate:0 -2px} #menu .packs .pks i{transition:translate .15s}
 #menu .biz{grid-column:span 2;background:var(--cardc);border:1px solid var(--ink);padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center}
 #menu .biz .logo{width:42px;height:42px;background:var(--ink);color:var(--cardc);display:grid;place-items:center;font:12px/1 var(--px)}
 @media (min-width:720px){ #menu .biz{grid-column:auto;grid-template-columns:1fr} #menu .biz .logo{display:none} }
@@ -2227,13 +2233,13 @@ body.pinning #card #headline{font-size:23px}
           </div>
         </div>
         <button id="mBoard" type="button" class="obj stand" style="--r:1.5deg;--i:3"><span class="ttl">STANDINGS</span><span id="dBoard"><small>Today's deepest digs</small></span></button>
-        <button id="mPassport" type="button" class="obj pass" style="--r:-3deg;--i:4"><span class="band">PRESS</span><span class="in"><span class="face" aria-hidden="true"></span><span><span class="ttl">PASSPORT</span><small id="passSub">stamps for right-country pins</small></span></span></button>
-        <button id="mBack" type="button" class="obj bundle" style="--r:2deg;--i:5" hidden><span class="stack" aria-hidden="true"><i></i><i></i><i></i><b></b></span><span class="tag" id="dBackTag"></span><span class="blbl"><span class="ttl">BACK ISSUES</span><small>the last 5 papers &middot; no streak</small></span></button>
+        <button id="mPacks" type="button" class="obj packs" style="--r:2deg;--i:4"><span class="pks" aria-hidden="true"><i>CHRISTMAS</i><i>STRANGE CRIMES</i><i>SPORTS DESK</i></span><span class="flap"><span class="ttl">THEMED EDITIONS</span><small id="packSub">One topic, seven stories.</small></span></button>
+        <button id="mPassport" type="button" class="obj pass" style="--r:-3deg;--i:5"><span class="band">PRESS</span><span class="in"><span class="face" aria-hidden="true"></span><span><span class="ttl">PASSPORT</span><small id="passSub">stamps for right-country pins</small></span></span></button>
+        <button id="mBack" type="button" class="obj bundle" style="--r:2deg;--i:6" hidden><span class="stack" aria-hidden="true"><i></i><i></i><i></i><b></b></span><span class="tag" id="dBackTag"></span><span class="blbl"><span class="ttl">BACK ISSUES</span><small>the last 5 papers &middot; no streak</small></span></button>
         <div id="backList" class="drawer" hidden></div>
-        <button id="mWardrobe" type="button" class="obj ad" style="--r:-1deg;--i:6"><span class="ttl">WARDROBE</span><small>FOR SALE: hats, coats &amp; specs for one digger. <span id="wardSub">dress the digger</span></small></button>
-        <button id="mHow" type="button" class="obj card" style="--r:2.5deg;--i:7" aria-expanded="false"><span class="q" aria-hidden="true">?</span><span class="ttl">HOW TO SCORE</span><small>Calls, pins, country bonus and rarity.</small></button>
+        <button id="mWardrobe" type="button" class="obj ad" style="--r:-1deg;--i:7"><span class="ttl">WARDROBE</span><small>FOR SALE: hats, coats &amp; specs for one digger. <span id="wardSub">dress the digger</span></small></button>
+        <button id="mHow" type="button" class="obj card" style="--r:2.5deg;--i:8" aria-expanded="false"><span class="q" aria-hidden="true">?</span><span class="ttl">HOW TO SCORE</span><small>Calls, pins, country bonus and rarity.</small></button>
         <div id="howBox" class="drawer" hidden><p id="howText"></p></div>
-        <button id="mPol" type="button" class="obj sticky soon" style="--r:4deg;--i:8" disabled aria-disabled="true"><span class="ttl">POLITICS</span><small>Coming soon. The desk is still sharpening its pencils.</small></button>
         <button id="mAcct" type="button" class="obj biz" style="--r:-1.5deg;--i:9"><span class="logo" aria-hidden="true">FF</span><span><span class="ttl" id="acctMain">Sign in with Google</span><small id="acctSub">save your streak, passport and wardrobe</small></span></button>
       </div>
       <p id="menuStats"></p>
@@ -4122,7 +4128,7 @@ const Sound=(function(){
 /* ---------- State ---------- */
 let S = null, map = null, layer = null, guessLL = null;
 
-const POL_ON = false;   // Politics mode is on hold: greyed out in the menu as "coming soon"
+const POL_ON = false;   // Politics mode is on hold: no button for it in the menu
 let KIND = (function(){ try{ const k=localStorage.getItem('ff_kind');
   if(localStorage.getItem('ff_kind_day')!==todayKey()) return 'call';   // a new day opens on the Daily Dig; a reload the same day keeps the mode you picked
   return (k==='blank'||(POL_ON&&k==='pol'))?k:'call'; }catch(e){ return 'call'; } })();
@@ -4197,7 +4203,6 @@ function startGame(mode, kind){
   if(!S.results.length && !pending){ try{ localStorage.removeItem(spotKey()); }catch(e){} }
   $('mCall').classList.toggle('on',KIND==='call' && daily);
   $('mBlank').classList.toggle('on',blank && daily);
-  $('mPol').classList.toggle('on',pol && daily);
   $('mPractice').classList.toggle('on',!daily);
   try{ $('logoSub').textContent='The Daily Odd · No. '+dayNumber(); }catch(e){}
   $('howText').innerHTML = blank
@@ -7007,6 +7012,10 @@ $('replayDig').onclick=()=>startRecap(false);
 Scene.onMark(()=>Sound.play('pin'));
 $('btnBoard').onclick=openBoard;
 $('mBoard').onclick=()=>{ openBoard(); };   // opens over the menu, which stays behind it
+$('mPacks').onclick=()=>{ gcEvent('packs/menu'); hpOpen('modes');   // the Modes page, already turned to the packs
+  const turn=()=>{ if(HP_ID!=='modes'||$('hp').hidden) return; const s=$('hp').querySelector('.sheetIn'), h=$('hpBody').querySelector('.dgHead'); if(h) s.scrollTop+=h.getBoundingClientRect().top-s.querySelector('.sheetTop').getBoundingClientRect().bottom; };
+  if(PACKS) turn(); else loadPacks().then(turn); };
+function renderPackSub(){ const n=(PACKS&&PACKS.length)||0; if(!n) return; $('packSub').textContent=n+' topics. '+(isPro()?'All yours.':PACKS.some(p=>!packUsed(p.id))?'1 free round each.':'Press Pass.'); }
 $('mBack').onclick=()=>{ gcEvent('back/menu'); hpOpen('back'); };   // a page over the menu: the last 5 open, the rest behind the Press Pass
 $('nameEdit').onclick=()=>{
   const row=$('nameRow');
@@ -7050,6 +7059,7 @@ $('mFold').onclick=()=>{ Sound.play('menu'); closeMenu(); };
 $('mHow').onclick=()=>{ const b=$('howBox'); b.hidden=!b.hidden; $('mHow').setAttribute('aria-expanded',String(!b.hidden)); $('practiceList').hidden=true; $('mPractice').setAttribute('aria-expanded','false'); $('backList').hidden=true; };
 /* the menu's front page: date and issue number, today's story count, yesterday's date on the bundle, a peek at the standings, and a map of the past week's true stories */
 function renderDesk(){
+  if(PACKS) renderPackSub(); else loadPacks().then(renderPackSub);
   const d=dayKey(), t=new Date(d+'T12:00:00');
   $('dDate').textContent=t.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+' · No. '+issueNumber(d);
   $('dNo').textContent='NO. '+issueNumber(d);
@@ -7922,6 +7932,7 @@ HPAGES.pass={title:'Press Pass',render(){
 function passChanged(){
   const pro=isPro(); freeUnlSync();
   try{ renderIssues(); }catch(e){}
+  try{ renderPackSub(); }catch(e){}
   { const t=$('dBackTag'); const bl=$('mBack')&&$('mBack').querySelector('.blbl small'); if(bl) bl.innerHTML=(pro?'every past paper':'the last '+BACK_FREE+' papers')+' &middot; no streak'; }
   if(passState().skin){ const k=kitState(); if(!k.seen.includes('drill')){ k.eq.jaw='drill'; store('ff_kit',{eq:k.eq, seen:k.seen.concat('drill')}); } }   // wear the drill the moment it is paid for
   try{ applyKit(); renderWardSub(); }catch(e){}
@@ -8010,7 +8021,6 @@ HPAGES.groups={title:'My groups',render(){
   draw(); refreshGroups().then(()=>{ if(HP_ID==='groups') draw(); });
 }};
 
-$('mPol').onclick=()=>{ if(POL_ON) startGame('daily','pol'); };
 $('mPractice').onclick=()=>{ if(!isPro() && !freeUnlLeft()){ openPass(); return; } const l=$('practiceList'); l.hidden=!l.hidden; $('mPractice').setAttribute('aria-expanded',String(!l.hidden)); Sound.play('menu'); $('backList').hidden=true; $('howBox').hidden=true; l.querySelectorAll('button').forEach(b=>b.classList.toggle('on',S&&S.mode==='practice'&&b.dataset.k===S.kind)); };
 $('practiceList').querySelectorAll('button').forEach(b=>b.onclick=()=>{ if(!b.disabled) startGame('practice',b.dataset.k); });
 
