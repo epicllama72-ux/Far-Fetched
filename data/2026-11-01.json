@@ -196,7 +196,8 @@
    "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPek82aVc1VUhXekp3cjZUOWg2NDRVU2g4ZkFNZG9hX0V2azFnVUdmYTJaMlc2OTItVDl5ejNFMExPS0hEeDViV3NnZG1wSHZUNWRxem9aUDU4OVNhVmRNdGkxT09tT1U1X1NQTkpUSjFMWlIzMVdkT0NKczV2MDVPeEFjdDRtcmZxMDk4?oc=5",
    "published": "2026-10-30",
    "clue": "Council plan over a street, local county paper = England",
-   "cat": "pol"
+   "cat": "pol",
+   "hint": "home of Dartmoor and cream teas"
   },
   {
    "real": true,
@@ -207,7 +208,8 @@
    "src": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EN2h3dk9lbWxDOUJBaTA1RFpBVmVXVTRUanZiN1VoOGtSVFRmQlV3c2NZZE41X1hGTnpyREVQMEFwdWkxV3BEc3FUNDBFVEpLTkl5SkdkZ0xGZw?oc=5",
    "published": "2026-10-30",
    "clue": "Wards + municipal tie settled by chance = Ontario, Canada",
-   "cat": "pol"
+   "cat": "pol",
+   "hint": "home of Long Point's sandy spit"
   },
   {
    "real": false,
@@ -223,7 +225,8 @@
    "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KTDBfeUV3M3U3SnFDWklxUzZJYXoySmlEN2NzcG5od0I1cEhPdFVEeFltZjhhMXRqXzhtNWxRckktSmZFRjBBdXJOLVAwNHhxTmZaNVZxeFY?oc=5",
    "published": "2026-10-22",
    "clue": "Mayor-council city with a municipal qualifying process = US, Florida",
-   "cat": "pol"
+   "cat": "pol",
+   "hint": "a Biscayne Bay coastal city"
   },
   {
    "real": true,
@@ -234,7 +237,8 @@
    "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMV9HMEs1VzJ1dlVjY3RIYWNESUl5NkRNYjdMMW1Cc3BPWUEzUmFVQUJWclYxeTRsbmVfRXRxdlk5Tmphem41SVpyN2hkaFloVFoxdzA4TTY3cjBRbUtSMUlGeE8yM0V2ZU5DM0thYXU5UzlYT2YxQzJHX3lvQXVWbFZrR2E0VF9Gcl81MFZfSzBwaEhic2c?oc=5",
    "published": "2026-10-31",
    "clue": "Honorary dog mayor vote, borough-style local news = big US city",
-   "cat": "pol"
+   "cat": "pol",
+   "hint": "home of the Statue of Liberty"
   },
   {
    "real": false,
@@ -250,7 +254,8 @@
    "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkZ0dHAtellvRUY3WmEtLTQ0VzFDSWM2eTdMQnZrd2FUU2EyOFktUGtmdHFXTlNwdUJpTW9QejFsQTg3MmVFRjlRVjRCOUlUU0twc2JKenBYRlJXU2VVazhyVlo5VVcxenpCdWppaVhXNVRqZm1teEhic0pZZTFVTTlNajVhZlRMYm1IRzl3VlBfQ0lsaGc4Qmd3Y1ZERk9DNlIyUmk5cw?oc=5",
    "published": "2026-10-20",
    "clue": "Restaurant burger poll on provincial leaders = a Canadian province, BC",
-   "cat": "pol"
+   "cat": "pol",
+   "hint": "the 'Royal City' on the Fraser"
   }
  ],
  "legacySigs": [

@@ -2457,25 +2457,25 @@ body.pinning #card #headline{font-size:23px}
    Fakes are invented. Replace/extend this list (or load it from a JSON feed later). */
 const STORIES = [
   // REAL. h = redacted-place headline (Real or Fake mode); h2/ans = redacted-subject headline (Fill the Blank mode)
-  {real:true, h:"Army sends machine guns to fight emus ravaging farmland near {}", h2:"Army sends machine guns to fight [] ravaging farmland in Western Australia", ans:["emus","emu"], lat:-31.0, lng:118.0, place:"Campion, Western Australia (1932)", src:"https://en.wikipedia.org/wiki/Emu_War"},
-  {real:true, h:"Hundreds dance for days without rest in {} in baffling 'plague'", lat:48.5839, lng:7.7455, place:"Strasbourg, France (1518)", src:"https://en.wikipedia.org/wiki/Dancing_plague_of_1518"},
-  {real:true, h:"Cats parachuted into villages to fight rats after pest-control backfires in {}", h2:"[] parachuted into Borneo villages to fight rats after pest-control backfires", ans:["cats","cat"], lat:2.0, lng:113.5, place:"Borneo (1960)", src:"https://en.wikipedia.org/wiki/Operation_Cat_Drop"},
-  {real:true, h:"Cat serves as honorary mayor of {} for about two decades", h2:"[] serves as honorary mayor of Talkeetna, Alaska, for about two decades", ans:["cat"], lat:62.3238, lng:-150.1068, place:"Talkeetna, Alaska", src:"https://en.wikipedia.org/wiki/Stubbs_(cat)"},
-  {real:true, h:"Zoo penguin knighted by Norwegian honour guard in {}", h2:"Zoo [] knighted by Norwegian honour guard in Edinburgh", ans:["penguin"], lat:55.9422, lng:-3.2700, place:"Edinburgh Zoo, Scotland", src:"https://en.wikipedia.org/wiki/Nils_Olav"},
-  {real:true, h:"Hundreds chase a wheel of cheese down a near-vertical hill outside {}", h2:"Hundreds chase a wheel of [] down a near-vertical hill in Gloucestershire", ans:["cheese"], lat:51.8227, lng:-2.1124, place:"Cooper's Hill, Gloucestershire, England", src:"https://en.wikipedia.org/wiki/Cooper%27s_Hill_Cheese-Rolling_and_Wake"},
-  {real:true, h:"Thousands pelt each other with tomatoes at annual street fight in {}", h2:"Thousands pelt each other with [] at annual street fight in Buñol, Spain", ans:["tomatoes","tomato"], lat:39.4200, lng:-0.7900, place:"Buñol, Spain", src:"https://en.wikipedia.org/wiki/La_Tomatina"},
-  {real:true, h:"Drug lord's escaped hippos keep multiplying along a river in {}", h2:"Drug lord's escaped [] keep multiplying along a river in Colombia", ans:["hippos","hippo"], lat:5.8700, lng:-74.6400, place:"Puerto Triunfo, Colombia", src:"https://en.wikipedia.org/wiki/Pablo_Escobar%27s_hippos"},
+  {real:true, h:"Army sends machine guns to fight emus ravaging farmland near {}", h2:"Army sends machine guns to fight [] ravaging farmland in Western Australia", ans:["emus","emu"], lat:-31.0, lng:118.0, hint:"a wheat town in the state of quokka selfies", place:"Campion, Western Australia (1932)", src:"https://en.wikipedia.org/wiki/Emu_War"},
+  {real:true, h:"Hundreds dance for days without rest in {} in baffling 'plague'", lat:48.5839, lng:7.7455, hint:"the official home of the EU's parliament", place:"Strasbourg, France (1518)", src:"https://en.wikipedia.org/wiki/Dancing_plague_of_1518"},
+  {real:true, h:"Cats parachuted into villages to fight rats after pest-control backfires in {}", h2:"[] parachuted into Borneo villages to fight rats after pest-control backfires", ans:["cats","cat"], lat:2.0, lng:113.5, hint:"the island of wild orangutans and proboscis monkeys", place:"Borneo (1960)", src:"https://en.wikipedia.org/wiki/Operation_Cat_Drop"},
+  {real:true, h:"Cat serves as honorary mayor of {} for about two decades", h2:"[] serves as honorary mayor of Talkeetna, Alaska, for about two decades", ans:["cat"], lat:62.3238, lng:-150.1068, hint:"a climbers' base for the mountain once named McKinley", place:"Talkeetna, Alaska", src:"https://en.wikipedia.org/wiki/Stubbs_(cat)"},
+  {real:true, h:"Zoo penguin knighted by Norwegian honour guard in {}", h2:"Zoo [] knighted by Norwegian honour guard in Edinburgh", ans:["penguin"], lat:55.9422, lng:-3.2700, hint:"the castle city where Harry Potter was first written", place:"Edinburgh Zoo, Scotland", src:"https://en.wikipedia.org/wiki/Nils_Olav"},
+  {real:true, h:"Hundreds chase a wheel of cheese down a near-vertical hill outside {}", h2:"Hundreds chase a wheel of [] down a near-vertical hill in Gloucestershire", ans:["cheese"], lat:51.8227, lng:-2.1124, hint:"the cathedral city whose cloisters played Hogwarts", place:"Cooper's Hill, Gloucestershire, England", src:"https://en.wikipedia.org/wiki/Cooper%27s_Hill_Cheese-Rolling_and_Wake"},
+  {real:true, h:"Thousands pelt each other with tomatoes at annual street fight in {}", h2:"Thousands pelt each other with [] at annual street fight in Buñol, Spain", ans:["tomatoes","tomato"], lat:39.4200, lng:-0.7900, hint:"a town inland from the home city of paella", place:"Buñol, Spain", src:"https://en.wikipedia.org/wiki/La_Tomatina"},
+  {real:true, h:"Drug lord's escaped hippos keep multiplying along a river in {}", h2:"Drug lord's escaped [] keep multiplying along a river in Colombia", ans:["hippos","hippo"], lat:5.8700, lng:-74.6400, hint:"a river town in Shakira's homeland", place:"Puerto Triunfo, Colombia", src:"https://en.wikipedia.org/wiki/Pablo_Escobar%27s_hippos"},
   // POLITICS (hard-to-believe political happenings; fakes never name real people or parties)
   {"real": false, "h": "Town council in {} makes a 300-year-old oak tree an honorary member with full voting rights", "cat": "pol"},
-  {"real": true, "h": "City council votes 40–7 to ban horse-drawn carriages from its streets and famous park by 2028 in {}", "lat": 40.7681, "lng": -73.9819, "place": "New York City, New York", "src": "https://usnews.com/news/top-news/articles/2026-10-22/new-york-city-bans-horse-drawn-carriages-from-june-2028", "published": "2026-10-22", "cat": "pol"},
+  {"real": true, "h": "City council votes 40–7 to ban horse-drawn carriages from its streets and famous park by 2028 in {}", "lat": 40.7681, "lng": -73.9819, "hint": "the city of Broadway and yellow taxis", "place": "New York City, New York", "src": "https://usnews.com/news/top-news/articles/2026-10-22/new-york-city-bans-horse-drawn-carriages-from-june-2028", "published": "2026-10-22", "cat": "pol"},
   {"real": false, "h": "City in {} requires every council speech to rhyme during October under a new 'poetry month' rule", "cat": "pol"},
-  {"real": true, "h": "Candidate whose campaign signs said 'Fine. I'll do it.' wins a city council seat in {}", "lat": 49.888, "lng": -119.496, "place": "Kelowna, British Columbia", "src": "https://dailyhive.com/vancouver/kelowna-council-man-brady-rogers", "published": "2026-10-22", "cat": "pol"},
+  {"real": true, "h": "Candidate whose campaign signs said 'Fine. I'll do it.' wins a city council seat in {}", "lat": 49.888, "lng": -119.496, "hint": "a lake city in the home province of actor Ryan Reynolds", "place": "Kelowna, British Columbia", "src": "https://dailyhive.com/vancouver/kelowna-council-man-brady-rogers", "published": "2026-10-22", "cat": "pol"},
   {"real": false, "h": "Lawmakers in {} accidentally declare the national bird a 'large chicken' because of a typo in the bill", "cat": "pol"},
-  {"real": true, "h": "After an 842–842 primary tie in {}, the state's top court orders a do-over on the November ballot", "lat": 21.3356, "lng": -158.0583, "place": "Kapolei, Hawaii", "src": "https://projects.statenavigate.com/features/2026-strangest-races/", "published": "2026-10-11", "cat": "pol"},
+  {"real": true, "h": "After an 842–842 primary tie in {}, the state's top court orders a do-over on the November ballot", "lat": 21.3356, "lng": -158.0583, "hint": "a city on the island of Pearl Harbor and Waikiki Beach", "place": "Kapolei, Hawaii", "src": "https://projects.statenavigate.com/features/2026-strangest-races/", "published": "2026-10-11", "cat": "pol"},
   {"real": false, "h": "Parliament in {} pauses budget debate for 40 minutes after a pigeon refuses to leave the speaker's chair", "cat": "pol"},
-  {"real": true, "h": "Dog named Gus wins town's first 'dog mayor' election, 569 votes to 435, in {}", "lat": 54.0523, "lng": -128.6537, "place": "Kitimat, British Columbia", "src": "https://houston-today.com/2026/10/20/gus-wins-kitimats-first-dog-mayor-election", "published": "2026-10-20", "cat": "pol"},
+  {"real": true, "h": "Dog named Gus wins town's first 'dog mayor' election, 569 votes to 435, in {}", "lat": 54.0523, "lng": -128.6537, "hint": "a remote port in the province that hosted the 2010 Winter Olympics", "place": "Kitimat, British Columbia", "src": "https://houston-today.com/2026/10/20/gus-wins-kitimats-first-dog-mayor-election", "published": "2026-10-20", "cat": "pol"},
   {"real": false, "h": "Village in {} picks its mayor by best-of-five rock-paper-scissors after a perfect three-way tie", "cat": "pol"},
-  {"real": true, "h": "Mini schnauzer 'Dog-tor Conrad Sparkles' elected dog mayor of an entertainment district in {}", "lat": 51.0447, "lng": -114.0719, "place": "Calgary, Alberta", "src": "https://ca.news.yahoo.com/dog-tor-conrad-sparkles-elected-234655792.html", "published": "2026-10-25", "cat": "pol"},
+  {"real": true, "h": "Mini schnauzer 'Dog-tor Conrad Sparkles' elected dog mayor of an entertainment district in {}", "lat": 51.0447, "lng": -114.0719, "hint": "the Winter Olympics host in the film Cool Runnings", "place": "Calgary, Alberta", "src": "https://ca.news.yahoo.com/dog-tor-conrad-sparkles-elected-234655792.html", "published": "2026-10-25", "cat": "pol"},
   // FAKE (invented)
   {real:false, h:"Residents of {} petition to give local pigeon a bus pass after it rode the 14 route for six months", h2:"Residents petition to give local [] a bus pass after it rode the 14 route for six months", ans:["pigeon"]},
   {real:false, h:"Bakery in {} recalls 4,000 loaves after discovering each contained a single wedding ring", h2:"Bakery recalls 4,000 [] after discovering each contained a single wedding ring", ans:["loaves","loaf"]},
@@ -2667,7 +2667,7 @@ function pickBlankRounds(r){
 function pickRounds(r,pol,allowDaily){
   const want=s=>s.h && (s.cat==='pol')===!!pol;
   const pool=allowDaily ? STORIES.filter(want) : practicePool(want, pol?12:30);
-  const reals=freshFirst(pool.filter(s=>s.real),r), fakes=freshFirst(pool.filter(s=>!s.real),r);
+  const reals=freshFirst(pool.filter(s=>s.real&&s.hint),r), fakes=freshFirst(pool.filter(s=>!s.real),r);
   const nr=Math.min(ROUNDS_REAL,reals.length), count={};
   return spreadFakes(shuffle(takeMixed(reals,nr,2,count).concat(takeMixed(fakes,ROUNDS_FAKE,2,count)),r),r);
 }
@@ -5853,7 +5853,7 @@ function startPack(id){
   PACK_NEXT=p; startGame('practice','call');
 }
 function pickPackRounds(p,r){
-  const reals=freshFirst(practicePool(s=>s.h&&s.lat!=null,0,p.real),r), fakes=freshFirst(p.fake.filter(s=>s.h),r);
+  const reals=freshFirst(practicePool(s=>s.h&&s.hint&&s.lat!=null,0,p.real),r), fakes=freshFirst(p.fake.filter(s=>s.h),r);
   const nr=Math.min(ROUNDS_REAL,reals.length), count={};
   return spreadFakes(shuffle(takeMixed(reals,nr,2,count).concat(fakes.slice(0,ROUNDS_FAKE)),r),r);
 }

@@ -2511,6 +2511,29 @@ def unlimited_extras(day, used, prior, model):
     return out
 
 
+def give_hints(stories, model, tries=2):
+    """Write a clue, in place, for every story that has none. Nothing is dropped: one that still has none is tried again on the next build,
+    and the game does not deal it until then. Never stops the build."""
+    miss = [r for r in stories if not (r.get("hint") or "").strip()]
+    if not miss:
+        return
+    work = [dict(r) for r in miss]                       # the hint writer adds its own scores to a story: keep those out of the saved files
+    try:
+        for _ in range(tries):
+            todo = [w for w in work if not (w.get("hint") or "").strip()]
+            if not todo:
+                break
+            with optional_step("missing clues"):
+                sharpen(todo, model, {})
+    except (Exception, SystemExit) as e:
+        print(f"  missing clues: hint writer failed ({e})", file=sys.stderr)
+    for r, w in zip(miss, work):
+        if (w.get("hint") or "").strip():
+            r["hint"] = cut_hint(w["hint"])
+    left = [r.get("h", "")[:60] for r in miss if not (r.get("hint") or "").strip()]
+    print(f"  missing clues: {len(miss) - len(left)}/{len(miss)} written" + (f"; still none for {left}" if left else ""), file=sys.stderr)
+
+
 def ensure_hints(stories, model, tries=3):
     """A story is never thrown away for a poor hint: the hint writer simply writes a new one. Stories still without a usable hint after a few tries are dropped."""
     for _ in range(tries):
@@ -3234,6 +3257,8 @@ def main():
             print("  politics: not enough for a round today; Politics mode falls back", file=sys.stderr)
             keep_pol, keep_polfake = pool_pol, pfake
         else:
+            if not args.picks:
+                give_hints(preal, model)                 # politics stories end up in Unlimited's archive and the themed packs, so they need a clue too
             items = [dict(real_call(r), cat="pol") for r in preal] + \
                     [{"real": False, "h": f["h"], "cat": "pol"} for f in pfake[:N_POL_FAKE]]
             rng.shuffle(items)
@@ -3404,6 +3429,9 @@ def main():
         if f["h"] not in have:
             have.add(f["h"])
             arch["fake"].append(f)
+    # Every mapped story needs its clue. Politics stories used to reach the archive (and from there the themed packs) without one.
+    if not args.picks:
+        give_hints([x for x in arch["real"] if x.get("h") and x.get("lat") is not None], model)
     # Entries wrongly stamped with today's date (or later) that were not in today's edition can be practised: restamp them.
     todays = {r.get("src") for r in call_real + blank if r.get("src")} | {r.get("src") for r in result.get("politics", []) if r.get("src")}
     todays_fake = {c.get("h") for c in call + result.get("politics", []) if not c.get("real")}
