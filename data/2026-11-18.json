@@ -187,7 +187,7 @@
   {
    "real": true,
    "h": "President in {} has no political opponents after every lawmaker joins the government side",
-   "hint": "",
+   "hint": "a district of the world's smallest republic",
    "lat": -0.5471,
    "lng": 166.9163,
    "place": "Yaren, Nauru",
@@ -209,7 +209,7 @@
   {
    "real": true,
    "h": "Mayoral race in {} ends in a tie, and the winner's name will be drawn from a bag",
-   "hint": "",
+   "hint": "a suburb in the metro area of the Mall of America",
    "lat": 45.1154,
    "lng": -93.2493,
    "place": "Spring Lake Park, Minnesota, USA",
@@ -221,7 +221,7 @@
   {
    "real": true,
    "h": "A dog named Bosco serves as honorary mayor of {}, a tiny community",
-   "hint": "",
+   "hint": "a hamlet in the bay area of the Golden Gate Bridge",
    "lat": 37.5832,
    "lng": -121.8934,
    "place": "Sunol, California, USA",
@@ -233,7 +233,7 @@
   {
    "real": true,
    "h": "Parliament in {} gets a new 'mum and dad' as newcomers are adopted into a bizarre tradition",
-   "hint": "",
+   "hint": "the capital where Lord of the Rings effects were made",
    "lat": -41.2888,
    "lng": 174.7772,
    "place": "Wellington, New Zealand",
