@@ -5,35 +5,35 @@
   {
    "real": true,
    "h": "Alpacas fill the passenger seats of a minibus on a road near {}, while others ride on the roof with the sacks",
-   "hint": "a town below the Cordillera Blanca's snowy peaks, north of Lima",
+   "hint": "a highland town in the homeland of ceviche and the Inca emperors",
    "lat": -9.9244,
    "lng": -77.3385,
    "place": "Cátac, Peru",
    "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE9CVXpiTFlwUUt6cUxHYUxVUGRkX041TFlOQVVXckI1YjgxQlY3dWtqU2x3bFVJRC1RT2NqVzhZbW9DMFJzVmdWVVNnTm9sd1pRTUJ6aHdGNG5VVkRHVWFmb2kzTE5JTERWTzhxVlpmX0R4U0xvaVhJRk12NEdSV3FPaUhuR2w3dUNnYXdLdmpIWWs?oc=5",
    "published": "2026-12-22",
-   "clue": "alpacas + the Andes + Paddington's homeland = highland Peru"
+   "clue": "ceviche + the Inca emperors + alpacas = highland Peru"
   },
   {
    "real": true,
    "h": "Customers suffer chemical burns after Chili's margaritas are mistakenly made with degreaser instead of sugar in {}",
-   "hint": "a small town southeast of Asheville's giant Biltmore mansion",
+   "hint": "a western town in the state where the Wright brothers first flew",
    "lat": 35.334,
    "lng": -81.8651,
    "place": "Forest City, North Carolina",
    "src": "https://www.nbcnews.com/news/us-news/chilis-customers-north-carolina-suffer-burns-margaritas-mistakenly-mad-rcna607037",
    "published": "2026-10-30",
-   "clue": "US chain restaurant + a county health district"
+   "clue": "the Wright brothers first flew at Kitty Hawk = North Carolina"
   },
   {
    "real": true,
    "h": "Thieves in {} steal the bin lorries' fuel cards, all with the same PIN, and buy 75,000 euros of fuel in 2 days",
-   "hint": "a Burgundian cathedral town between Paris and the Chablis vineyards",
+   "hint": "a cathedral city southeast of the Eiffel Tower and the Mona Lisa",
    "lat": 48.1979,
    "lng": 3.2826,
    "place": "Sens, France",
    "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTjZqWndfVm5TMzVJZU84OVE1NElRdTlKMjltTkh4TlJXWkVseUdJLVY5SnVncjRDNnR5c1hqdUhEOUNJaGdIXzVoM3dCandhaFU1dXgtaC1IdzAzcjcyM0tpRVZGY3pEZmo4ei0wWWdmOEZ4SXBXTy1BMTU2VEJ5ZTFyMmN2WExORjJvSWhFMGF0S1lvemhkM0N0VHduRnlhSzFGbm1GanZTYWQyYm4wSFBaTVNuVmxNUW94OUI4ZG03OWhBSXRXNDdNVWM1a09SQ2N1dVNEUV9oNy1lVkMtNGJYZXRDNTcxNUE?oc=5",
    "published": "2026-12-14",
-   "clue": "euros + Burgundy + an early Gothic cathedral = north-central France"
+   "clue": "the Eiffel Tower and the Mona Lisa are in Paris; Sens is just southeast"
   },
   {
    "real": false,
@@ -43,13 +43,13 @@
   {
    "real": true,
    "h": "Man asks police in {} to help find his missing mother, then a background check shows he is the one wanted",
-   "hint": "a city near the Sagalassos ruins, in the land of ancient Troy",
+   "hint": "a southwestern city in the land of Cappadocia's hot-air balloons",
    "lat": 37.5183,
    "lng": 30.1691,
    "place": "Burdur, Turkey",
    "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1lQQjhLT1FfZFJpaDM4UkFhM2x5NjRNVlg1Qnc0TV9yTERLZVFSTFk4RXZyN25GQmd3NFYwUzdPRzZ1aEk3Tm1RN01iSktzeVAwT3FTUXZXdGlnYlh5ZlNlUWRpQnMwanRyR2JJYjdxc01WUERIR1N4eldwaWdXRTMyMnlYRDVOSFk5SkFidG4wSUMyNGVvSExHcFhrdHF4Q3A4YVQwQ3NEc1NsQl9RVFpVYk91YUpYbzRLcnhtTXdSb3ZUUlllZdIByAFBVV95cUxPQ1lQQjhLT1FfZFJpaDM4UkFhM2x5NjRNVlg1Qnc0TV9yTERLZVFSTFk4RXZyN25GQmd3NFYwUzdPRzZ1aEk3Tm1RN01iSktzeVAwT3FTUXZXdGlnYlh5ZlNlUWRpQnMwanRyR2JJYjdxc01WUERIR1N4eldwaWdXRTMyMnlYRDVOSFk5SkFidG4wSUMyNGVvSExHcFhrdHF4Q3A4YVQwQ3NEc1NsQl9RVFpVYk91YUpYbzRLcnhtTXdSb3ZUUlllZQ?oc=5",
    "published": "2026-12-20",
-   "clue": "police ID check + Cappadocia balloons = Turkey"
+   "clue": "Cappadocia balloons = Turkey"
   },
   {
    "real": false,
@@ -159,6 +159,26 @@
    "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTJ6LTlQU2t6djFRdHhqcjhIdjBYbGNCNVNLZ1JPWXRDQ2I5Z2NOaWFVYjB1ZUdCRXZqdTQ5R3pwam5IMkpSWWQybmdhZVFKMWdMTUpVaW9FSm9YWW4yUDRPRGlodlo0VHFDM2JvVXR0UXpKUm5uQkwwejhyU2ZZVEJhM0VlODZDemkzN2Y3b1p6VVdRcjF1Ymh4MnA3N1UwZmdaVHBZTTR6WVBkVkNOSHNxanYyWWpfTmhTRWdWYTJJaTZmSGo1Mm9qSHXSAdIBQVVfeXFMUFMyQ2JLcmhQdEc4TUxTUkRYWU1rVWVQNnpGWVBoN2lpZU5NVmh6YWlVLXdlcmlWaFhYM0NhclpzUnVsakM2S0tYR2dwNEVUVkFQdVhBblQ4MGNTSUtuZVR0T0JZRmI0VFVqMTZiVzhtNnNjWWJkSTJyM3VyZzZKRXFDSER6WE9HRnZqR19KRzQzZmY0RVlqaGhfZXNMUDFLSnc3Sjl2OUlCUWp2Q3paUGhWSzQtcVNLQ19JVDR6VkFnVE1Fc2lGeXBHbDVtU2UyNTd3?oc=5",
    "published": "2026-12-22",
    "vec": "oWH7WCgC8wUcASn99vE8CyT8pLsq4hG567LHEPvYfwAaLwvs9DjsygnpQ94f0/TI+KQ="
+  },
+  {
+   "real": true,
+   "h2": "American content creator is refused entry in Bangkok, Thailand after putting his [] through the washing machine",
+   "ans": [
+    "passport",
+    "passports"
+   ],
+   "alt": [
+    "visa",
+    "document",
+    "ticket",
+    "documents",
+    "identification",
+    "papers"
+   ],
+   "place": "Bangkok, Thailand",
+   "src": "https://www.hindustantimes.com/trending/american-content-creator-denied-entry-to-thailand-after-washing-passport-in-washing-machine-101797855985449.html",
+   "published": "2026-12-21",
+   "vec": "6hYbFiD7xOw300YlKAJfHp/MOQcjEckg9IEF7xTlRvup+SAqI+y94kYZVx6/q/svTZc="
   }
  ]
 }

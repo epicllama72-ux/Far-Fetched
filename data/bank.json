@@ -1,41 +1,6 @@
 {
  "real": [
   {
-   "id": 17,
-   "h": "Content creator starts a year of travel, but is refused entry in {} because he washed his passport in a machine",
-   "h2": "American content creator is refused entry in Bangkok, Thailand after putting his [] through the washing machine",
-   "ans": [
-    "passport",
-    "passports"
-   ],
-   "alt": [
-    "visa",
-    "document",
-    "ticket",
-    "documents",
-    "identification",
-    "papers"
-   ],
-   "place": "Bangkok, Thailand",
-   "geocode": "Suvarnabhumi Airport, Bangkok, Thailand",
-   "lat": 13.721553,
-   "lng": 100.7244682,
-   "country": "Thailand",
-   "cc": "TH",
-   "hint": "the setting of the film The Hangover Part II",
-   "clue": "a backpackers' first stop + The Hangover Part II = Thailand's capital",
-   "clue_strength": 3,
-   "jargon_only": false,
-   "mappable": 3,
-   "unbelievable": 4,
-   "theme": "travel",
-   "src": "https://www.hindustantimes.com/trending/american-content-creator-denied-entry-to-thailand-after-washing-passport-in-washing-machine-101797855985449.html",
-   "published": "2026-12-21",
-   "banked": "2026-12-23",
-   "rules": 2,
-   "taste": 3.0
-  },
-  {
    "id": 15,
    "h": "Development authority in {} spends a fortune on a tall, highway-style grill, then starts cutting it down to size",
    "place": "Gurugram, Haryana",
