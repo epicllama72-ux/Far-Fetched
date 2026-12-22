@@ -26,7 +26,7 @@
   },
   {
    "real": true,
-   "h": "Thieves in {} steal the bin lorries' fuel cards, all with the same PIN, and buy 75,000 euros of fuel in 2 days",
+   "h": "Thieves near {} steal the bin lorries' fuel cards, all with the same PIN, and buy 75,000 euros of fuel in 2 days",
    "hint": "a cathedral city southeast of the Eiffel Tower and the Mona Lisa",
    "lat": 48.1979,
    "lng": 3.2826,
@@ -37,12 +37,12 @@
   },
   {
    "real": false,
-   "h": "Every Sunday for 41 weeks, a thief takes one black key from the same piano at a school in {}",
+   "h": "Thief in {} steals one black key from the same school piano every Sunday for 41 weeks",
    "tell": "A full-size piano has only 36 black keys, so the thief would have run out."
   },
   {
    "real": true,
-   "h": "Man asks police in {} to help find his missing mother, then a background check shows he is the one wanted",
+   "h": "Woman asks police in {} to check on her 91-year-old mother, then a background check shows the daughter is the one wanted",
    "hint": "a southwestern city in the land of Cappadocia's hot-air balloons",
    "lat": 37.5183,
    "lng": 30.1691,
@@ -53,7 +53,7 @@
   },
   {
    "real": false,
-   "h": "Wisdom tooth a retired wrestler lost in a playground fight at age 6 is raffled for charity at his pub in {}",
+   "h": "Retired wrestler in {} raffles off the wisdom tooth he lost in a playground fight at age 6 to raise money for charity",
    "tell": "Wisdom teeth normally come through in the late teens or later, so a 6-year-old has none to lose."
   },
   {
@@ -76,15 +76,15 @@
     "bees",
     "bee",
     "honeybees",
-    "honeybee",
-    "hornets",
-    "wasps"
+    "honeybee"
    ],
    "alt": [
     "insects",
     "locusts",
     "flies",
-    "mosquitoes"
+    "mosquitoes",
+    "hornets",
+    "wasps"
    ],
    "place": "Savalou, Benin",
    "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcDhnVnJHWjFHd0g4Zm82UEN6WF9OXzRwNWRfdmQxdHpGcDRkRmt4N3AxSFNiWkF6emhOZzY5cXF4NUJIVjdhZ21KU0NXNGM4RTJEUWxNbFphaWc3RHZOMW1CMlBsVXFnUy1ObkIxMkJncElXazFFOF9RZER2UDN2alZfR3NFazllNnpuTjNZN0JsYmdfYThjblRGcmZ4UmZkRk0zejRDRVVzWXd0c2hyYWx5Ni1nWGUtaDlOeGRmUWdvdTlNTUVkQjlLaklsSmViVlE?oc=5",
@@ -93,24 +93,24 @@
   },
   {
    "real": true,
-   "h2": "Fried bologna [] is named grand marshal of a town's holiday parade in Tennessee, USA",
+   "h2": "Fried bologna [] is named grand marshal of the Christmas parade in Leiper's Fork, Tennessee",
    "ans": [
     "sandwich",
     "sandwiches",
     "sarnie",
     "butty",
     "sub",
-    "hoagie",
-    "wrap"
+    "hoagie"
    ],
    "alt": [
     "burger",
     "sausage",
     "roll",
     "toast",
-    "bun"
+    "bun",
+    "wrap"
    ],
-   "place": "Tennessee, USA",
+   "place": "Leiper's Fork, Tennessee",
    "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFlOMHlDdXVLZFNES2hYMFJXUHh5aV9jcXpSeGgwMmw1WE8xUGdUWmpkdmJWc0dibHVvcTV6OXRXUzVNZXBheDI4bjduSG9DQkZrUW5JQUtna193eFlaMGd3RU93U3VWSzBsQ2g5UnFMUVR6NFFMUnM0TnBnOTZEREZQV3pjS0xwMmFNNmIyRW9OMzd3UmFPWk93NHZ1V2g2WHlYMGx3?oc=5",
    "published": "2026-12-10",
    "vec": "G9zC7T4a4/f+5ekHQzDvDPIq6fYxwQRH487WMTTKPv/hfx0FDDAvCCML6A8eVQX2JxM="
