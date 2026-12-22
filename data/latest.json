@@ -1,182 +1,164 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-21T06:12:45+00:00",
+ "date": "2026-12-23",
+ "generated": "2026-12-22T06:59:13+00:00",
  "call": [
   {
    "real": true,
-   "h": "Two suspects surrender after police in {} send them Christmas cards reading 'All we want for Christmas is you'",
-   "hint": "where John Bunyan wrote The Pilgrim's Progress",
-   "lat": 52.1364,
-   "lng": -0.4675,
-   "place": "Bedford, England",
-   "src": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
-   "published": "2026-12-19",
-   "clue": "constabulary + Christmas cards = England"
+   "h": "Alpacas fill the passenger seats of a minibus on a road near {}, while others ride on the roof with the sacks",
+   "hint": "a town below the Cordillera Blanca's snowy peaks, north of Lima",
+   "lat": -9.9244,
+   "lng": -77.3385,
+   "place": "Cátac, Peru",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE9CVXpiTFlwUUt6cUxHYUxVUGRkX041TFlOQVVXckI1YjgxQlY3dWtqU2x3bFVJRC1RT2NqVzhZbW9DMFJzVmdWVVNnTm9sd1pRTUJ6aHdGNG5VVkRHVWFmb2kzTE5JTERWTzhxVlpmX0R4U0xvaVhJRk12NEdSV3FPaUhuR2w3dUNnYXdLdmpIWWs?oc=5",
+   "published": "2026-12-22",
+   "clue": "alpacas + the Andes + Paddington's homeland = highland Peru"
   },
   {
    "real": true,
-   "h": "Influencer in {} turns her forehead into a billboard for brands, saying 'rent is due'",
-   "hint": "home of Broadway and Wall Street",
-   "lat": 40.7127,
-   "lng": -74.006,
-   "place": "New York City, New York",
-   "src": "https://timesofindia.indiatimes.com/life-style/people/rent-is-due-new-york-influencer-turns-her-forehead-into-an-advertising-billboard-to-earn-extra-money-as-rising-city-costs-push-her-to-find-an-unusual-business-idea-attracting-brands-and-creators/articleshow/136872465.cms",
-   "published": "2026-12-19",
-   "clue": "sky-high rent + influencers + brand ads = New York"
+   "h": "Customers suffer chemical burns after Chili's margaritas are mistakenly made with degreaser instead of sugar in {}",
+   "hint": "a small town southeast of Asheville's giant Biltmore mansion",
+   "lat": 35.334,
+   "lng": -81.8651,
+   "place": "Forest City, North Carolina",
+   "src": "https://www.nbcnews.com/news/us-news/chilis-customers-north-carolina-suffer-burns-margaritas-mistakenly-mad-rcna607037",
+   "published": "2026-10-30",
+   "clue": "US chain restaurant + a county health district"
   },
   {
    "real": true,
-   "h": "Rugby club in {} finally solves the mystery of why kicks keep scoring: the goalposts are too wide",
-   "hint": "where the airport serves a famous Marian pilgrimage grotto",
-   "lat": 43.1832,
-   "lng": -0.0268,
-   "place": "Ossun, France",
-   "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR1MtMTI4V0xEeThQUXk0cjMxR2loMlE3UXR3aFBIMlhjR09iZlF6bzZpeVJlQld0M09JWnpPbjJrclRqOWJiSGF1VlJFTFFGaXRKUVNpT0p0Nk0zMUc1TTZDN1JscG9SVjZ3eHBHTWZoamlhWWEzREt2SUpWdmlXMG85cG9saldGejdRYm1kNWEtTXpTUThLN1VGZlFZS2NKM1FDZS1iQV9jOXNYXzM4YlRJYUlYb3FwODR0Sy0zRGt0eXpuN05fZXlNV29HMXoyQk5nQTlqWTFEOV9Ma2RwZmVJM1dtcEcxbFVaUGhmVDBUX2syVlJ0WW1YNWhsdw?oc=5",
-   "published": "2026-12-19",
-   "clue": "rugby village + French press = Pyrenees foothills"
+   "h": "Thieves in {} steal the bin lorries' fuel cards, all with the same PIN, and buy 75,000 euros of fuel in 2 days",
+   "hint": "a Burgundian cathedral town between Paris and the Chablis vineyards",
+   "lat": 48.1979,
+   "lng": 3.2826,
+   "place": "Sens, France",
+   "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTjZqWndfVm5TMzVJZU84OVE1NElRdTlKMjltTkh4TlJXWkVseUdJLVY5SnVncjRDNnR5c1hqdUhEOUNJaGdIXzVoM3dCandhaFU1dXgtaC1IdzAzcjcyM0tpRVZGY3pEZmo4ei0wWWdmOEZ4SXBXTy1BMTU2VEJ5ZTFyMmN2WExORjJvSWhFMGF0S1lvemhkM0N0VHduRnlhSzFGbm1GanZTYWQyYm4wSFBaTVNuVmxNUW94OUI4ZG03OWhBSXRXNDdNVWM1a09SQ2N1dVNEUV9oNy1lVkMtNGJYZXRDNTcxNUE?oc=5",
+   "published": "2026-12-14",
+   "clue": "euros + Burgundy + an early Gothic cathedral = north-central France"
   },
   {
    "real": false,
-   "h": "Scouts in {} stitch a giant 11-by-7-metre Swiss flag out of old bedsheets and hang it on a dam",
-   "tell": "The Swiss flag is square, so it can't measure 11 by 7 metres."
+   "h": "Every Sunday for 41 weeks, a thief takes one black key from the same piano at a school in {}",
+   "tell": "A full-size piano has only 36 black keys, so the thief would have run out."
   },
   {
    "real": true,
-   "h": "Three men flee when an alarm sounds as they try to steal a swimming pool, water and all, in {}",
-   "hint": "a township near the prison island where Mandela was held",
-   "lat": -33.9917,
-   "lng": 18.6335,
-   "place": "Delft, Cape Town, South Africa",
-   "src": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHYwamZqWmVsNk84dEljblk0dEprbkhlODY1aUxna0dEbDFXeTZrN3E4SWVRZVhacndnc1pOLUNnQzBabVVUNEpBZF9DVzZjWnJ1Y2VUR3VPaTlXZElMWHg5SmNlZ1hBZjQ5MzU1Y0o2ZE9BMkdkLVctZzB3S0xJSGQ2ZmszWlhWeHJ3UENGbWVUWHN6eDVxTllDbnRpS3djSlhNZ2lQYUdES0ktVVl6OWhTM3lWTDBoZ3JV?oc=5",
-   "published": "2026-12-19",
-   "clue": "Table Mountain city's Cape Flats township = South Africa"
+   "h": "Man asks police in {} to help find his missing mother, then a background check shows he is the one wanted",
+   "hint": "a city near the Sagalassos ruins, in the land of ancient Troy",
+   "lat": 37.5183,
+   "lng": 30.1691,
+   "place": "Burdur, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1lQQjhLT1FfZFJpaDM4UkFhM2x5NjRNVlg1Qnc0TV9yTERLZVFSTFk4RXZyN25GQmd3NFYwUzdPRzZ1aEk3Tm1RN01iSktzeVAwT3FTUXZXdGlnYlh5ZlNlUWRpQnMwanRyR2JJYjdxc01WUERIR1N4eldwaWdXRTMyMnlYRDVOSFk5SkFidG4wSUMyNGVvSExHcFhrdHF4Q3A4YVQwQ3NEc1NsQl9RVFpVYk91YUpYbzRLcnhtTXdSb3ZUUlllZdIByAFBVV95cUxPQ1lQQjhLT1FfZFJpaDM4UkFhM2x5NjRNVlg1Qnc0TV9yTERLZVFSTFk4RXZyN25GQmd3NFYwUzdPRzZ1aEk3Tm1RN01iSktzeVAwT3FTUXZXdGlnYlh5ZlNlUWRpQnMwanRyR2JJYjdxc01WUERIR1N4eldwaWdXRTMyMnlYRDVOSFk5SkFidG4wSUMyNGVvSExHcFhrdHF4Q3A4YVQwQ3NEc1NsQl9RVFpVYk91YUpYbzRLcnhtTXdSb3ZUUlllZQ?oc=5",
+   "published": "2026-12-20",
+   "clue": "police ID check + Cappadocia balloons = Turkey"
   },
   {
    "real": false,
-   "h": "Overnight, 11 hectares of sunflowers are stripped in {} by thieves hoping to sell the saffron",
-   "tell": "Saffron comes from crocus flowers, not sunflowers."
+   "h": "Wisdom tooth a retired wrestler lost in a playground fight at age 6 is raffled for charity at his pub in {}",
+   "tell": "Wisdom teeth normally come through in the late teens or later, so a 6-year-old has none to lose."
   },
   {
    "real": true,
-   "h": "Burglar in {} makes off with a haul of coffee grinders and gold teeth",
-   "hint": "a South Bohemian town in the original Budweiser's region",
-   "lat": 49.0129,
-   "lng": 13.9978,
-   "place": "Prachatice, Czechia",
-   "src": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaXpycTlXOXlIOG1xX1RrbkZUUmtncGF6MUo4S0R0TnlnZjVWNmxRWFBIaVZsLXl3Vzg4Z3cyX0xkT3pvaFM2dU91dEpyOFlfOEt2NENvT0tJb3VGdzhjdVJUQkU3VTl1VFJnczd3d19QLVMwejlsRHdrYWV0cHRSdkIwM3NjNDUwOWtwQXRtTWt0UWRRUG43ZDFuNldDYUpYcEdYNFBBeEgzTkNDd3RhaTdPSmcyVmFmV3RUU29ubGdMRVNqenc?oc=5",
-   "published": "2026-12-19",
-   "clue": "Czech press + South Bohemia = Prachatice district"
+   "h": "Man, 67, fed up with his freezing flat in {}, smashes a bank's windows with a hammer, hoping for a warm cell",
+   "hint": "the capital with Ceaușescu's colossal parliament palace",
+   "lat": 44.4596,
+   "lng": 26.1303,
+   "place": "Bucharest, Romania",
+   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMFF6c0VIeW9ScmdfTUJQaU9mMUYtSk50VGY3Z3R4RjBOX3dkRU15c1pCaTJfcG9qZmFwNXdHOTBlVEVQc2N4TFJoM2hEbmdfNVdiNlpIeFZ1cnEySXdqRnZOMWZJdE03Szltd1hUdnItRFJsOWpsdjVrUDBzM2lmWHJPNThocF90NHBPWlVtbmlscm9sazY5UGhTWmJnVEg1SGdVMmllYVlaNzB5ZXFXbXhjVzd4S09KQ183SUE0SHYwbVhHdmk3Qlk2YjdWZFNuSF9V?oc=5",
+   "published": "2026-12-15",
+   "clue": "unheated flats in a cold winter + Ceaușescu's palace = Bucharest"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Town in Firozabad, Uttar Pradesh opens an 8-crore [] full of dinosaurs, an Eiffel Tower and a war-memorial arch built from waste",
+   "h2": "Swarm of [] invades a football pitch in Savalou, Benin, and players crawl to the changing rooms to escape",
    "ans": [
-    "park",
-    "parks",
-    "garden",
-    "playground"
+    "bees",
+    "bee",
+    "honeybees",
+    "honeybee",
+    "hornets",
+    "wasps"
    ],
    "alt": [
-    "zoo",
-    "museum",
-    "plaza",
-    "square"
+    "insects",
+    "locusts",
+    "flies",
+    "mosquitoes"
    ],
-   "place": "Firozabad, Uttar Pradesh, India",
-   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjlGdFdCRFhfVDBWV2RzNUlTeHFtbjA3Zkd6RGU3ZFhZbHlZRU01M2Vwa01Sal9wSzE4QVQyeFFfeDBZOURIeE1QVFdpcWFYX2VvUTN1b0daN1kyel9xZzNJaXlJdVZadGtfYzZxTW0xaUQzUy1BOWhhem90NXJsZ3NlMEN6MS1FdTFlQ3ZpRFRvR0JQNXpBUTdPRDIteWRDeWVnQzJTOHFaaEVWdlNRRFRDdUozVDTSAbwBQVVfeXFMUDlkbVFSbGR2QU9ZMkc1RDYwT0xXOWZyUlNJc05DVDhJXy1KNGxPeEJmeXlpd1FzdzFQV1NNSm9IVDR3M0xnVVFBeUhISFNGOHVMNEEtWnp4Z2IxWkhPMXEtaGR3RXI4UFNnT0RYeHRTQWktcmVKTnNRWkJ2bHhDaXA1QkpWZno3X2ZHUDdwYXkxczNaZS16OUktV1B6MDhhUHZCdHlTcmFVZzRmYlpuMGNlSXFrNDdXaG5XOGo?oc=5",
-   "published": "2026-12-20"
+   "place": "Savalou, Benin",
+   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcDhnVnJHWjFHd0g4Zm82UEN6WF9OXzRwNWRfdmQxdHpGcDRkRmt4N3AxSFNiWkF6emhOZzY5cXF4NUJIVjdhZ21KU0NXNGM4RTJEUWxNbFphaWc3RHZOMW1CMlBsVXFnUy1ObkIxMkJncElXazFFOF9RZER2UDN2alZfR3NFazllNnpuTjNZN0JsYmdfYThjblRGcmZ4UmZkRk0zejRDRVVzWXd0c2hyYWx5Ni1nWGUtaDlOeGRmUWdvdTlNTUVkQjlLaklsSmViVlE?oc=5",
+   "published": "2026-12-21",
+   "vec": "bRvBxOkTqSYBADc+ceUHBh8OnenZpzssB/7l+yHMG04Q7+sO4/84ARXb6jd/6g7ZAAQ="
   },
   {
    "real": true,
-   "h2": "Mar del Plata, Argentina: court denies insurance payout for stolen [] left running with keys in",
+   "h2": "Fried bologna [] is named grand marshal of a town's holiday parade in Tennessee, USA",
    "ans": [
-    "pickup",
-    "truck",
-    "pickups",
-    "trucks",
-    "ute",
-    "van",
-    "vehicle",
+    "sandwich",
+    "sandwiches",
+    "sarnie",
+    "butty",
+    "sub",
+    "hoagie",
+    "wrap"
+   ],
+   "alt": [
+    "burger",
+    "sausage",
+    "roll",
+    "toast",
+    "bun"
+   ],
+   "place": "Tennessee, USA",
+   "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFlOMHlDdXVLZFNES2hYMFJXUHh5aV9jcXpSeGgwMmw1WE8xUGdUWmpkdmJWc0dibHVvcTV6OXRXUzVNZXBheDI4bjduSG9DQkZrUW5JQUtna193eFlaMGd3RU93U3VWSzBsQ2g5UnFMUVR6NFFMUnM0TnBnOTZEREZQV3pjS0xwMmFNNmIyRW9OMzd3UmFPWk93NHZ1V2g2WHlYMGx3?oc=5",
+   "published": "2026-12-10",
+   "vec": "G9zC7T4a4/f+5ekHQzDvDPIq6fYxwQRH487WMTTKPv/hfx0FDDAvCCML6A8eVQX2JxM="
+  },
+  {
+   "real": true,
+   "h2": "Fraudster rents a small [] at an airport in Gilford, New Hampshire, vanishes, then turns up having lunch in Moscow",
+   "ans": [
+    "plane",
+    "planes",
+    "airplane",
+    "airplanes",
+    "aircraft",
+    "aeroplane",
+    "aeroplanes",
+    "jet",
+    "airliner",
+    "seaplane",
+    "glider"
+   ],
+   "alt": [
+    "helicopter",
     "car",
-    "lorry"
+    "boat"
    ],
-   "alt": [],
-   "place": "Mar del Plata, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbTFBY21EN0tvVEx3VUlrRmMwVzUza2VpSFJBWTQ4bUUzb0lULW9rTjhkTDQzVjlVaHFWU1FWMVlYTHd4X290Yml2SkFGWFBma0RUMS16ZkJhN2ZXTDlvdjY0dG9fcnRYa3lMa09iM2E2UnFNQjRfcTluaEdqbkxDVlpzOW5NbG95cFRVbUFrS1ZialNVMzl3UEt2RWpKUTFsbng4RHRfanUxcUpHUjVlaWNhRGJra1ZoTDdQeDA4eEpTN2YybVY2UTVaS0dXZ0Z2ZWVabQ?oc=5",
-   "published": "2026-10-28",
-   "vec": "2Plp5hzhrOkGvfzTywoQ6rwuCIH5wson9tGyMmAHbAfvK3EwBNHzDegD5bEL5UkNKu8="
+   "place": "Gilford, New Hampshire",
+   "src": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNbWV0R1ZLQmRZTlk3Uzk0VEFLNkFoSkp1UldpS2pKeFZUVTdwWUJKeEZvakV6MnR6M2lQTWtHSk1PdlFEcE5uMEJVdnlBbGptcjkwSEFlTE85SkNKRWpvQkdMYzM5UE8zYm1VXzZlZ2lWRmFpMUxsam1BY056d05RYjgwYVpoOVVLUXd4MVZpa3RLYmN2alRQXzBGMmRrNG5jTjFLeGhzTnhNUHBvTEVoUmItaXlrbU1iZWRKQWlrRHZ3TW1nMkV3emtQdVQ5OUkzaUZRQjdFWmpaYXhvRkJxdE9PQTgxNWtncWdOVjRyOVo4eFA2Q1BLSEh6bTZvaGh1NjNNbzc2bkdCclZiSTkyRm5OcDk3dmV1NHd1WGRqZzhLVlRrTHYtbXpOYXVial95NXpBT0RkX2VRd1pPYmdaX210RjdyemJ6LWJFWDZ4dXAwRktUNy1JX0M5YUFIMHV0bkUzbVlHUEVtV3lCeTcyRTk4bWFUNG9xc3VFNm5Ca3BRb2Q4VmUxU2tjTzZxZkwxUEpjeVdSS0U3c0dwUFpsb2hMWlFMTXNBV1Jmd2hMSQ?oc=5",
+   "published": "2026-12-19",
+   "vec": "f/o6ByL41wccvjH75FAB+LQinMfsOOT6LYn6PTMKewDNDSfoF+nwQgYmSO7SBgwECeM="
   },
   {
    "real": true,
-   "h2": "Two office [] caught on giant screen watching Test cricket from their desks in Cape Town, South Africa",
+   "h2": "Airport X-rays in Dhaka, Bangladesh find 1.6 kg of precious [] paste hidden up two passengers' bottoms",
    "ans": [
-    "workers",
-    "worker",
-    "employees",
-    "employee",
-    "staff",
-    "clerks",
-    "colleagues",
-    "employed"
-   ],
-   "alt": [],
-   "place": "Cape Town, South Africa",
-   "src": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMndoaElOLXJvaWJaWFNIQ1VDNERWME0yNlJpQVh2bHM1eUtQMXRVNVVPNm9FcVlfNUdBLW96YjQ5SFQ1aF9fTTUyNWQtZW44X21VbXdNUzJmSm9LUWd1MDk0eWJQZEJVV1pPZDRLVk1pWTJVdEJSQ2hUeFpFYWYybm9GVUlYZEw3eXF2SFRyNVlGY2pjRmEzR19hQnh6RkMwc3I3bURidkpTTlhDWUZvbWZBdDNwWm9BbUxlWWZTaWFRcmJIOWVuTFlqbi1TZnQyZWhCQWtLUzFhUmxMX19Ec1ByZlNJSnhtZlNxMV9IUDlPYzQ0MDNEZzQtNC1EOWlCRjFOT9IBigJBVV95cUxOTllpeGxEeWpUbS1hZnppaDJTZGtLa2JfeklsTUt4c2JXdGVRSVZ2eDg4c2pYMkdiTWdyRXlsWXZUTlRCQ3ZsRk1pcjl3dEZvTE55eWJ4WjdQUVhyQlBUenJhUVdXMXJ4a0RmMUd0YWpWTWdBWlZMLW5qdDBER2g3RlUzOG5DUGtkSmRIUHN5TmJKLTVBMmJRTmJRZHdYdmRHdXFYRW5RMjNEekgzME1hNG5aZVVna1VuQVpBbk4wZFVEdW5EWC10QmVpblpoSC1uclJhdFV1aFFDZm56WEYtLUI5QVdIc3cwY2dCSXo1cnVwTXJ0SnVScURDbHNDZjBzbXl1WjdqTFdBUQ?oc=5",
-   "published": "2026-10-28",
-   "vec": "Eekb5vn91xgM4A3bFvsY6fohFsoNCOgC89IB6wMGfxPyAPID/uwnE+LuIgwg6swL9fQ="
-  },
-  {
-   "real": true,
-   "h2": "Teen in Pyeongtaek, South Korea drives a [] the wrong way at night, lights off and both sliding doors open, just for fun",
-   "ans": [
-    "minivan",
-    "van",
-    "vans",
-    "minivans",
-    "mpv",
-    "automobile",
-    "car"
+    "gold",
+    "metal"
    ],
    "alt": [
-    "bus",
-    "truck",
-    "suv",
-    "jeep",
-    "taxi"
+    "silver",
+    "platinum",
+    "diamond",
+    "bullion",
+    "jewellery"
    ],
-   "place": "Pyeongtaek, South Korea",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qVEF4UzdkSGVVVGdMem5pSmM1VWJZX2U1aUNNMnAtN3NueWZmUzhJUjQxTUR4UjBpODBNY0kxTXROYkV3dHpQdFNNUXRFY0xmX0VEV3h3?oc=5",
-   "published": "2026-12-05",
-   "vec": "SAJdFCQuktEdDyC5wRYPBq5/EZQFG6Mn+uHPWU7zAR7BM1nd2OflBeTe+KL03gj2ItE="
-  },
-  {
-   "real": true,
-   "h2": "Car thieves in Istanbul, Turkey mark their hand-over points with [] they hung up",
-   "ans": [
-    "shoes",
-    "shoe",
-    "sneakers",
-    "trainers",
-    "boots",
-    "slippers",
-    "sandals",
-    "footwear"
-   ],
-   "alt": [
-    "socks",
-    "flags",
-    "ribbons",
-    "bags",
-    "clothes",
-    "signs",
-    "balloons"
-   ],
-   "place": "Istanbul, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcTRBNTBKWVNDVlNHaElic1ZOdVBnR3NvQnJxZVoxT01FczNSMVBQLUd2MFRBR3AwdG1kbmJ3LW5Qb1N1N0dWZ1RTSHRxZGdqLUQ2SkUyV0w4ZmZHUDlwOG1QY2pXM0g1WXR6OWFLcUUxX2t0ajdYWmUtdU0tSHdFMDZRUEhmUERZQ1NZRTFWWTRZd3hsVDVwbElobnRvbVc4UUVkcl9XQm4zWHF6dGZXRk9ZOTRsSDBZck1mM0c3b2k2VXUySkI3azNDR3BoZEtFaUxBb2lWVm9fNjN3TTFKUE8xODEwSXBqdUE?oc=5",
-   "published": "2026-12-20",
-   "vec": "uQ327A8H1pkZ5xYFz/A2NM0zHIH9Puzd2a/PXTqacEz3ShRCFT/p9REYMh5HzO+t794="
+   "place": "Dhaka, Bangladesh",
+   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTJ6LTlQU2t6djFRdHhqcjhIdjBYbGNCNVNLZ1JPWXRDQ2I5Z2NOaWFVYjB1ZUdCRXZqdTQ5R3pwam5IMkpSWWQybmdhZVFKMWdMTUpVaW9FSm9YWW4yUDRPRGlodlo0VHFDM2JvVXR0UXpKUm5uQkwwejhyU2ZZVEJhM0VlODZDemkzN2Y3b1p6VVdRcjF1Ymh4MnA3N1UwZmdaVHBZTTR6WVBkVkNOSHNxanYyWWpfTmhTRWdWYTJJaTZmSGo1Mm9qSHXSAdIBQVVfeXFMUFMyQ2JLcmhQdEc4TUxTUkRYWU1rVWVQNnpGWVBoN2lpZU5NVmh6YWlVLXdlcmlWaFhYM0NhclpzUnVsakM2S0tYR2dwNEVUVkFQdVhBblQ4MGNTSUtuZVR0T0JZRmI0VFVqMTZiVzhtNnNjWWJkSTJyM3VyZzZKRXFDSER6WE9HRnZqR19KRzQzZmY0RVlqaGhfZXNMUDFLSnc3Sjl2OUlCUWp2Q3paUGhWSzQtcVNLQ19JVDR6VkFnVE1Fc2lGeXBHbDVtU2UyNTd3?oc=5",
+   "published": "2026-12-22",
+   "vec": "oWH7WCgC8wUcASn99vE8CyT8pLsq4hG567LHEPvYfwAaLwvs9DjsygnpQ94f0/TI+KQ="
   }
  ]
 }
