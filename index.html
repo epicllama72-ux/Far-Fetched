@@ -7164,7 +7164,7 @@ $('hp').addEventListener('click',e=>{ if(e.target===$('hp') && $('hp').classList
 function histDays(){ const h=load('ff_hist')||{}, days={}; Object.keys(h).forEach(k=>{ const p=k.split(':'); (days[p[0]]=days[p[0]]||{})[p[1]]=h[k]; }); return days; }
 function secsToEdition(){ const o=etParts(new Date()); return o ? 86400-(+o.hour*3600 + +o.minute*60 + +o.second) : 0; }
 function hmsOf(s){ return pad(Math.floor(s/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60); }
-function blankDone(){ const s=load('ff_blank'); return s && s.date===dayKey() && s.results && s.results.length>=BLANK_N ? s : null; }
+function blankDone(){ const s=load('ff_blank'); return s && s.date===dayKey() && s.results && s.results.length>=Math.min(BLANK_N,(DAILY&&DAILY.blank&&DAILY.blank.length)||BLANK_N) ? s : null; }
 function updateHome(){
   try{
     const bm=bestM(), days=histDays(), n=streakCount(), bd=blankDone(), u=window.Cloud&&Cloud.user&&Cloud.user();

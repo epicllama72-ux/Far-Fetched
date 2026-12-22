@@ -2129,11 +2129,12 @@ def top_up_blank(blank_pool, blank_src, call_pick, prior, used, vecs, need, day)
     except Exception:
         arch = []
     have = {r.get("h2") for r in blank_pool} | {r.get("h2") for r in call_pick}
+    tonight = {r.get("src") for r in list(blank_pool) + list(call_pick) if r.get("src")}      # `used` holds every story ever printed, so the archive must not be checked against it
     cutoff = (dt.date.fromisoformat(day) - dt.timedelta(days=14)).isoformat()
     for r in sorted([x for x in arch if x.get("h2") and x.get("ans") and x.get("vec") and x.get("day", "9") <= cutoff], key=lambda x: x.get("day", "")):   # the longest-unseen first
         if len(free()) >= need:
             break
-        if r["h2"] in have or r.get("src") in used or not valid_blank(r):
+        if r["h2"] in have or r.get("src") in tonight or not valid_blank(r):
             continue
         r = dict(r); r["_archive"] = 1
         have.add(r["h2"]); add(r)
@@ -3066,15 +3067,15 @@ def main():
         still = [r.get("h", "")[:60] for r in call_pick if not (r.get("hint") or "").strip()]
         if still:
             print(f"  WARNING: still no hint for: {still}", file=sys.stderr)
+        try:
+            verify_hints(call_pick, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"), model)   # a cheap blind test: does each hint point to ONE place? Runs before the tuning, which has the last word on difficulty
+        except Exception as e:
+            print(f"  hint blind test skipped ({e})", file=sys.stderr)
         tuned = False
         with optional_step("clue tuning"):
             tuned = tune_clues(call_pick, editor_model(model), day)       # one easy, three medium, one hard, judged against measured player results
         if not tuned:
             ease_clues(call_pick, model)          # the older rule: two of the five get a slightly better-known clue
-        try:
-            verify_hints(call_pick, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"), model)   # a cheap blind test: does each hint point to ONE place?
-        except Exception as e:
-            print(f"  hint blind test skipped ({e})", file=sys.stderr)
     strong = strong_n(call_pick)
     print(f"  Real or Fake: {strong}/{len(call_pick)} stories with a usable regional clue; countries {per_country}", file=sys.stderr)
 
