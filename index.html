@@ -1026,7 +1026,23 @@ body.infIntro:has(#introTop.on) #infMark{display:block;animation:infIn .5s steps
 @media (prefers-reduced-motion:reduce){#introTop .it img{animation:none}}
 @media (min-width:1100px){#introTop{width:min(440px,calc(100vw - 32px))} #introTop .it{font-size:34px}}
 /* desktop only: the opening Start button sits in the right column level with the middle of the planet, clear of the title and text above it */
-@media (min-width:1100px) and (min-height:600px){ body.introIdle .rcol #bar{margin:calc(50vh - 120px) 0 0 auto;width:min(340px,100%)} }
+/* Big screens: the planet on the left, the title, the ready button and the tiles in one column on the right.
+   Intro's layoutIdle measures the window and sets --hx (column left), --hw (its width), --hy (top of the buttons) and --hu (scale: 1 = a 520px column) */
+@media (min-width:1100px) and (min-height:600px){
+  body #introTop{transform:none;left:var(--hx,50%);width:var(--hw,440px)} body #introTop .it img{width:100%}
+  body #introLine{font-size:calc(29px*var(--hu,1));margin:calc(12px*var(--hu,1)) 0;text-wrap:balance} body #introHow summary{font-size:calc(10px*var(--hu,1));padding:calc(8px*var(--hu,1)) calc(12px*var(--hu,1))}
+  body.introIdle .rcol #bar{position:fixed;left:var(--hx,50%);top:var(--hy,50%);bottom:auto;width:var(--hw,440px);margin:0;padding:0;background:none;z-index:4}
+  body.introIdle #btnStart .pbm{font-size:calc(11px*var(--hu,1));padding:calc(9px*var(--hu,1)) calc(14px*var(--hu,1)) calc(7px*var(--hu,1))} body.introIdle #btnStart .pbl{font-size:calc(27px*var(--hu,1));padding:calc(22px*var(--hu,1)) 8px calc(20px*var(--hu,1));gap:calc(16px*var(--hu,1))} body.introIdle #btnStart .pbl i{font-size:calc(42px*var(--hu,1))}
+  body.introIdle #briefBox{font-size:calc(10px*var(--hu,1));padding:calc(14px*var(--hu,1)) calc(16px*var(--hu,1)) calc(13px*var(--hu,1))}
+  #homeBtns .hr{gap:calc(12px*var(--hu,1))} #homeBtns .hr:nth-child(1){padding-top:calc(24px*var(--hu,1));margin-bottom:calc(18px*var(--hu,1))}
+  #homeBtns .hr:nth-child(1) .ht{min-height:calc(138px*var(--hu,1))} #homeBtns .hr:nth-child(1) .hn{font-size:calc(9.5px*var(--hu,1));padding:calc(13px*var(--hu,1)) 1px calc(8px*var(--hu,1))} #homeBtns .hr:nth-child(1) .hs{font-size:calc(27px*var(--hu,1))}
+  #homeBtns .hr:nth-child(1) svg{width:calc(54px*var(--hu,1));height:calc(54px*var(--hu,1));margin:calc(10px*var(--hu,1)) 0 2px} #homeBtns .hr:nth-child(1) .ht:not(:has(.hs:not(:empty))) svg{width:calc(64px*var(--hu,1));height:calc(64px*var(--hu,1));margin-top:calc(16px*var(--hu,1))}
+  #homeBtns .hr:nth-child(1) .ht::before{width:calc(15px*var(--hu,1));height:calc(15px*var(--hu,1));top:calc(-8px*var(--hu,1))}
+  #homeBtns .hdot{font-size:calc(8px*var(--hu,1));padding:calc(5px*var(--hu,1)) calc(6px*var(--hu,1)) calc(4px*var(--hu,1))} #homeBtns .hdot.ban{top:calc(-16px*var(--hu,1))}
+  #homeBtns .hr:nth-child(2){flex-wrap:nowrap;gap:calc(10px*var(--hu,1))} #homeBtns .hr:nth-child(2) .ht{flex:1 1 auto;min-height:calc(52px*var(--hu,1));padding:3px calc(6px*var(--hu,1))}
+  #homeBtns .hr:nth-child(2) .hn{font-size:calc(8px*var(--hu,1))} #homeBtns .hr:nth-child(2) svg{width:calc(24px*var(--hu,1));height:calc(24px*var(--hu,1))} #homeBtns .hr:nth-child(2) .hs{font-size:calc(20px*var(--hu,1))}
+  .topline{isolation:isolate} .topline::before{content:'';position:absolute;z-index:-1;top:0;bottom:-3px;left:calc(50% - 50vw);right:calc(50% - 50vw);background:var(--np-paper);background-image:var(--np-grain);border-bottom:3px double var(--np-ink);box-shadow:0 4px 0 rgba(0,0,0,.35)}   /* the paper strip runs the full width of a very wide screen */
+}
 #introLine{margin:-2px 0 -4px;font:23px/1.15 var(--vt);color:#eef0f4;text-shadow:2px 2px 0 #05060c}
 #introStamp{width:fit-content;margin:2px auto 4px;padding:7px 12px 6px;border:3px solid #ff4d5e;outline:2px solid #ff4d5e;outline-offset:2px;color:#ff4d5e;font:11px/1 var(--px);letter-spacing:.2em;text-transform:uppercase;text-align:center;background:rgba(255,77,94,.08);transform:rotate(-3deg);text-shadow:1px 1px 0 #05060c;display:flex;align-items:center;gap:9px;animation:stampIn .45s steps(4) both}
 #introStamp svg{width:18px;height:18px;shape-rendering:crispEdges;flex:none}
@@ -8346,7 +8362,7 @@ const Intro=(function(){
   let mode='idle', out=null, tier=0, endT=0, aus=null, gen=0;
   const endPos=()=>({R:Math.min(w,h)*(innerWidth<700?0.36:0.34), ex:w/2, ey:h*(innerWidth<700?0.48:0.47)});
   function drawDive(p,tt,R0,ey,burn){   // p 0 = whole earth, 1 = on his roof (shared by the dive in and the zoom back out)
-    const ex=w/2, pz=clamp01((p-0.06)/0.56), R=R0*Math.exp(Math.pow(pz,1.6)*5.2), eyN=ey+(h/2-ey)*pz;
+    const ex0=mode==='dive'&&IP&&IP.ex||w/2, pz=clamp01((p-0.06)/0.56), ex=ex0+(w/2-ex0)*pz, R=R0*Math.exp(Math.pow(pz,1.6)*5.2), eyN=ey+(h/2-ey)*pz;
     if(p<0.7) drawEarth(R,ex,eyN,tt,1-clamp01(p/0.35),burn);
     if(p>=0.6){
       const pt=clamp01((p-0.58)/0.36);
@@ -8361,7 +8377,7 @@ const Intro=(function(){
   function frame(now){
     if(!on) return;
     const dt=Math.min(0.05,(now-(last||now))/1000), tt=now/1000; last=now;
-    const I=idlePos(), R0=I.R, ex=w/2, ey=I.ey;
+    const I=idlePos(), R0=I.R, ex=I.ex||w/2, ey=I.ey;
     if(mode==='idle'){
       lon0+=dt*7; drawEarth(R0,ex,ey,tt,1);
     } else if(mode==='dive'){
@@ -8391,15 +8407,34 @@ const Intro=(function(){
     raf=requestAnimationFrame(frame);
   }
   let IP=null;                          // where the opening planet sits: in the space between the intro text and the ready button
+  let closedH=0;                        // the title block's height with How to play shut: opening it drops over the buttons and moves nothing
+  function layoutDesk(){                // big screens: planet left, menu column right, the pair centred in the space under the top bar
+    const top=$('introTop'), bar=$('bar'), st=document.body.style, W=innerWidth, tl=document.querySelector('.topline').getBoundingClientRect().bottom, room=innerHeight-tl;
+    let cw=Math.round(Math.max(420,Math.min(600,W*0.37,(room-40)*0.86))), th=0, bh=0, g=0;
+    for(let i=0;i<3;i++){
+      st.setProperty('--hw',cw+'px'); st.setProperty('--hu',(cw/520).toFixed(4));
+      if(!$('introHow').open || !closedH) closedH=top.offsetHeight;
+      th=closedH; bh=bar.offsetHeight; g=26*cw/520;
+      if(th+g+bh<=room-32) break;       // a stamp or a note makes the column taller: shrink it to fit
+      cw=Math.floor(cw*(room-32)/(th+g+bh));
+    }
+    const gap=Math.max(44,W*0.05), R=Math.min((room-64)/2.16,(W-cw-gap-96)/2.16), left=(W-(2.16*R+gap+cw))/2, cy=tl+room/2, y=Math.round(cy-(th+g+bh)/2);   // 1.08 R is the planet with its glow
+    st.setProperty('--hx',Math.round(left+2.16*R+gap)+'px'); st.setProperty('--hy',Math.round(y+th+g)+'px'); top.style.top=y+'px';
+    return [left+1.08*R,cy,R];
+  }
   function layoutIdle(){
+    if(isDesk() && !$('introTop').hidden){ const [x,y,R]=layoutDesk(); seat(x,y,R); return; }
     const top=$('introTop'), narrow=innerWidth<1100;
     const tb=top.hidden ? 120 : top.getBoundingClientRect().bottom;
     const bar=$('bar'), bb=narrow && bar && bar.getClientRects().length ? bar.getBoundingClientRect().top : innerHeight-16;   // a fixed bar has no offsetParent, so test that it is drawn instead
     const GAP=11, room=Math.max(80,bb-tb-GAP-2);
     const Rpx=Math.min(innerWidth*(narrow?0.49:0.3), room/2-(narrow?0:14)), eyPx=tb+GAP+Math.max(0,(room-2*Rpx)/2)+Rpx;   // spare height (planet limited by width) is split above and below, so the earth sits centred   // tucked right under How to play
-    IP={R:Rpx/PX, ey:eyPx/PX};
-    if(typeof placeBrief==='function') placeBrief((w*PX)/2, eyPx, Rpx);
-    const im=$('infMark'); if(im){ im.style.left=(w*PX)/2+'px'; im.style.top=eyPx+'px'; const sc=Math.max(3,Math.floor(Math.min(Rpx*1.2,innerWidth-40)/56)); const cv=$('infCv'); cv.style.width=(56*sc)+'px'; cv.style.height=(28*sc)+'px'; }   // the infinity sign (Unlimited) hangs over the middle of the planet
+    seat((w*PX)/2,eyPx,Rpx);
+  }
+  function seat(exPx,eyPx,Rpx){         // put the planet there, and what hangs on it
+    IP={R:Rpx/PX, ex:exPx/PX, ey:eyPx/PX};
+    if(typeof placeBrief==='function') placeBrief(exPx, eyPx, Rpx);
+    const im=$('infMark'); if(im){ im.style.left=exPx+'px'; im.style.top=eyPx+'px'; const sc=Math.max(3,Math.floor(Math.min(Rpx*1.2,innerWidth-40)/56)); const cv=$('infCv'); cv.style.width=(56*sc)+'px'; cv.style.height=(28*sc)+'px'; }   // the infinity sign (Unlimited) hangs over the middle of the planet
   }
   const idlePos=()=>IP || {R:Math.min(w,h)*0.32, ey:h*0.6};
   function introText(){
@@ -8490,7 +8525,8 @@ const Intro=(function(){
     dive={t0:performance.now(),lat:lat0,lon:lon0,cb}; mode='dive'; titleOff(true); Sound.play('dive');
     return true;
   }
-  window.addEventListener('resize',()=>{ if(on && mode!=='dive' && mode!=='out' && (innerWidth!==sizedW || innerHeight>sizedH+120)){ size(); if(mode==='idle') titleOn(); } });   // toolbar slides (height only) are ignored
+  window.addEventListener('resize',()=>{ if(on && mode!=='dive' && mode!=='out' && (innerWidth!==sizedW || innerHeight>sizedH+120 || isDesk())){ size(); if(mode==='idle') titleOn(); } });
+  try{ document.fonts.ready.then(()=>{ if(on && mode==='idle') layoutIdle(); }); }catch(e){}   // the pixel fonts change the heights the layout was measured with   // toolbar slides (height only) are ignored
   /* every fresh start of a mode (Daily Dig, Fill the Blank, practice, back issues) opens on the planet; anything else drops it */
   function check(){
     const fresh=S && !$('btnStart').hidden && S.i===0 && !S.results.length;
