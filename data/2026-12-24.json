@@ -15,7 +15,7 @@
   },
   {
    "real": false,
-   "h": "Losing finalist swallows nine of his rival's pawns, one by one, before anyone stops a chess match in {}",
+   "h": "Losing chess finalist in {} swallows nine of his rival's pawns, one by one, before anyone stops the match",
    "tell": "Each chess player has only eight pawns, so a rival could not have nine to swallow."
   },
   {
@@ -27,29 +27,29 @@
    "place": "San Luis Obispo, California",
    "src": "https://www.sanluisobispo.com/news/local/crime/article318629317.html",
    "published": "2026-12-19",
-   "clue": "The Madonna Inn and Bubblegum Alley = San Luis Obispo, California"
+   "clue": "Near Hearst Castle, Citizen Kane's real Xanadu = San Luis Obispo, California"
   },
   {
    "real": true,
-   "h": "Spa town in {} quits the association for its own famous water cure by mistake",
+   "h": "Town council in {} accidentally quits the association for its own famous water cure",
    "hint": "a resort near the fairytale castle that inspired Disney's Sleeping Beauty",
    "lat": 48.0048,
    "lng": 10.5926,
    "place": "Bad Wörishofen, Bavaria",
    "src": "https://www.augsburger-allgemeine.de/mindelheim/kneippstadt-bad-woerishofen-missverstaendnis-fuehrt-zu-austritt-aus-kneippverband-5-115911925",
    "published": "2026-12-22",
-   "clue": "Sebastian Kneipp's cold-water cure = Bad Wörishofen, Germany"
+   "clue": "Water cure + near Neuschwanstein Castle = Bad Wörishofen, Bavaria"
   },
   {
    "real": true,
    "h": "Football club in {} puts out a statement to deny that there is witchcraft in its stadium",
-   "hint": "across the water from the Topkapi sultans' harem",
+   "hint": "a district across the water from the Topkapi sultans' harem",
    "lat": 40.9913,
    "lng": 29.0246,
    "place": "Kadıköy, Istanbul",
    "src": "https://www.fanatik.com.tr/en/fenerbahce-denies-claims-of-magic-2648313",
    "published": "2026-12-15",
-   "clue": "A ferry ride from Hagia Sophia = Kadıköy, Istanbul"
+   "clue": "Across the water from Topkapi Palace = Kadıköy, Istanbul"
   },
   {
    "real": false,
@@ -65,7 +65,7 @@
    "place": "Alipurduar, West Bengal",
    "src": "https://www.ndtv.com/india-news/police-rescue-33-buffaloes-hidden-inside-sleeper-bus-in-west-bengal-12496874",
    "published": "2026-12-21",
-   "clue": "Buffaloes on a sleeper bus + the gateway to a tiger reserve = Alipurduar, India"
+   "clue": "Buffaloes + east of the Darjeeling tea hills = Alipurduar, India"
   }
  ],
  "blank": [
@@ -143,15 +143,15 @@
     "cue",
     "cues",
     "stick",
-    "sticks",
-    "ball",
-    "balls"
+    "sticks"
    ],
    "alt": [
     "table",
     "chalk",
     "rack",
-    "trophy"
+    "trophy",
+    "ball",
+    "balls"
    ],
    "place": "Ibagué, Colombia",
    "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWnRpZ2p4VEJwNWhSZjZzLWFPdUtmaE5EWERRemtlS1ZPLVJEUV9GTHFLd1RmU254NE1NbWhOQ2NPdHZ0ZjNGYjVJQnJUbC0yUlhZNnU2TWlNdmdDOVgwRW1YNjhRYnppY244YTlqRHkxOVYweGJMa05VbVRJYTZzWkwzbnByemJCYWRDTFJaQndqNklabC1sM1pTbDJzb2E3ajd5bWVxWlZPajg5cWtyVUY5dktYY3JnZnpWdWE4amk0TUFRZ0xOWkMtQQ?oc=5",
@@ -163,15 +163,15 @@
    "h2": "Man in Saalfelden, Austria is fined 150 euros because his [] clock rang at 5.07am and woke the neighbours",
    "ans": [
     "alarm",
-    "alarms",
-    "siren"
+    "alarms"
    ],
    "alt": [
     "cuckoo",
     "wall",
     "bedside",
     "digital",
-    "grandfather"
+    "grandfather",
+    "siren"
    ],
    "place": "Saalfelden, Austria",
    "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzkwdGljT0VXUXNlaDlnNXg2cWNfcHdZVjBGZ2VZQlFGbG40UnZ4ZU9mckF0WW1FQ3FoODFuM19LN1JjcWlxbHdTS2hQT0FveHNJdXVsUFVhcTE3eFAxTllvLXdPYThMR0VBTkdjMlp0UWJIanhLWEFLelBVUG5uU1U5ZzNFZnhIa0wxZDdLZ09ZNFJBTHQzaC1OTU1KNEVERnlBYdIBqgFBVV95cUxOMWpjVU1wcmNSSHQ4eFNDM1I0SzR1RFE2VERpOE56RjJKak9JZDVYN2tmN3FITndzME9vc1FuRWtpdl9KSy1SVmpiSi1nMjhGeU9DaHZHa1ZGMUEtQlpKWUVsREVjRDAtOW1UczRsWk03N3hqRkJMS1FNUnM3dGNFWkxoM2JKUlAybU0xTTE4Y1R6cGhNT20yakZDS3JQUEJfdXhlSWNBWWg4UQ?oc=5",
