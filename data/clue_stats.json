@@ -1640,6 +1640,46 @@
    "place": "Albert Lea, Minnesota",
    "n": 851,
    "pct": 8.7
+  },
+  {
+   "day": "2026-12-22",
+   "i": 0,
+   "hint": "where John Bunyan wrote The Pilgrim's Progress",
+   "place": "Bedford, England",
+   "n": 855,
+   "pct": 24.6
+  },
+  {
+   "day": "2026-12-22",
+   "i": 1,
+   "hint": "home of Broadway and Wall Street",
+   "place": "New York City, New York",
+   "n": 858,
+   "pct": 68.1
+  },
+  {
+   "day": "2026-12-22",
+   "i": 2,
+   "hint": "where the airport serves a famous Marian pilgrimage grotto",
+   "place": "Ossun, France",
+   "n": 854,
+   "pct": 8.7
+  },
+  {
+   "day": "2026-12-22",
+   "i": 4,
+   "hint": "a township near the prison island where Mandela was held",
+   "place": "Delft, Cape Town, South Africa",
+   "n": 858,
+   "pct": 20.5
+  },
+  {
+   "day": "2026-12-22",
+   "i": 6,
+   "hint": "a South Bohemian town in the original Budweiser's region",
+   "place": "Prachatice, Czechia",
+   "n": 858,
+   "pct": 59.0
   }
  ]
 }

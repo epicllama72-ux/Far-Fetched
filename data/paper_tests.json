@@ -5,5 +5,12 @@
   "confidence": 3.0,
   "verdict": "too hard",
   "swapped": []
+ },
+ "2026-12-24": {
+  "score": 4,
+  "of": 7,
+  "confidence": 3.3,
+  "verdict": "too hard",
+  "swapped": []
  }
 }

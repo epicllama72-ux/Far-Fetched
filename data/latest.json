@@ -1,184 +1,182 @@
 {
- "date": "2026-12-23",
- "generated": "2026-12-22T06:59:13+00:00",
+ "date": "2026-12-24",
+ "generated": "2026-12-23T06:28:24+00:00",
  "call": [
   {
    "real": true,
-   "h": "Alpacas fill the passenger seats of a minibus on a road near {}, while others ride on the roof with the sacks",
-   "hint": "a highland town in the homeland of ceviche and the Inca emperors",
-   "lat": -9.9244,
-   "lng": -77.3385,
-   "place": "Cátac, Peru",
-   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE9CVXpiTFlwUUt6cUxHYUxVUGRkX041TFlOQVVXckI1YjgxQlY3dWtqU2x3bFVJRC1RT2NqVzhZbW9DMFJzVmdWVVNnTm9sd1pRTUJ6aHdGNG5VVkRHVWFmb2kzTE5JTERWTzhxVlpmX0R4U0xvaVhJRk12NEdSV3FPaUhuR2w3dUNnYXdLdmpIWWs?oc=5",
-   "published": "2026-12-22",
-   "clue": "ceviche + the Inca emperors + alpacas = highland Peru"
-  },
-  {
-   "real": true,
-   "h": "Customers suffer chemical burns after Chili's margaritas are mistakenly made with degreaser instead of sugar in {}",
-   "hint": "a western town in the state where the Wright brothers first flew",
-   "lat": 35.334,
-   "lng": -81.8651,
-   "place": "Forest City, North Carolina",
-   "src": "https://www.nbcnews.com/news/us-news/chilis-customers-north-carolina-suffer-burns-margaritas-mistakenly-mad-rcna607037",
-   "published": "2026-10-30",
-   "clue": "the Wright brothers first flew at Kitty Hawk = North Carolina"
-  },
-  {
-   "real": true,
-   "h": "Thieves near {} steal the bin lorries' fuel cards, all with the same PIN, and buy 75,000 euros of fuel in 2 days",
-   "hint": "a cathedral city southeast of the Eiffel Tower and the Mona Lisa",
-   "lat": 48.1979,
-   "lng": 3.2826,
-   "place": "Sens, France",
-   "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTjZqWndfVm5TMzVJZU84OVE1NElRdTlKMjltTkh4TlJXWkVseUdJLVY5SnVncjRDNnR5c1hqdUhEOUNJaGdIXzVoM3dCandhaFU1dXgtaC1IdzAzcjcyM0tpRVZGY3pEZmo4ei0wWWdmOEZ4SXBXTy1BMTU2VEJ5ZTFyMmN2WExORjJvSWhFMGF0S1lvemhkM0N0VHduRnlhSzFGbm1GanZTYWQyYm4wSFBaTVNuVmxNUW94OUI4ZG03OWhBSXRXNDdNVWM1a09SQ2N1dVNEUV9oNy1lVkMtNGJYZXRDNTcxNUE?oc=5",
-   "published": "2026-12-14",
-   "clue": "the Eiffel Tower and the Mona Lisa are in Paris; Sens is just southeast"
-  },
-  {
-   "real": false,
-   "h": "Thief in {} steals one black key from the same school piano every Sunday for 41 weeks",
-   "tell": "A full-size piano has only 36 black keys, so the thief would have run out."
-  },
-  {
-   "real": true,
-   "h": "Woman asks police in {} to check on her 91-year-old mother, then a background check shows the daughter is the one wanted",
-   "hint": "a southwestern city in the land of Cappadocia's hot-air balloons",
-   "lat": 37.5183,
-   "lng": 30.1691,
-   "place": "Burdur, Turkey",
-   "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1lQQjhLT1FfZFJpaDM4UkFhM2x5NjRNVlg1Qnc0TV9yTERLZVFSTFk4RXZyN25GQmd3NFYwUzdPRzZ1aEk3Tm1RN01iSktzeVAwT3FTUXZXdGlnYlh5ZlNlUWRpQnMwanRyR2JJYjdxc01WUERIR1N4eldwaWdXRTMyMnlYRDVOSFk5SkFidG4wSUMyNGVvSExHcFhrdHF4Q3A4YVQwQ3NEc1NsQl9RVFpVYk91YUpYbzRLcnhtTXdSb3ZUUlllZdIByAFBVV95cUxPQ1lQQjhLT1FfZFJpaDM4UkFhM2x5NjRNVlg1Qnc0TV9yTERLZVFSTFk4RXZyN25GQmd3NFYwUzdPRzZ1aEk3Tm1RN01iSktzeVAwT3FTUXZXdGlnYlh5ZlNlUWRpQnMwanRyR2JJYjdxc01WUERIR1N4eldwaWdXRTMyMnlYRDVOSFk5SkFidG4wSUMyNGVvSExHcFhrdHF4Q3A4YVQwQ3NEc1NsQl9RVFpVYk91YUpYbzRLcnhtTXdSb3ZUUlllZQ?oc=5",
+   "h": "Government in {} tries to replace Santa Claus with a feathered serpent god to purge foreign traditions in 1930",
+   "hint": "the capital built on the ruins of the Aztecs' island city",
+   "lat": 19.3208,
+   "lng": -99.1515,
+   "place": "Mexico City, Mexico",
+   "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVd6MVJYQWEzM3BoMVVQaEo1RVJvVDZEekhyc29aZGM4bWJZYjZzYV9NNWxFUXBoX09XM0NOUWxMNmNJM3N5UjFVRlcxZHE1aWxObjBGbFpZbGNqejF6R1FvblE2Yzk1bG1wVHkydlYyc1J4dll0cUR5Z1Mwdno2akFTQ0gtSEZqenRj?oc=5",
    "published": "2026-12-20",
-   "clue": "Cappadocia balloons = Turkey"
+   "clue": "feathered serpent god + Aztec ruins = Mexico City"
   },
   {
    "real": false,
-   "h": "Retired wrestler in {} raffles off the wisdom tooth he lost in a playground fight at age 6 to raise money for charity",
-   "tell": "Wisdom teeth normally come through in the late teens or later, so a 6-year-old has none to lose."
+   "h": "Losing finalist swallows nine of his rival's pawns, one by one, before anyone stops a chess match in {}",
+   "tell": "Each chess player has only eight pawns, so a rival could not have nine to swallow."
   },
   {
    "real": true,
-   "h": "Man, 67, fed up with his freezing flat in {}, smashes a bank's windows with a hammer, hoping for a warm cell",
-   "hint": "the capital with Ceaușescu's colossal parliament palace",
-   "lat": 44.4596,
-   "lng": 26.1303,
-   "place": "Bucharest, Romania",
-   "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMFF6c0VIeW9ScmdfTUJQaU9mMUYtSk50VGY3Z3R4RjBOX3dkRU15c1pCaTJfcG9qZmFwNXdHOTBlVEVQc2N4TFJoM2hEbmdfNVdiNlpIeFZ1cnEySXdqRnZOMWZJdE03Szltd1hUdnItRFJsOWpsdjVrUDBzM2lmWHJPNThocF90NHBPWlVtbmlscm9sazY5UGhTWmJnVEg1SGdVMmllYVlaNzB5ZXFXbXhjVzd4S09KQ183SUE0SHYwbVhHdmk3Qlk2YjdWZFNuSF9V?oc=5",
+   "h": "Thieves who stole a 6-foot gingerbread man from a bar in {} post him home from 2,000 miles away with a poem saying sorry",
+   "hint": "a city near Hearst Castle, the real-life Xanadu of Citizen Kane",
+   "lat": 35.2828,
+   "lng": -120.6596,
+   "place": "San Luis Obispo, California",
+   "src": "https://www.sanluisobispo.com/news/local/crime/article318629317.html",
+   "published": "2026-12-19",
+   "clue": "The Madonna Inn and Bubblegum Alley = San Luis Obispo, California"
+  },
+  {
+   "real": true,
+   "h": "Spa town in {} quits the association for its own famous water cure by mistake",
+   "hint": "a resort near the fairytale castle that inspired Disney's Sleeping Beauty",
+   "lat": 48.0048,
+   "lng": 10.5926,
+   "place": "Bad Wörishofen, Bavaria",
+   "src": "https://www.augsburger-allgemeine.de/mindelheim/kneippstadt-bad-woerishofen-missverstaendnis-fuehrt-zu-austritt-aus-kneippverband-5-115911925",
+   "published": "2026-12-22",
+   "clue": "Sebastian Kneipp's cold-water cure = Bad Wörishofen, Germany"
+  },
+  {
+   "real": true,
+   "h": "Football club in {} puts out a statement to deny that there is witchcraft in its stadium",
+   "hint": "across the water from the Topkapi sultans' harem",
+   "lat": 40.9913,
+   "lng": 29.0246,
+   "place": "Kadıköy, Istanbul",
+   "src": "https://www.fanatik.com.tr/en/fenerbahce-denies-claims-of-magic-2648313",
    "published": "2026-12-15",
-   "clue": "unheated flats in a cold winter + Ceaușescu's palace = Bucharest"
+   "clue": "A ferry ride from Hagia Sophia = Kadıköy, Istanbul"
+  },
+  {
+   "real": false,
+   "h": "Seance club in {} expels its medium after the ghost of Mozart, still deaf, ignores 17 questions in a row",
+   "tell": "Beethoven was the composer who went deaf; Mozart never did."
+  },
+  {
+   "real": true,
+   "h": "Police in {} stop a sleeper bus and find 33 buffaloes hidden between the seats and in the bunks",
+   "hint": "a rail town east of the hills that grow Darjeeling tea",
+   "lat": 26.4919,
+   "lng": 89.5271,
+   "place": "Alipurduar, West Bengal",
+   "src": "https://www.ndtv.com/india-news/police-rescue-33-buffaloes-hidden-inside-sleeper-bus-in-west-bengal-12496874",
+   "published": "2026-12-21",
+   "clue": "Buffaloes on a sleeper bus + the gateway to a tiger reserve = Alipurduar, India"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Swarm of [] invades a football pitch in Savalou, Benin, and players crawl to the changing rooms to escape",
+   "h2": "Police in Loughborough, England set up a []-detection arch on a quiet canal towpath to catch people carrying blades",
    "ans": [
-    "bees",
-    "bee",
-    "honeybees",
-    "honeybee"
-   ],
-   "alt": [
-    "insects",
-    "locusts",
-    "flies",
-    "mosquitoes",
-    "hornets",
-    "wasps"
-   ],
-   "place": "Savalou, Benin",
-   "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcDhnVnJHWjFHd0g4Zm82UEN6WF9OXzRwNWRfdmQxdHpGcDRkRmt4N3AxSFNiWkF6emhOZzY5cXF4NUJIVjdhZ21KU0NXNGM4RTJEUWxNbFphaWc3RHZOMW1CMlBsVXFnUy1ObkIxMkJncElXazFFOF9RZER2UDN2alZfR3NFazllNnpuTjNZN0JsYmdfYThjblRGcmZ4UmZkRk0zejRDRVVzWXd0c2hyYWx5Ni1nWGUtaDlOeGRmUWdvdTlNTUVkQjlLaklsSmViVlE?oc=5",
-   "published": "2026-12-21",
-   "vec": "bRvBxOkTqSYBADc+ceUHBh8OnenZpzssB/7l+yHMG04Q7+sO4/84ARXb6jd/6g7ZAAQ="
-  },
-  {
-   "real": true,
-   "h2": "Fried bologna [] is named grand marshal of the Christmas parade in Leiper's Fork, Tennessee",
-   "ans": [
-    "sandwich",
-    "sandwiches",
-    "sarnie",
-    "butty",
-    "sub",
-    "hoagie"
-   ],
-   "alt": [
-    "burger",
-    "sausage",
-    "roll",
-    "toast",
-    "bun",
-    "wrap"
-   ],
-   "place": "Leiper's Fork, Tennessee",
-   "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFlOMHlDdXVLZFNES2hYMFJXUHh5aV9jcXpSeGgwMmw1WE8xUGdUWmpkdmJWc0dibHVvcTV6OXRXUzVNZXBheDI4bjduSG9DQkZrUW5JQUtna193eFlaMGd3RU93U3VWSzBsQ2g5UnFMUVR6NFFMUnM0TnBnOTZEREZQV3pjS0xwMmFNNmIyRW9OMzd3UmFPWk93NHZ1V2g2WHlYMGx3?oc=5",
-   "published": "2026-12-10",
-   "vec": "G9zC7T4a4/f+5ekHQzDvDPIq6fYxwQRH487WMTTKPv/hfx0FDDAvCCML6A8eVQX2JxM="
-  },
-  {
-   "real": true,
-   "h2": "Fraudster rents a small [] at an airport in Gilford, New Hampshire, vanishes, then turns up having lunch in Moscow",
-   "ans": [
-    "plane",
-    "planes",
-    "airplane",
-    "airplanes",
-    "aircraft",
-    "aeroplane",
-    "aeroplanes",
-    "jet",
-    "airliner",
-    "seaplane",
-    "glider"
-   ],
-   "alt": [
-    "helicopter",
-    "car",
-    "boat"
-   ],
-   "place": "Gilford, New Hampshire",
-   "src": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNbWV0R1ZLQmRZTlk3Uzk0VEFLNkFoSkp1UldpS2pKeFZUVTdwWUJKeEZvakV6MnR6M2lQTWtHSk1PdlFEcE5uMEJVdnlBbGptcjkwSEFlTE85SkNKRWpvQkdMYzM5UE8zYm1VXzZlZ2lWRmFpMUxsam1BY056d05RYjgwYVpoOVVLUXd4MVZpa3RLYmN2alRQXzBGMmRrNG5jTjFLeGhzTnhNUHBvTEVoUmItaXlrbU1iZWRKQWlrRHZ3TW1nMkV3emtQdVQ5OUkzaUZRQjdFWmpaYXhvRkJxdE9PQTgxNWtncWdOVjRyOVo4eFA2Q1BLSEh6bTZvaGh1NjNNbzc2bkdCclZiSTkyRm5OcDk3dmV1NHd1WGRqZzhLVlRrTHYtbXpOYXVial95NXpBT0RkX2VRd1pPYmdaX210RjdyemJ6LWJFWDZ4dXAwRktUNy1JX0M5YUFIMHV0bkUzbVlHUEVtV3lCeTcyRTk4bWFUNG9xc3VFNm5Ca3BRb2Q4VmUxU2tjTzZxZkwxUEpjeVdSS0U3c0dwUFpsb2hMWlFMTXNBV1Jmd2hMSQ?oc=5",
-   "published": "2026-12-19",
-   "vec": "f/o6ByL41wccvjH75FAB+LQinMfsOOT6LYn6PTMKewDNDSfoF+nwQgYmSO7SBgwECeM="
-  },
-  {
-   "real": true,
-   "h2": "Airport X-rays in Dhaka, Bangladesh find 1.6 kg of precious [] paste hidden up two passengers' bottoms",
-   "ans": [
-    "gold",
+    "knife",
+    "knives",
     "metal"
    ],
    "alt": [
-    "silver",
-    "platinum",
-    "diamond",
-    "bullion",
-    "jewellery"
+    "weapon",
+    "weapons",
+    "dagger",
+    "sword",
+    "gun"
    ],
-   "place": "Dhaka, Bangladesh",
-   "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTJ6LTlQU2t6djFRdHhqcjhIdjBYbGNCNVNLZ1JPWXRDQ2I5Z2NOaWFVYjB1ZUdCRXZqdTQ5R3pwam5IMkpSWWQybmdhZVFKMWdMTUpVaW9FSm9YWW4yUDRPRGlodlo0VHFDM2JvVXR0UXpKUm5uQkwwejhyU2ZZVEJhM0VlODZDemkzN2Y3b1p6VVdRcjF1Ymh4MnA3N1UwZmdaVHBZTTR6WVBkVkNOSHNxanYyWWpfTmhTRWdWYTJJaTZmSGo1Mm9qSHXSAdIBQVVfeXFMUFMyQ2JLcmhQdEc4TUxTUkRYWU1rVWVQNnpGWVBoN2lpZU5NVmh6YWlVLXdlcmlWaFhYM0NhclpzUnVsakM2S0tYR2dwNEVUVkFQdVhBblQ4MGNTSUtuZVR0T0JZRmI0VFVqMTZiVzhtNnNjWWJkSTJyM3VyZzZKRXFDSER6WE9HRnZqR19KRzQzZmY0RVlqaGhfZXNMUDFLSnc3Sjl2OUlCUWp2Q3paUGhWSzQtcVNLQ19JVDR6VkFnVE1Fc2lGeXBHbDVtU2UyNTd3?oc=5",
-   "published": "2026-12-22",
-   "vec": "oWH7WCgC8wUcASn99vE8CyT8pLsq4hG567LHEPvYfwAaLwvs9DjsygnpQ94f0/TI+KQ="
+   "place": "Loughborough, Leicestershire, England",
+   "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTdhVGJyLUxlOUE3SGpRUWl6QW81SkNHM0FPZXZmcGlPaHRYTlJrMERpb0RyYlZOX0tQb3VrRjNGWldSN1NTU2RnMklGLTUzZkZxRUhocDVpNmZpRmtjakhKN185YUhMRFRMWk5RNGdFQnUydFZGZW1vYjcyLV93d0xfOF8xblFvdWV1dmRDZ01rcDJ2eTMxcFRobHNHUQ?oc=5",
+   "published": "2026-11-24",
+   "vec": "7bv9wVN/Mhf1w+bN8jvl3tcK39E27w394IfiKECpZ+DtPQBW+xZP9xwZ5fN1tl3dDeU="
   },
   {
    "real": true,
-   "h2": "American content creator is refused entry in Bangkok, Thailand after putting his [] through the washing machine",
+   "h2": "Man in Şanlıurfa, Turkey stops in the middle of the street to watch [] hissing and fighting, and a wedding car knocks him over",
    "ans": [
-    "passport",
-    "passports"
+    "cats",
+    "cat",
+    "felines",
+    "feline",
+    "kittens",
+    "kitten"
    ],
    "alt": [
-    "visa",
-    "document",
-    "ticket",
-    "documents",
-    "identification",
-    "papers"
+    "dogs",
+    "strays",
+    "animals",
+    "geese"
    ],
-   "place": "Bangkok, Thailand",
-   "src": "https://www.hindustantimes.com/trending/american-content-creator-denied-entry-to-thailand-after-washing-passport-in-washing-machine-101797855985449.html",
+   "place": "Şanlıurfa, Turkey",
+   "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjRuNExjM0dQUXhRc0dFUFJURjdud2t1MWdrdVVZM3dHMFBzNUd6RzZHRF9yV3pJZ2o3bmJwaWo4MXRVMnZyZjVUWHQtRDFRUGhIUUNWd2JncURmWk50Sm1YUnhvLUpJRWdyT3VUT1kzY001R3NXdXF1cEN6dmVTVVkyLUwtTU1IbmJVczdvWm0ySTZlSUE1UnZJbE04Q3k0?oc=5",
    "published": "2026-12-21",
-   "vec": "6hYbFiD7xOw300YlKAJfHp/MOQcjEckg9IEF7xTlRvup+SAqI+y94kYZVx6/q/svTZc="
+   "vec": "IrzUzPg1tsUf/Q8hUeYgGjoPgQPIEkIwHeq65hSnZkwLCxMrHNMNzujwGE9XKvbCN/c="
+  },
+  {
+   "real": true,
+   "h2": "Former deputy mayor in Pardubice, Czechia secretly pastes up [] against a local mayor, who films him running away",
+   "ans": [
+    "posters",
+    "poster",
+    "placards",
+    "placard",
+    "bills",
+    "flyers",
+    "signs",
+    "sign"
+   ],
+   "alt": [
+    "stickers",
+    "leaflets",
+    "banners",
+    "notices",
+    "adverts"
+   ],
+   "place": "Pardubice, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2Y5NzlxcE5aYVhKYjNLLUhuOEdfNUVqakdGdWEybFNHMkg0UnQ3RW9CZlRGd1JDYUR2ZmdMbThRbWlja3BUaE9Sby1ISHZydGQwbUFOaWdpcTV5dU5WMnhJaU03akw4X0VaaWRUblNuaEJlRDV1bHhZYzZjcHFxX3JsNEFocTBLOGJvUlg3ZFh6WUlsSjR2Uk1iR0JOa1B5WTF4UVpqQnIxSDhFVkE?oc=5",
+   "published": "2026-12-22",
+   "vec": "6iAzwATcuYXvJ8DBBgAf4tDiONM2EAXuztOpQAucWz7e2K9gKuuBCj0m0OFA46rdAJA="
+  },
+  {
+   "real": true,
+   "h2": "Driver in Ibagué, Colombia crashes into a pole and walks off, then returns to rescue a billiard [] 'worth 20 million pesos'",
+   "ans": [
+    "cue",
+    "cues",
+    "stick",
+    "sticks",
+    "ball",
+    "balls"
+   ],
+   "alt": [
+    "table",
+    "chalk",
+    "rack",
+    "trophy"
+   ],
+   "place": "Ibagué, Colombia",
+   "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWnRpZ2p4VEJwNWhSZjZzLWFPdUtmaE5EWERRemtlS1ZPLVJEUV9GTHFLd1RmU254NE1NbWhOQ2NPdHZ0ZjNGYjVJQnJUbC0yUlhZNnU2TWlNdmdDOVgwRW1YNjhRYnppY244YTlqRHkxOVYweGJMa05VbVRJYTZzWkwzbnByemJCYWRDTFJaQndqNklabC1sM1pTbDJzb2E3ajd5bWVxWlZPajg5cWtyVUY5dktYY3JnZnpWdWE4amk0TUFRZ0xOWkMtQQ?oc=5",
+   "published": "2026-12-22",
+   "vec": "y9v2Ey+4HBTbYBUyDDHhJMjC5oFH+eACJt7KKe67eUQ38wEB+ekKvyQatyU353QOV+E="
+  },
+  {
+   "real": true,
+   "h2": "Man in Saalfelden, Austria is fined 150 euros because his [] clock rang at 5.07am and woke the neighbours",
+   "ans": [
+    "alarm",
+    "alarms",
+    "siren"
+   ],
+   "alt": [
+    "cuckoo",
+    "wall",
+    "bedside",
+    "digital",
+    "grandfather"
+   ],
+   "place": "Saalfelden, Austria",
+   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzkwdGljT0VXUXNlaDlnNXg2cWNfcHdZVjBGZ2VZQlFGbG40UnZ4ZU9mckF0WW1FQ3FoODFuM19LN1JjcWlxbHdTS2hQT0FveHNJdXVsUFVhcTE3eFAxTllvLXdPYThMR0VBTkdjMlp0UWJIanhLWEFLelBVUG5uU1U5ZzNFZnhIa0wxZDdLZ09ZNFJBTHQzaC1OTU1KNEVERnlBYdIBqgFBVV95cUxOMWpjVU1wcmNSSHQ4eFNDM1I0SzR1RFE2VERpOE56RjJKak9JZDVYN2tmN3FITndzME9vc1FuRWtpdl9KSy1SVmpiSi1nMjhGeU9DaHZHa1ZGMUEtQlpKWUVsREVjRDAtOW1UczRsWk03N3hqRkJMS1FNUnM3dGNFWkxoM2JKUlAybU0xTTE4Y1R6cGhNT20yakZDS3JQUEJfdXhlSWNBWWg4UQ?oc=5",
+   "published": "2026-12-22",
+   "vec": "Dtcz9gP4JR4U/hX8Gy4KMKv63bwq/skBRpACHy3+dx0PvsYAM4EYFA0h4yBQMyMqCeM="
   }
  ]
 }
