@@ -4,14 +4,14 @@
  "call": [
   {
    "real": true,
-   "h": "Thief on a motorbike in {} grabs a reporter's phone mid-broadcast, and it keeps filming his getaway live on TV",
+   "h": "Thief on a motorbike in {} grabs a reporter's phone live on TV and ends up broadcasting his own face",
    "hint": "the city of Copacabana beach and Sugarloaf Mountain",
    "lat": -22.9382,
    "lng": -43.4638,
    "place": "Rio de Janeiro, Brazil",
    "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMEUtR01NU1FRQmVwRVBiR2xBZHZwYjB6bVZWSmFMaWFTV3dYeldsOWxhNDR1WnZDUldmTGR1NVp3LXdRX0NXQ2MwM1V1SVJrSjNmQ1p5MWJCQ0JmMjZEWFg0eXBJSEFLdTF5OVdPaVZQV0E3MUtaVU5TQ3FwazJWQ0tKY0lCYUdjd002alpCcnFIeFBzN29jTmdYaWZBemJvU3hCREZVSnhpbzVmYjBZM1B30gG3AUFVX3lxTE5DTzRZWV8td1lqeFpaV1U3TGFGUmtYMXdqbzBvdkRmbDdfWVZJd1FIUTFDbTBHZzIyYVBSYV9vSnpjR2VJd1Fkcl9ybzY2NWJMREdUc0ZYVFJuMjVOVTN1OW9YNXc0VXphb2VnRjNuY2ZTNzZGU2o2Y0J0Zm1IX0JsYm43Wlh3ZTNEWGhNcHB5SmpHOXJIMmJYR0VKNFpxb085Y0NjSVdBVjVHMjY1QmJPaWdweXhQQQ?oc=5",
    "published": "2026-12-23",
-   "clue": "motorbike phone snatch + Maracanã = Rio de Janeiro"
+   "clue": "Copacabana beach + Sugarloaf Mountain = Rio de Janeiro, Brazil"
   },
   {
    "real": true,
@@ -22,18 +22,18 @@
    "place": "Edinburgh, Scotland",
    "src": "https://www.rte.ie/news/newslens/2026/1221/1603604-edinburgh-zoo-monkey/",
    "published": "2026-12-21",
-   "clue": "The city below Arthur's Seat = Edinburgh, Scotland"
+   "clue": "Where Harry Potter was written in cafés = Edinburgh, Scotland"
   },
   {
    "real": true,
-   "h": "Villagers in {} count eight pedestrian crossing signs at every junction on a street in the empty steppe",
-   "hint": "a hamlet near the capital of Borat's supposed homeland",
-   "lat": 51.123,
-   "lng": 71.2128,
-   "place": "Karatkel, Akmola Region",
-   "src": "https://infohub.kz/en/article/karatkel-vosiem-znakov-peshehodnyi-perehod",
-   "published": "2026-12-21",
-   "clue": "Empty steppe + the capital once called Nur-Sultan = Karatkel, Kazakhstan"
+   "h": "Police in {} hunt for a stolen two-metre Santa and promise the public that Christmas is not cancelled",
+   "hint": "a Bavarian town on the road to Mozart's birthplace",
+   "lat": 47.8557873,
+   "lng": 12.1272983,
+   "place": "Rosenheim, Bavaria",
+   "src": "https://www.rosenheim24.de/rosenheim/polizeimeldungen/weihnachtsmann-in-rosenheim-geklaut-polizei-sucht-zeugen-94650078.html",
+   "published": "2026-12-22",
+   "clue": "On the way to Mozart's birthplace = Rosenheim, Bavaria"
   },
   {
    "real": false,
@@ -49,7 +49,7 @@
    "place": "Torreón, Coahuila",
    "src": "https://www.reduno.com.bo/tendencias/le-cambiaron-hasta-la-cara-llevo-a-restaurar-su-nino-dios-y-no-reconocio-el-resultado-20261222101644",
    "published": "2026-12-23",
-   "clue": "A giant Christ statue in the desert = Torreón, Mexico"
+   "clue": "Desert + tacos and tequila = Torreón, Mexico"
   },
   {
    "real": true,
@@ -60,7 +60,7 @@
    "place": "Busan, South Korea",
    "src": "https://www.inews24.com/view/mp/1976218",
    "published": "2026-12-21",
-   "clue": "Haeundae Beach = Busan, South Korea"
+   "clue": "Home city of BTS's Jimin and Jungkook = Busan, South Korea"
   },
   {
    "real": false,
@@ -122,11 +122,10 @@
   },
   {
    "real": true,
-   "h2": "Man, 46, in Tuchyn, Ukraine calls police over the theft of his front [], then recalls a prank tradition and finds it 100 metres away",
+   "h2": "Man in Tuchyn, Ukraine reports his front [] stolen, then remembers a local prank tradition and finds it 100 metres away",
    "ans": [
     "gate",
-    "gates",
-    "entrance"
+    "gates"
    ],
    "alt": [
     "door",
@@ -134,7 +133,8 @@
     "garden",
     "wall",
     "railing",
-    "doormat"
+    "doormat",
+    "entrance"
    ],
    "place": "Tuchyn, Ukraine",
    "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFhuRzJTaFVvWjUxbGxOYnpJVS1iYkEwYmE0eHE0c1hYQm1XNFJadEZZbm9hR3BSazlVUVpiNW9WXzQ4ZzgzdThHalFKRGdaYnpEZU1YanJ0c3dxNGE1eFFTUV8xQTBkT2h1SmRwc0VGdl82cG5TS3FLaFYtQXR2OC1zcUZWWldKOEVqdXZGRVNrVHVKWDV3TnI4ZkEtSU5JcmdlU19kWnM3QlppUkd4TnFkNXFhUkpaNzZvWHA5X0t5SWQwbmlhOHB0U3VEREJzMUJqS2VkeXRMY0E?oc=5",
@@ -165,15 +165,15 @@
    "h2": "Drivers of more than 50 dumper lorries tip their [] on a highway in Rohtas, India, leaving dunes for kilometres, to dodge a check",
    "ans": [
     "sand",
-    "sands",
-    "soil",
-    "earth",
-    "gravel"
+    "sands"
    ],
    "alt": [
     "dirt",
     "rubble",
-    "cement"
+    "cement",
+    "soil",
+    "earth",
+    "gravel"
    ],
    "place": "Rohtas, Bihar, India",
    "src": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWZvWGZoNV9wdENRdGp2TDFpMDdKeC1xWlMzODVOeTVoRk10ZjB3cTJqS0pCSDhjM2NHejhpU3QwdU5XU3Nkb3FMeGxKNDhGLVJRNDZyeGYxX1lEdkpLOV9UdDUwdVdkZ2d3QksyX0g0N293MjNkb0pXWktiS1RGTk5YSVQ1TlFHQk1rR1IyODlUeGpHeWVPSGk3em50eFNJdm16WjM2MER2NzU1NnFxazcwdWQ2clR1b3Bzb2FQSklWYnhhTXV30gHMAUFVX3lxTE1qNFdZTWlMX3lDVDVybFRvTFduMlh6amRFbUtmQWhCdl9WdVgxRHBoM2h2SGVhNFdUcFh3SklzVXUwams4OUtEdVo0VElWOTFXSVgwRUVHczVKdDhsVW1RN0tla1dKei1jRFpwbm5HOXdOM0ozOHViMjZOcG83bGtJZ0NoUG9iVTNSZHB3a0pNbTJGc3FZU2FfdzQ3bW5KT3EzN2ZVMFpsSDMtZkVrWkh1bWNxQ0VraWN5X3RUd2JUVUlqNHV1VnJEdk5Cbw?oc=5",
