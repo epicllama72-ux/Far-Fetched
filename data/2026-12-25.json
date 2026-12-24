@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-24T06:39:06+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Thief on a motorbike in {} grabs a reporter's phone mid-broadcast, and it keeps filming his getaway live on TV",
+   "hint": "the city of Copacabana beach and Sugarloaf Mountain",
+   "lat": -22.9382,
+   "lng": -43.4638,
+   "place": "Rio de Janeiro, Brazil",
+   "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMEUtR01NU1FRQmVwRVBiR2xBZHZwYjB6bVZWSmFMaWFTV3dYeldsOWxhNDR1WnZDUldmTGR1NVp3LXdRX0NXQ2MwM1V1SVJrSjNmQ1p5MWJCQ0JmMjZEWFg0eXBJSEFLdTF5OVdPaVZQV0E3MUtaVU5TQ3FwazJWQ0tKY0lCYUdjd002alpCcnFIeFBzN29jTmdYaWZBemJvU3hCREZVSnhpbzVmYjBZM1B30gG3AUFVX3lxTE5DTzRZWV8td1lqeFpaV1U3TGFGUmtYMXdqbzBvdkRmbDdfWVZJd1FIUTFDbTBHZzIyYVBSYV9vSnpjR2VJd1Fkcl9ybzY2NWJMREdUc0ZYVFJuMjVOVTN1OW9YNXc0VXphb2VnRjNuY2ZTNzZGU2o2Y0J0Zm1IX0JsYm43Wlh3ZTNEWGhNcHB5SmpHOXJIMmJYR0VKNFpxb085Y0NjSVdBVjVHMjY1QmJPaWdweXhQQQ?oc=5",
+   "published": "2026-12-23",
+   "clue": "motorbike phone snatch + Maracanã = Rio de Janeiro"
+  },
+  {
+   "real": true,
+   "h": "Vets in {} paint a monkey's nails so she will look at them and leave her stitches alone",
+   "hint": "the capital where a single mother wrote about a boy wizard in cafés",
+   "lat": 55.9455,
+   "lng": -3.2696,
+   "place": "Edinburgh, Scotland",
+   "src": "https://www.rte.ie/news/newslens/2026/1221/1603604-edinburgh-zoo-monkey/",
+   "published": "2026-12-21",
+   "clue": "The city below Arthur's Seat = Edinburgh, Scotland"
+  },
+  {
+   "real": true,
+   "h": "Villagers in {} count eight pedestrian crossing signs at every junction on a street in the empty steppe",
+   "hint": "a hamlet near the capital of Borat's supposed homeland",
+   "lat": 51.123,
+   "lng": 71.2128,
+   "place": "Karatkel, Akmola Region",
+   "src": "https://infohub.kz/en/article/karatkel-vosiem-znakov-peshehodnyi-perehod",
+   "published": "2026-12-21",
+   "clue": "Empty steppe + the capital once called Nur-Sultan = Karatkel, Kazakhstan"
+  },
+  {
+   "real": false,
+   "h": "Thieves in {} use a scrapyard magnet to pluck a solid bronze mayor off his plinth at 4am",
+   "tell": "Bronze is copper and tin, so a magnet will not pick it up."
+  },
+  {
+   "real": true,
+   "h": "Man in {} has his baby Jesus figure restored and gets it back with huge eyes, long lashes and a big grin",
+   "hint": "a northern desert city in the land of tacos and tequila",
+   "lat": 25.5427,
+   "lng": -103.4105,
+   "place": "Torreón, Coahuila",
+   "src": "https://www.reduno.com.bo/tendencias/le-cambiaron-hasta-la-cara-llevo-a-restaurar-su-nino-dios-y-no-reconocio-el-resultado-20261222101644",
+   "published": "2026-12-23",
+   "clue": "A giant Christ statue in the desert = Torreón, Mexico"
+  },
+  {
+   "real": true,
+   "h": "Restaurant owner in {} offers to move a customer's car, then drives it to the supermarket to do some shopping",
+   "hint": "the home city of BTS singers Jimin and Jungkook",
+   "lat": 35.18,
+   "lng": 129.0752,
+   "place": "Busan, South Korea",
+   "src": "https://www.inews24.com/view/mp/1976218",
+   "published": "2026-12-21",
+   "clue": "Haeundae Beach = Busan, South Korea"
+  },
+  {
+   "real": false,
+   "h": "Campsite in {} is sued by a werewolf club after clouds hide the full moon rising at midnight",
+   "tell": "A full moon rises around sunset; by midnight it is already high in the sky."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Border officers at Heathrow Airport in London, England open a [] and find the ancient stone head of the demon from The Exorcist",
+   "ans": [
+    "suitcase",
+    "suitcases",
+    "bag",
+    "bags",
+    "case",
+    "luggage",
+    "baggage",
+    "trunk",
+    "holdall"
+   ],
+   "alt": [
+    "backpack",
+    "box",
+    "handbag",
+    "parcel"
+   ],
+   "place": "London, England",
+   "src": "https://www.hindustantimes.com/trending/ancient-demon-head-worth-1-crore-found-in-passengers-suitcase-at-heathrow-airport-101798089000939.html",
+   "published": "2026-12-24",
+   "vec": "TBIxyEsM4u48Bv4NBlBN+sNC9PUqAwoO25v9fz64+P/fLSRZIhYa8y8MOPYG9wcLLa0="
+  },
+  {
+   "real": true,
+   "h2": "Toddlers in Lapeyrouse-Fossat, France give up sucking their [] by hanging them on a Christmas tree for baby reindeer",
+   "ans": [
+    "dummies",
+    "dummy",
+    "pacifiers",
+    "pacifier",
+    "soothers",
+    "soother",
+    "binkies",
+    "binky"
+   ],
+   "alt": [
+    "thumbs",
+    "bottles",
+    "teethers",
+    "blankets",
+    "toys",
+    "lollipops"
+   ],
+   "place": "Lapeyrouse-Fossat, France",
+   "src": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTU9fckd1eFlfUl85RXhJTmlHZXlBQ2tsNFZSdVkwSFZzMEs2TTVleUJJSFBWUUJjM2Zwb1gzeFZHZmF6cGllOExUeFUzWFJETzl5VWJoS2trZm1NV1p5U2hkN25nMnpCOFJIUzBadXdhWHJYVUMtaFBIc3BOY2dIMGN0UFFFZlM5R19rVHNaMXZNUWFFak83TnlrajRWLUR4VU1kMVFlcXJDTHd1MVBpRVdQSFZSYkFUZ19YVG9jSQ?oc=5",
+   "published": "2026-12-23",
+   "vec": "DM0A1PgT64E1GfEy2Cs32vsf7Mf2MQoLHB3I8QXu8RLVIRQiKPAFDQPwG0wIICcQIfU="
+  },
+  {
+   "real": true,
+   "h2": "Man, 46, in Tuchyn, Ukraine calls police over the theft of his front [], then recalls a prank tradition and finds it 100 metres away",
+   "ans": [
+    "gate",
+    "gates",
+    "entrance"
+   ],
+   "alt": [
+    "door",
+    "fence",
+    "garden",
+    "wall",
+    "railing",
+    "doormat"
+   ],
+   "place": "Tuchyn, Ukraine",
+   "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFhuRzJTaFVvWjUxbGxOYnpJVS1iYkEwYmE0eHE0c1hYQm1XNFJadEZZbm9hR3BSazlVUVpiNW9WXzQ4ZzgzdThHalFKRGdaYnpEZU1YanJ0c3dxNGE1eFFTUV8xQTBkT2h1SmRwc0VGdl82cG5TS3FLaFYtQXR2OC1zcUZWWldKOEVqdXZGRVNrVHVKWDV3TnI4ZkEtSU5JcmdlU19kWnM3QlppUkd4TnFkNXFhUkpaNzZvWHA5X0t5SWQwbmlhOHB0U3VEREJzMUJqS2VkeXRMY0E?oc=5",
+   "published": "2026-12-01",
+   "vec": "HkUgBDfQAhQK0vbl0RboQiAPufFK5KoXB7PyLQKzf+0bFf4KT93vLgb05A/11hGSE7U="
+  },
+  {
+   "real": true,
+   "h2": "Woman, 77, in Christchurch, New Zealand buys $4,000 of gift cards for a scammer posing as [] star Carlos Alcaraz",
+   "ans": [
+    "tennis"
+   ],
+   "alt": [
+    "sports",
+    "racket",
+    "padel",
+    "football",
+    "badminton",
+    "court"
+   ],
+   "place": "Christchurch, New Zealand",
+   "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNzg4am14c19FMWNWZTlkMnU1RXZRNktVMFhnOHlpcHJqNFNTQmJlWEh2SkZicGMza09OT1hwa2hZamszeXkzUjhoU180WkdUR3RlMVg0aUZTdHBvelRYN1B6TmFwaWR3RzFaVENMQ08tUkVHQ205OVhXOEJVNWNqSUxFcVh3bWVITE1WQi1QaHFxLVVaU0ItdmpOUldERjByb2tUa1I5RGZMTEFkSWN1ZTBFb3A2b09jVTROR293MkRQdXhSYzFsSVFLN01uTXJ1Z3Q2dW8wUGd3a3h1Vlk4bVh2V1dLNUlrQnc?oc=5",
+   "published": "2026-12-23",
+   "vec": "qFPBa8q8FzLh/BPVtv1cHwI73PDpJ9RA77Ll4tvzfysVIQIoF1kDpRroPDVBFRG56Pw="
+  },
+  {
+   "real": true,
+   "h2": "Drivers of more than 50 dumper lorries tip their [] on a highway in Rohtas, India, leaving dunes for kilometres, to dodge a check",
+   "ans": [
+    "sand",
+    "sands",
+    "soil",
+    "earth",
+    "gravel"
+   ],
+   "alt": [
+    "dirt",
+    "rubble",
+    "cement"
+   ],
+   "place": "Rohtas, Bihar, India",
+   "src": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWZvWGZoNV9wdENRdGp2TDFpMDdKeC1xWlMzODVOeTVoRk10ZjB3cTJqS0pCSDhjM2NHejhpU3QwdU5XU3Nkb3FMeGxKNDhGLVJRNDZyeGYxX1lEdkpLOV9UdDUwdVdkZ2d3QksyX0g0N293MjNkb0pXWktiS1RGTk5YSVQ1TlFHQk1rR1IyODlUeGpHeWVPSGk3em50eFNJdm16WjM2MER2NzU1NnFxazcwdWQ2clR1b3Bzb2FQSklWYnhhTXV30gHMAUFVX3lxTE1qNFdZTWlMX3lDVDVybFRvTFduMlh6amRFbUtmQWhCdl9WdVgxRHBoM2h2SGVhNFdUcFh3SklzVXUwams4OUtEdVo0VElWOTFXSVgwRUVHczVKdDhsVW1RN0tla1dKei1jRFpwbm5HOXdOM0ozOHViMjZOcG83bGtJZ0NoUG9iVTNSZHB3a0pNbTJGc3FZU2FfdzQ3bW5KT3EzN2ZVMFpsSDMtZkVrWkh1bWNxQ0VraWN5X3RUd2JUVUlqNHV1VnJEdk5Cbw?oc=5",
+   "published": "2026-12-18",
+   "vec": "AA/v++T85wsU6OgHJw/wGXv6xrgAADDaDfr3Uzzcf7r7FfI18Q82AAAJMQ4F4QmtB7U="
+  }
+ ]
+}

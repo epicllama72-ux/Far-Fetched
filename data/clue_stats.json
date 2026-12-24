@@ -1646,15 +1646,15 @@
    "i": 0,
    "hint": "where John Bunyan wrote The Pilgrim's Progress",
    "place": "Bedford, England",
-   "n": 855,
-   "pct": 24.6
+   "n": 856,
+   "pct": 24.5
   },
   {
    "day": "2026-12-22",
    "i": 1,
    "hint": "home of Broadway and Wall Street",
    "place": "New York City, New York",
-   "n": 858,
+   "n": 859,
    "pct": 68.1
   },
   {
@@ -1662,7 +1662,7 @@
    "i": 2,
    "hint": "where the airport serves a famous Marian pilgrimage grotto",
    "place": "Ossun, France",
-   "n": 854,
+   "n": 855,
    "pct": 8.7
   },
   {
@@ -1670,7 +1670,7 @@
    "i": 4,
    "hint": "a township near the prison island where Mandela was held",
    "place": "Delft, Cape Town, South Africa",
-   "n": 858,
+   "n": 859,
    "pct": 20.5
   },
   {
@@ -1678,8 +1678,48 @@
    "i": 6,
    "hint": "a South Bohemian town in the original Budweiser's region",
    "place": "Prachatice, Czechia",
-   "n": 858,
+   "n": 859,
    "pct": 59.0
+  },
+  {
+   "day": "2026-12-23",
+   "i": 0,
+   "hint": "a highland town in the homeland of ceviche and the Inca emperors",
+   "place": "Cátac, Peru",
+   "n": 929,
+   "pct": 27.8
+  },
+  {
+   "day": "2026-12-23",
+   "i": 1,
+   "hint": "a western town in the state where the Wright brothers first flew",
+   "place": "Forest City, North Carolina",
+   "n": 928,
+   "pct": 21.2
+  },
+  {
+   "day": "2026-12-23",
+   "i": 2,
+   "hint": "a cathedral city southeast of the Eiffel Tower and the Mona Lisa",
+   "place": "Sens, France",
+   "n": 925,
+   "pct": 88.1
+  },
+  {
+   "day": "2026-12-23",
+   "i": 4,
+   "hint": "a southwestern city in the land of Cappadocia's hot-air balloons",
+   "place": "Burdur, Turkey",
+   "n": 921,
+   "pct": 24.9
+  },
+  {
+   "day": "2026-12-23",
+   "i": 6,
+   "hint": "the capital with Ceaușescu's colossal parliament palace",
+   "place": "Bucharest, Romania",
+   "n": 928,
+   "pct": 29.3
   }
  ]
 }

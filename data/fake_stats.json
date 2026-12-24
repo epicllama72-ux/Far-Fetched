@@ -874,7 +874,7 @@
    "i": 3,
    "h": "Scouts in {} stitch a giant 11-by-7-metre Swiss flag out of old bedsheets and hang it on a dam",
    "tell": "The Swiss flag is square, so it can't measure 11 by 7 metres.",
-   "n": 863,
+   "n": 864,
    "pct": 45.3
   },
   {
@@ -882,8 +882,24 @@
    "i": 5,
    "h": "Overnight, 11 hectares of sunflowers are stripped in {} by thieves hoping to sell the saffron",
    "tell": "Saffron comes from crocus flowers, not sunflowers.",
-   "n": 863,
-   "pct": 42.9
+   "n": 864,
+   "pct": 42.8
+  },
+  {
+   "day": "2026-12-23",
+   "i": 3,
+   "h": "Thief in {} steals one black key from the same school piano every Sunday for 41 weeks",
+   "tell": "A full-size piano has only 36 black keys, so the thief would have run out.",
+   "n": 935,
+   "pct": 27.8
+  },
+  {
+   "day": "2026-12-23",
+   "i": 5,
+   "h": "Retired wrestler in {} raffles off the wisdom tooth he lost in a playground fight at age 6 to raise money for charity",
+   "tell": "Wisdom teeth normally come through in the late teens or later, so a 6-year-old has none to lose.",
+   "n": 935,
+   "pct": 43.5
   }
  ]
 }
