@@ -1686,15 +1686,15 @@
    "i": 0,
    "hint": "a highland town in the homeland of ceviche and the Inca emperors",
    "place": "Cátac, Peru",
-   "n": 929,
-   "pct": 27.8
+   "n": 930,
+   "pct": 27.7
   },
   {
    "day": "2026-12-23",
    "i": 1,
    "hint": "a western town in the state where the Wright brothers first flew",
    "place": "Forest City, North Carolina",
-   "n": 928,
+   "n": 929,
    "pct": 21.2
   },
   {
@@ -1702,7 +1702,7 @@
    "i": 2,
    "hint": "a cathedral city southeast of the Eiffel Tower and the Mona Lisa",
    "place": "Sens, France",
-   "n": 925,
+   "n": 926,
    "pct": 88.1
   },
   {
@@ -1710,16 +1710,56 @@
    "i": 4,
    "hint": "a southwestern city in the land of Cappadocia's hot-air balloons",
    "place": "Burdur, Turkey",
-   "n": 921,
-   "pct": 24.9
+   "n": 922,
+   "pct": 24.8
   },
   {
    "day": "2026-12-23",
    "i": 6,
    "hint": "the capital with Ceaușescu's colossal parliament palace",
    "place": "Bucharest, Romania",
-   "n": 928,
+   "n": 929,
    "pct": 29.3
+  },
+  {
+   "day": "2026-12-24",
+   "i": 0,
+   "hint": "the capital built on the ruins of the Aztecs' island city",
+   "place": "Mexico City, Mexico",
+   "n": 731,
+   "pct": 30.1
+  },
+  {
+   "day": "2026-12-24",
+   "i": 2,
+   "hint": "a city near Hearst Castle, the real-life Xanadu of Citizen Kane",
+   "place": "San Luis Obispo, California",
+   "n": 737,
+   "pct": 8.8
+  },
+  {
+   "day": "2026-12-24",
+   "i": 3,
+   "hint": "a resort near the fairytale castle that inspired Disney's Sleeping Beauty",
+   "place": "Bad Wörishofen, Bavaria",
+   "n": 737,
+   "pct": 37.7
+  },
+  {
+   "day": "2026-12-24",
+   "i": 4,
+   "hint": "a district across the water from the Topkapi sultans' harem",
+   "place": "Kadıköy, Istanbul",
+   "n": 734,
+   "pct": 15.8
+  },
+  {
+   "day": "2026-12-24",
+   "i": 6,
+   "hint": "a rail town east of the hills that grow Darjeeling tea",
+   "place": "Alipurduar, West Bengal",
+   "n": 739,
+   "pct": 13.8
   }
  ]
 }

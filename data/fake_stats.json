@@ -890,7 +890,7 @@
    "i": 3,
    "h": "Thief in {} steals one black key from the same school piano every Sunday for 41 weeks",
    "tell": "A full-size piano has only 36 black keys, so the thief would have run out.",
-   "n": 935,
+   "n": 936,
    "pct": 27.8
   },
   {
@@ -898,8 +898,24 @@
    "i": 5,
    "h": "Retired wrestler in {} raffles off the wisdom tooth he lost in a playground fight at age 6 to raise money for charity",
    "tell": "Wisdom teeth normally come through in the late teens or later, so a 6-year-old has none to lose.",
-   "n": 935,
+   "n": 936,
    "pct": 43.5
+  },
+  {
+   "day": "2026-12-24",
+   "i": 1,
+   "h": "Losing chess finalist in {} swallows nine of his rival's pawns, one by one, before anyone stops the match",
+   "tell": "Each chess player has only eight pawns, so a rival could not have nine to swallow.",
+   "n": 742,
+   "pct": 49.2
+  },
+  {
+   "day": "2026-12-24",
+   "i": 5,
+   "h": "Seance club in {} expels its medium after the ghost of Mozart, still deaf, ignores 17 questions in a row",
+   "tell": "Beethoven was the composer who went deaf; Mozart never did.",
+   "n": 742,
+   "pct": 26.4
   }
  ]
 }

@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-26",
+ "generated": "2026-12-25T06:53:43+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Coastguard officer in {} turns on the oven to heat a pizza, forgetting his pistol is inside, and it starts firing",
+   "hint": "a northeastern river port in the land of Malbec wine and gauchos",
+   "lat": -34.4586,
+   "lng": -58.6367,
+   "place": "Santa Fe, Argentina",
+   "src": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTV93NkFJRUpWWU1XS3d0M0phemhaMThrNHd3T0UzNUZldGdiY2hZbkkydmpIVUFqS2FvLXVEMFNneUlacm1Xel9SQ1NyaWVtUGJiSzNDT3Y4YzRVYTFXNXNrS1Z1QmlFdHhlWkNwaHFpOTZLQXhsVTJRZ3hXWHdvc2F5MHRpSGhwMEJ5NUNqdmlyc3BVR1dBNVc5S2hET1BldDB2Q0hDcl9ubEtyZWR2SWZtQXdxcU5uUjE1azhnOA?oc=5",
+   "published": "2026-12-24",
+   "clue": "Paraná River + Messi's birthplace Rosario downstream = Santa Fe"
+  },
+  {
+   "real": true,
+   "h": "Neighbours in {} celebrate a 10th Christmas with the \"Magic Potty\", a portable toilet that was left behind",
+   "hint": "a suburb of the home city of Travis Kelce's Chiefs",
+   "lat": 38.9107,
+   "lng": -94.3821,
+   "place": "Lee's Summit, Missouri",
+   "src": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
+   "published": "2026-12-21",
+   "clue": "A suburb of the Chiefs' home city = Lee's Summit, Missouri"
+  },
+  {
+   "real": true,
+   "h": "Fire crews in {} race to a burning flat and find a YouTube video of a fireplace playing on the wall",
+   "hint": "a southwestern town in the homeland of Marie Curie and Robert Lewandowski",
+   "lat": 51.5039,
+   "lng": 16.0713,
+   "place": "Polkowice, Lower Silesia",
+   "src": "https://remiza.pl/polkowice-kominek-youtube-interwencja-strazakow/",
+   "published": "2026-12-23",
+   "clue": "Near the city with 600 gnome statues = Polkowice, Poland"
+  },
+  {
+   "real": false,
+   "h": "Burglar, 38, takes his accomplice to court in {} for burying their pure gold loot in a wet garden, where it rusted",
+   "tell": "Pure gold does not rust, however long it lies in wet soil."
+  },
+  {
+   "real": true,
+   "h": "Child in {} tells an AI chatbot about being made to eat pickled cabbage, and it suggests calling the police, who turn up",
+   "hint": "the capital city of Samsung and Squid Game",
+   "lat": 37.6024,
+   "lng": 126.9293,
+   "place": "Seoul, South Korea",
+   "src": "https://tech.udn.com/tech/story/123454/9960705",
+   "published": "2026-12-24",
+   "clue": "Pickled cabbage + the film Parasite = Seoul, South Korea"
+  },
+  {
+   "real": false,
+   "h": "Spate of orchestra thefts baffles police in {}: the reeds vanish from 26 flutes, then come back smeared with mustard",
+   "tell": "Flutes have no reeds; the player blows across an open hole."
+  },
+  {
+   "real": true,
+   "h": "Outback town of 13 people in {} builds a giant fly swat to tempt drivers off the highway",
+   "hint": "a desert stop roughly halfway between Uluru and the Barossa wine valley",
+   "lat": -30.9131,
+   "lng": 135.3175,
+   "place": "Kingoonya, South Australia",
+   "src": "https://sg.news.yahoo.com/australian-town-13-people-builds-150042677.html",
+   "published": "2026-12-21",
+   "clue": "The railway to the Nullarbor Plain = Kingoonya, South Australia"
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Sports chief in Nakhon Si Thammarat, Thailand sits through a press conference shirtless, in a [] cap, goggles and racing shorts",
+   "ans": [
+    "swim",
+    "swimming",
+    "swimmer",
+    "swimmers",
+    "bathing"
+   ],
+   "alt": [
+    "shower",
+    "diving",
+    "pool",
+    "water",
+    "rubber"
+   ],
+   "place": "Nakhon Si Thammarat, Thailand",
+   "src": "https://thethaiger.com/news/national/nakhon-si-thammarat-games-official-swim-cap-press-conference",
+   "published": "2026-12-25",
+   "vec": "7TT1G7bnyCJc1CQMHzgtITo+gbXqPTwnbN4oCv20alzNFdb7FhD8yd+9KVIQtFKU8A0="
+  },
+  {
+   "real": true,
+   "h2": "Driver in Israel asks to contest a ticket for using a [] lane and is given a court hearing in June 2032",
+   "ans": [
+    "bus",
+    "buses",
+    "busway"
+   ],
+   "alt": [
+    "taxi",
+    "tram",
+    "cycle",
+    "transit",
+    "carpool",
+    "bicycle"
+   ],
+   "place": "Israel",
+   "src": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01SzJtM1JaT0dzTmpIZ3AxZG80eUVFNDFOdjd2NGpPY0wxc2FZRmxFRUlPbUluNTBCaFo2MmxRN1dKSDR1WHhxdHhTYXBfUQ?oc=5",
+   "published": "2026-12-03",
+   "vec": "LQQz8uwRuwUg0P3U4BDq9M5A3eIoG9FQFrwYIyrefyH+FDUNOdb3TvMB/+n5AebiP+s="
+  },
+  {
+   "real": true,
+   "h2": "Archaeologists near Sankhast, Iran are baffled by a goat buried like a [], with bracelets, a necklace and a sceptre",
+   "ans": [
+    "king",
+    "kings",
+    "monarch",
+    "ruler",
+    "royal",
+    "royalty",
+    "pharaoh",
+    "sovereign"
+   ],
+   "alt": [
+    "queen",
+    "prince",
+    "warrior",
+    "emperor",
+    "noble",
+    "person"
+   ],
+   "place": "Sankhast, North Khorasan, Iran",
+   "src": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
+   "published": "2026-12-15",
+   "vec": "HSfe/yL4+xvd7vxV/sgnL+Lu4CYL+PnvGIHDwuwTcv7bKRwKFPHPCRdDxvT3Lcyk2+M="
+  },
+  {
+   "real": true,
+   "h2": "Wild boar 'steals' a wheeled rubbish [] and drags it through a neighbourhood in Thrakomakedones, Greece",
+   "ans": [
+    "bin",
+    "bins",
+    "can",
+    "container",
+    "dumpster",
+    "receptacle"
+   ],
+   "alt": [
+    "bag",
+    "cart",
+    "trolley",
+    "basket",
+    "barrel",
+    "bucket",
+    "skip"
+   ],
+   "place": "Thrakomakedones, Greece",
+   "src": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNmgxVUZtdzVCalF5RFF1RkgwWlFjb1dnT3JHX3B5aXpzd1NRazZMMnFrcUo5S0FKRlZsTGZhdzhoUkh0aE9FUzJ0LVIxUmNsQmNra215MW9vY3g4eE1WMXRiSVlucEc2anlOSVcwcm5Lbll5bV82ODZxby1lWlVPbHludm9ydU8zMnBRbmtjMHhzLVZGeEcxUENlbzdDTHVZbHltYmZIcGZRNVFicmNONi1YcmJKTmVvNUZUeEVjMmNISEpvelB6T29ZUDc3UElBLUtTR1BTb3dxNGZE?oc=5",
+   "published": "2026-12-13",
+   "vec": "NxxDHlOwB+0rG+cr4QoFJgL1B1wL/X/w34LgBRkWPf7W9iEX+iG1IxUa0Q1I2qb5MtQ="
+  },
+  {
+   "real": true,
+   "h2": "Thief who emptied nine parked cars in Zugló, Budapest is recognised by a strange []",
+   "ans": [
+    "walk",
+    "walks",
+    "gait",
+    "walking",
+    "stride"
+   ],
+   "alt": [
+    "limp",
+    "step",
+    "run",
+    "posture",
+    "movement",
+    "shuffle",
+    "dance"
+   ],
+   "place": "Zugló, Budapest, Hungary",
+   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXY4aGw0c0hfMW5yNHVlWW80N3ZER3hWU05yVklZUnZGb2s1Vkk2WHdBZEVuclNybnJnZEEyZTNKYkNPbk0wTmhLbUdGLUdiV1FNMzZGbGdiZHNxVURoZGhuMDN3OHpWRTNFLVVKNjFPSEdxay1PWldmMnIzb29VbllYcG55clowRVduaUJJVlVYRVdPQ1g5S3RONzljMG5IQTB1Wg?oc=5",
+   "published": "2026-12-23",
+   "vec": "FS786B/p1B0Z9dbx8RsW/ST38dj1Fe0eLNQVEiXAfyXyFe/8IwUEE+b75yr14Q6z7Q4="
+  }
+ ]
+}
