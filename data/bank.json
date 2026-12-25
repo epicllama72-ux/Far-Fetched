@@ -2621,6 +2621,28 @@
    "daily_only": true,
    "banked": "2026-12-25",
    "rules": 2
+  },
+  {
+   "id": 163,
+   "h": "Villagers in {} count eight pedestrian crossing signs at every junction on a street in the empty steppe",
+   "place": "Karatkel, Akmola Region",
+   "geocode": "Karaotkel, Akmola Region, Kazakhstan",
+   "lat": 51.1230405,
+   "lng": 71.2127745,
+   "country": "Kazakhstan",
+   "cc": "KZ",
+   "hint": "a village near the capital once called Nur-Sultan",
+   "clue": "Empty steppe + the capital once called Nur-Sultan = Karatkel, Kazakhstan",
+   "clue_strength": 2,
+   "mappable": 3,
+   "unbelievable": 3,
+   "theme": "signs",
+   "src": "https://infohub.kz/en/article/karatkel-vosiem-znakov-peshehodnyi-perehod",
+   "published": "2026-12-21",
+   "jargon_only": false,
+   "daily_only": true,
+   "banked": "2026-12-23",
+   "rules": 2
   }
  ],
  "fake": [

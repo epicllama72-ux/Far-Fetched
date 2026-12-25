@@ -11,7 +11,7 @@
    "place": "Santa Fe, Argentina",
    "src": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTV93NkFJRUpWWU1XS3d0M0phemhaMThrNHd3T0UzNUZldGdiY2hZbkkydmpIVUFqS2FvLXVEMFNneUlacm1Xel9SQ1NyaWVtUGJiSzNDT3Y4YzRVYTFXNXNrS1Z1QmlFdHhlWkNwaHFpOTZLQXhsVTJRZ3hXWHdvc2F5MHRpSGhwMEJ5NUNqdmlyc3BVR1dBNVc5S2hET1BldDB2Q0hDcl9ubEtyZWR2SWZtQXdxcU5uUjE1azhnOA?oc=5",
    "published": "2026-12-24",
-   "clue": "Paraná River + Messi's birthplace Rosario downstream = Santa Fe"
+   "clue": "River port + Malbec wine and gauchos = Santa Fe, Argentina"
   },
   {
    "real": true,
@@ -26,18 +26,18 @@
   },
   {
    "real": true,
-   "h": "Fire crews in {} race to a burning flat and find a YouTube video of a fireplace playing on the wall",
+   "h": "Fire crews race to a blaze at a flat in {} and find a YouTube video of a fireplace playing on the wall",
    "hint": "a southwestern town in the homeland of Marie Curie and Robert Lewandowski",
    "lat": 51.5039,
    "lng": 16.0713,
    "place": "Polkowice, Lower Silesia",
    "src": "https://remiza.pl/polkowice-kominek-youtube-interwencja-strazakow/",
    "published": "2026-12-23",
-   "clue": "Near the city with 600 gnome statues = Polkowice, Poland"
+   "clue": "Homeland of Marie Curie and Robert Lewandowski = Polkowice, Poland"
   },
   {
    "real": false,
-   "h": "Burglar, 38, takes his accomplice to court in {} for burying their pure gold loot in a wet garden, where it rusted",
+   "h": "Burglar, 38, sues his accomplice in {} for burying their pure gold loot in a wet garden, where it rusted",
    "tell": "Pure gold does not rust, however long it lies in wet soil."
   },
   {
@@ -49,11 +49,11 @@
    "place": "Seoul, South Korea",
    "src": "https://tech.udn.com/tech/story/123454/9960705",
    "published": "2026-12-24",
-   "clue": "Pickled cabbage + the film Parasite = Seoul, South Korea"
+   "clue": "Samsung + Squid Game = Seoul, South Korea"
   },
   {
    "real": false,
-   "h": "Spate of orchestra thefts baffles police in {}: the reeds vanish from 26 flutes, then come back smeared with mustard",
+   "h": "Thief in {} steals the reeds from 26 orchestra flutes, then sends them back smeared with mustard",
    "tell": "Flutes have no reeds; the player blows across an open hole."
   },
   {
@@ -65,7 +65,7 @@
    "place": "Kingoonya, South Australia",
    "src": "https://sg.news.yahoo.com/australian-town-13-people-builds-150042677.html",
    "published": "2026-12-21",
-   "clue": "The railway to the Nullarbor Plain = Kingoonya, South Australia"
+   "clue": "Between Uluru and the Barossa wine valley = Kingoonya, South Australia"
   }
  ],
  "blank": [
@@ -93,7 +93,7 @@
   },
   {
    "real": true,
-   "h2": "Driver in Israel asks to contest a ticket for using a [] lane and is given a court hearing in June 2032",
+   "h2": "Driver in Israel contests a ticket for using a [] lane and gets a court date in June 2032",
    "ans": [
     "bus",
     "buses",
@@ -121,8 +121,6 @@
     "monarch",
     "ruler",
     "royal",
-    "royalty",
-    "pharaoh",
     "sovereign"
    ],
    "alt": [
@@ -131,7 +129,9 @@
     "warrior",
     "emperor",
     "noble",
-    "person"
+    "person",
+    "pharaoh",
+    "royalty"
    ],
    "place": "Sankhast, North Khorasan, Iran",
    "src": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
