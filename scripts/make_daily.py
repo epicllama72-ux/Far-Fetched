@@ -2530,8 +2530,51 @@ def unlimited_extras(day, used, prior, model):
     for r in out:
         r.setdefault("_text", "")
     out = ensure_hints(out, os.environ.get("FF_MODEL", "claude-sonnet-5-6"))
+    match_clues(out, os.environ.get("FF_MODEL", "claude-sonnet-5-6"))
     print(f"  Unlimited extras: {len(out)} stories from {len(pool)} runners-up (not kept: {', '.join(f'{k} {v}' for k, v in why.items() if v)})", file=sys.stderr)
     return out
+
+
+MATCH_PROMPT = """You write the one-line explanation shown to players of "Far-Fetched", a daily map game, AFTER they have pinned a true weird-news story. Each item has a headline (the place hidden as {}), the true place, and the "hint" the player was given. Say how THAT hint leads to the place, so a player who missed it thinks "of course".
+
+Rules:
+- Explain this hint and nothing else. Never mention a film, food, person, landmark or fact that the hint does not refer to. You may add at most one detail from the headline that also points to the place.
+- If the hint is a riddle, name what it describes: "home city of the band behind Dancing Queen" -> "ABBA = Stockholm, Sweden".
+- If the hint already names the famous thing, repeat it: "a southwestern city in the land of Cappadocia's hot-air balloons" -> "Cappadocia's balloons = Turkey".
+- Say only what you are certain is true. End on the place, or on the country or region the hint points to. Usually the form is "clue = place".
+- At most 80 characters, plain words, no {} and no full stop.
+
+Reply with ONE JSON object only: {"c":[{"id":0,"clue":"..."}]}
+
+Items:
+"""
+
+
+def match_clues(stories, model):
+    """The last word on "clue", the explanation shown after the answer. The first editor writes it next to the hint, but the hint writer, the blind test,
+    the tuning and the final desk can all replace the hint later, which left explanations about a hint nobody saw. So it is written again here, from the
+    finished hint. A story the writer gives nothing usable for shows the hint itself, which is always true. Never stops the build."""
+    work = [r for r in stories if (r.get("hint") or "").strip()]
+    if not work:
+        return
+    got = {}
+    try:
+        with optional_step("matching explanations"):
+            items = [{"id": i, "h": r.get("h", ""), "place": r.get("place", ""), "hint": cut_hint(r["hint"])} for i, r in enumerate(work)]
+            res = call_claude(MATCH_PROMPT + json.dumps(items, ensure_ascii=False), model, max_tokens=4000, fatal=False, keys=["c"])
+            for x in (res or {}).get("c", []):
+                try:
+                    i, c = int(x["id"]), " ".join(str(x.get("clue") or "").split()).rstrip(".")
+                except Exception:
+                    continue
+                if 0 <= i < len(work) and 0 < len(c) <= 80 and "{}" not in c:
+                    got[i] = c
+    except (Exception, SystemExit) as e:
+        print(f"  explanations: writer failed ({e})", file=sys.stderr)
+    for i, r in enumerate(work):
+        hint = cut_hint(r["hint"])
+        r["clue"] = got.get(i) or hint[:1].upper() + hint[1:]
+    print(f"  explanations matched to their clues: {len(got)}/{len(work)} written" + ("" if len(got) == len(work) else "; the rest repeat the clue"), file=sys.stderr)
 
 
 def give_hints(stories, model, tries=2):
@@ -2550,9 +2593,11 @@ def give_hints(stories, model, tries=2):
                 sharpen(todo, model, {})
     except (Exception, SystemExit) as e:
         print(f"  missing clues: hint writer failed ({e})", file=sys.stderr)
+    done = [w for w in work if (w.get("hint") or "").strip()]
+    match_clues(done, model)
     for r, w in zip(miss, work):
         if (w.get("hint") or "").strip():
-            r["hint"] = cut_hint(w["hint"])
+            r["hint"], r["clue"] = cut_hint(w["hint"]), clean_clue(w.get("clue") or "")
     left = [r.get("h", "")[:60] for r in miss if not (r.get("hint") or "").strip()]
     print(f"  missing clues: {len(miss) - len(left)}/{len(miss)} written" + (f"; still none for {left}" if left else ""), file=sys.stderr)
 
@@ -2648,6 +2693,7 @@ def refill_bank(need, pool, used, prior, model):
     except Exception as e:
         print(f"  refill hint test skipped ({e})", file=sys.stderr)
     out = out[:need]
+    match_clues(out, model)
     print(f"  bank refill: {len(out)} stories added from {len(pool)} leftover candidates, needed {need} (not kept: {', '.join(f'{k} {v}' for k, v in why.items() if v)})", file=sys.stderr)
     return out
 
@@ -3200,6 +3246,7 @@ def main():
     best_story = None
     if not args.picks:
         best_story = run_desk(call_real, fakes, reals + [q for q in pool_all if q not in reals], blank, editor_model(model), src_text)
+        match_clues(call_real, model)              # the final desk was the last step that can change a hint
     if not args.picks:
         with optional_step("test player"):
             test_player(day, call_real, fakes, os.environ.get("FF_SCREEN_MODEL", "claude-haiku-5-5"))
