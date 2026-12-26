@@ -3190,7 +3190,7 @@ const Scene = (function(){
         const to=clamp(Math.max(13+target()+9,recap.maxLy+Math.ceil(70/PX))-focus*H,camMin,camMax);
         camY=camMin+(to-camMin)*e;
       }
-      if(!recap.quick && t>=recap.t0+recap.dur && !recap.finished){ recap.finished=true; const d=recap.done; if(d) setTimeout(d,700); }
+      if(recap && !recap.quick && t>=recap.t0+recap.dur && !recap.finished){ recap.finished=true; const d=recap.done; if(d) setTimeout(d,700); }
     } else if(browse) camY+=(browseY-camY)*(1-Math.exp(-dt*9));   // free scrolling on a finished day
     else camY+=(camFor()-camY)*(1-Math.exp(-dt*(panning?1.1:6)));
     const cy=chinY();
@@ -3915,8 +3915,8 @@ const Scene = (function(){
   function frame(ts){
     if(!last) last=ts;
     const dt=Math.min(0.05,(ts-last)/1000); last=ts;
+    requestAnimationFrame(frame);      // booked first, so an error in one frame can never stop the animation for the rest of the visit
     update(dt); draw();
-    requestAnimationFrame(frame);
   }
   function settle(){ jd=target(); focus=focusT; camY=camFor(); cracks.forEach(c=>{ if(chinY()>c.y+2) c.rt=-99; }); props.forEach(p=>{ if(chinY()>p.y) p.hit=true; }); coreT=chinY()>coreY()?-98:-99; emitDepth(); draw(); }
   /* points earned: the jaw drops to the depth p2px(points) */
@@ -4413,6 +4413,7 @@ function showRound(shown,quiet,gate){
   runSpeed();
   renderDots();
   aim();
+  rehomeMap();
 }
 
 function onCall(saysReal){
@@ -4893,7 +4894,13 @@ const GlobePin=(()=>{
   };
 })();
 
-let MAP_HOME=null;
+let MAP_HOME=null, HOME_AT=null, REHOME_T=0;
+/* while the player reads the next headline, the hidden map goes back to its world view, so there is little left to do once they answer */
+function rehomeMap(){
+  clearTimeout(REHOME_T);
+  if(!map || !HOME_AT) return;
+  REHOME_T=setTimeout(()=>{ if(S && S.phase==='call' && $('mapWrap').hidden && map.getZoom()!==HOME_AT.z) map.setView(HOME_AT.c,HOME_AT.z,{animate:false}); },450);
+}
 function syncWorldBtn(){ const b=$('mapWorld'); if(b) b.hidden=!(pinLive() && map && map.getZoom()>=3.5); }
 function openMap(){
   if(!TRY) S.phase='pin';
@@ -4901,6 +4908,7 @@ function openMap(){
   $('mapWrap').hidden=false;
   document.body.classList.add('pinning'); document.body.classList.remove('pinned');
   requestAnimationFrame(()=>requestAnimationFrame(()=>$('mapWrap').classList.add('open')));
+  const firstOpen=!map;
   if(!map){
     map = L.map('map',{zoomControl:window.innerWidth>=700,   // on phones the +/- buttons sat on top of Alaska and BC (taps there did nothing); tap-to-zoom and pinch cover it
                        worldCopyJump:true,minZoom:1.5,maxZoom:8,zoomSnap:0.5,renderer:L.canvas({padding:1}),   // draw a full screen of land beyond each edge so panning while zoomed in never shows blank margins
@@ -4989,15 +4997,18 @@ function openMap(){
   runPinTimer();
   }
   const homeView=MAP_HOME=()=>{
+    if($('mapWrap').hidden) return;
     map.invalidateSize();
     const w=map.getSize().x;
     if(w<520){                                   // narrow maps: show (nearly) the whole inhabited world across the width
       map.setMinZoom(0.5);
       map.fitBounds([[-58,-180],[84,180]],{animate:false,maxZoom:w<440?0.5:1});   // the whole inhabited world, from the Antarctic Peninsula up to the top of Greenland
     } else { map.setMinZoom(1.5); map.setView([25,10],1.5,{animate:false}); }
+    HOME_AT={c:map.getCenter(),z:map.getZoom()};
   };
-  homeView();
-  setTimeout(homeView,60);
+  // laying out the map takes up to half a second on a slow phone and its panel only slides in after 0.5 s, so the answer is painted first
+  if(firstOpen){ homeView(); setTimeout(homeView,60); }
+  else requestAnimationFrame(()=>requestAnimationFrame(homeView));
   setTimeout(()=>{ if(pinLive() && !guessLL) homeView(); else map.invalidateSize(); },900);
   $('btnGuess').disabled=true;
   $('btnGuess').hidden=false;
@@ -5154,7 +5165,7 @@ function finishRound(){
 function next(){
   hideRarity(); document.body.classList.remove('pinDone'); $('mapToggle').textContent='⤢ Explore map';
   clearDelta();   // the gain goes when the next headline comes
-  if(S.holdJaw){ clearTimeout(S._holdT); S.holdJaw=false; S.holdSound=false; S.pendPop=null; Scene.setJaw(jawPoints()*S.jawK); }   // moved on before the jaw was let go
+  if(S.holdJaw){ clearTimeout(S._holdT); releaseJaw(); }   // moved on before the jaw was let go
   S.i++;
   if(S.i<S.rounds.length){ Sound.play('flip'); track('r'+(S.i+1)); }
   window.scrollTo({top:0});
