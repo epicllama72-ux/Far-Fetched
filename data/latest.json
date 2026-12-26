@@ -1,191 +1,190 @@
 {
- "date": "2026-12-26",
- "generated": "2026-12-25T06:53:43+00:00",
+ "date": "2026-12-27",
+ "generated": "2026-12-26T06:33:17+00:00",
  "call": [
   {
    "real": true,
-   "h": "Coastguard officer in {} turns on the oven to heat a pizza, forgetting his pistol is inside, and it starts firing",
-   "hint": "a northeastern river port in the land of Malbec wine and gauchos",
-   "lat": -34.4586,
-   "lng": -58.6367,
-   "place": "Santa Fe, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTV93NkFJRUpWWU1XS3d0M0phemhaMThrNHd3T0UzNUZldGdiY2hZbkkydmpIVUFqS2FvLXVEMFNneUlacm1Xel9SQ1NyaWVtUGJiSzNDT3Y4YzRVYTFXNXNrS1Z1QmlFdHhlWkNwaHFpOTZLQXhsVTJRZ3hXWHdvc2F5MHRpSGhwMEJ5NUNqdmlyc3BVR1dBNVc5S2hET1BldDB2Q0hDcl9ubEtyZWR2SWZtQXdxcU5uUjE1azhnOA?oc=5",
+   "h": "Scan in {} finds two nails in the head of a man with a headache, who leaves before the doctor can see him",
+   "hint": "a Nile city near the tomb of Tutankhamun",
+   "lat": 26.2408,
+   "lng": 32.9084,
+   "place": "Qena, Egypt",
+   "src": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQd1pkbks0ZFQ4cklKaklvakM4eHZ3U01EWGhlZmNtMmpIUnAwZ0VCRENCc0J6M0hQcWpycThfTnRONGJySWxScEo0VXVxRXZxbnJTWUV5VFR0eE1zU1BXUUhYZlNqSWdySjR2MGpPaGY0VDd1cURsck1sNEEyUVR3UHN6YW96ZXM4amJyQkk1dUt3TzVKb2Jkalp5MElxZEFWVGJQRkF0dlhRcm5nYW16UTVLbm9qOVlaX1ZMb09Id2I3VDRfZjVFUVJTNWZfYUZfNXVWM0NpekFlOXdnSXVxRi1LOUF3QXBERDJiVGhOYVpqb2xDX0cwc3FmVHVDZlRrRjB6dzJmaUVQblRuZ1ZnTDh0R0hLR3YtNVc4NmFkYm5ZVmxzZ0RaYlhIX0lNX1FPY2VrRHc0VjBJbEM3QzJteFF5OERYekVzZHNCd0M3Ym9CWE81NzFDdnByM0YzSTZKRmhGQmkxU2ZmVE9ZLTRtUGo0Vmp6V1UzQ0VUeVJseG9jdjg3R3d1OUFVbHJObU5ENWtUclVvYjBKb3JwbVVVckVmNDBOTTlHXzMxSXlCbWtWZ3JtTGVQOTlkbVVrZzduYUxOOUhCMU5CWHAzNkhtSE0yNklvLWV4QTVPM2F1NEZocnZiUkVmeWxzTDZwYnBHanNYbUl6REdWWWx2OXRr0gH6A0FVX3lxTE5EYjEtOFJqLVI4bXVlRjdUc1VJemt1ZHprdk5jSlEwWXNwdHlTTERLWnUwZV9GOFE0UEl3amxWQXdJOU5vWllHeTZKYkRueXkteEp1UTA1eFpXMFp2Wi1oNXlFSjhVV20ycDRidWlubHI1dlhTQ2pfRTNHZEs0SS1UREpGWmhWQVJPY2U1QUk5Um9fa09XOFJLeTNrTEdURm5pMUZOXzMyOWhhREd4NVQ4cnhtb1pzSXNCN19LN25sTk1hODVISkx3QmQtRExtU1hnY3RvYVNpTkFCbTdfQ0MyN2YwYVQ3UWZPd2lmWXVEeFMzcm8yY2h0SFY4ejJzYURpX0g4QnVBSUhpcTdYa3VsUlZncDAxWl94cWx0aThoMHJNcDdmXzZkOGNTNWNzYnZQRVVWSFRtZ09QdFN1U3lWMURDcHoyYlQtU1Ntbm8xSVVPaXhVa0pybjJvS19Xd2l3aHdodG5tU2NXdU02LW9HeTREaFpGMklhakNQb040QUpoQkV1R1hWRV9yeVVNSmkzc1ZEbFpac3EzbFY3ZldsNVQ0TkJNOHhMckdhQzlBck9ITjdXWGwyLVFhLTJob3AtcUZ6UG5pMURReTZ4UXFlOHVzcERMZTcxenl1cTlYalpYYjhnVmlYUlVybV8zazJOQURRaUZXN3Zn?oc=5",
+   "published": "2026-12-25",
+   "clue": "Tutankhamun's tomb is at Luxor, and just down the Nile is Qena, Egypt"
+  },
+  {
+   "real": true,
+   "h": "Humanoid robot sent out to clear snow in {} drops its shovel and walks off the job",
+   "hint": "the Volga city near where the first human in space landed",
+   "lat": 51.53,
+   "lng": 46.0347,
+   "place": "Saratov, Russia",
+   "src": "https://timesofindia.indiatimes.com/etimes/trending/russian-humanoid-robot-drops-shovel-and-walks-away-from-snow-clearing-job-as-freezing-temperatures-take-a-toll-netizens-ask-its-hard-out-being-human-aint-it-johnny/articleshow/137011584.cms",
+   "published": "2026-12-26",
+   "clue": "Gagarin, first human in space, landed near the Volga city of Saratov, Russia"
+  },
+  {
+   "real": false,
+   "h": "Two villages near {} go to court over who owns a 1340 fresco of a saint juggling tomatoes",
+   "tell": "Tomatoes came from the Americas and were unknown in Europe's medieval churches in 1340."
+  },
+  {
+   "real": true,
+   "h": "Man in {} gives wedding guests lottery tickets that win the jackpot, but the one he keeps wins nothing",
+   "hint": "home of the Cao Dai Great Temple, in the south of pho's homeland",
+   "lat": 11.0801,
+   "lng": 106.2611,
+   "place": "Tây Ninh, Vietnam",
+   "src": "https://kenh14.vn/tang-ve-so-o-dam-cuoi-7-nguoi-trung-doc-dac-minh-trang-tay-215261224161334927.chn",
    "published": "2026-12-24",
-   "clue": "River port + Malbec wine and gauchos = Santa Fe, Argentina"
+   "clue": "Cao Dai Great Temple in pho's homeland = Tây Ninh, southern Vietnam"
   },
   {
    "real": true,
-   "h": "Neighbours in {} celebrate a 10th Christmas with the \"Magic Potty\", a portable toilet that was left behind",
-   "hint": "a suburb of the home city of Travis Kelce's Chiefs",
-   "lat": 38.9107,
-   "lng": -94.3821,
-   "place": "Lee's Summit, Missouri",
-   "src": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
-   "published": "2026-12-21",
-   "clue": "A suburb of the Chiefs' home city = Lee's Summit, Missouri"
+   "h": "Would-be burglar in {} runs into a police station to escape the hairdresser chasing him",
+   "hint": "a Patagonian city where people watch giant whales from the beach",
+   "lat": -42.7685,
+   "lng": -65.0383,
+   "place": "Puerto Madryn, Chubut",
+   "src": "https://www.madrynahora.com/puerto-madryn/insolito-desenlace-de-madrugada-en-puerto-madryn-intento-robar-un-local-y-cayo-dentro-de-una-comisaria/",
+   "published": "2026-12-14",
+   "clue": "Whales watched from the beach in Patagonia = Puerto Madryn, Argentina"
+  },
+  {
+   "real": false,
+   "h": "For three years, a fake dentist in {} fits customers with the upper front teeth of sheep",
+   "tell": "Sheep have no upper front teeth, only a tough pad of gum."
   },
   {
    "real": true,
-   "h": "Fire crews race to a blaze at a flat in {} and find a YouTube video of a fireplace playing on the wall",
-   "hint": "a southwestern town in the homeland of Marie Curie and Robert Lewandowski",
-   "lat": 51.5039,
-   "lng": 16.0713,
-   "place": "Polkowice, Lower Silesia",
-   "src": "https://remiza.pl/polkowice-kominek-youtube-interwencja-strazakow/",
+   "h": "Football team in {} must make a 214km trip to play the last 25 seconds of a match stopped by a power cut",
+   "hint": "a far southeastern town in the homeland of Pinocchio",
+   "lat": 39.9304,
+   "lng": 18.3553,
+   "place": "Tricase, Puglia",
+   "src": "https://tuttomercatoweb.com/altre-notizie/incredibile-tricase-viaggiare-200-km-giocare-25-secondi-ginosa-2306772",
    "published": "2026-12-23",
-   "clue": "Homeland of Marie Curie and Robert Lewandowski = Polkowice, Poland"
-  },
-  {
-   "real": false,
-   "h": "Burglar, 38, sues his accomplice in {} for burying their pure gold loot in a wet garden, where it rusted",
-   "tell": "Pure gold does not rust, however long it lies in wet soil."
-  },
-  {
-   "real": true,
-   "h": "Child in {} tells an AI chatbot about being made to eat pickled cabbage, and it suggests calling the police, who turn up",
-   "hint": "the capital city of Samsung and Squid Game",
-   "lat": 37.6024,
-   "lng": 126.9293,
-   "place": "Seoul, South Korea",
-   "src": "https://tech.udn.com/tech/story/123454/9960705",
-   "published": "2026-12-24",
-   "clue": "Samsung + Squid Game = Seoul, South Korea"
-  },
-  {
-   "real": false,
-   "h": "Thief in {} steals the reeds from 26 orchestra flutes, then sends them back smeared with mustard",
-   "tell": "Flutes have no reeds; the player blows across an open hole."
-  },
-  {
-   "real": true,
-   "h": "Outback town of 13 people in {} builds a giant fly swat to tempt drivers off the highway",
-   "hint": "a desert stop roughly halfway between Uluru and the Barossa wine valley",
-   "lat": -30.9131,
-   "lng": 135.3175,
-   "place": "Kingoonya, South Australia",
-   "src": "https://sg.news.yahoo.com/australian-town-13-people-builds-150042677.html",
-   "published": "2026-12-21",
-   "clue": "Between Uluru and the Barossa wine valley = Kingoonya, South Australia"
+   "clue": "Pinocchio = Italy, and Tricase lies in its far southeast, in Puglia"
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Sports chief in Nakhon Si Thammarat, Thailand sits through a press conference shirtless, in a [] cap, goggles and racing shorts",
+   "h2": "Firm in Tokyo, Japan bans [] from doing work that AI could do, unless they file a request explaining why",
    "ans": [
-    "swim",
-    "swimming",
-    "swimmer",
-    "swimmers",
-    "bathing"
+    "staff",
+    "employees",
+    "employee",
+    "workers",
+    "worker",
+    "personnel"
    ],
    "alt": [
-    "shower",
-    "diving",
-    "pool",
-    "water",
-    "rubber"
+    "managers",
+    "people",
+    "translators",
+    "interns",
+    "colleagues",
+    "humans"
    ],
-   "place": "Nakhon Si Thammarat, Thailand",
-   "src": "https://thethaiger.com/news/national/nakhon-si-thammarat-games-official-swim-cap-press-conference",
-   "published": "2026-12-25",
-   "vec": "7TT1G7bnyCJc1CQMHzgtITo+gbXqPTwnbN4oCv20alzNFdb7FhD8yd+9KVIQtFKU8A0="
+   "place": "Tokyo, Japan",
+   "src": "https://www.hindustantimes.com/trending/japanese-firm-tells-employees-they-can-do-only-3-things-at-work-asks-them-to-use-ai-for-the-rest-101798103763657.html",
+   "published": "2026-12-24",
+   "vec": "CQgU7xPQ3BH0pPQS9vkS7OkRD+IMFg306c0E5t0Sfw8G1v4pDwMXEQYeAPsQ5t8g2EM="
   },
   {
    "real": true,
-   "h2": "Driver in Israel contests a ticket for using a [] lane and gets a court date in June 2032",
+   "h2": "Man claiming he found cardboard in his cakes gets a refund from a [] in Enköping, Sweden; police suspect a scam",
    "ans": [
-    "bus",
-    "buses",
-    "busway"
+    "bakery",
+    "bakeries",
+    "patisserie",
+    "bakehouse",
+    "baker"
    ],
    "alt": [
-    "taxi",
-    "tram",
+    "shop",
+    "cafe",
+    "supermarket",
+    "confectioner",
+    "store"
+   ],
+   "place": "Enköping, Sweden",
+   "src": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS09VaFotWFVETGt5OGNTZVJnekQ1dzRla2xQd09vZjcyQ2MzU0JndHRPeDU5MFptc1BXVVRydlZUTVJ3aXZWSUFBSkZIX2ozWC1HQ2JxSWQ5WlhEaFNpaWg3ZWxUX1BoVHI2NkFBbXN6dWp3MzJCTDFOdWxOUkstOEl1cU5FZy00U040OFdxX0J4OEZNRFk2UmM2Z3hDOHZ0ZXpfRk5WMDUxcGF2?oc=5",
+   "published": "2026-12-24",
+   "vec": "MObI90nvkQ4xD++9AQXx6O1OMPxsEdFpvvfJI0fFSsX5fx8D40dlVS3t49FIJsbBBxE="
+  },
+  {
+   "real": true,
+   "h2": "Newlyweds in Meghalaya, India skip the car and ride home from [] on a decorated digger",
+   "ans": [
+    "church",
+    "churches",
+    "chapel",
+    "cathedral",
+    "minster"
+   ],
+   "alt": [
+    "temple",
+    "wedding",
+    "ceremony",
+    "reception"
+   ],
+   "place": "Meghalaya, India",
+   "src": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaXM2enRKSWF0TWdNYk1YWW1yNGxITTJtNFdkcS1QTGhyQ3VBTERNQ3o2eE9PVWltU29zUEw3T1RUNVVBSzhUTldwRkRlMFJUcF83SXBxbXVoUUY1Q0tfdFBzbWF4SXYwUnJSMGhDYUVpMEJZQWpUSjdRSl9kOGJqZGZOR21lNUdwc0w0d0NWdC02Q0ZoaHM5cEVBRWZNWnRNaDAtWjA1amFpcHJVUmQ3UVVHajVGZWJlTnlBLTNIekNNQ015ZnJrM2l0QU4xQ1dCVC03WnpZbm1QcHloSFpJTjNEYVpVdw?oc=5",
+   "published": "2026-12-19",
+   "vec": "KjHGtz8K2P3i5/T3/876AeLmEhXxAcIb7cYE/uT2f+L90+PsKOIOJgHc4x38P8vS5tk="
+  },
+  {
+   "real": true,
+   "h2": "Runner is first over the line in the 1904 Olympic marathon in St. Louis, Missouri, until it emerges he rode part of the way by []",
+   "ans": [
+    "car",
+    "cars",
+    "automobile",
+    "automobiles",
+    "motorcar",
+    "bike",
+    "bicycle",
     "cycle",
-    "transit",
-    "carpool",
-    "bicycle"
+    "vehicle",
+    "taxi"
    ],
-   "place": "Israel",
-   "src": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01SzJtM1JaT0dzTmpIZ3AxZG80eUVFNDFOdjd2NGpPY0wxc2FZRmxFRUlPbUluNTBCaFo2MmxRN1dKSDR1WHhxdHhTYXBfUQ?oc=5",
-   "published": "2026-12-03",
-   "vec": "LQQz8uwRuwUg0P3U4BDq9M5A3eIoG9FQFrwYIyrefyH+FDUNOdb3TvMB/+n5AebiP+s="
+   "alt": [
+    "truck",
+    "bus",
+    "train",
+    "horse"
+   ],
+   "place": "St. Louis, Missouri",
+   "src": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IazZ6RHpmNW0zY0tIcUJmVVVkRXNiNnlKUUJwOFdDQkkySG9sYkUteEFfVzJHc2ZMR3IyS2h5aE0xYi03Z0FjeHg1SnJ3SVJQZXo2NE53ZXNudnE3UXfSAWNBVV95cUxOSklESndiZThkX1FJU1hPUERweHdES2gtUElmdm9RSTktNmNXMl9zTEZiNHFpdUN2Wmota2JGVDdFX2ZhVGRndVM2Uk5ROXRvbldHRXF5TnRiR1VCX25aNW9mYm8?oc=5",
+   "published": "2026-12-05",
+   "vec": "GPxJAgcZw/UK8Qrcrgkl/d9F3qgdDcMpBazgIDgIfwzzEEEMH/n5DvoHBOEX8fXkOO4="
   },
   {
    "real": true,
-   "h2": "Archaeologists near Sankhast, Iran are baffled by a goat buried like a [], with bracelets, a necklace and a sceptre",
+   "h2": "Forest [] in Phetchabun, Thailand keeps its abbot's luxury car in a cage against rats and snakes; he uses it once a year",
    "ans": [
-    "king",
-    "kings",
-    "monarch",
-    "ruler",
-    "royal",
-    "sovereign"
+    "temple",
+    "temples",
+    "monastery",
+    "monasteries",
+    "wat",
+    "shrine",
+    "abbey",
+    "priory",
+    "convent"
    ],
    "alt": [
-    "queen",
-    "prince",
-    "warrior",
-    "emperor",
-    "noble",
-    "person",
-    "pharaoh",
-    "royalty"
+    "church",
+    "pagoda",
+    "retreat"
    ],
-   "place": "Sankhast, North Khorasan, Iran",
-   "src": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
-   "published": "2026-12-15",
-   "vec": "HSfe/yL4+xvd7vxV/sgnL+Lu4CYL+PnvGIHDwuwTcv7bKRwKFPHPCRdDxvT3Lcyk2+M="
-  },
-  {
-   "real": true,
-   "h2": "Wild boar 'steals' a wheeled rubbish [] and drags it through a neighbourhood in Thrakomakedones, Greece",
-   "ans": [
-    "bin",
-    "bins",
-    "can",
-    "container",
-    "dumpster",
-    "receptacle"
-   ],
-   "alt": [
-    "bag",
-    "cart",
-    "trolley",
-    "basket",
-    "barrel",
-    "bucket",
-    "skip"
-   ],
-   "place": "Thrakomakedones, Greece",
-   "src": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNmgxVUZtdzVCalF5RFF1RkgwWlFjb1dnT3JHX3B5aXpzd1NRazZMMnFrcUo5S0FKRlZsTGZhdzhoUkh0aE9FUzJ0LVIxUmNsQmNra215MW9vY3g4eE1WMXRiSVlucEc2anlOSVcwcm5Lbll5bV82ODZxby1lWlVPbHludm9ydU8zMnBRbmtjMHhzLVZGeEcxUENlbzdDTHVZbHltYmZIcGZRNVFicmNONi1YcmJKTmVvNUZUeEVjMmNISEpvelB6T29ZUDc3UElBLUtTR1BTb3dxNGZE?oc=5",
-   "published": "2026-12-13",
-   "vec": "NxxDHlOwB+0rG+cr4QoFJgL1B1wL/X/w34LgBRkWPf7W9iEX+iG1IxUa0Q1I2qb5MtQ="
-  },
-  {
-   "real": true,
-   "h2": "Thief who emptied nine parked cars in Zugló, Budapest is recognised by a strange []",
-   "ans": [
-    "walk",
-    "walks",
-    "gait",
-    "walking",
-    "stride"
-   ],
-   "alt": [
-    "limp",
-    "step",
-    "run",
-    "posture",
-    "movement",
-    "shuffle",
-    "dance"
-   ],
-   "place": "Zugló, Budapest, Hungary",
-   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXY4aGw0c0hfMW5yNHVlWW80N3ZER3hWU05yVklZUnZGb2s1Vkk2WHdBZEVuclNybnJnZEEyZTNKYkNPbk0wTmhLbUdGLUdiV1FNMzZGbGdiZHNxVURoZGhuMDN3OHpWRTNFLVVKNjFPSEdxay1PWldmMnIzb29VbllYcG55clowRVduaUJJVlVYRVdPQ1g5S3RONzljMG5IQTB1Wg?oc=5",
-   "published": "2026-12-23",
-   "vec": "FS786B/p1B0Z9dbx8RsW/ST38dj1Fe0eLNQVEiXAfyXyFe/8IwUEE+b75yr14Q6z7Q4="
+   "place": "Phetchabun, Thailand",
+   "src": "https://thethaiger.com/news/northern-thailand/phetchabun-temple-maybach-donated-abbot-hospital-trips",
+   "published": "2026-12-26",
+   "vec": "QEbgB1zJCO7vAtbzK9P2MDEc1lQU7dDjKdLq4a64f8wB7gkoR+0GMsXmqjYYE+WjA6o="
   }
  ]
 }

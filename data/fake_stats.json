@@ -906,16 +906,32 @@
    "i": 1,
    "h": "Losing chess finalist in {} swallows nine of his rival's pawns, one by one, before anyone stops the match",
    "tell": "Each chess player has only eight pawns, so a rival could not have nine to swallow.",
-   "n": 742,
-   "pct": 49.2
+   "n": 744,
+   "pct": 49.3
   },
   {
    "day": "2026-12-24",
    "i": 5,
    "h": "Seance club in {} expels its medium after the ghost of Mozart, still deaf, ignores 17 questions in a row",
    "tell": "Beethoven was the composer who went deaf; Mozart never did.",
-   "n": 742,
-   "pct": 26.4
+   "n": 744,
+   "pct": 26.3
+  },
+  {
+   "day": "2026-12-25",
+   "i": 3,
+   "h": "Thieves in {} use a scrapyard magnet to pluck a solid bronze mayor off his plinth at 4am",
+   "tell": "Bronze is copper and tin, so a magnet will not pick it up.",
+   "n": 711,
+   "pct": 18.0
+  },
+  {
+   "day": "2026-12-25",
+   "i": 6,
+   "h": "Campsite in {} is sued by a werewolf club after clouds hide the full moon rising at midnight",
+   "tell": "A full moon rises around sunset; by midnight it is already high in the sky.",
+   "n": 711,
+   "pct": 17.3
   }
  ]
 }

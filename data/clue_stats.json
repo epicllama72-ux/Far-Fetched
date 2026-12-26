@@ -1726,15 +1726,15 @@
    "i": 0,
    "hint": "the capital built on the ruins of the Aztecs' island city",
    "place": "Mexico City, Mexico",
-   "n": 731,
-   "pct": 30.1
+   "n": 733,
+   "pct": 30.2
   },
   {
    "day": "2026-12-24",
    "i": 2,
    "hint": "a city near Hearst Castle, the real-life Xanadu of Citizen Kane",
    "place": "San Luis Obispo, California",
-   "n": 737,
+   "n": 739,
    "pct": 8.8
   },
   {
@@ -1742,15 +1742,15 @@
    "i": 3,
    "hint": "a resort near the fairytale castle that inspired Disney's Sleeping Beauty",
    "place": "Bad Wörishofen, Bavaria",
-   "n": 737,
-   "pct": 37.7
+   "n": 739,
+   "pct": 37.6
   },
   {
    "day": "2026-12-24",
    "i": 4,
    "hint": "a district across the water from the Topkapi sultans' harem",
    "place": "Kadıköy, Istanbul",
-   "n": 734,
+   "n": 736,
    "pct": 15.8
   },
   {
@@ -1758,8 +1758,48 @@
    "i": 6,
    "hint": "a rail town east of the hills that grow Darjeeling tea",
    "place": "Alipurduar, West Bengal",
-   "n": 739,
+   "n": 741,
    "pct": 13.8
+  },
+  {
+   "day": "2026-12-25",
+   "i": 0,
+   "hint": "the city of Copacabana beach and Sugarloaf Mountain",
+   "place": "Rio de Janeiro, Brazil",
+   "n": 701,
+   "pct": 12.1
+  },
+  {
+   "day": "2026-12-25",
+   "i": 1,
+   "hint": "the capital where a single mother wrote about a boy wizard in cafés",
+   "place": "Edinburgh, Scotland",
+   "n": 706,
+   "pct": 29.9
+  },
+  {
+   "day": "2026-12-25",
+   "i": 2,
+   "hint": "a Bavarian town on the road to Mozart's birthplace",
+   "place": "Rosenheim, Bavaria",
+   "n": 710,
+   "pct": 75.6
+  },
+  {
+   "day": "2026-12-25",
+   "i": 4,
+   "hint": "a northern desert city in the land of tacos and tequila",
+   "place": "Torreón, Coahuila",
+   "n": 709,
+   "pct": 45.7
+  },
+  {
+   "day": "2026-12-25",
+   "i": 5,
+   "hint": "the home city of BTS singers Jimin and Jungkook",
+   "place": "Busan, South Korea",
+   "n": 701,
+   "pct": 86.4
   }
  ]
 }
