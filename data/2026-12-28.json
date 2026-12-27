@@ -15,41 +15,41 @@
   },
   {
    "real": false,
-   "h": "Bomb squad clears a post office in {} over a loudly ticking parcel, which turns out to hold 37 hourglasses",
+   "h": "Bomb squad clears a post office in {} over a ticking parcel, and finds 37 hourglasses inside",
    "tell": "Hourglasses run on falling sand and have no mechanism that ticks."
   },
   {
    "real": true,
    "h": "Security guard at a town hall in {} is tricked into showing two burglars around the building as they rob it",
-   "hint": "a farming community in the central part of poet Pablo Neruda's homeland",
+   "hint": "a farming town in the homeland of the poet Pablo Neruda",
    "lat": -34.4089,
    "lng": -70.8617,
    "place": "Rengo, O'Higgins",
    "src": "https://www.elrancahuaso.cl/noticia/sociedad/video-el-guardia-los-acompano-investigan-insolito-robo-en-municipalidad-de-rengo-la",
    "published": "2026-12-25",
-   "clue": "Poet Pablo Neruda's homeland = Chile"
+   "clue": "Poet Pablo Neruda's homeland = Chile, home of Rengo"
   },
   {
    "real": true,
    "h": "Court in {} gives a man born in 1865 three months to turn up and prove that he is still alive",
-   "hint": "a central city in the land where Lech Wałęsa's Solidarity defeated communism",
+   "hint": "a former textile city in the homeland of Marie Curie",
    "lat": 51.7728,
    "lng": 19.4785,
    "place": "Łódź, Poland",
    "src": "https://www.ledauphine.com/insolite/2026/12/26/un-homme-mort-qui-serait-age-de-161-ans-a-ete-convoque-par-la-justice-pour-que-soit-valide-son-deces",
    "published": "2026-12-26",
-   "clue": "Lech Wałęsa's Solidarity = Poland"
+   "clue": "Marie Curie's homeland = Poland, home of the old textile city Łódź"
   },
   {
    "real": true,
    "h": "Man back from holiday finds that car park staff near {} have been using his van to pick up other passengers",
-   "hint": "a village northeast of Wimbledon's tennis courts and Wembley Stadium",
+   "hint": "a village beside the airport where Ryanair has its biggest base",
    "lat": 51.9028,
    "lng": 0.1998,
    "place": "Stansted, Essex, England",
    "src": "https://www.thecooldown.com/green-business/uk-van-used-stansted-airport-parking/",
    "published": "2026-12-23",
-   "clue": "Northeast of London's Wimbledon and Wembley = Stansted, England"
+   "clue": "Ryanair's biggest base = Stansted, England"
   },
   {
    "real": true,
@@ -60,12 +60,12 @@
    "place": "Karbala, Iraq",
    "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM3BwRmkwVEMtdXpnczAzQzJZNnFsZnl4eDJ0V0RueDlDYTYyMmVUenZ1d3BTQlBaYTM0cEJxSGh6MUtqNXVpMktPbFhENzdEUlU4RTVja1Z5Um1HNTFlUmMzZE1Zdnpyazh2eEg2YWF1cGozbzBZWnpsdmVWZ0VDNkp6MFVyZEZYeGlteFlTaUdKeW5JNnh6Z01qMHhPb1hzNzFpaUtoMVViSFF3VFNCWEM0QzUzclZXa1h2MXR3Z3ZlRFNjVjlIQ295UEJFRF9IWGYyMVpUcFBMNl95VUc40gHaAUFVX3lxTE1qQnZCa3NHTVBjVzJjWFluMVIySXdwbU5wZG90UDZwMHBxRHdqOGg0MEN5UzZucVdEM1JUa0lQaVlweE1BaGpSSGFSUlpJcEFjYkRyZVJIWDloZzJoX2c0T09UeWJPQW9kc1pxam5Nbmc3VU5YVl9RWGZXRUg4R1NfYy1yeGpxTDlyQklua0Etb013UGo0NHA3WFdXcW5QTWFyOHFpeTRRbXVKSlAxVDlrRkhBOEE5azg1dEZzUDBWdXgzcW9XZWdaQjZIczFIQTdtdXlhbTh3SXRn?oc=5",
    "published": "2026-12-26",
-   "clue": "Babylon's Hanging Gardens = Iraq"
+   "clue": "Near the site of Babylon's Hanging Gardens = Karbala, Iraq"
   },
   {
    "real": false,
-   "h": "Night guard in {} is caught painting the fingernails coral pink on a museum's faithful copy of the Venus de Milo",
-   "tell": "The Venus de Milo has no arms, so a faithful copy has no fingernails to paint."
+   "h": "Burglar in {} never takes off his woolly mittens, but police catch him from ten fingerprints on the safe",
+   "tell": "Mittens cover the fingers, so he could not have left fingerprints."
   }
  ],
  "blank": [
@@ -98,9 +98,7 @@
     "gift",
     "gifts",
     "present",
-    "presents",
-    "exchange",
-    "trade"
+    "presents"
    ],
    "alt": [
     "toy",
@@ -117,7 +115,7 @@
   },
   {
    "real": true,
-   "h2": "Man in Hyderabad, India snatches a gold chain for his daughter's [], and the police let him attend",
+   "h2": "Man arrested in Hyderabad, India for stealing a gold chain the day before his daughter's [] is allowed to attend it",
    "ans": [
     "wedding",
     "weddings",
@@ -165,27 +163,24 @@
   },
   {
    "real": true,
-   "h2": "Brighton borrow five [] from the stands to play on Christmas Day in Norwich, England, and lose 18-0",
+   "h2": "Model [] stolen from a pub in Galway, Ireland is spotted 18 years later on the wall of a pub in South Korea",
    "ans": [
-    "fans",
-    "fan",
-    "supporters",
-    "supporter",
-    "spectators",
-    "spectator"
+    "boat",
+    "boats",
+    "ship",
+    "vessel",
+    "yacht"
    ],
    "alt": [
-    "soldiers",
-    "players",
-    "strangers",
-    "men",
-    "stewards",
-    "people"
+    "train",
+    "car",
+    "plane",
+    "bus"
    ],
-   "place": "Norwich, England",
-   "src": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPY3pQSTRZOTVVWGRsMXhURlNHUGN0bkNiZ3FNOWZMaDdfbU84MGVkekVpeE9NQUQ2My1NdjZockRUM3dtZzljbUFWSkduLUdrX2xEaFRxbjJZLU52M3V0QzN3UmNkSEZmYldSTnBsRW8yeUFlTlVKb2liY1FxcFlYRFR5NkhQczBHM3oyamRmSmZteGVtR2JRb1dUYVA1SkpWNWtQd2hPUHo2eDhXU212cWlPM1ZXeDVlUGIyZnI3LWZLenVDYVlLc0h2Wkp3LWFDTWRTZXp0UXBVNTdnR0IwT0s1SUIwYmRaeUxSS1JyeDdaZHgxenhoYkw0WUNMZnQ2V2l1Wmx2YjQxTVY1NnVlZllWSXVvY0xuaGM1MFR5S2rSAaYCQVVfeXFMT05DbXBsdWlzbEtxYWxDQzY5V19NZHRaVTBsVWoxeDFrWE9kLU5LYzlFZG13dFVJc2Uyd1Q4a3d4dzQ5ZTBhdTZ3Ni1SV3BNUG83WUR2bjJxWmZJb21fbi1JaC0xeHhPb1FjU0FXYUlWaC0xTFUtaTgyR2RmcjM3a0FsQ1BOVUVLX3VyTTFraGtxc05BLXhmNnVWZF9pRjJKdktDZ3NXUmxHSEdnMHB3bnkzYmV6TVFQYnYtVERoaDdnRkJmQWl3Y0N6NU92WVgwRVlqODhQQklSVnNfVzYyclFhc3RvSmxmYm5lZWdwdXZRRThVZVhZOUJhXzVlZU90eHJhMzF5VElUR0J4bjZjZmdsV3lqb3QxaFh0WWQwM3Y0QkpKTl93?oc=5",
-   "published": "2026-12-26",
-   "vec": "8hEM8f7NuyG3MAPt/+xD8xMdvMDfFv8rCsXyEAXIf1AU5NwVEtjk2xoL1iwiDdr909s="
+   "place": "Galway, Ireland",
+   "src": "https://www.ireland-live.ie/west/galway-live/missing-galway-hooker-found-in-seouls-craic-house-after-18-years-9525456",
+   "published": "2026-12-23",
+   "vec": "OQQJ+twFsyUywgEoHTT52P00osoUIeMESqUcFSLxfwLlQxcPE+PsBvrsTAED2PLLK8g="
   }
  ],
  "politics": [
