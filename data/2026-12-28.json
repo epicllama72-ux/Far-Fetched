@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-27T06:26:20+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Overworked employee in {} shows the boss an unsent resignation email; the boss presses send and accepts it",
+   "hint": "the capital with the Red Fort and the Lotus Temple",
+   "lat": 28.6665,
+   "lng": 77.217,
+   "place": "Delhi, India",
+   "src": "https://news.google.com/rss/articles/CBMiwARBVV95cUxQVlAwUE9SckRFenJjQ2VST1JXaENaS00zRnV6Zk14UDNIb3M2V1d0dW9HRkU1U21TRkpfQ2Z4U2dfeFFPTVo0Zzc5WXVFS3ZHY0dQQ0puN2RFbG85aTdUdXVqcTk4NGxlRlNKZzNJSmZIVERPUzRiYkRiS2Z6Wmo0SzlRWm5zQWM2LUZlazEyRkVHZDQ1WThHa0psMDNKU2VPX3ZGMDViZUw3emJBME5FcmhIT0R3SU94ZzBMOUh0elItck5UR3RmT0xhXy1vaWktOFllMzNDc1JCU1VIc091UllQRWVzcUtMNmV1UjgxQ09lVW1IdVdyTWxxaG1DaGVYLTM5M2lKclJkVzVnOEQ3M3FXTkJTZDFURkN0OXlYTnFvai1RZnNROFFHM2NJV3BrQ21PWXNCVkMwTk5zV2ZrWjVWRW5qOVg3VXJqRlZEUUh1dnQzUl9lMjZ5cWgxaG9PRmN0NDQyMHVSVXlsSWVKZ01BYXE3Skh4dUxwSnFfVVF1bUNOMC1iWEh1RWxKTmNpdUEzSkowRlg2ZUdUSGdoTFB0TDVOaTdNZ0ZyalRROFptOUlSM2xsN0ZNVkRTdWNmcnpINkpqRFpaVXNadDB4a2xFMVlWdy1TXzJncjJ4aVYyLUJ5cm0zekE3ZVpqVzdsNWtHUzhPMmdWTlhySEVCSTR6S05fcmpUNjlUMDJKbVBkZDdsVjFlYzZGa2Rzdk9LRlJDb2V6d1B4SjJYTmdiWXVEcHVuaGd5Mm5LTlFPeHDSAcYEQVVfeXFMT25fYnFhRHZhTk96aUkyUC1xcEhVMUw1V2tMZGFhdzhoOWtLb2owVGY2b1ZDNHpxeHR5WS1RNG03VXFhRmVYcUliZ0d4LUdZMWZxZ3NYcDRVanZMTTRLelBUcGF1WTZVcl9vU011S3RhRm1wYWdjZkVickZWa1FyeHlpaS1qTkdqZkF2ejIyeUY2S3ZPanJOVDlBUzlha25xSEYyMWJ2b2dsR0U0YWZfVVVGWTM2bHNlOWkwNzNwY2kwMmRxdDNwX3EwaHlXcHE4VjNRRHNJSzNldXlzYXpMM29kd0Q0eFhiRFRITXgxQm1GRndZQk5PUUpnbWJuV2Qta0diNlhnWE51MDN4NTVHLUV1ZHJFbGFKTnBYRjVDcG1IaXNWZ1pqdHNOZUt5aS1ycmRNYm92QkM1T0dEZmlndW1HM3dBX21iaXRTaFpkd2NJOEZSai1jbVFHcDE2LUNLQ3Ffc1RNQm5JU0l1Y1RRajNwazZCajlrR2dDYWwyWXFmb21ETDJTOFUxd3V2UFU3bUo3dzd3U21wUW9ZVVJsRGFMSGJpV19PaDVOdDJzUjNvdmN2eEhCdld0cFdST2N2U3ZCWm9XNDVoanB5ZVI1ZXdIMlYxVHNTWjZEMFNQc0hUYjNDd1k3T3JWVVVYTVFSVmdudDdvOVVrMkdjcUprVkRaOW9rWUNXWTlqcFQySEJoZFhPalFnNm1wT0xuZG1tWWV4ZkZVTVFfNERzR09IN1JjWG5NaHFsMzdPT0xRVXhuRUZnQ0x3?oc=5",
+   "published": "2026-12-26",
+   "clue": "The Red Fort and the Lotus Temple = Delhi, India"
+  },
+  {
+   "real": false,
+   "h": "Bomb squad clears a post office in {} over a loudly ticking parcel, which turns out to hold 37 hourglasses",
+   "tell": "Hourglasses run on falling sand and have no mechanism that ticks."
+  },
+  {
+   "real": true,
+   "h": "Security guard at a town hall in {} is tricked into showing two burglars around the building as they rob it",
+   "hint": "a farming community in the central part of poet Pablo Neruda's homeland",
+   "lat": -34.4089,
+   "lng": -70.8617,
+   "place": "Rengo, O'Higgins",
+   "src": "https://www.elrancahuaso.cl/noticia/sociedad/video-el-guardia-los-acompano-investigan-insolito-robo-en-municipalidad-de-rengo-la",
+   "published": "2026-12-25",
+   "clue": "Poet Pablo Neruda's homeland = Chile"
+  },
+  {
+   "real": true,
+   "h": "Court in {} gives a man born in 1865 three months to turn up and prove that he is still alive",
+   "hint": "a central city in the land where Lech Wałęsa's Solidarity defeated communism",
+   "lat": 51.7728,
+   "lng": 19.4785,
+   "place": "Łódź, Poland",
+   "src": "https://www.ledauphine.com/insolite/2026/12/26/un-homme-mort-qui-serait-age-de-161-ans-a-ete-convoque-par-la-justice-pour-que-soit-valide-son-deces",
+   "published": "2026-12-26",
+   "clue": "Lech Wałęsa's Solidarity = Poland"
+  },
+  {
+   "real": true,
+   "h": "Man back from holiday finds that car park staff near {} have been using his van to pick up other passengers",
+   "hint": "a village northeast of Wimbledon's tennis courts and Wembley Stadium",
+   "lat": 51.9028,
+   "lng": 0.1998,
+   "place": "Stansted, Essex, England",
+   "src": "https://www.thecooldown.com/green-business/uk-van-used-stansted-airport-parking/",
+   "published": "2026-12-23",
+   "clue": "Northeast of London's Wimbledon and Wembley = Stansted, England"
+  },
+  {
+   "real": true,
+   "h": "Only captains may talk to the referee, so a footballer in {} rips the armband off his own captain and puts it on",
+   "hint": "a holy city near the site of Babylon's legendary Hanging Gardens",
+   "lat": 32.5984,
+   "lng": 44.0158,
+   "place": "Karbala, Iraq",
+   "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM3BwRmkwVEMtdXpnczAzQzJZNnFsZnl4eDJ0V0RueDlDYTYyMmVUenZ1d3BTQlBaYTM0cEJxSGh6MUtqNXVpMktPbFhENzdEUlU4RTVja1Z5Um1HNTFlUmMzZE1Zdnpyazh2eEg2YWF1cGozbzBZWnpsdmVWZ0VDNkp6MFVyZEZYeGlteFlTaUdKeW5JNnh6Z01qMHhPb1hzNzFpaUtoMVViSFF3VFNCWEM0QzUzclZXa1h2MXR3Z3ZlRFNjVjlIQ295UEJFRF9IWGYyMVpUcFBMNl95VUc40gHaAUFVX3lxTE1qQnZCa3NHTVBjVzJjWFluMVIySXdwbU5wZG90UDZwMHBxRHdqOGg0MEN5UzZucVdEM1JUa0lQaVlweE1BaGpSSGFSUlpJcEFjYkRyZVJIWDloZzJoX2c0T09UeWJPQW9kc1pxam5Nbmc3VU5YVl9RWGZXRUg4R1NfYy1yeGpxTDlyQklua0Etb013UGo0NHA3WFdXcW5QTWFyOHFpeTRRbXVKSlAxVDlrRkhBOEE5azg1dEZzUDBWdXgzcW9XZWdaQjZIczFIQTdtdXlhbTh3SXRn?oc=5",
+   "published": "2026-12-26",
+   "clue": "Babylon's Hanging Gardens = Iraq"
+  },
+  {
+   "real": false,
+   "h": "Night guard in {} is caught painting the fingernails coral pink on a museum's faithful copy of the Venus de Milo",
+   "tell": "The Venus de Milo has no arms, so a faithful copy has no fingernails to paint."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "[] led astray by a guide vehicle in Pisa, Italy finish a half marathon 3 km short, then jog about to make it up",
+   "ans": [
+    "runners",
+    "runner",
+    "joggers",
+    "jogger",
+    "racers",
+    "athletes"
+   ],
+   "alt": [
+    "competitors",
+    "participants",
+    "sprinters",
+    "walkers"
+   ],
+   "place": "Pisa, Italy",
+   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVk1fZWxwcExnWF91NlVzc21sck5yTmhaMlZyR3JXY3lfS2FXNnB4TloyNElvOWNQOElnUTJMY2hHX0pTZ2dNcXNEUWFERER1REZNa1Qyb1lmaHBkVkRlZ0g4TzJFQm5BLWUteU1RXzRSaUtpVzhfNThvT1hrNUtBWVpseXp6UFU0YVVwSHY1eWdDMUlXTUR6TndSU25iMnRwYXFJSlpRRlg?oc=5",
+   "published": "2026-12-26",
+   "vec": "1C8+Cwf+tT8M7Q7O2igYqT/5m7270jE1F8w2yhPef3/1LxX4DlexIOD4Ai8OwfnN5s4="
+  },
+  {
+   "real": true,
+   "h2": "Plush banana is traded for a scorpion at a post-Christmas [] swap in Celle, Germany",
+   "ans": [
+    "gift",
+    "gifts",
+    "present",
+    "presents",
+    "exchange",
+    "trade"
+   ],
+   "alt": [
+    "toy",
+    "toys",
+    "item",
+    "goods",
+    "card",
+    "decoration"
+   ],
+   "place": "Celle, Germany",
+   "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeHR4T3hBUVZyNk5aRDB5UGlFSWhkQWQ1LXJXSVBaTWp6ckh1NU10QjlRSG95UUpfbTBFeGVqTDA3Vm1HbVdrVVpJVklGek5oVXZmbGtiaXRESTBDbWZhVEg3alRLZnlJeW95cVZ5T201bTFlVl83WkRaU3FTMzRlT0FoU0pBbTZPdlhWNWQ0MWd5OUc4TmotaEtKUjlEbmotanFEb0dPaWV2REdVZ3NOczc2V3pLSmlkcnNCVi1aM0xKX3p0TjJDVU5CeVpkSGtpU1JzRzlkSy1Ba3pMMFZacXpTUTFsZWlIMmtr0gGHAkFVX3lxTFAtWC15SkVYejNWczgxdXczQ0dYOUdmTmFVRUlvWUUzVmY3WDdBNDJBT1UtZWR4V2RmZWU3RUZiU3VfaFBxSG1IVno5Z1NCTVZNQmdMRHU0eDBUUE1xbG1PM2pLMGN4UmZoSzFfLVVSMEFINEE3cFloWG9yT2JMbjc2N2liS1VRbVZHYnlXZTFONjltYXRTd0tnc1ppN0Y5a0FlR1BUX1ZWNkxTa2ZJY1RJTV9STzZtNzVLbkhRalZCSlZmM0s1OUhtMm44eWFVTHhDX1d4cE43Z2pTSzY1N1NGdURmV19BTk9FUmhUdnZSTzlKcy1yLVBlb3dVSUc4eUFYSjNZaWF3?oc=5",
+   "published": "2026-12-26",
+   "vec": "DVTQ5HsAyOEzOM4kSuJK7+nuFuNL7cjm/auz9Se9fzjnJgAiHCj62DIJ2iX0Atn4AAs="
+  },
+  {
+   "real": true,
+   "h2": "Man in Hyderabad, India snatches a gold chain for his daughter's [], and the police let him attend",
+   "ans": [
+    "wedding",
+    "weddings",
+    "marriage",
+    "nuptials",
+    "nuptial",
+    "ceremony",
+    "matrimony"
+   ],
+   "alt": [
+    "engagement",
+    "reception",
+    "party",
+    "birthday",
+    "graduation"
+   ],
+   "place": "Hyderabad, India",
+   "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUFzSWp0WTNNRW56MVZRVHFxT3hKR2l6dXl4Y3NocEQxZ3AyYXdGaTVaOXJKU2w0Vlk0UEViY2JVbzRFXzRlcjR2eTc1Y1MtSGp3NkM3Y3hwVEt3VnRYT1dCbkFaWmwtX0tzWHBCV3F3SzFpSUpHVjQ0YU1CTnd2ODdyeDNhTDg3c2ktR0hMQzlVWm5oUUh0TzRhRlo0TU1YV2pTU2l2YzRJTEhjNmU2dFo0dDQ0YXlPbERKbdIBxAFBVV95cUxQc0Y1RFNQT0VZcGlHcUFIYmFEd2VSc1FUWi12aEVTZ21XYzNONE1NMlZnSkVia3lpNGFWeUM5WXJhZkRJNVRBdGgtczlxMzc4SWtWWDZHUFBteTMzMFlNVmc0MnlBaEFJS2RmbUR3MXJ4UXNkVGoySmRQdm1Fbm9RT2YzWjMzUURrdFU3bmF1MlJNQU9Uem9MaDQ1Qmktd21pMGVMamotdF9GNERQbG5GOU05QlE4WklwbHBKYmtndVRJckxE?oc=5",
+   "published": "2026-12-26",
+   "vec": "TWOM9FwttxcC6sftIh15/7nN/exnKc4hCMGx7Rbaf1nOOB0iIvPH/ekrvdoZzv6V+RM="
+  },
+  {
+   "real": true,
+   "h2": "Delivery rider in Hefei, China turns a lost [] into a viral star, and its old owner sues for custody and profits",
+   "ans": [
+    "dog",
+    "dogs",
+    "collie",
+    "pooch",
+    "hound",
+    "puppy",
+    "pup",
+    "canine",
+    "pet"
+   ],
+   "alt": [
+    "cat",
+    "animal",
+    "parrot"
+   ],
+   "place": "Hefei, China",
+   "src": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMExtZE4yUHViOFdhWFlPb2o1ZzJfalZvWG96YTQtelQ4X2o0NGR2M2dNSW5EX0dMWlFaTmpRUUxWNFdGM3g4UHFwa21aekhIcXM0bkxZZEtlTGJ1T0dtaGt1X3hTUFdzNEJyRE94MDlETUFMWFpfczdtNmtpVUozX3d3eWF6b0M1ejA4NTRuLXVZMmV3bkJBVksxYjYwX2lGajltWXR2TzBmNll4TjBjVlktU2hqNUl3Wk9TWHdPUGt1VFI1ZVRVWkVyZjVhWkVYOEpGR0VwQjVZWDdObnJqZ01zQkxlQWpuNi1JMWktd2lTd9IB8gFBVV95cUxNUUxNcERWZmhjOVlCQ28yYVNPeFB0eERvcHgwLWNQOGpKQ3g1aFFiblRkTm8zbXQzYW5DZ3VIbFNsQVhXVlFIdEY2VGoxR2xXUXdKYUxyLURjdVpEZ05zempxQ3ZKaUVBdHpJWFVCM3VmMlhrWFBzSnFzUkNINGlJTDlSaGo4Z0dWcnJNNGc4Q1gxVjBUcnNlTlluNU5rclZvbUZwa2QzaFRsNURDMmdPSTVjUVNMZGxvci1VQTlTZ0tFM1BoTUpNNUZrSi14MXV3SG9tdFZNdERwMVY3Y084LXlKWW4zX09sM2ltWlF3WWVHQQ?oc=5",
+   "published": "2026-12-27",
+   "vec": "COTX7DMnsuNT1wAmLiIj8w1CqtblGDc2IYG1Hx7PcRTULvobCeASy/oR0Txa2wPBMxw="
+  },
+  {
+   "real": true,
+   "h2": "Brighton borrow five [] from the stands to play on Christmas Day in Norwich, England, and lose 18-0",
+   "ans": [
+    "fans",
+    "fan",
+    "supporters",
+    "supporter",
+    "spectators",
+    "spectator"
+   ],
+   "alt": [
+    "soldiers",
+    "players",
+    "strangers",
+    "men",
+    "stewards",
+    "people"
+   ],
+   "place": "Norwich, England",
+   "src": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPY3pQSTRZOTVVWGRsMXhURlNHUGN0bkNiZ3FNOWZMaDdfbU84MGVkekVpeE9NQUQ2My1NdjZockRUM3dtZzljbUFWSkduLUdrX2xEaFRxbjJZLU52M3V0QzN3UmNkSEZmYldSTnBsRW8yeUFlTlVKb2liY1FxcFlYRFR5NkhQczBHM3oyamRmSmZteGVtR2JRb1dUYVA1SkpWNWtQd2hPUHo2eDhXU212cWlPM1ZXeDVlUGIyZnI3LWZLenVDYVlLc0h2Wkp3LWFDTWRTZXp0UXBVNTdnR0IwT0s1SUIwYmRaeUxSS1JyeDdaZHgxenhoYkw0WUNMZnQ2V2l1Wmx2YjQxTVY1NnVlZllWSXVvY0xuaGM1MFR5S2rSAaYCQVVfeXFMT05DbXBsdWlzbEtxYWxDQzY5V19NZHRaVTBsVWoxeDFrWE9kLU5LYzlFZG13dFVJc2Uyd1Q4a3d4dzQ5ZTBhdTZ3Ni1SV3BNUG83WUR2bjJxWmZJb21fbi1JaC0xeHhPb1FjU0FXYUlWaC0xTFUtaTgyR2RmcjM3a0FsQ1BOVUVLX3VyTTFraGtxc05BLXhmNnVWZF9pRjJKdktDZ3NXUmxHSEdnMHB3bnkzYmV6TVFQYnYtVERoaDdnRkJmQWl3Y0N6NU92WVgwRVlqODhQQklSVnNfVzYyclFhc3RvSmxmYm5lZWdwdXZRRThVZVhZOUJhXzVlZU90eHJhMzF5VElUR0J4bjZjZmdsV3lqb3QxaFh0WWQwM3Y0QkpKTl93?oc=5",
+   "published": "2026-12-26",
+   "vec": "8hEM8f7NuyG3MAPt/+xD8xMdvMDfFv8rCsXyEAXIf1AU5NwVEtjk2xoL1iwiDdr909s="
+  }
+ ],
+ "politics": [
+  {
+   "real": true,
+   "h": "Tied election in {} may be broken by a single rejected ballot that is yet to be opened",
+   "hint": "a town in the southwest of The Sopranos' home state",
+   "lat": 39.7226,
+   "lng": -75.2016,
+   "place": "Harrison Township, New Jersey",
+   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJLZ3dHM0hEcDlkTS1MS29IMGtja0ZsVjdnM0owSlc4MGpMdGl6MC1BWERRckwxTzNUQmxNdVo4ZWZ2b0NKVVJjS2RaZEhSLW5PNTJYTWRsMTJhS2lJZHV5QlRHWUtFU3BfaGJaOG5jeFBoa1hMUkdGaERVQndCODBHZ0cxRjhvWk16cTI4SXJ4X3NXODE4c2p1X011T04zdlVfaA?oc=5",
+   "published": "2026-12-08",
+   "clue": "The Sopranos' home state = New Jersey",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Ballot printers in {} run out of ink on election morning, so voters mark paper by hand",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Election in {} ends in a tie, so a coin is flipped to settle it",
+   "hint": "where Martin Luther King gave his 'I Have a Dream' speech",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "place": "Washington, D.C.",
+   "src": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96a3E3TlRsdmFvTVY0b0NoTHNPQXJsVzJGb0hBVEhKa1pBRGhNWmRBbGh0XzZmUTlJdzJBbFJIZlhQaUJYbGpqZzFmZWM2UG1NR1ZGSGx5bmZHVU5VdnBhMzZXQTBieGFKbUFwMk5xcHRmYThOX0lr?oc=5",
+   "published": "2026-12-22",
+   "clue": "Martin Luther King's 'I Have a Dream' speech = Washington, D.C",
+   "cat": "pol"
+  },
+  {
+   "real": false,
+   "h": "Mayor in {} sues a beekeeper whose drone bees stung guests at the mayor's own wedding",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "Lawmakers in {} file bills on pet raccoons and on making balloon releases a crime",
+   "hint": "home of the South by Southwest festival",
+   "lat": 30.2649,
+   "lng": -97.7474,
+   "place": "Austin, Texas",
+   "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWU02RW9qSTR4Qkl3UnZEbDRaMno4RF9taHdUcVlESHhSODVDeUdVVGFjeUNUbjB2QzhCR3VjRGtWN2xkNUpmT1NacnVHSG5Na0l1d19IelY0V1ctSGlqQlFKd1FZaW51b3VOb2o3ZkZvTXlCNmJwM3AyNjdWM1Zsb2FlMXJhOUNvR3pqVHRkdXBiR3NIb3FfeEFmVEVOazJJQWJHcVJZMmV4TEN4cDVZ?oc=5",
+   "published": "2026-12-21",
+   "clue": "South by Southwest festival = Austin, Texas",
+   "cat": "pol"
+  },
+  {
+   "real": true,
+   "h": "One lawmaker hugs Jesus and another hugs a tahini bun during budget talks in {}",
+   "hint": "a capital city split in two by a UN buffer zone",
+   "lat": 35.1747,
+   "lng": 33.3639,
+   "place": "Nicosia, Cyprus",
+   "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbHZQYkdTNXFCRUxqRm1iWHE2WUZiUUFjbmE4MFdoNnhrVmtxUHJhOGVWR2dieEFYekZoQ2hFMGJKSmJQNzlxamRZY1VCOHdfY1ZLQlJ5RGcyMTAtSmlVcG5EcXIxa2lZcHdIMW5LN3AwaVJRT0gyZ3NxNW0wVWdsa0dOOHB1RjMzYVQ1U3ZtMEM4YTNqS3BGRTBwa0cxemUx?oc=5",
+   "published": "2026-12-20",
+   "clue": "Capital split in two by a UN buffer zone = Nicosia, Cyprus",
+   "cat": "pol"
+  }
+ ]
+}

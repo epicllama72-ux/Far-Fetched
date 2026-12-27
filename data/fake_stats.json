@@ -922,7 +922,7 @@
    "i": 3,
    "h": "Thieves in {} use a scrapyard magnet to pluck a solid bronze mayor off his plinth at 4am",
    "tell": "Bronze is copper and tin, so a magnet will not pick it up.",
-   "n": 711,
+   "n": 712,
    "pct": 18.0
   },
   {
@@ -930,8 +930,24 @@
    "i": 6,
    "h": "Campsite in {} is sued by a werewolf club after clouds hide the full moon rising at midnight",
    "tell": "A full moon rises around sunset; by midnight it is already high in the sky.",
-   "n": 711,
+   "n": 712,
    "pct": 17.3
+  },
+  {
+   "day": "2026-12-26",
+   "i": 3,
+   "h": "Burglar, 38, sues his accomplice in {} for burying their pure gold loot in a wet garden, where it rusted",
+   "tell": "Pure gold does not rust, however long it lies in wet soil.",
+   "n": 719,
+   "pct": 24.1
+  },
+  {
+   "day": "2026-12-26",
+   "i": 5,
+   "h": "Thief in {} steals the reeds from 26 orchestra flutes, then sends them back smeared with mustard",
+   "tell": "Flutes have no reeds; the player blows across an open hole.",
+   "n": 719,
+   "pct": 41.9
   }
  ]
 }
