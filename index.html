@@ -5739,6 +5739,30 @@ function spotKey(){
 }
 function siteUrl(){ return window.claude ? location.href.split('#')[0] : location.origin+location.pathname; }
 /* "Beat my score": a challenge message with your depth and rank, and the link that carries the friend challenge */
+/* Copying fails in some browsers, above all the ones built into Instagram, Facebook and TikTok. Three tries: the clipboard,
+   the older copy command, and last a box with the text selected so it can be copied by hand. Returns true if it was copied. */
+async function copyText(text){
+  try{ await navigator.clipboard.writeText(text); return true; }catch(e){}
+  const t=document.createElement('textarea'); t.value=text; t.setAttribute('readonly',''); t.style.cssText='position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;font-size:16px';
+  document.body.appendChild(t); t.focus(); t.select(); t.setSelectionRange(0,text.length);
+  let ok=false; try{ ok=document.execCommand('copy'); }catch(e){}
+  t.remove();
+  if(!ok) showCopyBox(text);
+  return ok;
+}
+function showCopyBox(text){
+  const old=$('copyBox'); if(old) old.remove();
+  const d=document.createElement('div'); d.id='copyBox'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Copy your result');
+  d.style.cssText='position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.75)';
+  d.innerHTML='<div style="width:min(420px,100%);background:#f4ecd8;color:#17130d;padding:16px;box-shadow:0 0 0 3px #000,6px 6px 0 3px #000">'
+    +'<p style="margin:0 0 10px;font:20px/1.1 var(--vt)">Your browser blocked copying. Press and hold the text, then choose Copy.</p>'
+    +'<textarea readonly rows="6" style="box-sizing:border-box;width:100%;font:18px/1.2 var(--vt);padding:8px;border:2px solid #17130d;background:#fff;color:#17130d;-webkit-user-select:text;user-select:text"></textarea>'
+    +'<button type="button" style="margin-top:10px;width:100%;font:13px var(--px);padding:14px;border:0;background:#17130d;color:#f4ecd8;cursor:pointer">CLOSE</button></div>';
+  document.body.appendChild(d);
+  const t=d.querySelector('textarea'); t.value=text; t.focus(); t.select();
+  d.querySelector('button').onclick=()=>d.remove();
+  d.onclick=e=>{ if(e.target===d) d.remove(); };
+}
 async function challenge(){
   const btn=$('btnChallenge'), rank=TIERS[tierOf(S.total||0,S.max||1000)].name;
   const text='Beat my score: '+fmtM(S.finalM!=null?S.finalM:0)+', '+rank+'\nFar-Fetched #'+dayNumber()+(S.kind!=='call'?' · '+modeName(S.kind):'')+'\n'+shareUrl('challenge');
@@ -5747,9 +5771,8 @@ async function challenge(){
       try{ await navigator.share({text}); settleBar(true); return; }
       catch(e){ if(e && e.name==='AbortError'){ settleBar(true); return; } }
     }
-    await navigator.clipboard.writeText(text);
-    $('chalLbl').textContent='Copied!';
-  }catch(e){ $('chalLbl').textContent='Copy failed'; }
+    if(await copyText(text)) $('chalLbl').textContent='Copied!';
+  }catch(e){ showCopyBox(text); }
   setTimeout(()=>$('chalLbl').textContent='Send a challenge',1500);
 }
 $('btnChallenge').onclick=challenge;
@@ -5962,9 +5985,8 @@ async function share(){
       try{ await navigator.share({text}); settleBar(true); return; }
       catch(e){ if(e && e.name==='AbortError'){ settleBar(true); return; } }
     }
-    await navigator.clipboard.writeText(text);
-    $('chalLbl').textContent='Copied!';
-  }catch(e){ btn.textContent='Copy failed'; }
+    if(await copyText(text)) btn.textContent='Copied!';
+  }catch(e){ showCopyBox(text); }
   setTimeout(()=>btn.textContent='Share ↗',1500);
   settleBar(true);
 }
@@ -7264,7 +7286,7 @@ HPAGES.stats={title:'Your stats',render(){
   $('nmEdit').onclick=()=>{ $('nm1').style.display='none'; $('nm2').style.display='block'; $('nmIn').focus(); $('nmIn').select(); };
   const save=()=>{ store('ff_name',$('nmIn').value.replace(/[<>]/g,'').trim().slice(0,24)); try{ syncName(true); }catch(e){} HPAGES.stats.render(); };
   $('nmSave').onclick=save; $('nmIn').onkeydown=e=>{ if(e.key==='Enter') save(); };
-  $('stShare').onclick=async()=>{ const text='My Far-Fetched stats: '+(totalM()?fmtM(totalM())+' dug in total, ':'')+'best dig '+(best.m?fmtM(best.m):'—')+', '+n0(passCount(names))+' countries mapped, '+streakCount()+'-day streak\n'+shareUrl('stats'); try{ if(navigator.share){ await navigator.share({text}); return; } await navigator.clipboard.writeText(text); $('stShare').textContent='Copied!'; }catch(e){} };
+  $('stShare').onclick=async()=>{ const text='My Far-Fetched stats: '+(totalM()?fmtM(totalM())+' dug in total, ':'')+'best dig '+(best.m?fmtM(best.m):'—')+', '+n0(passCount(names))+' countries mapped, '+streakCount()+'-day streak\n'+shareUrl('stats'); if(navigator.share){ try{ await navigator.share({text}); return; }catch(e){ if(e && e.name==='AbortError') return; } } if(await copyText(text)) $('stShare').textContent='Copied!'; };
 }};
 const n0=x=>String(x||0);
 
