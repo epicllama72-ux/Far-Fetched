@@ -1806,7 +1806,7 @@
    "i": 0,
    "hint": "a northeastern river port in the land of Malbec wine and gauchos",
    "place": "Santa Fe, Argentina",
-   "n": 710,
+   "n": 711,
    "pct": 6.3
   },
   {
@@ -1814,7 +1814,7 @@
    "i": 1,
    "hint": "a suburb of the home city of Travis Kelce's Chiefs",
    "place": "Lee's Summit, Missouri",
-   "n": 715,
+   "n": 716,
    "pct": 33.8
   },
   {
@@ -1822,7 +1822,7 @@
    "i": 2,
    "hint": "a southwestern town in the homeland of Marie Curie and Robert Lewandowski",
    "place": "Polkowice, Lower Silesia",
-   "n": 714,
+   "n": 715,
    "pct": 66.0
   },
   {
@@ -1830,16 +1830,56 @@
    "i": 4,
    "hint": "the capital city of Samsung and Squid Game",
    "place": "Seoul, South Korea",
-   "n": 711,
-   "pct": 79.7
+   "n": 712,
+   "pct": 79.8
   },
   {
    "day": "2026-12-26",
    "i": 6,
    "hint": "a desert stop roughly halfway between Uluru and the Barossa wine valley",
    "place": "Kingoonya, South Australia",
-   "n": 712,
+   "n": 713,
    "pct": 6.2
+  },
+  {
+   "day": "2026-12-27",
+   "i": 0,
+   "hint": "the Volga city near where the first human in space landed",
+   "place": "Saratov, Russia",
+   "n": 762,
+   "pct": 12.6
+  },
+  {
+   "day": "2026-12-27",
+   "i": 1,
+   "hint": "a Nile city near the tomb of Tutankhamun",
+   "place": "Qena, Egypt",
+   "n": 757,
+   "pct": 80.6
+  },
+  {
+   "day": "2026-12-27",
+   "i": 3,
+   "hint": "home of the Cao Dai Great Temple, in the south of pho's homeland",
+   "place": "Tây Ninh, Vietnam",
+   "n": 766,
+   "pct": 37.2
+  },
+  {
+   "day": "2026-12-27",
+   "i": 4,
+   "hint": "a Patagonian city where people watch giant whales from the beach",
+   "place": "Puerto Madryn, Chubut",
+   "n": 758,
+   "pct": 9.4
+  },
+  {
+   "day": "2026-12-27",
+   "i": 6,
+   "hint": "a far southeastern town in the homeland of Pinocchio",
+   "place": "Tricase, Puglia",
+   "n": 759,
+   "pct": 39.5
   }
  ]
 }
