@@ -11,7 +11,7 @@
    "place": "Gurh, Rewa, Madhya Pradesh",
    "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVzZHQi1iSERfenc0U0JKcHlLRldSZHhkU0c0ZktxWVg4VkVkekhCTjhOeDk3VkZyYU9ibS1Ta0dDUmtvWDRYanFwNmVacTUtRGJSMWNYMjNuRkpQcldQS2xiajVLcFpzZEhjM0JOdHBwMmtQbXkwN3c1Q1FlbHBWOVJrNEpaMXU0aG5JcHFGajk2d1JCejFDZzZFbEVSYVJFSmpObDZqVzdURlNyQmFQWjBCTjRsYTZJNHFpNkNXdVVQUEE5UmdnQ0pEUmh2RjRaWjBRUlctWGdNaWNUd2Q1c1FiZ3B3VnVoUXk40gHwAUFVX3lxTE1KdV9CWWo4Slc1SFBkNTB5UWxEM0o2dHVwRVFQcFFtZEc4b1Rlck1ZeVRRZnJfNzc5ZUM4NERPVUZKSkczczZscFNJdTFGb0c5WXJBSEZDV0lISzdYcEk5c2RORm5hV1VOVENFejZNcF9rSHlFUHY1VlZfRDUyMlNUdWpBQjFMMV9MZmlWaWZrNGxDRnJaalFRZTBvS2xSdGVtbWlXYUZWTFhwMnRHRHl1WnpLU1FkYWRZX2J0NjhQcGJLM215dlhYSGs3Rmp0R1BzZ0dsYkhuUHZjNU9UWUg4Sm1maWlvS3ctNVl2Z1lSYQ?oc=5",
    "published": "2026-12-28",
-   "clue": "The Jungle Book's setting = Madhya Pradesh, India"
+   "clue": "The Jungle Book's setting = Madhya Pradesh, India, home of Gurh"
   },
   {
    "real": true,
@@ -22,12 +22,12 @@
    "place": "Mieszkowice, West Pomerania",
    "src": "https://www.fakt.pl/wydarzenia/polska/szczecin/mieszkowice-tajemnicza-substancja-w-kropielnicy-ksiadz-mial-sie-oparzyc/eprhefy",
    "published": "2026-12-25",
-   "clue": "Copernicus the astronomer = Poland"
+   "clue": "Copernicus's homeland = Poland, home of Mieszkowice"
   },
   {
    "real": false,
-   "h": "Both hands are sawn off a full-size Venus de Milo copy in {} by thieves who leave a manicure kit behind",
-   "tell": "The Venus de Milo is famous for its missing arms, so a copy has no hands to saw off."
+   "h": "Optician in {} is sued over glasses for a goldfish that fall off every time it blinks",
+   "tell": "Goldfish have no eyelids, so they cannot blink."
   },
   {
    "real": true,
@@ -42,18 +42,18 @@
   },
   {
    "real": true,
-   "h": "Bakery in {} hides gold in five cakes, and a man turns up with a metal detector to scan them all",
+   "h": "Bakery in {} promises to hide gold in five cakes, and a man with a metal detector turns up a day too early",
    "hint": "a Black Sea city in the land of the legendary Trojan Horse",
    "lat": 41.4948,
    "lng": 32.4354,
    "place": "Bartın, Türkiye",
    "src": "https://www.bartin.info/foto-galeri/pastaneye-el-dedektoruyle-gelip-altin-aradi",
    "published": "2026-12-26",
-   "clue": "The Trojan Horse's city, Troy, lay in what is now Türkiye"
+   "clue": "Trojan Horse's land, on the Black Sea = Bartın, Türkiye"
   },
   {
    "real": false,
-   "h": "All 16 face cards in a sealed deck sold in {} show the shop manager's face, and a bridge club sues",
+   "h": "Bridge club in {} sues a shop whose manager put his own face on all 16 face cards in the deck",
    "tell": "A standard deck has only 12 face cards: a jack, queen and king in each of four suits."
   },
   {
@@ -142,15 +142,15 @@
     "driver",
     "drivers",
     "motorist",
-    "motorists",
-    "motorcyclist",
-    "cyclist"
+    "motorists"
    ],
    "alt": [
     "man",
     "biker",
     "trucker",
-    "passenger"
+    "passenger",
+    "motorcyclist",
+    "cyclist"
    ],
    "place": "Palermo, Buenos Aires, Argentina",
    "src": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVy1JQ1BMVVpwU1d3bXJQZGFtTmlCTDBkWHdtdHo1TEJ4OFpheVFjZ1B4VThBRjczUnpIWnVxdUgwZEN6TllzWDJCOWJfRUQyTEx6X29vdnhwQ0FhNW1xRjNISVROVlQ1MzhVR01IcXNGWmJUU2tVNTMwQXdxb3RGNVlpendOOF9mSFRZdzdsdkc4bklIeVVBWVdreE11aEZ0M1JDRWFXRFh1NnpzMTRycWVDWVNDVlRwa0pfdjJRSkxZazVXZlZV0gHMAUFVX3lxTE1UVzViM3ZxekM2MTJHaV9sc0hkZnd1ZHpJa0QyZjlyMmpIRW56Z0VyYnF5NzV1UnFqQlVqcENaY0gwYkgxMDhUQkF2dEl4RG9rQlNEeEVCS3dwQTZvaTNWVEZjaHY4cG5KMW1LVnpkVFR3djBMQkFlVTlrTzhUczV6Q1pDYTd5RmxvRlVpYUFWa0hvT0YwWlNZOFNYMkViTE1JZ2hwLUZmaUN5Rzd1em5PVTF2dmdWYml4dEU0em80bTh3TUxLaWFvRWVZTw?oc=5",
@@ -163,9 +163,7 @@
    "ans": [
     "single",
     "unmarried",
-    "unwed",
-    "singles",
-    "celibate"
+    "unwed"
    ],
    "alt": [
     "childless",
