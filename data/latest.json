@@ -1,182 +1,183 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-28T07:19:06+00:00",
+ "date": "2026-12-30",
+ "generated": "2026-12-29T07:37:23+00:00",
  "call": [
   {
    "real": true,
-   "h": "Empty chair beats the former council president by 502 votes in a court-ordered election in {}",
-   "hint": "a small town in the central state where The Jungle Book is set",
-   "lat": 24.4999,
-   "lng": 81.6124,
-   "place": "Gurh, Rewa, Madhya Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVzZHQi1iSERfenc0U0JKcHlLRldSZHhkU0c0ZktxWVg4VkVkekhCTjhOeDk3VkZyYU9ibS1Ta0dDUmtvWDRYanFwNmVacTUtRGJSMWNYMjNuRkpQcldQS2xiajVLcFpzZEhjM0JOdHBwMmtQbXkwN3c1Q1FlbHBWOVJrNEpaMXU0aG5JcHFGajk2d1JCejFDZzZFbEVSYVJFSmpObDZqVzdURlNyQmFQWjBCTjRsYTZJNHFpNkNXdVVQUEE5UmdnQ0pEUmh2RjRaWjBRUlctWGdNaWNUd2Q1c1FiZ3B3VnVoUXk40gHwAUFVX3lxTE1KdV9CWWo4Slc1SFBkNTB5UWxEM0o2dHVwRVFQcFFtZEc4b1Rlck1ZeVRRZnJfNzc5ZUM4NERPVUZKSkczczZscFNJdTFGb0c5WXJBSEZDV0lISzdYcEk5c2RORm5hV1VOVENFejZNcF9rSHlFUHY1VlZfRDUyMlNUdWpBQjFMMV9MZmlWaWZrNGxDRnJaalFRZTBvS2xSdGVtbWlXYUZWTFhwMnRHRHl1WnpLU1FkYWRZX2J0NjhQcGJLM215dlhYSGs3Rmp0R1BzZ0dsYkhuUHZjNU9UWUg4Sm1maWlvS3ctNVl2Z1lSYQ?oc=5",
-   "published": "2026-12-28",
-   "clue": "The Jungle Book's setting = Madhya Pradesh, India, home of Gurh"
+   "h": "Thief in {} speaks Chinese while shopping, English when caught, then says sorry in Japanese while fleeing",
+   "hint": "the capital city of kimchi, Hyundai and taekwondo",
+   "lat": 37.5345,
+   "lng": 126.9944,
+   "place": "Itaewon, Seoul, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UaThqSTRYU3lkd05BOWI2UnVFWmx5bnhSaUFIWW1BeFdFN0sxOXU4dnRDQnhoakNQTXpvVk1kUjRCYjdhWXpzU1hld1V6NUFVNnRleHNWQWw?oc=5",
+   "published": "2026-12-01",
+   "clue": "The capital of kimchi, Hyundai and taekwondo = Seoul, South Korea"
+  },
+  {
+   "real": false,
+   "h": "Widow in {} sues a taxidermist for sewing her late python's eyelids shut, leaving it asleep instead of fierce",
+   "tell": "Snakes have no eyelids, so there was nothing to sew shut."
   },
   {
    "real": true,
-   "h": "Priest in {} says the holy water burned his hand, so a chemical team tests it and finds nothing wrong",
-   "hint": "a northwestern town in the homeland of the astronomer Copernicus",
-   "lat": 52.7854,
-   "lng": 14.4954,
-   "place": "Mieszkowice, West Pomerania",
-   "src": "https://www.fakt.pl/wydarzenia/polska/szczecin/mieszkowice-tajemnicza-substancja-w-kropielnicy-ksiadz-mial-sie-oparzyc/eprhefy",
+   "h": "Couple in {} take their motorbike to be repaired and get it back a month later, still broken, with 13 traffic fines",
+   "hint": "a city north of the megacity where Ayrton Senna was born",
+   "lat": -21.1776,
+   "lng": -47.8101,
+   "place": "Ribeirão Preto, Brazil",
+   "src": "https://jornalmassa.com.br/policia/trabalhador-leva-moto-para-oficina-e-recebe-veiculo-com-13-multas-1351037",
+   "published": "2026-12-23",
+   "clue": "Senna was born in São Paulo; head north to reach Ribeirão Preto, Brazil"
+  },
+  {
+   "real": true,
+   "h": "Firefighters in {} rush to a paraglider stuck on a billboard and find a dummy from a cigarette advert",
+   "hint": "a rainy city south of the Komodo dragon nation's capital",
+   "lat": -6.5964,
+   "lng": 106.7973,
+   "place": "Bogor, West Java",
+   "src": "https://newsable.asianetnews.com/world/indonesia-billboard-dummy-mistaken-for-stranded-paraglider-triggers-panic-in-bogor-watch-articleshow-evvmwqp",
+   "published": "2026-12-26",
+   "clue": "Komodo dragons = Indonesia; south of Jakarta lies rainy Bogor"
+  },
+  {
+   "real": true,
+   "h": "Giant tortoise, 194, in {} is wrongly reported dead worldwide after a crypto scammer poses as his vet",
+   "hint": "the remote island where Napoleon died",
+   "lat": -15.9277,
+   "lng": -5.7161,
+   "place": "Saint Helena",
+   "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnBPY3kxWkQxVXh4V0d4VGEtclRvU1RWZjkxVDRnd2UwTTNMMlh3YWtuZjRLRDV3Q0lWNjNMVnlNQXZldHBZdG9SeFpjYjZwOUdIMlJHNzNYWWJ4T1B5LTdYNDhmQkNlOC1mSGVGMDdfREhIWjJLU3ZGdzg2ZHJDSE5NSGFGc25HV3FLVXR6TQ?oc=5",
+   "published": "2026-04-02",
+   "clue": "The remote island where Napoleon died in exile = Saint Helena"
+  },
+  {
+   "real": true,
+   "h": "Man in {} who has celebrated Christmas every day since 1993 admits he once stopped for three weeks",
+   "hint": "a town east of the spa city where Mary Shelley wrote much of Frankenstein",
+   "lat": 51.3759,
+   "lng": -2.1315,
+   "place": "Melksham, Wiltshire",
+   "src": "https://www.mirror.co.uk/news/uk-news/man-who-celebrates-christmas-every-37913522",
    "published": "2026-12-25",
-   "clue": "Copernicus's homeland = Poland, home of Mieszkowice"
+   "clue": "Frankenstein's spa city = Bath; east of it is Melksham, Wiltshire"
   },
   {
    "real": false,
-   "h": "Optician in {} is sued over glasses for a goldfish that fall off every time it blinks",
-   "tell": "Goldfish have no eyelids, so they cannot blink."
-  },
-  {
-   "real": true,
-   "h": "Traffic police in {} tow a bus to the impound yard with all 42 passengers still on board",
-   "hint": "the capital of the \"Hips Don't Lie\" singer's homeland",
-   "lat": 4.6534,
-   "lng": -74.0836,
-   "place": "Bogotá, Colombia",
-   "src": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQVo1RTY4NldQNVZGM1FwRW5xYUllOHBGY043eDQ4MldWbUpmNmJ5Qkh3TFVldWlQVjhVWGQ5eXB0MlRlaGRSZ0tDdVFTM1U4RDRoYWROQ1ljLV9RUDU0Y1d3Yk5PMUl1OGZKU2djRVJMVEFrSWZISWxHNmVhWGRGS25JQ0hyVmhETHVUXzN5N19vUnlmcE1DMGFVUWJxUEd2THlWZHdreVA2TUY4QmYzekZ1bnNXdjI4X3k3bG9PQ3YwNnZzUmpJOEhMT1Q1Q2dTcHpCX0RvN09HRUFPLUNNdmtlSkFtbTFndTM1MEQ5RVdYZEhNdlBkMktsVdIBgAJBVV95cUxPNlZMN3JXc0EzWVVWTFhsZ2kyRkVURGZXQTMwTk5KTUJDc3RGNy03WGt5TW9fekFmOUxHZzJtU2dZMHdzREFPY3J6TERHenY2ZkRsdERzRHpDV29MS3R3VUFwaEtvanlRWmo1TDVlc1F4MjNPUnllTmtYaTNKWHM1QTN0bEdoUEI3SWxJRW1adDZRWW54V29POVlSZU5ITEVZalZ0MnJpMFIyTm5wSnVPNXgtdS1rNFFhVkFFS3piWjZtcHNaOFlFVkNPV01ZQzhmLWJkRHdyeTdDbU96SEZsRFdHcnltd0FPTkFfbFotWmQ1cFVhTHNJRjVseER5VXM4?oc=5",
-   "published": "2026-12-24",
-   "clue": "Hips Don't Lie = Shakira, whose homeland's capital is Bogotá, Colombia"
-  },
-  {
-   "real": true,
-   "h": "Bakery in {} promises to hide gold in five cakes, and a man with a metal detector turns up a day too early",
-   "hint": "a Black Sea city in the land of the legendary Trojan Horse",
-   "lat": 41.4948,
-   "lng": 32.4354,
-   "place": "Bartın, Türkiye",
-   "src": "https://www.bartin.info/foto-galeri/pastaneye-el-dedektoruyle-gelip-altin-aradi",
-   "published": "2026-12-26",
-   "clue": "Trojan Horse's land, on the Black Sea = Bartın, Türkiye"
-  },
-  {
-   "real": false,
-   "h": "Bridge club in {} sues a shop whose manager put his own face on all 16 face cards in the deck",
-   "tell": "A standard deck has only 12 face cards: a jack, queen and king in each of four suits."
-  },
-  {
-   "real": true,
-   "h": "Man, 103, in {} struggles to renew his driving licence because computers think he is a toddler born in 2023",
-   "hint": "the county that hosts Glastonbury Festival",
-   "lat": 51.1618,
-   "lng": -3.0754,
-   "place": "Somerset, England",
-   "src": "https://m.economictimes.com/world/uk/who-is-geoffrey-bailey-meet-the-103-year-old-man-who-cant-get-a-drivers-license-after-a-bizarre-computer-error-registered-him-as-toddler/articleshow/137060670.cms",
-   "published": "2026-12-26",
-   "clue": "Glastonbury Festival = Somerset, England"
+   "h": "Pensioner takes his brother to court in {} for inking in the final zero of a sudoku he had worked on for 16 days",
+   "tell": "A standard sudoku uses only the digits 1 to 9, so there is never a zero to fill in."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "[] punches a goalkeeper after a cup final with seven sendings-off in Potosí, Bolivia",
+   "h2": "Couple in Palasa, Andhra Pradesh throw their pet rooster a ninth birthday party with a gold chain and a 9 kg []",
    "ans": [
-    "referee",
-    "referees",
-    "ref",
-    "refs",
-    "umpire",
-    "official"
+    "cake",
+    "cakes",
+    "gateau"
    ],
    "alt": [
-    "linesman",
-    "coach",
-    "striker",
-    "fan"
+    "pie",
+    "dessert",
+    "sponge",
+    "pudding",
+    "cupcake",
+    "sweet"
    ],
-   "place": "Potosí, Bolivia",
-   "src": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWxSby03WVpCdUhOU28tT2hHNnQtOWdvSXpSUlZCQkMycnYwX0ZXd0NEcVpPWEZYZ1N6SWtHMnBoWTRncUxoXy10TkhkZnB6T1ROV3Z6bjJwTHhBaDNMMThubHJRWC16VloySmg2MmtYZnBEeTVrdHRfbm1HZ1RKMC03UjdVak9mdjRvZGJoQ0d0TlJyWDY5V3dFVjdlY3E4OVdYOElZWUpjSVlCV21lbFRZdEZ4UHMyTjRB0gG2AUFVX3lxTE04cWp2cnI5WklTOTcwVHRpbVBpZTlVT1JZaTdVM2NEQlY5THpPZksxdFIzZVBCQ3JtVENsWWdiUlJ4Nnlqb0I4ZUEzNGF6dS1wWU5mZjdsRWZHb0hrYkprendMMmdsWk5aZTBGS1NRdUlXSEFaVm1CS2pwMmRrQ0t6REdTa21xSENucE9HdDRlRjVxLWNIUGh2bXhaUGptTGdQeTc5Z1pKWmlzemNTZEM1ZnY5M2J3?oc=5",
-   "published": "2026-11-27",
-   "vec": "hJzAOfTlAkTuyxc/pflrwzi6qKrZ/iodK6BRAcLmSPr7+cglNwjwDkB/zRz41wAfLfI="
-  },
-  {
-   "real": true,
-   "h2": "Land gang in Darbhanga, Bihar steals an entire public [] by filling it in",
-   "ans": [
-    "pond",
-    "ponds",
-    "pool",
-    "pools",
-    "lake",
-    "lakes",
-    "well",
-    "reservoir"
-   ],
-   "alt": [
-    "canal",
-    "river",
-    "ditch",
-    "swamp",
-    "water"
-   ],
-   "place": "Darbhanga, Bihar, India",
-   "src": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpSSTlKOWo0WlRBRk9Zd3U2NTRTeUp2M1pKTUo0Q3VVemRHMFk1V0ZqcXg2NV9vNGlXMkJRVVlLeUtBZGg3eHhRb2Zwbkxvd3NyVTdkSmNNNjVPcXFEZGZYZEQyczRqbWd5UkU1dXBKdWN5RFRWaTdzVmhadVdEaGZnYkhEb1NRcmZlOWtUREwxSXY2OE5RSEp1aHBYbG9Kbm9zZTdnV2FCZ3NIM05XWlBTV202TWQ2VUHSAb8BQVVfeXFMTUg3ZnU4Y3dTVUZnX19hYkxWMmo1c3NrcnA5aUFtOTNkaHZGZTBrNWVjNm5oR3hhU2NwaDVPZVVQVDIyZXRNeVhkTzlNTUszelNUUWFWVGpYeFlVQjZoTFRHUFM5OWRROE5WUkltbmxmV2E4MUVhRmFoRzJSM1poMlN1Z011R19Zc29kQzVjY0t0Sk9vdTBmZEUwNUNfMmxodXA0SzJZWG15eGkxVEhPekRGQVB4bDdpR0RnenF2elk?oc=5",
-   "published": "2026-11-27",
-   "vec": "H1bYCO4OrAU5ytoeRQPvLX8xufwJ2RH+MO4YZh3PVMsbHuQa/QlP+vHY2ycW4AWzFd0="
-  },
-  {
-   "real": true,
-   "h2": "[] in Puebla, Mexico accepts Pokémon cards as part payment for fillings and tooth extractions",
-   "ans": [
-    "dentist",
-    "dentists"
-   ],
-   "alt": [
-    "doctor",
-    "orthodontist",
-    "surgeon",
-    "clinic",
-    "hygienist"
-   ],
-   "place": "Puebla, Mexico",
-   "src": "https://www.hindustantimes.com/trending/mexican-dentist-accepts-pok-mon-cards-as-payment-for-tooth-extractions-fillings-101798356437647.html",
+   "place": "Palasa, Andhra Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mb2ZDejNSZHdMdDh0MkdRZURMclNaZXlZc2FhVnVaMkluLUpuSGd4dnhnMzh4OGNkN0E4SUpHSFl3bGttbG9SM2ZQZV9mMHBPX3hyZUdONmFNZG1UckdJ?oc=5",
    "published": "2026-12-27",
-   "vec": "9wfS1BUX1zoI3gYANycKCs0tJiryO+kT+aTo6wHmFPLsBRo4Fzx/9AUV+kw0+gvz8T0="
+   "vec": "BTnZBlgc5gcCC9r3XVAaCAH9J6k721QFAAS0S1/fcemTf+oP5WJI2zEIzNITPg+0++8="
   },
   {
    "real": true,
-   "h2": "Drunk [] fails a breath test, then throws barbecue leftovers at police in Palermo, Buenos Aires",
+   "h2": "Reporter in Tauranga, New Zealand may meet a famous tabby [] that roams a hospital only in the car park, with a chaperone",
    "ans": [
-    "driver",
-    "drivers",
-    "motorist",
-    "motorists"
+    "cat",
+    "cats",
+    "feline",
+    "moggy",
+    "kitty",
+    "puss",
+    "pussy"
    ],
    "alt": [
-    "man",
-    "biker",
-    "trucker",
-    "passenger",
-    "motorcyclist",
-    "cyclist"
+    "kitten",
+    "pet",
+    "animal",
+    "tomcat"
    ],
-   "place": "Palermo, Buenos Aires, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVy1JQ1BMVVpwU1d3bXJQZGFtTmlCTDBkWHdtdHo1TEJ4OFpheVFjZ1B4VThBRjczUnpIWnVxdUgwZEN6TllzWDJCOWJfRUQyTEx6X29vdnhwQ0FhNW1xRjNISVROVlQ1MzhVR01IcXNGWmJUU2tVNTMwQXdxb3RGNVlpendOOF9mSFRZdzdsdkc4bklIeVVBWVdreE11aEZ0M1JDRWFXRFh1NnpzMTRycWVDWVNDVlRwa0pfdjJRSkxZazVXZlZV0gHMAUFVX3lxTE1UVzViM3ZxekM2MTJHaV9sc0hkZnd1ZHpJa0QyZjlyMmpIRW56Z0VyYnF5NzV1UnFqQlVqcENaY0gwYkgxMDhUQkF2dEl4RG9rQlNEeEVCS3dwQTZvaTNWVEZjaHY4cG5KMW1LVnpkVFR3djBMQkFlVTlrTzhUczV6Q1pDYTd5RmxvRlVpYUFWa0hvT0YwWlNZOFNYMkViTE1JZ2hwLUZmaUN5Rzd1em5PVTF2dmdWYml4dEU0em80bTh3TUxLaWFvRWVZTw?oc=5",
-   "published": "2026-12-25",
-   "vec": "5QJTDiQosCcg3kDukgou2N8o7pTcMLpNNZAG+igbf/XaD2YEKAwDHgkk8e4UsQzpcfc="
+   "place": "Tauranga, New Zealand",
+   "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcEYyZ1V5YjRMRzFMR0JxWm9GdmhnZS1YSzhCT3pfR1B4NEpTOGZvREtvb1NGQ2FPTzNzc0s1S1JjU1lWaEFXTDBMejlkUXc5c21hS3Y1RENGS0lHOU05YVBZTHh2eWJjUmdCV0N3clNqcE9ScUpiRnhBX1RqNW5FdVAxQ1lMNGg0Y2RQLXVOcG5rdzVBRFc1QXMweHJra3otcXdRWTVmajFIN3h4QWNiUzVJckdKeDdSYV8wQzlaQ0ROa1RWVXdEVVAyWDdHdmJyZzF1ZXh6WDhDWDJPcFhhWmh2LUdsZEVldFhF?oc=5",
+   "published": "2026-12-26",
+   "vec": "KNTQ/xQwxMM47x5EUCIiGPk2juzKEyAnNpmaIAm7fxDpSuwdDdkeq/cr2j1R5yWQPxU="
   },
   {
    "real": true,
-   "h2": "Senator in Bangkok, Thailand proposes extra tax on [] people aged 25 and over to tackle the falling birth rate",
+   "h2": "Runner wins a 100km race in Shenzhen, China, then is disqualified for carrying a power bank without its charging []",
    "ans": [
-    "single",
-    "unmarried",
-    "unwed"
+    "cable",
+    "cables",
+    "cord",
+    "cords",
+    "lead",
+    "wire",
+    "charger"
    ],
    "alt": [
-    "childless",
-    "divorced",
-    "lonely",
-    "widowed",
-    "bachelor",
-    "young"
+    "plug",
+    "adapter",
+    "socket",
+    "battery"
    ],
-   "place": "Bangkok, Thailand",
-   "src": "https://thethaiger.com/news/national/senators-plan-to-tax-single-thais-revives-a-law-scrapped-in-1945",
-   "published": "2026-12-28",
-   "vec": "+BETAR4r6QQUEg/89CwI5QD39/L25gMR+9zsAhbtf+kEFgz5K/n18//r6/fr8/7pAw8="
+   "place": "Shenzhen, China",
+   "src": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
+   "published": "2026-12-29",
+   "vec": "ERVHUt8nz+oc+RAO9ETzIdAe9epGBPMr+sr1BSPwfyYjBtjv+fDY+iwX9Rq9/Or36B8="
+  },
+  {
+   "real": true,
+   "h2": "Campaigners in West Norfolk, England 'rename' two [] to protest against an AI data centre, using signs designed by AI",
+   "ans": [
+    "villages",
+    "village",
+    "hamlets",
+    "hamlet",
+    "settlements"
+   ],
+   "alt": [
+    "towns",
+    "town",
+    "streets",
+    "roads",
+    "parishes",
+    "places"
+   ],
+   "place": "Tilney St Lawrence, Norfolk, England",
+   "src": "https://metro.co.uk/2026/12/18/villages-renamed-protest-data-centre-billboards-designed-ai-29853791/",
+   "published": "2026-12-18",
+   "vec": "LvAL7/AD6Qjx1+7DJtruCCoLCR3vBhYj/AjpBBzxf/MLBw0z/t3+Nd8BH+78AdPuAMo="
+  },
+  {
+   "real": true,
+   "h2": "Officials in Na Di, Thailand sniff a mystery 7-tonne heap by a national park; a man says it is pepper to keep wild [] away",
+   "ans": [
+    "elephants",
+    "elephant"
+   ],
+   "alt": [
+    "tigers",
+    "monkeys",
+    "boars",
+    "buffalo",
+    "bears",
+    "animals"
+   ],
+   "place": "Na Di, Prachinburi, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRm1fU21PdnVpUVZxbHk0bXlxaXN3RjFROW5kUldpaG40NGlaNmFhbGhLLVJoRkJ4cGM1clBtQm1nSzl2S1NJancwNlFrV0NtNWF4SWlrdUZuWlNKUWs4SHR3?oc=5",
+   "published": "2026-12-29",
+   "vec": "N67bzz/xuZU22SALYMRSJGorgf+TEBztIPT74/q3WVzyExhP/qnP4Y38KjV2+u++7ow="
   }
  ]
 }

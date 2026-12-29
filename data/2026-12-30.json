@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-29T07:37:23+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Thief in {} speaks Chinese while shopping, English when caught, then says sorry in Japanese while fleeing",
+   "hint": "the capital city of kimchi, Hyundai and taekwondo",
+   "lat": 37.5345,
+   "lng": 126.9944,
+   "place": "Itaewon, Seoul, South Korea",
+   "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UaThqSTRYU3lkd05BOWI2UnVFWmx5bnhSaUFIWW1BeFdFN0sxOXU4dnRDQnhoakNQTXpvVk1kUjRCYjdhWXpzU1hld1V6NUFVNnRleHNWQWw?oc=5",
+   "published": "2026-12-01",
+   "clue": "The capital of kimchi, Hyundai and taekwondo = Seoul, South Korea"
+  },
+  {
+   "real": false,
+   "h": "Widow in {} sues a taxidermist for sewing her late python's eyelids shut, leaving it asleep instead of fierce",
+   "tell": "Snakes have no eyelids, so there was nothing to sew shut."
+  },
+  {
+   "real": true,
+   "h": "Couple in {} take their motorbike to be repaired and get it back a month later, still broken, with 13 traffic fines",
+   "hint": "a city north of the megacity where Ayrton Senna was born",
+   "lat": -21.1776,
+   "lng": -47.8101,
+   "place": "Ribeirão Preto, Brazil",
+   "src": "https://jornalmassa.com.br/policia/trabalhador-leva-moto-para-oficina-e-recebe-veiculo-com-13-multas-1351037",
+   "published": "2026-12-23",
+   "clue": "Senna was born in São Paulo; head north to reach Ribeirão Preto, Brazil"
+  },
+  {
+   "real": true,
+   "h": "Firefighters in {} rush to a paraglider stuck on a billboard and find a dummy from a cigarette advert",
+   "hint": "a rainy city south of the Komodo dragon nation's capital",
+   "lat": -6.5964,
+   "lng": 106.7973,
+   "place": "Bogor, West Java",
+   "src": "https://newsable.asianetnews.com/world/indonesia-billboard-dummy-mistaken-for-stranded-paraglider-triggers-panic-in-bogor-watch-articleshow-evvmwqp",
+   "published": "2026-12-26",
+   "clue": "Komodo dragons = Indonesia; south of Jakarta lies rainy Bogor"
+  },
+  {
+   "real": true,
+   "h": "Giant tortoise, 194, in {} is wrongly reported dead worldwide after a crypto scammer poses as his vet",
+   "hint": "the remote island where Napoleon died",
+   "lat": -15.9277,
+   "lng": -5.7161,
+   "place": "Saint Helena",
+   "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnBPY3kxWkQxVXh4V0d4VGEtclRvU1RWZjkxVDRnd2UwTTNMMlh3YWtuZjRLRDV3Q0lWNjNMVnlNQXZldHBZdG9SeFpjYjZwOUdIMlJHNzNYWWJ4T1B5LTdYNDhmQkNlOC1mSGVGMDdfREhIWjJLU3ZGdzg2ZHJDSE5NSGFGc25HV3FLVXR6TQ?oc=5",
+   "published": "2026-04-02",
+   "clue": "The remote island where Napoleon died in exile = Saint Helena"
+  },
+  {
+   "real": true,
+   "h": "Man in {} who has celebrated Christmas every day since 1993 admits he once stopped for three weeks",
+   "hint": "a town east of the spa city where Mary Shelley wrote much of Frankenstein",
+   "lat": 51.3759,
+   "lng": -2.1315,
+   "place": "Melksham, Wiltshire",
+   "src": "https://www.mirror.co.uk/news/uk-news/man-who-celebrates-christmas-every-37913522",
+   "published": "2026-12-25",
+   "clue": "Frankenstein's spa city = Bath; east of it is Melksham, Wiltshire"
+  },
+  {
+   "real": false,
+   "h": "Pensioner takes his brother to court in {} for inking in the final zero of a sudoku he had worked on for 16 days",
+   "tell": "A standard sudoku uses only the digits 1 to 9, so there is never a zero to fill in."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Couple in Palasa, Andhra Pradesh throw their pet rooster a ninth birthday party with a gold chain and a 9 kg []",
+   "ans": [
+    "cake",
+    "cakes",
+    "gateau"
+   ],
+   "alt": [
+    "pie",
+    "dessert",
+    "sponge",
+    "pudding",
+    "cupcake",
+    "sweet"
+   ],
+   "place": "Palasa, Andhra Pradesh",
+   "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mb2ZDejNSZHdMdDh0MkdRZURMclNaZXlZc2FhVnVaMkluLUpuSGd4dnhnMzh4OGNkN0E4SUpHSFl3bGttbG9SM2ZQZV9mMHBPX3hyZUdONmFNZG1UckdJ?oc=5",
+   "published": "2026-12-27",
+   "vec": "BTnZBlgc5gcCC9r3XVAaCAH9J6k721QFAAS0S1/fcemTf+oP5WJI2zEIzNITPg+0++8="
+  },
+  {
+   "real": true,
+   "h2": "Reporter in Tauranga, New Zealand may meet a famous tabby [] that roams a hospital only in the car park, with a chaperone",
+   "ans": [
+    "cat",
+    "cats",
+    "feline",
+    "moggy",
+    "kitty",
+    "puss",
+    "pussy"
+   ],
+   "alt": [
+    "kitten",
+    "pet",
+    "animal",
+    "tomcat"
+   ],
+   "place": "Tauranga, New Zealand",
+   "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcEYyZ1V5YjRMRzFMR0JxWm9GdmhnZS1YSzhCT3pfR1B4NEpTOGZvREtvb1NGQ2FPTzNzc0s1S1JjU1lWaEFXTDBMejlkUXc5c21hS3Y1RENGS0lHOU05YVBZTHh2eWJjUmdCV0N3clNqcE9ScUpiRnhBX1RqNW5FdVAxQ1lMNGg0Y2RQLXVOcG5rdzVBRFc1QXMweHJra3otcXdRWTVmajFIN3h4QWNiUzVJckdKeDdSYV8wQzlaQ0ROa1RWVXdEVVAyWDdHdmJyZzF1ZXh6WDhDWDJPcFhhWmh2LUdsZEVldFhF?oc=5",
+   "published": "2026-12-26",
+   "vec": "KNTQ/xQwxMM47x5EUCIiGPk2juzKEyAnNpmaIAm7fxDpSuwdDdkeq/cr2j1R5yWQPxU="
+  },
+  {
+   "real": true,
+   "h2": "Runner wins a 100km race in Shenzhen, China, then is disqualified for carrying a power bank without its charging []",
+   "ans": [
+    "cable",
+    "cables",
+    "cord",
+    "cords",
+    "lead",
+    "wire",
+    "charger"
+   ],
+   "alt": [
+    "plug",
+    "adapter",
+    "socket",
+    "battery"
+   ],
+   "place": "Shenzhen, China",
+   "src": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
+   "published": "2026-12-29",
+   "vec": "ERVHUt8nz+oc+RAO9ETzIdAe9epGBPMr+sr1BSPwfyYjBtjv+fDY+iwX9Rq9/Or36B8="
+  },
+  {
+   "real": true,
+   "h2": "Campaigners in West Norfolk, England 'rename' two [] to protest against an AI data centre, using signs designed by AI",
+   "ans": [
+    "villages",
+    "village",
+    "hamlets",
+    "hamlet",
+    "settlements"
+   ],
+   "alt": [
+    "towns",
+    "town",
+    "streets",
+    "roads",
+    "parishes",
+    "places"
+   ],
+   "place": "Tilney St Lawrence, Norfolk, England",
+   "src": "https://metro.co.uk/2026/12/18/villages-renamed-protest-data-centre-billboards-designed-ai-29853791/",
+   "published": "2026-12-18",
+   "vec": "LvAL7/AD6Qjx1+7DJtruCCoLCR3vBhYj/AjpBBzxf/MLBw0z/t3+Nd8BH+78AdPuAMo="
+  },
+  {
+   "real": true,
+   "h2": "Officials in Na Di, Thailand sniff a mystery 7-tonne heap by a national park; a man says it is pepper to keep wild [] away",
+   "ans": [
+    "elephants",
+    "elephant"
+   ],
+   "alt": [
+    "tigers",
+    "monkeys",
+    "boars",
+    "buffalo",
+    "bears",
+    "animals"
+   ],
+   "place": "Na Di, Prachinburi, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRm1fU21PdnVpUVZxbHk0bXlxaXN3RjFROW5kUldpaG40NGlaNmFhbGhLLVJoRkJ4cGM1clBtQm1nSzl2S1NJancwNlFrV0NtNWF4SWlrdUZuWlNKUWs4SHR3?oc=5",
+   "published": "2026-12-29",
+   "vec": "N67bzz/xuZU22SALYMRSJGorgf+TEBztIPT74/q3WVzyExhP/qnP4Y38KjV2+u++7ow="
+  }
+ ]
+}

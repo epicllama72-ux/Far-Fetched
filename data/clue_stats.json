@@ -1880,6 +1880,46 @@
    "place": "Tricase, Puglia",
    "n": 759,
    "pct": 39.5
+  },
+  {
+   "day": "2026-12-28",
+   "i": 0,
+   "hint": "the capital with the Red Fort and the Lotus Temple",
+   "place": "Delhi, India",
+   "n": 720,
+   "pct": 18.1
+  },
+  {
+   "day": "2026-12-28",
+   "i": 2,
+   "hint": "a farming town in the homeland of the poet Pablo Neruda",
+   "place": "Rengo, O'Higgins",
+   "n": 723,
+   "pct": 6.8
+  },
+  {
+   "day": "2026-12-28",
+   "i": 3,
+   "hint": "a former textile city in the homeland of Marie Curie",
+   "place": "Łódź, Poland",
+   "n": 726,
+   "pct": 48.8
+  },
+  {
+   "day": "2026-12-28",
+   "i": 4,
+   "hint": "a village beside the airport where Ryanair has its biggest base",
+   "place": "Stansted, Essex, England",
+   "n": 726,
+   "pct": 39.8
+  },
+  {
+   "day": "2026-12-28",
+   "i": 5,
+   "hint": "a holy city near the site of Babylon's legendary Hanging Gardens",
+   "place": "Karbala, Iraq",
+   "n": 718,
+   "pct": 19.4
   }
  ]
 }
