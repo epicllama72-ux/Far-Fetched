@@ -109,43 +109,6 @@
    "taste": 4.0
   },
   {
-   "id": 62,
-   "h": "Firefighters in {} rush to a parachutist dangling from a billboard and find a dummy advertising cigarettes",
-   "h2": "Firefighters in West Java, Indonesia rush to a parachutist dangling from a billboard and find a dummy advertising []",
-   "ans": [
-    "cigarettes",
-    "cigarette",
-    "tobacco",
-    "smokes",
-    "cigs"
-   ],
-   "alt": [
-    "cigars",
-    "vapes",
-    "smoking",
-    "cigar",
-    "lighters"
-   ],
-   "place": "West Java, Indonesia",
-   "geocode": "West Java, Indonesia",
-   "lat": -6.8891904,
-   "lng": 107.6404716,
-   "country": "Indonesia",
-   "cc": "ID",
-   "hint": "",
-   "clue": "Roadside cigarette ads still allowed + 1955 conference = West Java",
-   "clue_strength": 2,
-   "jargon_only": false,
-   "mappable": 1,
-   "unbelievable": 4,
-   "theme": "false-alarm",
-   "src": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QZmNPbUU0eXhrODZka3RVLVVDeUctVG56TUpwZ003TXZyMk52ZlIxYjhBV3NULVZ0ZFRralpnV0xKWXktV29EdFhvOXpUWXhmaU9TeUhoeGEybXRfTm4xcDUxNk8tbDdFMkHSAWZBVV95cUxPMzFaOUdqcjU0cDdBa1V2UmdYaldVcVY1YmwwVlVWRjFZb3lEWmtIVmdwRGNlUVRkNThCeW9mbnA1RDNiUnlpZEJtVVVOeDFZdUsxUXJ4SmNpWXBXRUx3bjd5SGFKYlE?oc=5",
-   "published": "2026-12-27",
-   "banked": "2026-12-30",
-   "rules": 2,
-   "taste": 5.0
-  },
-  {
    "id": 1,
    "h": "Stockbroker in a taxi at a border bridge in {} is caught with $60,000 disguised under layers of local banknotes",
    "h2": "Stockbroker is caught leaving Puerto Iguazú, Argentina by [] with $60,000 disguised under layers of local banknotes",
@@ -1173,29 +1136,6 @@
    "banked": "2026-12-27",
    "rules": 2,
    "taste": 3.0
-  },
-  {
-   "id": 195,
-   "h": "Reporter in {} is given an official chaperone for a meeting with a famous hospital cat",
-   "place": "Tauranga, Bay of Plenty",
-   "geocode": "Tauranga, New Zealand",
-   "lat": -37.6829866,
-   "lng": 176.1680617,
-   "country": "New Zealand",
-   "cc": "NZ",
-   "hint": "a port city a short drive from the Hobbiton film set",
-   "clue": "Port near the Hobbiton film set = Tauranga, New Zealand",
-   "clue_strength": 2,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "animals",
-   "src": "https://www.nzherald.co.nz/bay-of-plenty-times/news/meeting-tauranga-hospitals-famous-cat-steps-came-with-a-health-nz-chaperone/FJJ5EJY5KRF35HUS2WSZEWMKJU/",
-   "published": "2026-12-26",
-   "jargon_only": false,
-   "daily_only": true,
-   "banked": "2026-12-27",
-   "rules": 2,
-   "taste": 5.0
   },
   {
    "id": 196,
