@@ -4,7 +4,7 @@
  "call": [
   {
    "real": true,
-   "h": "Thief in {} speaks Chinese while shopping, English when caught, then says sorry in Japanese while fleeing",
+   "h": "Two shoplifters in {} speak Chinese in the shop, English when caught, then say sorry in Japanese as they run off",
    "hint": "the capital city of kimchi, Hyundai and taekwondo",
    "lat": 37.5345,
    "lng": 126.9944,
@@ -15,8 +15,8 @@
   },
   {
    "real": false,
-   "h": "Widow in {} sues a taxidermist for sewing her late python's eyelids shut, leaving it asleep instead of fierce",
-   "tell": "Snakes have no eyelids, so there was nothing to sew shut."
+   "h": "Diner in {} sues a seafood restaurant after counting only nine of the ten arms on his grilled octopus",
+   "tell": "An octopus has eight arms, not ten."
   },
   {
    "real": true,
@@ -64,7 +64,7 @@
   },
   {
    "real": false,
-   "h": "Pensioner takes his brother to court in {} for inking in the final zero of a sudoku he had worked on for 16 days",
+   "h": "Man in {} takes his brother to court for inking in the last zero of a sudoku he spent 16 days on",
    "tell": "A standard sudoku uses only the digits 1 to 9, so there is never a zero to fill in."
   }
  ],
@@ -92,7 +92,7 @@
   },
   {
    "real": true,
-   "h2": "Reporter in Tauranga, New Zealand may meet a famous tabby [] that roams a hospital only in the car park, with a chaperone",
+   "h2": "Reporter in Tauranga, New Zealand is given an official chaperone for a meeting with a famous hospital []",
    "ans": [
     "cat",
     "cats",
@@ -122,14 +122,14 @@
     "cord",
     "cords",
     "lead",
-    "wire",
-    "charger"
+    "wire"
    ],
    "alt": [
     "plug",
     "adapter",
     "socket",
-    "battery"
+    "battery",
+    "charger"
    ],
    "place": "Shenzhen, China",
    "src": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
@@ -161,7 +161,7 @@
   },
   {
    "real": true,
-   "h2": "Officials in Na Di, Thailand sniff a mystery 7-tonne heap by a national park; a man says it is pepper to keep wild [] away",
+   "h2": "Officials in Na Di, Thailand sniff a mystery 7-tonne heap, and a man says it is pepper to keep wild [] away",
    "ans": [
     "elephants",
     "elephant"
