@@ -1,183 +1,187 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-29T07:37:23+00:00",
+ "date": "2026-12-31",
+ "generated": "2026-12-30T07:10:08+00:00",
  "call": [
   {
    "real": true,
-   "h": "Two shoplifters in {} speak Chinese in the shop, English when caught, then say sorry in Japanese as they run off",
-   "hint": "the capital city of kimchi, Hyundai and taekwondo",
-   "lat": 37.5345,
-   "lng": 126.9944,
-   "place": "Itaewon, Seoul, South Korea",
-   "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UaThqSTRYU3lkd05BOWI2UnVFWmx5bnhSaUFIWW1BeFdFN0sxOXU4dnRDQnhoakNQTXpvVk1kUjRCYjdhWXpzU1hld1V6NUFVNnRleHNWQWw?oc=5",
-   "published": "2026-12-01",
-   "clue": "The capital of kimchi, Hyundai and taekwondo = Seoul, South Korea"
-  },
-  {
-   "real": false,
-   "h": "Diner in {} sues a seafood restaurant after counting only nine of the ten arms on his grilled octopus",
-   "tell": "An octopus has eight arms, not ten."
+   "h": "National museum in {} hires a healer to help its ghosts cross over after staff suffer a string of mishaps",
+   "hint": "the capital with the Little Mermaid statue",
+   "lat": 55.6747,
+   "lng": 12.5744,
+   "place": "Copenhagen, Denmark",
+   "src": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81Zlcxa0tEbXFyclUtaGJVMlJqb3Vwb0I1ZTVPWjB6UmVDNHRLdVp6NTFFTTVtR2tHejM4YlZhWHNtOGpvY1JwR25WQlpMNk9NRUFhZlg2dHV5eUZjSkMzLXB3V1VHMXFCaHB0YTVtbmxEeFprckUtbw?oc=5",
+   "published": "2026-12-29",
+   "clue": "The Little Mermaid statue = Copenhagen, Denmark"
   },
   {
    "real": true,
-   "h": "Couple in {} take their motorbike to be repaired and get it back a month later, still broken, with 13 traffic fines",
-   "hint": "a city north of the megacity where Ayrton Senna was born",
-   "lat": -21.1776,
-   "lng": -47.8101,
-   "place": "Ribeirão Preto, Brazil",
-   "src": "https://jornalmassa.com.br/policia/trabalhador-leva-moto-para-oficina-e-recebe-veiculo-com-13-multas-1351037",
-   "published": "2026-12-23",
-   "clue": "Senna was born in São Paulo; head north to reach Ribeirão Preto, Brazil"
-  },
-  {
-   "real": true,
-   "h": "Firefighters in {} rush to a paraglider stuck on a billboard and find a dummy from a cigarette advert",
-   "hint": "a rainy city south of the Komodo dragon nation's capital",
-   "lat": -6.5964,
-   "lng": 106.7973,
-   "place": "Bogor, West Java",
-   "src": "https://newsable.asianetnews.com/world/indonesia-billboard-dummy-mistaken-for-stranded-paraglider-triggers-panic-in-bogor-watch-articleshow-evvmwqp",
+   "h": "Caller in {} reports thieves loading stolen Christmas trees into a van, and police find they are cannabis plants",
+   "hint": "the old-world town that lent its name to the Red Sox's city",
+   "lat": 52.9777,
+   "lng": -0.0238,
+   "place": "Boston, Lincolnshire, England",
+   "src": "https://www.yahoo.com/news/world/articles/christmas-tree-mix-leads-cannabis-133325784.html",
    "published": "2026-12-26",
-   "clue": "Komodo dragons = Indonesia; south of Jakarta lies rainy Bogor"
-  },
-  {
-   "real": true,
-   "h": "Giant tortoise, 194, in {} is wrongly reported dead worldwide after a crypto scammer poses as his vet",
-   "hint": "the remote island where Napoleon died",
-   "lat": -15.9277,
-   "lng": -5.7161,
-   "place": "Saint Helena",
-   "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnBPY3kxWkQxVXh4V0d4VGEtclRvU1RWZjkxVDRnd2UwTTNMMlh3YWtuZjRLRDV3Q0lWNjNMVnlNQXZldHBZdG9SeFpjYjZwOUdIMlJHNzNYWWJ4T1B5LTdYNDhmQkNlOC1mSGVGMDdfREhIWjJLU3ZGdzg2ZHJDSE5NSGFGc25HV3FLVXR6TQ?oc=5",
-   "published": "2026-04-02",
-   "clue": "The remote island where Napoleon died in exile = Saint Helena"
-  },
-  {
-   "real": true,
-   "h": "Man in {} who has celebrated Christmas every day since 1993 admits he once stopped for three weeks",
-   "hint": "a town east of the spa city where Mary Shelley wrote much of Frankenstein",
-   "lat": 51.3759,
-   "lng": -2.1315,
-   "place": "Melksham, Wiltshire",
-   "src": "https://www.mirror.co.uk/news/uk-news/man-who-celebrates-christmas-every-37913522",
-   "published": "2026-12-25",
-   "clue": "Frankenstein's spa city = Bath; east of it is Melksham, Wiltshire"
+   "clue": "The Red Sox's city took its name from Boston in Lincolnshire, England"
   },
   {
    "real": false,
-   "h": "Man in {} takes his brother to court for inking in the last zero of a sudoku he spent 16 days on",
-   "tell": "A standard sudoku uses only the digits 1 to 9, so there is never a zero to fill in."
+   "h": "Wooden pirate stolen from a bar in {} sends 31 postcards, one for each day of November, then comes home by taxi",
+   "tell": "November has only 30 days."
+  },
+  {
+   "real": true,
+   "h": "Head teacher in {} crouches like a rooster at the town hall to ask for a school playground",
+   "hint": "a small community in the desert state of maharajas and the Pink City",
+   "lat": 27.0215,
+   "lng": 75.0028,
+   "place": "Nawa, Rajasthan",
+   "src": "https://www.etvbharat.com/en/state/rajasthan-principal-submits-request-for-school-playground-to-municipality-in-murga-position-enn26122804830",
+   "published": "2026-12-28",
+   "clue": "Desert maharajas and Jaipur, the Pink City = Rajasthan, India"
+  },
+  {
+   "real": true,
+   "h": "Firefighters in {} race to a house fire and find drunk people who want their swimming pool filled",
+   "hint": "the salsa-mad home city of Pablo Escobar's biggest cartel rivals",
+   "lat": 3.4108,
+   "lng": -76.5812,
+   "place": "Cali, Colombia",
+   "src": "https://www.eltiempo.com/colombia/cali/el-insolito-llamado-por-un-supuesto-incendio-en-una-casa-del-suroriente-de-cali-que-indigno-a-los-bomberos-y-a-toda-la-ciudad-todo-fue-un-engano-3612439",
+   "published": "2026-12-29",
+   "clue": "Salsa plus Escobar's rivals, the Cali Cartel = Cali, Colombia"
+  },
+  {
+   "real": true,
+   "h": "Rugby club in {} moves a 69-year-old staff member into a player's house to watch what he eats",
+   "hint": "a Basque city known for its cured ham",
+   "lat": 43.4945,
+   "lng": -1.4737,
+   "place": "Bayonne, Pyrénées-Atlantiques",
+   "src": "https://www.lefigaro.fr/sports/rugby/rugby-du-magret-mais-sans-le-gras-a-bayonne-l-insolite-colocation-de-tevita-tatafu-avec-l-intendant-charge-de-son-alimentation-202612",
+   "published": "2026-12-19",
+   "clue": "Basque city famous for cured ham = Bayonne ham = Bayonne, France"
+  },
+  {
+   "real": false,
+   "h": "Flat-earth club in {} expels its treasurer for coming home from Antarctica with a polar bear selfie",
+   "tell": "Polar bears live in the Arctic; there are none in Antarctica."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Couple in Palasa, Andhra Pradesh throw their pet rooster a ninth birthday party with a gold chain and a 9 kg []",
+   "h2": "Clerk in Bilbao, Spain fakes a pay rise on his contract to get a mortgage, but forgets the copies in the office []",
    "ans": [
-    "cake",
-    "cakes",
-    "gateau"
+    "printer",
+    "printers",
+    "copier",
+    "copiers"
    ],
    "alt": [
-    "pie",
-    "dessert",
-    "sponge",
-    "pudding",
-    "cupcake",
-    "sweet"
+    "photocopier",
+    "scanner",
+    "fax",
+    "shredder",
+    "drawer",
+    "tray",
+    "kitchen"
    ],
-   "place": "Palasa, Andhra Pradesh",
-   "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mb2ZDejNSZHdMdDh0MkdRZURMclNaZXlZc2FhVnVaMkluLUpuSGd4dnhnMzh4OGNkN0E4SUpHSFl3bGttbG9SM2ZQZV9mMHBPX3hyZUdONmFNZG1UckdJ?oc=5",
-   "published": "2026-12-27",
-   "vec": "BTnZBlgc5gcCC9r3XVAaCAH9J6k721QFAAS0S1/fcemTf+oP5WJI2zEIzNITPg+0++8="
-  },
-  {
-   "real": true,
-   "h2": "Reporter in Tauranga, New Zealand is given an official chaperone for a meeting with a famous hospital []",
-   "ans": [
-    "cat",
-    "cats",
-    "feline",
-    "moggy",
-    "kitty",
-    "puss",
-    "pussy"
-   ],
-   "alt": [
-    "kitten",
-    "pet",
-    "animal",
-    "tomcat"
-   ],
-   "place": "Tauranga, New Zealand",
-   "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcEYyZ1V5YjRMRzFMR0JxWm9GdmhnZS1YSzhCT3pfR1B4NEpTOGZvREtvb1NGQ2FPTzNzc0s1S1JjU1lWaEFXTDBMejlkUXc5c21hS3Y1RENGS0lHOU05YVBZTHh2eWJjUmdCV0N3clNqcE9ScUpiRnhBX1RqNW5FdVAxQ1lMNGg0Y2RQLXVOcG5rdzVBRFc1QXMweHJra3otcXdRWTVmajFIN3h4QWNiUzVJckdKeDdSYV8wQzlaQ0ROa1RWVXdEVVAyWDdHdmJyZzF1ZXh6WDhDWDJPcFhhWmh2LUdsZEVldFhF?oc=5",
-   "published": "2026-12-26",
-   "vec": "KNTQ/xQwxMM47x5EUCIiGPk2juzKEyAnNpmaIAm7fxDpSuwdDdkeq/cr2j1R5yWQPxU="
-  },
-  {
-   "real": true,
-   "h2": "Runner wins a 100km race in Shenzhen, China, then is disqualified for carrying a power bank without its charging []",
-   "ans": [
-    "cable",
-    "cables",
-    "cord",
-    "cords",
-    "lead",
-    "wire"
-   ],
-   "alt": [
-    "plug",
-    "adapter",
-    "socket",
-    "battery",
-    "charger"
-   ],
-   "place": "Shenzhen, China",
-   "src": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
+   "place": "Bilbao, Spain",
+   "src": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPb19LdVBzbHdaUk5KNE5sclk4MUxEWnpwbVVzZjV0Y1JyRkFXYU9qdEhiYldqUzRFWjJXWjAyWHl3TWxFc2ZfQ3NPR2p1Q2hwZVRCNjBta3JOS1VQQVhvREhPZ3pIUWdUODlaemdGN0NkOU8xcGJMUXcxbEN6OFV5bWVhMWthSHV0UTRDZE1DUkRYWVZuSTBMdG14SHBrYU9mSnFyb0JSa0dpYURHNnIwUERHYjBfbTlwYi1EU2I1SUVrZlBuQUZpR1BjRFVOUDRWbGxIRDlxZFh1dGh2RU1HeXZzdm9nd0NwOUk3YlZOWi03OGw5OFdFclNGOGZBYkNyV1QwTXFjVks1c3ItS3BycVI0eHpjTXN2Z0lOX3E1a3Bidw?oc=5",
    "published": "2026-12-29",
-   "vec": "ERVHUt8nz+oc+RAO9ETzIdAe9epGBPMr+sr1BSPwfyYjBtjv+fDY+iwX9Rq9/Or36B8="
+   "vec": "9OY35RHt3cL3Ay4kB/zy/aUhAMUg3tQh+sjW+SIFId70BgIK5DoS7n8m+wvvHSr8A/8="
   },
   {
    "real": true,
-   "h2": "Campaigners in West Norfolk, England 'rename' two [] to protest against an AI data centre, using signs designed by AI",
+   "h2": "Man, 60, picked up in St. Petersburg, Florida is caught for the third time taking drugs into jail inside his prosthetic []",
    "ans": [
-    "villages",
-    "village",
-    "hamlets",
-    "hamlet",
-    "settlements"
+    "leg",
+    "legs",
+    "peg"
    ],
    "alt": [
-    "towns",
-    "town",
-    "streets",
-    "roads",
-    "parishes",
-    "places"
+    "arm",
+    "foot",
+    "limb",
+    "hand",
+    "knee",
+    "thigh",
+    "ankle"
    ],
-   "place": "Tilney St Lawrence, Norfolk, England",
-   "src": "https://metro.co.uk/2026/12/18/villages-renamed-protest-data-centre-billboards-designed-ai-29853791/",
-   "published": "2026-12-18",
-   "vec": "LvAL7/AD6Qjx1+7DJtruCCoLCR3vBhYj/AjpBBzxf/MLBw0z/t3+Nd8BH+78AdPuAMo="
-  },
-  {
-   "real": true,
-   "h2": "Officials in Na Di, Thailand sniff a mystery 7-tonne heap, and a man says it is pepper to keep wild [] away",
-   "ans": [
-    "elephants",
-    "elephant"
-   ],
-   "alt": [
-    "tigers",
-    "monkeys",
-    "boars",
-    "buffalo",
-    "bears",
-    "animals"
-   ],
-   "place": "Na Di, Prachinburi, Thailand",
-   "src": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRm1fU21PdnVpUVZxbHk0bXlxaXN3RjFROW5kUldpaG40NGlaNmFhbGhLLVJoRkJ4cGM1clBtQm1nSzl2S1NJancwNlFrV0NtNWF4SWlrdUZuWlNKUWs4SHR3?oc=5",
+   "place": "St. Petersburg, Florida",
+   "src": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ed1A4MzU0MEp2RDBzdFA4WlF1c1JTZ3plSVJ4SFFNdE1kc0VGOFJsdGNTRmlUeDRJdU5HbWNhZjZ5QTlEa2JrN0g2OFB2WHdtWGEwbl9SNHhZOVJfckdiT3ZwV0ZBZTFyVWQ0endwbjBrbnhmMUZJZTNYRDU?oc=5",
    "published": "2026-12-29",
-   "vec": "N67bzz/xuZU22SALYMRSJGorgf+TEBztIPT74/q3WVzyExhP/qnP4Y38KjV2+u++7ow="
+   "vec": "BwLbEP0bFjQu6RfxtRgACvHZwf7PIB0AD8wvKvzwfzMUPwsdNjMH6P0B7gcUCSTQGM0="
+  },
+  {
+   "real": true,
+   "h2": "Students with long, curled [] in Shandong, China are told to trim them or miss their arts entrance exam",
+   "ans": [
+    "eyelashes",
+    "eyelash",
+    "lashes",
+    "lash",
+    "fringe"
+   ],
+   "alt": [
+    "hair",
+    "nails",
+    "fingernails",
+    "eyebrows",
+    "fringes",
+    "moustaches"
+   ],
+   "place": "Shandong, China",
+   "src": "https://www.hindustantimes.com/trending/china-exam-authority-faces-backlash-for-asking-students-to-trim-their-eyelashes-101798181089606.html",
+   "published": "2026-12-25",
+   "vec": "0zLjzQRbI8kMDgFGEAgQ/bndIvXFFDq4KeINfzSr2ksqH88P3ggLzf7xHUrcqTIHNbA="
+  },
+  {
+   "real": true,
+   "h2": "Motorist in Draguignan, France films a man riding along on a [] with a wild boar propped between his legs",
+   "ans": [
+    "scooter",
+    "scooters",
+    "moped",
+    "mopeds",
+    "motorbike",
+    "bike",
+    "motorcycle"
+   ],
+   "alt": [
+    "bicycle",
+    "tractor",
+    "horse",
+    "quad",
+    "skateboard"
+   ],
+   "place": "Draguignan, France",
+   "src": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVMzWEdRSGlRcXVSUTVQTC1DdWh6NmtrTmZCRWxaVVNPdFd2X0lJOGZKWTBIeWY2dlBLQU9mblRyRFVsY09QREdXeU94SEFCOWJIam16R1VLR2ZuZ1c5TTJ4SFhpVUkwWHF0ZktRWVU3VmJSRzdrUTBwWEVSYW5XQ3NLUzRXN1ZJREFod1JKS1RQSFFlSzg3U0poRzV4OEhhZlFpd05CMHRFWF9Md3Vxc28yRmhwSHRYeDUxWFotMEZjRVVhU2s1c3h0NE51aUZEV1BFaEx3bUR2VHN6Z0pIenJDdXlFcUp3ZS1mX2pqNVllb3UyM1lhazVXTEpwTlNjWFQ1Vm50aDJOZllQMFpRLTgxZHNyQWc?oc=5",
+   "published": "2026-12-28",
+   "vec": "AfIzK+MhKAEb7ezzsvQe28l/CIkn7vQK/K/dHBYM6e3gMw3wERXvK/gYwRwzqfW58B8="
+  },
+  {
+   "real": true,
+   "h2": "Football club in Cairo, Egypt is fined because its striker played with 88 on his shirt and 98 on his []",
+   "ans": [
+    "shorts",
+    "short",
+    "trunks"
+   ],
+   "alt": [
+    "trousers",
+    "pants",
+    "socks",
+    "back",
+    "boots",
+    "sleeve",
+    "armband"
+   ],
+   "place": "Cairo, Egypt",
+   "src": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNZHowZzhuZkR3TzBXUXY3UmM2amY0eWtpbFRJenhoSTdtNV9JLWNMVzU5bzRsc0dHZlJMcEtBczlqRzJUcDhwakN3cktiU1dNamRJeXRTcWpHLVlISktRTEF2RjYzZnplN3Nnam1NRTYtRjVPU1BMY2pLZk9nSWlKYkR3UHE5UFZaVTNwRmxQbnJHMjRwTkNiRGZhcFVnX2JDWk1nUVUxOUdtTVFSa2pRVEpxZk11RVdwZ2ZKRTZJdHg2MmI3UWl1WnhFQThrdHhjQ0t2U0x1bDZyTVBudWpTbHBtal9PbXhtZU9STVpFQlEyenBKd0F2OW95eE5mSGZpTFNxbEJzUHQwUjgxYnpqZG1aTjlJLVd0aHI2Z01WTDNrRFMwYlRGMEtvQzYyQUZsOThmOVRWRS1KeTdDaHBwcG04UkFLLV81X3BaOVktdWozRnRNUzNBWW43ME9xUkZXQU9vd1ZnMF82bUNWbmd2VWstMjY3YlFIRWtGMWtnUzJyaEhjck93cWJsbHA4R1BUc3U1R2c3NHA4U2NRa1lJa0xjNmp5WlBuQjJGNzNkQ01ZUQ?oc=5",
+   "published": "2026-12-29",
+   "vec": "q/TN77wP2oEP1PwR2jwg+Mk9zZ31MzwEs+yzUgS0YUj/KwdMFfmewv8yBxHsrTSWzxw="
   }
  ]
 }

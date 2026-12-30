@@ -970,16 +970,32 @@
    "i": 1,
    "h": "Bomb squad clears a post office in {} over a ticking parcel, and finds 37 hourglasses inside",
    "tell": "Hourglasses run on falling sand and have no mechanism that ticks.",
-   "n": 728,
-   "pct": 69.0
+   "n": 731,
+   "pct": 69.1
   },
   {
    "day": "2026-12-28",
    "i": 6,
    "h": "Burglar in {} never takes off his woolly mittens, but police catch him from ten fingerprints on the safe",
    "tell": "Mittens cover the fingers, so he could not have left fingerprints.",
-   "n": 728,
-   "pct": 21.0
+   "n": 731,
+   "pct": 21.1
+  },
+  {
+   "day": "2026-12-29",
+   "i": 2,
+   "h": "Optician in {} is sued over glasses for a goldfish that fall off every time it blinks",
+   "tell": "Goldfish have no eyelids, so they cannot blink.",
+   "n": 693,
+   "pct": 15.2
+  },
+  {
+   "day": "2026-12-29",
+   "i": 5,
+   "h": "Bridge club in {} sues a shop whose manager put his own face on all 16 face cards in the deck",
+   "tell": "A standard deck has only 12 face cards: a jack, queen and king in each of four suits.",
+   "n": 693,
+   "pct": 46.6
   }
  ]
 }
