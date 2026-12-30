@@ -38,7 +38,7 @@
    "place": "Nawa, Rajasthan",
    "src": "https://www.etvbharat.com/en/state/rajasthan-principal-submits-request-for-school-playground-to-municipality-in-murga-position-enn26122804830",
    "published": "2026-12-28",
-   "clue": "Desert maharajas and Jaipur, the Pink City = Rajasthan, India"
+   "clue": "Maharajas and the Pink City = Rajasthan, India, home of Nawa"
   },
   {
    "real": true,
@@ -53,14 +53,14 @@
   },
   {
    "real": true,
-   "h": "Rugby club in {} moves a 69-year-old staff member into a player's house to watch what he eats",
-   "hint": "a Basque city known for its cured ham",
-   "lat": 43.4945,
-   "lng": -1.4737,
-   "place": "Bayonne, Pyrénées-Atlantiques",
-   "src": "https://www.lefigaro.fr/sports/rugby/rugby-du-magret-mais-sans-le-gras-a-bayonne-l-insolite-colocation-de-tevita-tatafu-avec-l-intendant-charge-de-son-alimentation-202612",
-   "published": "2026-12-19",
-   "clue": "Basque city famous for cured ham = Bayonne ham = Bayonne, France"
+   "h": "Shops in {} put 2028 in their New Year windows as a joke that the city is a year ahead",
+   "hint": "home of one of the world's oldest bridges still in use",
+   "lat": 36.9863599,
+   "lng": 35.3252861,
+   "place": "Adana, Türkiye",
+   "src": "https://www.haberler.com/yerel/adana-da-bazi-is-yerleri-camlarina-2028-yazisi-20574153-haberi/",
+   "published": "2026-12-30",
+   "clue": "Ancient Roman stone bridge = Adana, Türkiye"
   },
   {
    "real": false,
@@ -76,10 +76,11 @@
     "printer",
     "printers",
     "copier",
-    "copiers"
+    "copiers",
+    "photocopier",
+    "photocopiers"
    ],
    "alt": [
-    "photocopier",
     "scanner",
     "fax",
     "shredder",
@@ -121,8 +122,7 @@
     "eyelashes",
     "eyelash",
     "lashes",
-    "lash",
-    "fringe"
+    "lash"
    ],
    "alt": [
     "hair",
@@ -130,7 +130,8 @@
     "fingernails",
     "eyebrows",
     "fringes",
-    "moustaches"
+    "moustaches",
+    "fringe"
    ],
    "place": "Shandong, China",
    "src": "https://www.hindustantimes.com/trending/china-exam-authority-faces-backlash-for-asking-students-to-trim-their-eyelashes-101798181089606.html",
