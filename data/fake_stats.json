@@ -986,16 +986,32 @@
    "i": 2,
    "h": "Optician in {} is sued over glasses for a goldfish that fall off every time it blinks",
    "tell": "Goldfish have no eyelids, so they cannot blink.",
-   "n": 693,
-   "pct": 15.2
+   "n": 694,
+   "pct": 15.3
   },
   {
    "day": "2026-12-29",
    "i": 5,
    "h": "Bridge club in {} sues a shop whose manager put his own face on all 16 face cards in the deck",
    "tell": "A standard deck has only 12 face cards: a jack, queen and king in each of four suits.",
-   "n": 693,
-   "pct": 46.6
+   "n": 694,
+   "pct": 46.7
+  },
+  {
+   "day": "2026-12-30",
+   "i": 1,
+   "h": "Diner in {} sues a seafood restaurant after counting only nine of the ten arms on his grilled octopus",
+   "tell": "An octopus has eight arms, not ten.",
+   "n": 615,
+   "pct": 52.4
+  },
+  {
+   "day": "2026-12-30",
+   "i": 6,
+   "h": "Man in {} takes his brother to court for inking in the last zero of a sudoku he spent 16 days on",
+   "tell": "A standard sudoku uses only the digits 1 to 9, so there is never a zero to fill in.",
+   "n": 615,
+   "pct": 30.7
   }
  ]
 }

@@ -1926,23 +1926,23 @@
    "i": 0,
    "hint": "a small town in the central state where The Jungle Book is set",
    "place": "Gurh, Rewa, Madhya Pradesh",
-   "n": 683,
-   "pct": 16.3
+   "n": 684,
+   "pct": 16.2
   },
   {
    "day": "2026-12-29",
    "i": 1,
    "hint": "a northwestern town in the homeland of the astronomer Copernicus",
    "place": "Mieszkowice, West Pomerania",
-   "n": 690,
-   "pct": 26.2
+   "n": 691,
+   "pct": 26.3
   },
   {
    "day": "2026-12-29",
    "i": 3,
    "hint": "the capital of the \"Hips Don't Lie\" singer's homeland",
    "place": "Bogotá, Colombia",
-   "n": 690,
+   "n": 691,
    "pct": 41.0
   },
   {
@@ -1950,7 +1950,7 @@
    "i": 4,
    "hint": "a Black Sea city in the land of the legendary Trojan Horse",
    "place": "Bartın, Türkiye",
-   "n": 683,
+   "n": 684,
    "pct": 30.3
   },
   {
@@ -1958,8 +1958,48 @@
    "i": 6,
    "hint": "the county that hosts Glastonbury Festival",
    "place": "Somerset, England",
-   "n": 689,
-   "pct": 62.6
+   "n": 690,
+   "pct": 62.5
+  },
+  {
+   "day": "2026-12-30",
+   "i": 0,
+   "hint": "the capital city of kimchi, Hyundai and taekwondo",
+   "place": "Itaewon, Seoul, South Korea",
+   "n": 605,
+   "pct": 53.4
+  },
+  {
+   "day": "2026-12-30",
+   "i": 2,
+   "hint": "a city north of the megacity where Ayrton Senna was born",
+   "place": "Ribeirão Preto, Brazil",
+   "n": 610,
+   "pct": 9.0
+  },
+  {
+   "day": "2026-12-30",
+   "i": 3,
+   "hint": "a rainy city south of the Komodo dragon nation's capital",
+   "place": "Bogor, West Java",
+   "n": 598,
+   "pct": 15.9
+  },
+  {
+   "day": "2026-12-30",
+   "i": 4,
+   "hint": "the remote island where Napoleon died",
+   "place": "Saint Helena",
+   "n": 602,
+   "pct": 4.8
+  },
+  {
+   "day": "2026-12-30",
+   "i": 5,
+   "hint": "a town east of the spa city where Mary Shelley wrote much of Frankenstein",
+   "place": "Melksham, Wiltshire",
+   "n": 607,
+   "pct": 40.7
   }
  ]
 }

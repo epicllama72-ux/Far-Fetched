@@ -61,5 +61,12 @@
   "confidence": 3.4,
   "verdict": "about right",
   "swapped": []
+ },
+ "2027-01-01": {
+  "score": 6,
+  "of": 7,
+  "confidence": 3.6,
+  "verdict": "about right",
+  "swapped": []
  }
 }

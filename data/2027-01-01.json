@@ -1,0 +1,202 @@
+{
+ "date": "2027-01-01",
+ "generated": "2026-12-31T07:13:19+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Woman in {} props her door open with a stone for decades; burglars ignore it, and it is amber worth €1 million",
+   "hint": "a village in the homeland of Nadia Comăneci, gymnastics' first perfect 10",
+   "lat": 45.283,
+   "lng": 26.383,
+   "place": "Colți, Romania",
+   "src": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZThYUWtTWjlHOEpPc09YLVpHNXRVMmhaUW5kMVQ2d2JmVDFyNDN6V1gtdGQ0WFhHWVAwb3o3em5Ba2p0Qy04ZlhPOHk0ak5ETzhxcFVIc0tEQW5Xemp5RW5CREpGLTZ4Uk83RDN5aVF6VUNpLUtEVTZIMjU2M3l4RWtFaTFRUzZMNXdxLXNRUW9ZZDVHV2RxN1lSNWxSNVBSV0xPS0I3N0hPYTNZV3JPOHFYYU9Fa296WVNmU0Jrd05TUEpCUTk2Ym95OE5IN1h2VlRGV1l4SzAwLWFzSTc1VFdRR3BjcG5MbG1OMmZ6YndacnFEM3MtMm1TOE9IQVE?oc=5",
+   "published": "2026-11-03",
+   "clue": "Nadia Comăneci, gymnastics' first perfect 10 = Romania"
+  },
+  {
+   "real": false,
+   "h": "Beautician faces court in {} for gluing false lashes to the eyelids of a customer's pet python",
+   "tell": "Snakes have no eyelids; a clear scale covers each eye."
+  },
+  {
+   "real": true,
+   "h": "Young people in {} pay about 4 euros a day for a desk in an office where they pretend to work",
+   "hint": "a port city east of the capital with the Forbidden City",
+   "lat": 39.9368,
+   "lng": 119.5942,
+   "place": "Qinhuangdao, Hebei",
+   "src": "https://chine.in/actualite/insolite-qinhuangdao-yuans-par-jour_178427.html",
+   "published": "2026-12-28",
+   "clue": "Forbidden City = Beijing, and Qinhuangdao is the port east of it, in China"
+  },
+  {
+   "real": true,
+   "h": "Man in {} caught on camera in his neighbour's swimming pool replies: \"You take my lemons\"",
+   "hint": "an Atlantic port southwest of the city where tango was born",
+   "lat": -38.7177,
+   "lng": -62.2655,
+   "place": "Bahía Blanca, Argentina",
+   "src": "https://www.eltrecetv.com.ar/arriba-argentinos/2026/12/22/se-fue-de-vacaciones-reviso-las-camaras-y-descubrio-a-su-vecino-usando-su-pileta-el-insolito-reclamo-se-volvio-viral/",
+   "published": "2026-12-22",
+   "clue": "Tango's birthplace = Buenos Aires; southwest lies Bahía Blanca, Argentina"
+  },
+  {
+   "real": true,
+   "h": "Tourists come from as far as Cambodia for a five-star waterfall in {}; it is a puddle with fake reviews",
+   "hint": "the city where the band Oasis formed",
+   "lat": 53.4443,
+   "lng": -2.1932,
+   "place": "Manchester, England",
+   "src": "https://www.hindustantimes.com/trending/tourists-travel-from-across-world-to-see-manchester-waterfall-after-fake-google-reviews-101798611202343.html",
+   "published": "2026-12-30",
+   "clue": "Oasis formed here = Manchester, England"
+  },
+  {
+   "real": true,
+   "h": "Shop in {} wishes \"100 years of diarrhea\" on the thief who took its 75-pound concrete fox",
+   "hint": "a town northwest of the city that invented deep-dish pizza",
+   "lat": 42.3333,
+   "lng": -88.2668,
+   "place": "McHenry, Illinois",
+   "src": "https://www.lakemchenryscanner.com/2026/12/28/i-wish-you-100-years-of-diarrhea-shop-calls-out-thief-who-stole-75-pound-fox-statue-the-3rd-taken-in-downtown-mchenry/",
+   "published": "2026-12-28",
+   "clue": "Deep-dish pizza = Chicago, and McHenry lies northwest of it, in Illinois"
+  },
+  {
+   "real": false,
+   "h": "Wax museum in {} is robbed of three heads, one from each beheaded wife of Henry VIII, and a left foot",
+   "tell": "Only two of Henry VIII's wives were beheaded, Anne Boleyn and Catherine Howard."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "[] in Lorient, France keeps New Year going with live bands, mulled wine and parties on 32 and 33 December",
+   "ans": [
+    "tavern",
+    "taverns",
+    "bar",
+    "bars",
+    "pub",
+    "pubs",
+    "inn",
+    "bistro",
+    "cafe",
+    "brewery"
+   ],
+   "alt": [
+    "restaurant",
+    "nightclub",
+    "club",
+    "hotel"
+   ],
+   "place": "Lorient, France",
+   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWdzc2Fwc1YzMy1xZko4MGI3Wmw2UEFfYUdNRGl6Ql9jdWR2bHUxODNBbzdGR25KVGU0akpkUE5ZQlB1Y2R1V0VqV1lTekQ2R2pDajlyNjhsTmdpY2dJdTJFSUQ3ZDQ5VjJLa3ZvS3JtaDdubEpWOHFrWV82cVJXVG5PVnh0VXh0ai14bWRYWXVqUFFQMVJjeVZjN09wRVJSVE1TdHFvYURtQm1vc01iZlgya3F4a1Q3d1d1RUk4VWE2VDVJNV9qNGcwblozbEw5TWFaTXZYaE83UQ?oc=5",
+   "published": "2026-12-30",
+   "vec": "/yum/Um7iv3huK4fEQfsDyRHvvRO28NT4OrkPijmErH2SxT6CtwMMgXgozMfB86BMec="
+  },
+  {
+   "real": true,
+   "h2": "Man, 25, heads for another bar in Vienna, Austria and wakes up under a manhole cover in the [], shouting for help",
+   "ans": [
+    "sewer",
+    "sewers",
+    "sewerage",
+    "drain",
+    "drains",
+    "culvert",
+    "sewage"
+   ],
+   "alt": [
+    "tunnel",
+    "gutter",
+    "pipe",
+    "basement",
+    "cellar",
+    "canal",
+    "underground"
+   ],
+   "place": "Vienna, Austria",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXdYWEhSN2h5cHcyNzVPbUxUdEtDNHE1M0JqOXV1OWRPYU82eHdHSXN1cU50ejAwX2pmM3Z5MDZDVTBWc0lGeG9JLXZ6ZHAzcGhKS3Q1YVg2VVZtUXo2NkhSTnRqMWtiWGhCQ1gySklmRHBLQU5sLU9lN1Z6QkNJUUdfMlh3SHhldUxOa3YtMEZscTNhemozeTJfc29KS0pvOEVVV29yeElWVndMbzQxQQ?oc=5",
+   "published": "2026-12-30",
+   "vec": "KP5G74QQFfMdB/AbKAzODf1JLfktwtDx9NwOPDPhUg4w6c1UKAB/MfYIAkHD/uTjQPI="
+  },
+  {
+   "real": true,
+   "h2": "Man changing clothes in a portable [] in Příbram, Czechia climbs up beside the seat, slips into the hole and must be cut free",
+   "ans": [
+    "toilet",
+    "toilets",
+    "loo",
+    "loos",
+    "lavatory",
+    "potty",
+    "commode",
+    "privy"
+   ],
+   "alt": [
+    "bathroom",
+    "restroom",
+    "cabin",
+    "shower",
+    "urinal",
+    "latrine",
+    "cubicle"
+   ],
+   "place": "Příbram, Czechia",
+   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYndUd1Y2ektCTTNqbjNoYlRudS1STS1Ucl9OWVdqejk1b09pUXJRNFVROFc1VzB5WXBNekJNVVRmWlRKelk4d2V4Qmd3VVZkcXZhOTNadVc2V3RxQi1QZnBjY3RITmY1YngyRk9PRmp2bGg1emtiVzlJdHZOUzhkX3JXV1JkeUxzZ2pBbFJUcmVnWHJ4ZzZVLVI4N2ZiaDkza2NHSHlOaHNyajdpenRHSy1zZjBjUQ?oc=5",
+   "published": "2026-12-30",
+   "vec": "+goY0u3zKeUx6dr6IzENN9tiDOFGKRMDBLbpSj8BWRrnJth/Uzg75knu9nQtL+zVLN0="
+  },
+  {
+   "real": true,
+   "h2": "Police in Bhuj, in the dry state of Gujarat, India, lift out a toilet and find a bootlegger's cellar with 2,492 bottles of []",
+   "ans": [
+    "liquor",
+    "alcohol",
+    "booze",
+    "spirits"
+   ],
+   "alt": [
+    "whisky",
+    "whiskey",
+    "beer",
+    "wine",
+    "rum",
+    "vodka",
+    "gin",
+    "moonshine"
+   ],
+   "place": "Bhuj, Gujarat",
+   "src": "https://www.hindustantimes.com/trending/gujarat-cops-find-liquor-worth-rs-10-lakh-hidden-in-underground-cellar-beneath-toilet-101798605724470.html",
+   "published": "2026-12-30",
+   "vec": "uqbQFwQhyedJSwkFNOMnE+MxDK5/2Bc8qqfnGWL8PvjcMSHm3AQGRQYo7DX7GJLlLeA="
+  },
+  {
+   "real": true,
+   "h2": "Nearly 250 tiny [] in custom-made costumes act out the birth of Jesus at a park in Mexico City, Mexico",
+   "ans": [
+    "dogs",
+    "dog",
+    "chihuahuas",
+    "chihuahua",
+    "canines",
+    "pups",
+    "pooches"
+   ],
+   "alt": [
+    "puppies",
+    "puppy",
+    "pets",
+    "cats",
+    "poodles",
+    "dachshunds",
+    "children"
+   ],
+   "place": "Mexico City, Mexico",
+   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnh5Q0dkaDRKU3V2ek1FQzBfRnpoOVo3Q0ZUVlpSTkx1YXZwYTJwT0RQcUp3d3ZpWjlRcjZ4SUpnc0ZkSnJVaTBuYldPRWZmSXo2WkdjMzNqMU9QVGdQYXRWZGF5dHlvNzhEb0U5RDZUcUhUSjRSeGluS3c0NmpnQkFFSzFQVW9Ca2Z0NmgxQzM2Q3VoMUJUdERoSXNUVGRUOHU5d2hDVmg?oc=5",
+   "published": "2026-12-21",
+   "vec": "M7b1xhMRuONDzgMFUg0V/hszi8bfJlQoEK3IBDqsezXi7wc6GekK8vT2I1Z/3/PMFgQ="
+  }
+ ]
+}
