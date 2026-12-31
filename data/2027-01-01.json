@@ -4,45 +4,45 @@
  "call": [
   {
    "real": true,
-   "h": "Woman in {} props her door open with a stone for decades; burglars ignore it, and it is amber worth €1 million",
-   "hint": "a village in the homeland of Nadia Comăneci, gymnastics' first perfect 10",
-   "lat": 45.283,
-   "lng": 26.383,
-   "place": "Colți, Romania",
-   "src": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZThYUWtTWjlHOEpPc09YLVpHNXRVMmhaUW5kMVQ2d2JmVDFyNDN6V1gtdGQ0WFhHWVAwb3o3em5Ba2p0Qy04ZlhPOHk0ak5ETzhxcFVIc0tEQW5Xemp5RW5CREpGLTZ4Uk83RDN5aVF6VUNpLUtEVTZIMjU2M3l4RWtFaTFRUzZMNXdxLXNRUW9ZZDVHV2RxN1lSNWxSNVBSV0xPS0I3N0hPYTNZV3JPOHFYYU9Fa296WVNmU0Jrd05TUEpCUTk2Ym95OE5IN1h2VlRGV1l4SzAwLWFzSTc1VFdRR3BjcG5MbG1OMmZ6YndacnFEM3MtMm1TOE9IQVE?oc=5",
-   "published": "2026-11-03",
-   "clue": "Nadia Comăneci, gymnastics' first perfect 10 = Romania"
+   "h": "Shoplifters in {} flee with five cooked lobsters and 2kg of mussels hidden in a specially adapted jacket",
+   "hint": "a town in the homeland of waffles and the creator of Tintin",
+   "lat": 50.6305665,
+   "lng": 6.0312717,
+   "place": "Eupen, Belgium",
+   "src": "https://www.grenzecho.net/151366/artikel/2026-12-31/hummer-und-muscheln-gestohlen-polizei-greift-tatverdachtige-auf",
+   "published": "2026-12-31",
+   "clue": "Waffles and Tintin's creator = Belgium, home of Eupen"
   },
   {
    "real": false,
-   "h": "Beautician faces court in {} for gluing false lashes to the eyelids of a customer's pet python",
-   "tell": "Snakes have no eyelids; a clear scale covers each eye."
+   "h": "Snail trainer in {} is banned from racing after a judge spots tiny shoes on all four of his snail's feet",
+   "tell": "A snail has only one foot."
   },
   {
    "real": true,
    "h": "Young people in {} pay about 4 euros a day for a desk in an office where they pretend to work",
-   "hint": "a port city east of the capital with the Forbidden City",
+   "hint": "the port city where the Great Wall meets the sea",
    "lat": 39.9368,
    "lng": 119.5942,
    "place": "Qinhuangdao, Hebei",
    "src": "https://chine.in/actualite/insolite-qinhuangdao-yuans-par-jour_178427.html",
    "published": "2026-12-28",
-   "clue": "Forbidden City = Beijing, and Qinhuangdao is the port east of it, in China"
+   "clue": "Where the Great Wall meets the sea = Qinhuangdao, China"
   },
   {
    "real": true,
-   "h": "Man in {} caught on camera in his neighbour's swimming pool replies: \"You take my lemons\"",
-   "hint": "an Atlantic port southwest of the city where tango was born",
+   "h": "Man in {} is caught on camera in his neighbour's pool and says it is fair, because the neighbour picks his lemons",
+   "hint": "the birthplace of NBA star Manu Ginóbili",
    "lat": -38.7177,
    "lng": -62.2655,
    "place": "Bahía Blanca, Argentina",
    "src": "https://www.eltrecetv.com.ar/arriba-argentinos/2026/12/22/se-fue-de-vacaciones-reviso-las-camaras-y-descubrio-a-su-vecino-usando-su-pileta-el-insolito-reclamo-se-volvio-viral/",
    "published": "2026-12-22",
-   "clue": "Tango's birthplace = Buenos Aires; southwest lies Bahía Blanca, Argentina"
+   "clue": "Manu Ginóbili's birthplace = Bahía Blanca, Argentina"
   },
   {
    "real": true,
-   "h": "Tourists come from as far as Cambodia for a five-star waterfall in {}; it is a puddle with fake reviews",
+   "h": "Tourists travel to {} to see a waterfall with five-star reviews, but the reviews are a joke and it is a puddle",
    "hint": "the city where the band Oasis formed",
    "lat": 53.4443,
    "lng": -2.1932,
@@ -54,17 +54,17 @@
   {
    "real": true,
    "h": "Shop in {} wishes \"100 years of diarrhea\" on the thief who took its 75-pound concrete fox",
-   "hint": "a town northwest of the city that invented deep-dish pizza",
+   "hint": "a river city in the state where Walt Disney was born",
    "lat": 42.3333,
    "lng": -88.2668,
    "place": "McHenry, Illinois",
    "src": "https://www.lakemchenryscanner.com/2026/12/28/i-wish-you-100-years-of-diarrhea-shop-calls-out-thief-who-stole-75-pound-fox-statue-the-3rd-taken-in-downtown-mchenry/",
    "published": "2026-12-28",
-   "clue": "Deep-dish pizza = Chicago, and McHenry lies northwest of it, in Illinois"
+   "clue": "Walt Disney's birth state = Illinois, home of McHenry"
   },
   {
    "real": false,
-   "h": "Wax museum in {} is robbed of three heads, one from each beheaded wife of Henry VIII, and a left foot",
+   "h": "Thieves break into a wax museum in {} and steal the heads of Henry VIII's three beheaded wives",
    "tell": "Only two of Henry VIII's wives were beheaded, Anne Boleyn and Catherine Howard."
   }
  ],
@@ -82,7 +82,10 @@
     "inn",
     "bistro",
     "cafe",
-    "brewery"
+    "brewery",
+    "alehouse",
+    "saloon",
+    "boozer"
    ],
    "alt": [
     "restaurant",
@@ -97,7 +100,7 @@
   },
   {
    "real": true,
-   "h2": "Man, 25, heads for another bar in Vienna, Austria and wakes up under a manhole cover in the [], shouting for help",
+   "h2": "Man, 25, on a night out in Vienna, Austria ends up under a manhole cover in the [] and is stuck there for 12 hours",
    "ans": [
     "sewer",
     "sewers",

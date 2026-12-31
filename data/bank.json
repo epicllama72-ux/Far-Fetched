@@ -4622,28 +4622,6 @@
    "rules": 2
   },
   {
-   "id": 265,
-   "h": "Shoplifters in {} flee with five cooked lobsters and 2kg of mussels hidden in a specially adapted jacket",
-   "place": "Eupen, Liège",
-   "geocode": "Eupen, Belgium",
-   "lat": 50.6305665,
-   "lng": 6.0312717,
-   "country": "Belgium",
-   "cc": "BE",
-   "hint": "a town in the homeland of waffles and the creator of Tintin",
-   "clue": "Waffles and Tintin's creator = Belgium, home of Eupen",
-   "clue_strength": 3,
-   "mappable": 3,
-   "unbelievable": 3,
-   "theme": "crime",
-   "src": "https://www.grenzecho.net/151366/artikel/2026-12-31/hummer-und-muscheln-gestohlen-polizei-greift-tatverdachtige-auf",
-   "published": "2026-12-31",
-   "jargon_only": false,
-   "daily_only": true,
-   "banked": "2026-12-31",
-   "rules": 2
-  },
-  {
    "id": 266,
    "h": "Wardens in {} go to collect 10 bats from a balcony and find more than 200, with 26 in a mop bucket",
    "place": "Warsaw, Poland",
