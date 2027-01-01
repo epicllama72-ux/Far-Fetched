@@ -1,205 +1,197 @@
 {
- "date": "2027-01-01",
- "generated": "2026-12-31T07:13:19+00:00",
+ "date": "2027-01-02",
+ "generated": "2027-01-01T07:33:30+00:00",
  "call": [
   {
    "real": true,
-   "h": "Shoplifters in {} flee with five cooked lobsters and 2kg of mussels hidden in a specially adapted jacket",
-   "hint": "a town in the homeland of waffles and the creator of Tintin",
-   "lat": 50.6305665,
-   "lng": 6.0312717,
-   "place": "Eupen, Belgium",
-   "src": "https://www.grenzecho.net/151366/artikel/2026-12-31/hummer-und-muscheln-gestohlen-polizei-greift-tatverdachtige-auf",
+   "h": "Burglar breaks into a judge's home at midnight in {} and asks to steal enough to get himself jailed",
+   "hint": "the northern city of kebabs and nawabs in the land of Gandhi and Bollywood",
+   "lat": 26.8381,
+   "lng": 80.9346,
+   "place": "Lucknow, India",
+   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakJCQlhjaXBnbjRNcFZrMnhqbVRaeWEwWE9zOWE3cFZ5M0ZaVTJJMVdXZ0QxaWFjWFdpUXNlN3hSSEZaWVUwaHlJbkktTVM0eHlzemFLajd6S09FTGpPWnJVVWN0TEZCdFkzSVZJNVNyWGZybFJpRkNWcTBlNDlkQjhJeHhpZmIxZ3E5NGt6WFJzMi1DSEppNEU2SVE2bGtsU0V1OGstck5BVVRtVTJtZnFvT253Zw?oc=5",
    "published": "2026-12-31",
-   "clue": "Waffles and Tintin's creator = Belgium, home of Eupen"
+   "clue": "Kebabs and nawabs = Lucknow, India"
   },
   {
    "real": false,
-   "h": "Snail trainer in {} is banned from racing after a judge spots tiny shoes on all four of his snail's feet",
-   "tell": "A snail has only one foot."
+   "h": "Flea circus in {} sells out for seven weeks before its star jumpers are exposed as head lice",
+   "tell": "Head lice cannot jump; they only crawl, so they could never pass as star jumpers."
   },
   {
    "real": true,
-   "h": "Young people in {} pay about 4 euros a day for a desk in an office where they pretend to work",
-   "hint": "the port city where the Great Wall meets the sea",
-   "lat": 39.9368,
-   "lng": 119.5942,
-   "place": "Qinhuangdao, Hebei",
-   "src": "https://chine.in/actualite/insolite-qinhuangdao-yuans-par-jour_178427.html",
-   "published": "2026-12-28",
-   "clue": "Where the Great Wall meets the sea = Qinhuangdao, China"
-  },
-  {
-   "real": true,
-   "h": "Man in {} is caught on camera in his neighbour's pool and says it is fair, because the neighbour picks his lemons",
-   "hint": "the birthplace of NBA star Manu Ginóbili",
-   "lat": -38.7177,
-   "lng": -62.2655,
-   "place": "Bahía Blanca, Argentina",
-   "src": "https://www.eltrecetv.com.ar/arriba-argentinos/2026/12/22/se-fue-de-vacaciones-reviso-las-camaras-y-descubrio-a-su-vecino-usando-su-pileta-el-insolito-reclamo-se-volvio-viral/",
-   "published": "2026-12-22",
-   "clue": "Manu Ginóbili's birthplace = Bahía Blanca, Argentina"
-  },
-  {
-   "real": true,
-   "h": "Tourists travel to {} to see a waterfall with five-star reviews, but the reviews are a joke and it is a puddle",
-   "hint": "the city where the band Oasis formed",
-   "lat": 53.4443,
-   "lng": -2.1932,
-   "place": "Manchester, England",
-   "src": "https://www.hindustantimes.com/trending/tourists-travel-from-across-world-to-see-manchester-waterfall-after-fake-google-reviews-101798611202343.html",
+   "h": "Helicopter wheel falls through a greenhouse in {}, and then the pilot phones to ask for it back",
+   "hint": "a far western town in the land that invented the tango",
+   "lat": -33.1085,
+   "lng": -69.013,
+   "place": "Luján de Cuyo, Mendoza",
+   "src": "https://www.clarin.com/sociedad/insolito-objeto-cayo-cielo-frente-residencia-gobernador-mendoza_0_XfAGQRTXGu.html",
    "published": "2026-12-30",
-   "clue": "Oasis formed here = Manchester, England"
+   "clue": "Tango = Argentina, where Luján de Cuyo lies in the far west"
   },
   {
    "real": true,
-   "h": "Shop in {} wishes \"100 years of diarrhea\" on the thief who took its 75-pound concrete fox",
-   "hint": "a river city in the state where Walt Disney was born",
-   "lat": 42.3333,
-   "lng": -88.2668,
-   "place": "McHenry, Illinois",
-   "src": "https://www.lakemchenryscanner.com/2026/12/28/i-wish-you-100-years-of-diarrhea-shop-calls-out-thief-who-stole-75-pound-fox-statue-the-3rd-taken-in-downtown-mchenry/",
-   "published": "2026-12-28",
-   "clue": "Walt Disney's birth state = Illinois, home of McHenry"
+   "h": "Burglar in {} drives a digger into a shop, and his smartwatch calls the police because it senses a crash",
+   "hint": "a village northeast of the Beatles' home city",
+   "lat": 53.9445,
+   "lng": -1.8853,
+   "place": "Addingham, West Yorkshire",
+   "src": "https://www.dailymail.com/news/article-16400257/Moment-gang-ram-raid-store-stolen-telehandler-ATM.html",
+   "published": "2026-12-30",
+   "clue": "Beatles = Liverpool, and Addingham lies northeast of it, in West Yorkshire"
+  },
+  {
+   "real": true,
+   "h": "Father Christmas is officially authorised to drive and park on rooftops in {}",
+   "hint": "a city near where the land of croissants meets the land of paella",
+   "lat": 43.2958,
+   "lng": -0.3686,
+   "place": "Pau, France",
+   "src": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazJrajl2RVFQRlFvVHZTR2xoYUVDTzZrSEI3eTFUVlktVm1YY05rbU1yQktyMUtfTllpRmNacndXMWhSR0w3LXVlU29hWWxiS1pBRXZzYm8xdlFuMHphTDNzS1lwM1NneG5wa1pqUmsybC1GdDJqQl9TQXVERW5XRGVCNl9hc2lnYkl6dEx0NGZIa2ZQajQ5aVlEdENpMkhnVEhwWl9HYjY1cU9LLW5xNFRLMkZNT3Y4cFRNdzFUNmhDZGlld0c5ZERTN3NNMFNBZ2lULWk4R2wzUnlnY1lMTXlINTdsUGFwUkJYd2EyaEN1ZDUzY2RCNXNGckVKSjcyTUVJ?oc=5",
+   "published": "2026-12-22",
+   "clue": "Croissants = France, paella = Spain, and Pau is near their border, in France"
+  },
+  {
+   "real": true,
+   "h": "Football fans in {} gift-wrap boxes of worms for their club's bosses, and the bomb squad is called in",
+   "hint": "a seaside village near the city where Christopher Columbus was born",
+   "lat": 44.3791,
+   "lng": 9.068,
+   "place": "Bogliasco, Italy",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRVllOWZiaXJvSmg3WWd6eEJMOGhlZ0hiU3Q1bTQzZ1dMWXdNYXNYbnhxbGZlNzl3UTMtc0QzejExaElla1dUdDZqYVZjWnp0UkNCVkZn?oc=5",
+   "published": "2026-12-31",
+   "clue": "Columbus was born in Genoa, and seaside Bogliasco is close by in Italy"
   },
   {
    "real": false,
-   "h": "Thieves break into a wax museum in {} and steal the heads of Henry VIII's three beheaded wives",
-   "tell": "Only two of Henry VIII's wives were beheaded, Anne Boleyn and Catherine Howard."
+   "h": "Wife in {} hires 23 mourners and a hearse to bury her husband's karaoke machine on 29 February 2023",
+   "tell": "2023 was not a leap year, so there was no 29 February."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "[] in Lorient, France keeps New Year going with live bands, mulled wine and parties on 32 and 33 December",
+   "h2": "Friends in La Plata, Argentina celebrate finishing the [] they burn at New Year, and one is stolen mid-party",
    "ans": [
-    "tavern",
-    "taverns",
-    "bar",
-    "bars",
-    "pub",
-    "pubs",
-    "inn",
-    "bistro",
-    "cafe",
-    "brewery",
-    "alehouse",
-    "saloon",
-    "boozer"
+    "dummies",
+    "dummy",
+    "effigies",
+    "effigy",
+    "dolls",
+    "doll",
+    "figures",
+    "figure",
+    "guys"
    ],
    "alt": [
-    "restaurant",
-    "nightclub",
-    "club",
-    "hotel"
+    "puppets",
+    "statues",
+    "mannequins",
+    "scarecrows",
+    "sculptures",
+    "models"
    ],
-   "place": "Lorient, France",
-   "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWdzc2Fwc1YzMy1xZko4MGI3Wmw2UEFfYUdNRGl6Ql9jdWR2bHUxODNBbzdGR25KVGU0akpkUE5ZQlB1Y2R1V0VqV1lTekQ2R2pDajlyNjhsTmdpY2dJdTJFSUQ3ZDQ5VjJLa3ZvS3JtaDdubEpWOHFrWV82cVJXVG5PVnh0VXh0ai14bWRYWXVqUFFQMVJjeVZjN09wRVJSVE1TdHFvYURtQm1vc01iZlgya3F4a1Q3d1d1RUk4VWE2VDVJNV9qNGcwblozbEw5TWFaTXZYaE83UQ?oc=5",
-   "published": "2026-12-30",
-   "vec": "/yum/Um7iv3huK4fEQfsDyRHvvRO28NT4OrkPijmErH2SxT6CtwMMgXgozMfB86BMec="
+   "place": "La Plata, Argentina",
+   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0RSams3Slh1Q2FnNU83M3V5UHpJSmpXS3ZoekE4Y3hGbUVJRWp2MEZ4aDNsazBaNXZYS2xhVFBVZHMwOTVkUVFRYklndTlPM2daX1oxdkRKUG9NQldISzBnOGZqMGdYQlJhenVuRlBjbHpWWHU2UGplNFhUWnozT0JkZnlDSXhlZm9Ua1pRTzlZVW41QVBpa1hzLVRYZnJVQ3c0c0YxR2lBaDlWT09VVERzZFNNYUxvQ3Bxd19jenJMNWFvOFdSdVdCVkxKS2VveXJhSw?oc=5",
+   "published": "2026-12-31",
+   "vec": "DM0A1PgT64E1GfEy2Cs32vsf7Mf2MQoLHB3I8QXu8RLVIRQiKPAFDQPwG0wIICcQIfU="
   },
   {
    "real": true,
-   "h2": "Man, 25, on a night out in Vienna, Austria ends up under a manhole cover in the [] and is stuck there for 12 hours",
+   "h2": "Man, 32, leaps off the Leaning Tower of Pisa, Italy with a [] and flees past astonished tourists",
    "ans": [
-    "sewer",
-    "sewers",
-    "sewerage",
-    "drain",
-    "drains",
-    "culvert",
-    "sewage"
+    "parachute",
+    "parachutes",
+    "chute"
    ],
    "alt": [
+    "paraglider",
+    "glider",
+    "wingsuit",
+    "bungee",
+    "rope",
+    "umbrella"
+   ],
+   "place": "Pisa, Italy",
+   "src": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
+   "published": "2026-12-29",
+   "vec": "9pkhvB7zHShaiFbqAjat9eAggbIn1+bJ3MaT5AP9TRzAVj4wJP8O2gvfDufcsHrO4eE="
+  },
+  {
+   "real": true,
+   "h2": "Two inmates in Mons, Belgium escape jail with a rope of knotted [] and yoga mats laid over the barbed wire",
+   "ans": [
+    "bedsheets",
+    "bedsheet",
+    "sheets",
+    "sheet",
+    "linen",
+    "bedding"
+   ],
+   "alt": [
+    "blankets",
+    "towels",
+    "clothes",
+    "curtains",
+    "shirts",
+    "pillowcases"
+   ],
+   "place": "Mons, Belgium",
+   "src": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNSmxWQngyazVFSlFVUFRQQlZBS0FxNzZHMTVyVVhabThxTmJjdEJwT0x5OF94ZTRtRGc2dDBSWVRrYkdfZTdfZmRjMTBJTVczWHpaaWxVektobnZKS2FGc21kQjN0cEtIU2dFb1RENVNXQV9rMHRMeUY3RFFDRWNOYklNMHVwd3BveUhCLU9XXzJBcWJDcFF4WnBtRXdXYUxXWWV3UzdkazluTHgxX3VtQWdKNzk5M3Qtb29zVEJkOEJKVE1MckQ1N1IybUJvTjI0NklCS3FOVzd2eFoyQ0dENkQyeUxFUFRFcExQelo0UWdUVHlVZy1PZS11dGJfakJhZXlOOGJrbGtaOXlPVC00MnNRN0FhcDFNQ0xXS3pTVW10VUZFMGs5WW5SdFUyLWpjZHM2Q2dzM1g5NDZVUDFEVnpLU0tqMUdlWU51bWFOWlBtTGJSb3hGalN0cDN1WGZPYmhOWk1Pc3c3VEZSQ2c?oc=5",
+   "published": "2026-12-28",
+   "vec": "8Kfd3TMnEcj98+wLEhXmD7vBa781RCyx4lUwMUyQ00bRKext+ycAFQbv+zwf0RGSFoE="
+  },
+  {
+   "real": true,
+   "h2": "New [] near Puylaurens, France, dubbed the country's emptiest, gets its first wrong-way driver",
+   "ans": [
+    "motorway",
+    "motorways",
+    "highway",
+    "highways",
+    "freeway",
+    "expressway",
+    "autoroute",
+    "road",
+    "roadway"
+   ],
+   "alt": [
+    "street",
+    "bypass",
     "tunnel",
-    "gutter",
-    "pipe",
-    "basement",
-    "cellar",
-    "canal",
-    "underground"
+    "bridge",
+    "roundabout"
    ],
-   "place": "Vienna, Austria",
-   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXdYWEhSN2h5cHcyNzVPbUxUdEtDNHE1M0JqOXV1OWRPYU82eHdHSXN1cU50ejAwX2pmM3Z5MDZDVTBWc0lGeG9JLXZ6ZHAzcGhKS3Q1YVg2VVZtUXo2NkhSTnRqMWtiWGhCQ1gySklmRHBLQU5sLU9lN1Z6QkNJUUdfMlh3SHhldUxOa3YtMEZscTNhemozeTJfc29KS0pvOEVVV29yeElWVndMbzQxQQ?oc=5",
-   "published": "2026-12-30",
-   "vec": "KP5G74QQFfMdB/AbKAzODf1JLfktwtDx9NwOPDPhUg4w6c1UKAB/MfYIAkHD/uTjQPI="
+   "place": "Puylaurens, France",
+   "src": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPXzZIXzYxZkVDbDE3Q2dLV1lfUUZvU3hiNnQyczgyVXdZcG5nNjk2S0hFMVE4SlFpY0VOMkYwZHY5aVV2a0xHY0lUT0VnSkxuZE5Fb1d1NkRzN1o3X0dWaE5reVkyYmRVcGtxZFNyTVBJNGI1bXFDcExWZ19lQlkzbzBLaEc0YmktdE1Ja21RYmN1Qmk2SnpwUEhMZW95T0FaOUhMZDZ6S21GVmRHV1A4MHMzYU5pZ1FPeFlpR3dTb0ozWm1OcGY5dVo2bGtoYzJRMmNXN0VtVm5udGcyUS1YWjlRY0ZITkpVaGRkSEZMYXE3Mml0ZlE0NWlZT2N1cW5aRHB2YjlNOUs0ZEcybExUek9lRnZzODItcVEwaTRkcHNWN054anQw?oc=5",
+   "published": "2026-11-26",
+   "vec": "Pi5RBoQxCMDwrfHfsMfEPfUt6UUi0qR/FuYoRRjWYORGEjgdNdeZGDb0M9es3l4aWMw="
   },
   {
    "real": true,
-   "h2": "Man changing clothes in a portable [] in Příbram, Czechia climbs up beside the seat, slips into the hole and must be cut free",
+   "h2": "Grave in Quảng Ngãi, Vietnam has blocked almost half a lane of a national [] for 20 years",
    "ans": [
-    "toilet",
-    "toilets",
-    "loo",
-    "loos",
-    "lavatory",
-    "potty",
-    "commode",
-    "privy"
+    "highway",
+    "highways",
+    "road",
+    "roads",
+    "motorway",
+    "freeway",
+    "route",
+    "expressway",
+    "thoroughfare",
+    "autobahn"
    ],
    "alt": [
-    "bathroom",
-    "restroom",
-    "cabin",
-    "shower",
-    "urinal",
-    "latrine",
-    "cubicle"
+    "street",
+    "railway",
+    "bridge",
+    "avenue"
    ],
-   "place": "Příbram, Czechia",
-   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYndUd1Y2ektCTTNqbjNoYlRudS1STS1Ucl9OWVdqejk1b09pUXJRNFVROFc1VzB5WXBNekJNVVRmWlRKelk4d2V4Qmd3VVZkcXZhOTNadVc2V3RxQi1QZnBjY3RITmY1YngyRk9PRmp2bGg1emtiVzlJdHZOUzhkX3JXV1JkeUxzZ2pBbFJUcmVnWHJ4ZzZVLVI4N2ZiaDkza2NHSHlOaHNyajdpenRHSy1zZjBjUQ?oc=5",
+   "place": "Quảng Ngãi, Vietnam",
+   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnVacDRQVWZid3ZyMUdadHp0dVA5OTNMZnpiUU9CekFkRTZsVUFMdHVXNEItRndKWnZDWHdVNU1sN2JZbWw1UDNWdndYbHNyWjBWS2l1MHVsY1Y1X1JWaGhTZnlDQTg0RUEzWUhNU190Q3J0VFEtUFZSdFZtWTJIWGNCbTJMV2cyRzRIWG9vUUVnTkJLakFCSjZnenQ?oc=5",
    "published": "2026-12-30",
-   "vec": "+goY0u3zKeUx6dr6IzENN9tiDOFGKRMDBLbpSj8BWRrnJth/Uzg75knu9nQtL+zVLN0="
-  },
-  {
-   "real": true,
-   "h2": "Police in Bhuj, in the dry state of Gujarat, India, lift out a toilet and find a bootlegger's cellar with 2,492 bottles of []",
-   "ans": [
-    "liquor",
-    "alcohol",
-    "booze",
-    "spirits"
-   ],
-   "alt": [
-    "whisky",
-    "whiskey",
-    "beer",
-    "wine",
-    "rum",
-    "vodka",
-    "gin",
-    "moonshine"
-   ],
-   "place": "Bhuj, Gujarat",
-   "src": "https://www.hindustantimes.com/trending/gujarat-cops-find-liquor-worth-rs-10-lakh-hidden-in-underground-cellar-beneath-toilet-101798605724470.html",
-   "published": "2026-12-30",
-   "vec": "uqbQFwQhyedJSwkFNOMnE+MxDK5/2Bc8qqfnGWL8PvjcMSHm3AQGRQYo7DX7GJLlLeA="
-  },
-  {
-   "real": true,
-   "h2": "Nearly 250 tiny [] in custom-made costumes act out the birth of Jesus at a park in Mexico City, Mexico",
-   "ans": [
-    "dogs",
-    "dog",
-    "chihuahuas",
-    "chihuahua",
-    "canines",
-    "pups",
-    "pooches"
-   ],
-   "alt": [
-    "puppies",
-    "puppy",
-    "pets",
-    "cats",
-    "poodles",
-    "dachshunds",
-    "children"
-   ],
-   "place": "Mexico City, Mexico",
-   "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnh5Q0dkaDRKU3V2ek1FQzBfRnpoOVo3Q0ZUVlpSTkx1YXZwYTJwT0RQcUp3d3ZpWjlRcjZ4SUpnc0ZkSnJVaTBuYldPRWZmSXo2WkdjMzNqMU9QVGdQYXRWZGF5dHlvNzhEb0U5RDZUcUhUSjRSeGluS3c0NmpnQkFFSzFQVW9Ca2Z0NmgxQzM2Q3VoMUJUdERoSXNUVGRUOHU5d2hDVmg?oc=5",
-   "published": "2026-12-21",
-   "vec": "M7b1xhMRuONDzgMFUg0V/hszi8bfJlQoEK3IBDqsezXi7wc6GekK8vT2I1Z/3/PMFgQ="
+   "vec": "BCdH/bwG6eEpwLfm6+PE7AIq9AsF9/YlIL4cNCrVf98JAjjtF9TmQsQCMdifEfTYPPo="
   }
  ]
 }

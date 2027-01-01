@@ -1002,16 +1002,32 @@
    "i": 1,
    "h": "Diner in {} sues a seafood restaurant after counting only nine of the ten arms on his grilled octopus",
    "tell": "An octopus has eight arms, not ten.",
-   "n": 615,
-   "pct": 52.4
+   "n": 617,
+   "pct": 52.2
   },
   {
    "day": "2026-12-30",
    "i": 6,
    "h": "Man in {} takes his brother to court for inking in the last zero of a sudoku he spent 16 days on",
    "tell": "A standard sudoku uses only the digits 1 to 9, so there is never a zero to fill in.",
-   "n": 615,
-   "pct": 30.7
+   "n": 617,
+   "pct": 30.8
+  },
+  {
+   "day": "2026-12-31",
+   "i": 2,
+   "h": "Wooden pirate stolen from a bar in {} sends 31 postcards, one for each day of November, then comes home by taxi",
+   "tell": "November has only 30 days.",
+   "n": 565,
+   "pct": 21.6
+  },
+  {
+   "day": "2026-12-31",
+   "i": 6,
+   "h": "Flat-earth club in {} expels its treasurer for coming home from Antarctica with a polar bear selfie",
+   "tell": "Polar bears live in the Arctic; there are none in Antarctica.",
+   "n": 565,
+   "pct": 22.8
   }
  ]
 }

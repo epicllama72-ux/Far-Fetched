@@ -1,0 +1,197 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-01T07:33:30+00:00",
+ "call": [
+  {
+   "real": true,
+   "h": "Burglar breaks into a judge's home at midnight in {} and asks to steal enough to get himself jailed",
+   "hint": "the northern city of kebabs and nawabs in the land of Gandhi and Bollywood",
+   "lat": 26.8381,
+   "lng": 80.9346,
+   "place": "Lucknow, India",
+   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakJCQlhjaXBnbjRNcFZrMnhqbVRaeWEwWE9zOWE3cFZ5M0ZaVTJJMVdXZ0QxaWFjWFdpUXNlN3hSSEZaWVUwaHlJbkktTVM0eHlzemFLajd6S09FTGpPWnJVVWN0TEZCdFkzSVZJNVNyWGZybFJpRkNWcTBlNDlkQjhJeHhpZmIxZ3E5NGt6WFJzMi1DSEppNEU2SVE2bGtsU0V1OGstck5BVVRtVTJtZnFvT253Zw?oc=5",
+   "published": "2026-12-31",
+   "clue": "Kebabs and nawabs = Lucknow, India"
+  },
+  {
+   "real": false,
+   "h": "Flea circus in {} sells out for seven weeks before its star jumpers are exposed as head lice",
+   "tell": "Head lice cannot jump; they only crawl, so they could never pass as star jumpers."
+  },
+  {
+   "real": true,
+   "h": "Helicopter wheel falls through a greenhouse in {}, and then the pilot phones to ask for it back",
+   "hint": "a far western town in the land that invented the tango",
+   "lat": -33.1085,
+   "lng": -69.013,
+   "place": "Luján de Cuyo, Mendoza",
+   "src": "https://www.clarin.com/sociedad/insolito-objeto-cayo-cielo-frente-residencia-gobernador-mendoza_0_XfAGQRTXGu.html",
+   "published": "2026-12-30",
+   "clue": "Tango = Argentina, where Luján de Cuyo lies in the far west"
+  },
+  {
+   "real": true,
+   "h": "Burglar in {} drives a digger into a shop, and his smartwatch calls the police because it senses a crash",
+   "hint": "a village northeast of the Beatles' home city",
+   "lat": 53.9445,
+   "lng": -1.8853,
+   "place": "Addingham, West Yorkshire",
+   "src": "https://www.dailymail.com/news/article-16400257/Moment-gang-ram-raid-store-stolen-telehandler-ATM.html",
+   "published": "2026-12-30",
+   "clue": "Beatles = Liverpool, and Addingham lies northeast of it, in West Yorkshire"
+  },
+  {
+   "real": true,
+   "h": "Father Christmas is officially authorised to drive and park on rooftops in {}",
+   "hint": "a city near where the land of croissants meets the land of paella",
+   "lat": 43.2958,
+   "lng": -0.3686,
+   "place": "Pau, France",
+   "src": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazJrajl2RVFQRlFvVHZTR2xoYUVDTzZrSEI3eTFUVlktVm1YY05rbU1yQktyMUtfTllpRmNacndXMWhSR0w3LXVlU29hWWxiS1pBRXZzYm8xdlFuMHphTDNzS1lwM1NneG5wa1pqUmsybC1GdDJqQl9TQXVERW5XRGVCNl9hc2lnYkl6dEx0NGZIa2ZQajQ5aVlEdENpMkhnVEhwWl9HYjY1cU9LLW5xNFRLMkZNT3Y4cFRNdzFUNmhDZGlld0c5ZERTN3NNMFNBZ2lULWk4R2wzUnlnY1lMTXlINTdsUGFwUkJYd2EyaEN1ZDUzY2RCNXNGckVKSjcyTUVJ?oc=5",
+   "published": "2026-12-22",
+   "clue": "Croissants = France, paella = Spain, and Pau is near their border, in France"
+  },
+  {
+   "real": true,
+   "h": "Football fans in {} gift-wrap boxes of worms for their club's bosses, and the bomb squad is called in",
+   "hint": "a seaside village near the city where Christopher Columbus was born",
+   "lat": 44.3791,
+   "lng": 9.068,
+   "place": "Bogliasco, Italy",
+   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRVllOWZiaXJvSmg3WWd6eEJMOGhlZ0hiU3Q1bTQzZ1dMWXdNYXNYbnhxbGZlNzl3UTMtc0QzejExaElla1dUdDZqYVZjWnp0UkNCVkZn?oc=5",
+   "published": "2026-12-31",
+   "clue": "Columbus was born in Genoa, and seaside Bogliasco is close by in Italy"
+  },
+  {
+   "real": false,
+   "h": "Wife in {} hires 23 mourners and a hearse to bury her husband's karaoke machine on 29 February 2023",
+   "tell": "2023 was not a leap year, so there was no 29 February."
+  }
+ ],
+ "blank": [
+  {
+   "real": true,
+   "h2": "Friends in La Plata, Argentina celebrate finishing the [] they burn at New Year, and one is stolen mid-party",
+   "ans": [
+    "dummies",
+    "dummy",
+    "effigies",
+    "effigy",
+    "dolls",
+    "doll",
+    "figures",
+    "figure",
+    "guys"
+   ],
+   "alt": [
+    "puppets",
+    "statues",
+    "mannequins",
+    "scarecrows",
+    "sculptures",
+    "models"
+   ],
+   "place": "La Plata, Argentina",
+   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0RSams3Slh1Q2FnNU83M3V5UHpJSmpXS3ZoekE4Y3hGbUVJRWp2MEZ4aDNsazBaNXZYS2xhVFBVZHMwOTVkUVFRYklndTlPM2daX1oxdkRKUG9NQldISzBnOGZqMGdYQlJhenVuRlBjbHpWWHU2UGplNFhUWnozT0JkZnlDSXhlZm9Ua1pRTzlZVW41QVBpa1hzLVRYZnJVQ3c0c0YxR2lBaDlWT09VVERzZFNNYUxvQ3Bxd19jenJMNWFvOFdSdVdCVkxKS2VveXJhSw?oc=5",
+   "published": "2026-12-31",
+   "vec": "DM0A1PgT64E1GfEy2Cs32vsf7Mf2MQoLHB3I8QXu8RLVIRQiKPAFDQPwG0wIICcQIfU="
+  },
+  {
+   "real": true,
+   "h2": "Man, 32, leaps off the Leaning Tower of Pisa, Italy with a [] and flees past astonished tourists",
+   "ans": [
+    "parachute",
+    "parachutes",
+    "chute"
+   ],
+   "alt": [
+    "paraglider",
+    "glider",
+    "wingsuit",
+    "bungee",
+    "rope",
+    "umbrella"
+   ],
+   "place": "Pisa, Italy",
+   "src": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
+   "published": "2026-12-29",
+   "vec": "9pkhvB7zHShaiFbqAjat9eAggbIn1+bJ3MaT5AP9TRzAVj4wJP8O2gvfDufcsHrO4eE="
+  },
+  {
+   "real": true,
+   "h2": "Two inmates in Mons, Belgium escape jail with a rope of knotted [] and yoga mats laid over the barbed wire",
+   "ans": [
+    "bedsheets",
+    "bedsheet",
+    "sheets",
+    "sheet",
+    "linen",
+    "bedding"
+   ],
+   "alt": [
+    "blankets",
+    "towels",
+    "clothes",
+    "curtains",
+    "shirts",
+    "pillowcases"
+   ],
+   "place": "Mons, Belgium",
+   "src": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNSmxWQngyazVFSlFVUFRQQlZBS0FxNzZHMTVyVVhabThxTmJjdEJwT0x5OF94ZTRtRGc2dDBSWVRrYkdfZTdfZmRjMTBJTVczWHpaaWxVektobnZKS2FGc21kQjN0cEtIU2dFb1RENVNXQV9rMHRMeUY3RFFDRWNOYklNMHVwd3BveUhCLU9XXzJBcWJDcFF4WnBtRXdXYUxXWWV3UzdkazluTHgxX3VtQWdKNzk5M3Qtb29zVEJkOEJKVE1MckQ1N1IybUJvTjI0NklCS3FOVzd2eFoyQ0dENkQyeUxFUFRFcExQelo0UWdUVHlVZy1PZS11dGJfakJhZXlOOGJrbGtaOXlPVC00MnNRN0FhcDFNQ0xXS3pTVW10VUZFMGs5WW5SdFUyLWpjZHM2Q2dzM1g5NDZVUDFEVnpLU0tqMUdlWU51bWFOWlBtTGJSb3hGalN0cDN1WGZPYmhOWk1Pc3c3VEZSQ2c?oc=5",
+   "published": "2026-12-28",
+   "vec": "8Kfd3TMnEcj98+wLEhXmD7vBa781RCyx4lUwMUyQ00bRKext+ycAFQbv+zwf0RGSFoE="
+  },
+  {
+   "real": true,
+   "h2": "New [] near Puylaurens, France, dubbed the country's emptiest, gets its first wrong-way driver",
+   "ans": [
+    "motorway",
+    "motorways",
+    "highway",
+    "highways",
+    "freeway",
+    "expressway",
+    "autoroute",
+    "road",
+    "roadway"
+   ],
+   "alt": [
+    "street",
+    "bypass",
+    "tunnel",
+    "bridge",
+    "roundabout"
+   ],
+   "place": "Puylaurens, France",
+   "src": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPXzZIXzYxZkVDbDE3Q2dLV1lfUUZvU3hiNnQyczgyVXdZcG5nNjk2S0hFMVE4SlFpY0VOMkYwZHY5aVV2a0xHY0lUT0VnSkxuZE5Fb1d1NkRzN1o3X0dWaE5reVkyYmRVcGtxZFNyTVBJNGI1bXFDcExWZ19lQlkzbzBLaEc0YmktdE1Ja21RYmN1Qmk2SnpwUEhMZW95T0FaOUhMZDZ6S21GVmRHV1A4MHMzYU5pZ1FPeFlpR3dTb0ozWm1OcGY5dVo2bGtoYzJRMmNXN0VtVm5udGcyUS1YWjlRY0ZITkpVaGRkSEZMYXE3Mml0ZlE0NWlZT2N1cW5aRHB2YjlNOUs0ZEcybExUek9lRnZzODItcVEwaTRkcHNWN054anQw?oc=5",
+   "published": "2026-11-26",
+   "vec": "Pi5RBoQxCMDwrfHfsMfEPfUt6UUi0qR/FuYoRRjWYORGEjgdNdeZGDb0M9es3l4aWMw="
+  },
+  {
+   "real": true,
+   "h2": "Grave in Quảng Ngãi, Vietnam has blocked almost half a lane of a national [] for 20 years",
+   "ans": [
+    "highway",
+    "highways",
+    "road",
+    "roads",
+    "motorway",
+    "freeway",
+    "route",
+    "expressway",
+    "thoroughfare",
+    "autobahn"
+   ],
+   "alt": [
+    "street",
+    "railway",
+    "bridge",
+    "avenue"
+   ],
+   "place": "Quảng Ngãi, Vietnam",
+   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnVacDRQVWZid3ZyMUdadHp0dVA5OTNMZnpiUU9CekFkRTZsVUFMdHVXNEItRndKWnZDWHdVNU1sN2JZbWw1UDNWdndYbHNyWjBWS2l1MHVsY1Y1X1JWaGhTZnlDQTg0RUEzWUhNU190Q3J0VFEtUFZSdFZtWTJIWGNCbTJMV2cyRzRIWG9vUUVnTkJLakFCSjZnenQ?oc=5",
+   "published": "2026-12-30",
+   "vec": "BCdH/bwG6eEpwLfm6+PE7AIq9AsF9/YlIL4cNCrVf98JAjjtF9TmQsQCMdifEfTYPPo="
+  }
+ ]
+}
