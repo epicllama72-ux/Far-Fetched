@@ -2006,40 +2006,80 @@
    "i": 0,
    "hint": "the capital with the Little Mermaid statue",
    "place": "Copenhagen, Denmark",
-   "n": 557,
-   "pct": 30.9
+   "n": 558,
+   "pct": 30.8
   },
   {
    "day": "2026-12-31",
    "i": 1,
    "hint": "the old-world town that lent its name to the Red Sox's city",
    "place": "Boston, Lincolnshire, England",
-   "n": 556,
-   "pct": 33.1
+   "n": 557,
+   "pct": 33.0
   },
   {
    "day": "2026-12-31",
    "i": 3,
    "hint": "a small community in the desert state of maharajas and the Pink City",
    "place": "Nawa, Rajasthan",
-   "n": 563,
-   "pct": 27.4
+   "n": 564,
+   "pct": 27.3
   },
   {
    "day": "2026-12-31",
    "i": 4,
    "hint": "the salsa-mad home city of Pablo Escobar's biggest cartel rivals",
    "place": "Cali, Colombia",
-   "n": 559,
-   "pct": 32.4
+   "n": 560,
+   "pct": 32.3
   },
   {
    "day": "2026-12-31",
    "i": 5,
    "hint": "home of one of the world's oldest bridges still in use",
    "place": "Adana, Türkiye",
-   "n": 562,
+   "n": 563,
    "pct": 4.1
+  },
+  {
+   "day": "2027-01-01",
+   "i": 0,
+   "hint": "a town in the homeland of waffles and the creator of Tintin",
+   "place": "Eupen, Belgium",
+   "n": 536,
+   "pct": 70.0
+  },
+  {
+   "day": "2027-01-01",
+   "i": 2,
+   "hint": "the port city where the Great Wall meets the sea",
+   "place": "Qinhuangdao, Hebei",
+   "n": 544,
+   "pct": 28.3
+  },
+  {
+   "day": "2027-01-01",
+   "i": 3,
+   "hint": "the birthplace of NBA star Manu Ginóbili",
+   "place": "Bahía Blanca, Argentina",
+   "n": 542,
+   "pct": 7.0
+  },
+  {
+   "day": "2027-01-01",
+   "i": 4,
+   "hint": "the city where the band Oasis formed",
+   "place": "Manchester, England",
+   "n": 548,
+   "pct": 62.6
+  },
+  {
+   "day": "2027-01-01",
+   "i": 5,
+   "hint": "a river city in the state where Walt Disney was born",
+   "place": "McHenry, Illinois",
+   "n": 544,
+   "pct": 15.3
   }
  ]
 }

@@ -1,197 +1,193 @@
 {
- "date": "2027-01-02",
- "generated": "2027-01-01T07:33:30+00:00",
+ "date": "2027-01-03",
+ "generated": "2027-01-02T06:59:57+00:00",
  "call": [
   {
    "real": true,
-   "h": "Burglar breaks into a judge's home at midnight in {} and asks to steal enough to get himself jailed",
-   "hint": "the northern city of kebabs and nawabs in the land of Gandhi and Bollywood",
-   "lat": 26.8381,
-   "lng": 80.9346,
-   "place": "Lucknow, India",
-   "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakJCQlhjaXBnbjRNcFZrMnhqbVRaeWEwWE9zOWE3cFZ5M0ZaVTJJMVdXZ0QxaWFjWFdpUXNlN3hSSEZaWVUwaHlJbkktTVM0eHlzemFLajd6S09FTGpPWnJVVWN0TEZCdFkzSVZJNVNyWGZybFJpRkNWcTBlNDlkQjhJeHhpZmIxZ3E5NGt6WFJzMi1DSEppNEU2SVE2bGtsU0V1OGstck5BVVRtVTJtZnFvT253Zw?oc=5",
-   "published": "2026-12-31",
-   "clue": "Kebabs and nawabs = Lucknow, India"
+   "h": "Church in {} holds a Mass where people put black truffles in the collection instead of money",
+   "hint": "a village in the sunny region where Van Gogh cut off his ear",
+   "lat": 44.3595,
+   "lng": 4.9125,
+   "place": "Richerenches, Vaucluse",
+   "src": "https://www.connexionfrance.com/magazine/provence-village-church-collects-black-truffles-instead-of-money/835920",
+   "published": "2027-01-01",
+   "clue": "Van Gogh cut off his ear in Arles, in sunny Provence"
+  },
+  {
+   "real": true,
+   "h": "Ice hockey players in {} find an intruder in their house and tie him up with hockey tape",
+   "hint": "the capital of the Green Bay Packers' cheese-loving state",
+   "lat": 43.0747,
+   "lng": -89.3842,
+   "place": "Madison, Wisconsin",
+   "src": "https://www.newsbreak.com/q107-5-520663/5078170510467-wisconsin-badgers-hockey-players-find-unusual-way-to-stop-intruder",
+   "published": "2026-12-19",
+   "clue": "Capital of the Packers' cheese-loving state = Madison, Wisconsin"
+  },
+  {
+   "real": true,
+   "h": "Bride in {} walks out of a mass wedding because officials will not let her get married in jeans",
+   "hint": "a northern city in the homeland of yoga and butter chicken",
+   "lat": 26.4609,
+   "lng": 80.3218,
+   "place": "Kanpur, Uttar Pradesh",
+   "src": "https://www.freepressjournal.in/india/kanpur-bride-walks-out-of-mass-wedding-after-officials-refuse-to-let-her-wear-jeans-during-marriage-rituals",
+   "published": "2026-12-26",
+   "clue": "Yoga and butter chicken = India, here in its north"
   },
   {
    "real": false,
-   "h": "Flea circus in {} sells out for seven weeks before its star jumpers are exposed as head lice",
-   "tell": "Head lice cannot jump; they only crawl, so they could never pass as star jumpers."
+   "h": "Eleven leap-day babies storm a bakery in {} after it refuses them free cake on 29 February 2022",
+   "tell": "2022 was not a leap year, so there was no 29 February."
   },
   {
    "real": true,
-   "h": "Helicopter wheel falls through a greenhouse in {}, and then the pilot phones to ask for it back",
-   "hint": "a far western town in the land that invented the tango",
-   "lat": -33.1085,
-   "lng": -69.013,
-   "place": "Luján de Cuyo, Mendoza",
-   "src": "https://www.clarin.com/sociedad/insolito-objeto-cayo-cielo-frente-residencia-gobernador-mendoza_0_XfAGQRTXGu.html",
-   "published": "2026-12-30",
-   "clue": "Tango = Argentina, where Luján de Cuyo lies in the far west"
-  },
-  {
-   "real": true,
-   "h": "Burglar in {} drives a digger into a shop, and his smartwatch calls the police because it senses a crash",
-   "hint": "a village northeast of the Beatles' home city",
-   "lat": 53.9445,
-   "lng": -1.8853,
-   "place": "Addingham, West Yorkshire",
-   "src": "https://www.dailymail.com/news/article-16400257/Moment-gang-ram-raid-store-stolen-telehandler-ATM.html",
-   "published": "2026-12-30",
-   "clue": "Beatles = Liverpool, and Addingham lies northeast of it, in West Yorkshire"
-  },
-  {
-   "real": true,
-   "h": "Father Christmas is officially authorised to drive and park on rooftops in {}",
-   "hint": "a city near where the land of croissants meets the land of paella",
-   "lat": 43.2958,
-   "lng": -0.3686,
-   "place": "Pau, France",
-   "src": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazJrajl2RVFQRlFvVHZTR2xoYUVDTzZrSEI3eTFUVlktVm1YY05rbU1yQktyMUtfTllpRmNacndXMWhSR0w3LXVlU29hWWxiS1pBRXZzYm8xdlFuMHphTDNzS1lwM1NneG5wa1pqUmsybC1GdDJqQl9TQXVERW5XRGVCNl9hc2lnYkl6dEx0NGZIa2ZQajQ5aVlEdENpMkhnVEhwWl9HYjY1cU9LLW5xNFRLMkZNT3Y4cFRNdzFUNmhDZGlld0c5ZERTN3NNMFNBZ2lULWk4R2wzUnlnY1lMTXlINTdsUGFwUkJYd2EyaEN1ZDUzY2RCNXNGckVKSjcyTUVJ?oc=5",
-   "published": "2026-12-22",
-   "clue": "Croissants = France, paella = Spain, and Pau is near their border, in France"
-  },
-  {
-   "real": true,
-   "h": "Football fans in {} gift-wrap boxes of worms for their club's bosses, and the bomb squad is called in",
-   "hint": "a seaside village near the city where Christopher Columbus was born",
-   "lat": 44.3791,
-   "lng": 9.068,
-   "place": "Bogliasco, Italy",
-   "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRVllOWZiaXJvSmg3WWd6eEJMOGhlZ0hiU3Q1bTQzZ1dMWXdNYXNYbnhxbGZlNzl3UTMtc0QzejExaElla1dUdDZqYVZjWnp0UkNCVkZn?oc=5",
+   "h": "Airport staff in {} work through Christmas and are thanked with a single tea bag",
+   "hint": "the banking city in the homeland of Heidi and Rolex watches",
+   "lat": 47.3744,
+   "lng": 8.541,
+   "place": "Zurich, Switzerland",
+   "src": "https://aeroin.net/swissport-vira-alvo-de-criticas-por-presentear-funcionarios-com-um-unico-sache-de-cha-no-natal/",
    "published": "2026-12-31",
-   "clue": "Columbus was born in Genoa, and seaside Bogliasco is close by in Italy"
+   "clue": "Heidi and Rolex = Switzerland, whose banking city is Zurich"
+  },
+  {
+   "real": true,
+   "h": "Police in {} surround a flat to catch a burglar with a torch, and find a robot vacuum cleaner",
+   "hint": "a far northern port in the homeland of the Brothers Grimm",
+   "lat": 53.9396,
+   "lng": 10.8587,
+   "place": "Travemünde, Lübeck",
+   "src": "https://www.swr3.de/aktuell/nachrichten/saugroboter-polizeieinsatz-einbrecher-100.html",
+   "published": "2026-12-23",
+   "clue": "Brothers Grimm = Germany, and this port is in its far north: Travemünde"
   },
   {
    "real": false,
-   "h": "Wife in {} hires 23 mourners and a hearse to bury her husband's karaoke machine on 29 February 2023",
-   "tell": "2023 was not a leap year, so there was no 29 February."
+   "h": "Jilted groom in {} frees a jar of male mosquitoes in his ex's flat, and she wakes up bitten",
+   "tell": "Only female mosquitoes bite; males feed on nectar."
   }
  ],
  "blank": [
   {
    "real": true,
-   "h2": "Friends in La Plata, Argentina celebrate finishing the [] they burn at New Year, and one is stolen mid-party",
+   "h2": "Neighbours in Lavaur, France are accused of kidnapping a family's miaowing [] and using AI to fake an alibi",
    "ans": [
-    "dummies",
-    "dummy",
-    "effigies",
-    "effigy",
-    "dolls",
-    "doll",
-    "figures",
-    "figure",
-    "guys"
+    "cat",
+    "cats",
+    "kitty",
+    "feline",
+    "tomcat",
+    "kitten",
+    "puss",
+    "moggy"
    ],
    "alt": [
-    "puppets",
-    "statues",
-    "mannequins",
-    "scarecrows",
-    "sculptures",
-    "models"
+    "pet",
+    "dog",
+    "animal",
+    "kittens"
    ],
-   "place": "La Plata, Argentina",
-   "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0RSams3Slh1Q2FnNU83M3V5UHpJSmpXS3ZoekE4Y3hGbUVJRWp2MEZ4aDNsazBaNXZYS2xhVFBVZHMwOTVkUVFRYklndTlPM2daX1oxdkRKUG9NQldISzBnOGZqMGdYQlJhenVuRlBjbHpWWHU2UGplNFhUWnozT0JkZnlDSXhlZm9Ua1pRTzlZVW41QVBpa1hzLVRYZnJVQ3c0c0YxR2lBaDlWT09VVERzZFNNYUxvQ3Bxd19jenJMNWFvOFdSdVdCVkxKS2VveXJhSw?oc=5",
-   "published": "2026-12-31",
-   "vec": "DM0A1PgT64E1GfEy2Cs32vsf7Mf2MQoLHB3I8QXu8RLVIRQiKPAFDQPwG0wIICcQIfU="
+   "place": "Lavaur, Tarn, France",
+   "src": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWVh4RFIweURmNmVPdGIwaDQ5VWlYcndfbnZIZXpVbGlOZVMyeno5LVhzdTQ1QmZMSGNPSHdGUEp1U0I3c3lNMFZtUndqNk16Q1ZjYmV0U1JkZnI1U1Z0M0JzVlQ4YW9maG02eTF4U0hxRml4M2xJN1I0Z210SW8tbDRPeVdTRmtRdEZ2eFpHMl9qbWFRd1hHNG41eTBOM3Ixamtua3pSa1F2eGQ4MXQ4cnpuRUJ0TzRJbnlHeGVHWjh1Rm5oSEM4eVcyUlljSGtvV2dZS3hGMDZvZ1lENTZMeklHQzFFNjVTR2ZOeWhkZlU5YVpyLVBuTzhkaHQ0WENqZ1pFZlNHcmItRl9VNTlwdEViTFVfRDFJ?oc=5",
+   "published": "2027-01-01",
+   "vec": "KNTQ/xQwxMM47x5EUCIiGPk2juzKEyAnNpmaIAm7fxDpSuwdDdkeq/cr2j1R5yWQPxU="
   },
   {
    "real": true,
-   "h2": "Man, 32, leaps off the Leaning Tower of Pisa, Italy with a [] and flees past astonished tourists",
+   "h2": "Tenant marries her 43-year-old [] in Hisar, India, then is thrown out of the house by the woman's husband",
    "ans": [
-    "parachute",
-    "parachutes",
-    "chute"
+    "landlady",
+    "landladies",
+    "landlord",
+    "landlords",
+    "lessor"
    ],
    "alt": [
-    "paraglider",
-    "glider",
-    "wingsuit",
-    "bungee",
-    "rope",
-    "umbrella"
+    "owner",
+    "homeowner",
+    "neighbour",
+    "neighbor",
+    "housemate",
+    "roommate",
+    "host"
    ],
-   "place": "Pisa, Italy",
-   "src": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
-   "published": "2026-12-29",
-   "vec": "9pkhvB7zHShaiFbqAjat9eAggbIn1+bJ3MaT5AP9TRzAVj4wJP8O2gvfDufcsHrO4eE="
-  },
-  {
-   "real": true,
-   "h2": "Two inmates in Mons, Belgium escape jail with a rope of knotted [] and yoga mats laid over the barbed wire",
-   "ans": [
-    "bedsheets",
-    "bedsheet",
-    "sheets",
-    "sheet",
-    "linen",
-    "bedding"
-   ],
-   "alt": [
-    "blankets",
-    "towels",
-    "clothes",
-    "curtains",
-    "shirts",
-    "pillowcases"
-   ],
-   "place": "Mons, Belgium",
-   "src": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNSmxWQngyazVFSlFVUFRQQlZBS0FxNzZHMTVyVVhabThxTmJjdEJwT0x5OF94ZTRtRGc2dDBSWVRrYkdfZTdfZmRjMTBJTVczWHpaaWxVektobnZKS2FGc21kQjN0cEtIU2dFb1RENVNXQV9rMHRMeUY3RFFDRWNOYklNMHVwd3BveUhCLU9XXzJBcWJDcFF4WnBtRXdXYUxXWWV3UzdkazluTHgxX3VtQWdKNzk5M3Qtb29zVEJkOEJKVE1MckQ1N1IybUJvTjI0NklCS3FOVzd2eFoyQ0dENkQyeUxFUFRFcExQelo0UWdUVHlVZy1PZS11dGJfakJhZXlOOGJrbGtaOXlPVC00MnNRN0FhcDFNQ0xXS3pTVW10VUZFMGs5WW5SdFUyLWpjZHM2Q2dzM1g5NDZVUDFEVnpLU0tqMUdlWU51bWFOWlBtTGJSb3hGalN0cDN1WGZPYmhOWk1Pc3c3VEZSQ2c?oc=5",
-   "published": "2026-12-28",
-   "vec": "8Kfd3TMnEcj98+wLEhXmD7vBa781RCyx4lUwMUyQ00bRKext+ycAFQbv+zwf0RGSFoE="
-  },
-  {
-   "real": true,
-   "h2": "New [] near Puylaurens, France, dubbed the country's emptiest, gets its first wrong-way driver",
-   "ans": [
-    "motorway",
-    "motorways",
-    "highway",
-    "highways",
-    "freeway",
-    "expressway",
-    "autoroute",
-    "road",
-    "roadway"
-   ],
-   "alt": [
-    "street",
-    "bypass",
-    "tunnel",
-    "bridge",
-    "roundabout"
-   ],
-   "place": "Puylaurens, France",
-   "src": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPXzZIXzYxZkVDbDE3Q2dLV1lfUUZvU3hiNnQyczgyVXdZcG5nNjk2S0hFMVE4SlFpY0VOMkYwZHY5aVV2a0xHY0lUT0VnSkxuZE5Fb1d1NkRzN1o3X0dWaE5reVkyYmRVcGtxZFNyTVBJNGI1bXFDcExWZ19lQlkzbzBLaEc0YmktdE1Ja21RYmN1Qmk2SnpwUEhMZW95T0FaOUhMZDZ6S21GVmRHV1A4MHMzYU5pZ1FPeFlpR3dTb0ozWm1OcGY5dVo2bGtoYzJRMmNXN0VtVm5udGcyUS1YWjlRY0ZITkpVaGRkSEZMYXE3Mml0ZlE0NWlZT2N1cW5aRHB2YjlNOUs0ZEcybExUek9lRnZzODItcVEwaTRkcHNWN054anQw?oc=5",
-   "published": "2026-11-26",
-   "vec": "Pi5RBoQxCMDwrfHfsMfEPfUt6UUi0qR/FuYoRRjWYORGEjgdNdeZGDb0M9es3l4aWMw="
-  },
-  {
-   "real": true,
-   "h2": "Grave in Quảng Ngãi, Vietnam has blocked almost half a lane of a national [] for 20 years",
-   "ans": [
-    "highway",
-    "highways",
-    "road",
-    "roads",
-    "motorway",
-    "freeway",
-    "route",
-    "expressway",
-    "thoroughfare",
-    "autobahn"
-   ],
-   "alt": [
-    "street",
-    "railway",
-    "bridge",
-    "avenue"
-   ],
-   "place": "Quảng Ngãi, Vietnam",
-   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnVacDRQVWZid3ZyMUdadHp0dVA5OTNMZnpiUU9CekFkRTZsVUFMdHVXNEItRndKWnZDWHdVNU1sN2JZbWw1UDNWdndYbHNyWjBWS2l1MHVsY1Y1X1JWaGhTZnlDQTg0RUEzWUhNU190Q3J0VFEtUFZSdFZtWTJIWGNCbTJMV2cyRzRIWG9vUUVnTkJLakFCSjZnenQ?oc=5",
+   "place": "Hisar, Haryana, India",
+   "src": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQN3RYdlR1cEttUTI3aGZCY2drVUFVUW01Z0VvOUs4dy1OS2tjbXE0bjhCRUVmSUYyOTN3Vkd1SXRFZU9GZHR5YTdSeU15eDVWTElubnM0NDNwUHFsZ3FyQjlqbXZmLXpsS0dhTEZMVVVhbjVHOG5NejNQT0VkMVAtUG1QSmh6eWhmRzdYenNINU16MkhyOEFGOUt5bmd3YWxKQ05WYUhVeGlwemIwMGdDSThOWVFld1QzYURsbm1oR0poZ3dQdVlPbE9lc21JNjhqdFNVbkdKZDJvM1pBMUJEMnFVUnRGMEdIS0FFN2o0LXA4em9YaGlCeDZ5YU9SNGpIQmg2aVFYWXhpczE5b2U1UE5n?oc=5",
    "published": "2026-12-30",
-   "vec": "BCdH/bwG6eEpwLfm6+PE7AIq9AsF9/YlIL4cNCrVf98JAjjtF9TmQsQCMdifEfTYPPo="
+   "vec": "MA3BuypOE0rHENFDBv4LFt5ScEkkbNJYBdMkFwUKuAwSRQVMCNYypj0LkToHmeOBUwA="
+  },
+  {
+   "real": true,
+   "h2": "[] in Newport, England fight developers who want to knock down the 'magic' HQ where their coven casts spells",
+   "ans": [
+    "witches",
+    "witch",
+    "wiccans",
+    "warlocks"
+   ],
+   "alt": [
+    "wizards",
+    "wizard",
+    "pagans",
+    "druids",
+    "magicians",
+    "sorcerers"
+   ],
+   "place": "Newport, Shropshire, England",
+   "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN181ZkJIeWJzcllTVjZ1cFBhMk5tX2drTkxlMWRjbUFGaE1qMzRkM0ZSeTNJTHFiRWczb1JTbUtab3hUSktlVkRVaTUyUlFuOVE1MnNqNlltcDExMVR3UFJqZ1NzQ2JMUEYwZnV3SHBjLWtKeE1nZHNiV191WFl1SlRSeEtWVGNCemlNcnpPMU1OUTlVeWtj0gGcAUFVX3lxTFBjV2VMZnluQTZCeG9yMnlJZlhMY0hmR1dSeTBLbEhfV2QxNVJFMHp0MVRNSWZldzE4aHFDbTJiSDVaMnhtWjNwWDN1anRxY3FGdHdjbjRkb2VncV92aEU1dGE0SmJtbHZMTThpakhLWDJkbmtfUEMza1QzeE0wZTUtaDZvNVktbWVBVUZialBxOHBNcU9WV3BFZURGdw?oc=5",
+   "published": "2027-01-01",
+   "vec": "F+CKzz8vD9/hQNRL4g8LK1AYjigtTGNT5Pmk0Dm03hPh6EsTCIHxH8S7BmJcbtjKJZs="
+  },
+  {
+   "real": true,
+   "h2": "Actor said to look like Johnny Depp marries a [] in Buenos Aires, Argentina to highlight environmental issues",
+   "ans": [
+    "tree",
+    "trees",
+    "oak",
+    "pine",
+    "willow"
+   ],
+   "alt": [
+    "plant",
+    "bush",
+    "shrub",
+    "forest",
+    "flower",
+    "cactus"
+   ],
+   "place": "Buenos Aires, Argentina",
+   "src": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSTRvYTdUc3llTWtKcFFkanRCZ0dYbFBBOXFSYVNUU1RVVXdlYXktR3hSNElYWVZ5ZF9iYmVtNEF2dktmNXVtdXBQVGFzUV9GS09DSG9WN1BrQ094bndDeGVscW9MenNTTXBB?oc=5",
+   "published": "2026-12-09",
+   "vec": "IUD/CyUG0LUX5ucIHe//GAkKA9LI1RH1HvH4Ng3kf9feEQgM8vAp+tzd4Q1VEhajLMY="
+  },
+  {
+   "real": true,
+   "h2": "[] complains that Bangkok, Thailand has too many Thais who eat too much pork, then films a KFC",
+   "ans": [
+    "tourist",
+    "tourists",
+    "traveller",
+    "traveler",
+    "visitor",
+    "visitors",
+    "holidaymaker",
+    "vacationer",
+    "backpacker",
+    "expat"
+   ],
+   "alt": [
+    "foreigner",
+    "guest",
+    "influencer",
+    "blogger",
+    "passenger"
+   ],
+   "place": "Bangkok, Thailand",
+   "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDNLR1RGancxU3puZE5wUmt0T1o1QVZibThuNk0wRGRUUFA1QjZEcDY4T1RsbVJIOC1FRGNlUnRJMkxrNHBGZnBBX0N5NUFBbkgwUkc3LWV3WWlLaWpWUDU0aUxQVUtHVzVUNTJzMVJ0ODM2am5tR2NTdUNMbFJ2OGRGTTR2MlRhWHM0cDBwLWVqYTQ?oc=5",
+   "published": "2026-12-31",
+   "vec": "ODzyHfvOqvM+AwHXNg8qCRkJ4hcp/6w9E8frCBsOfyglBBwb9fPLGNEoRO4H09PxVds="
   }
  ]
 }

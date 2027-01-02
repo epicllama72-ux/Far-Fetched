@@ -1018,7 +1018,7 @@
    "i": 2,
    "h": "Wooden pirate stolen from a bar in {} sends 31 postcards, one for each day of November, then comes home by taxi",
    "tell": "November has only 30 days.",
-   "n": 565,
+   "n": 566,
    "pct": 21.6
   },
   {
@@ -1026,8 +1026,24 @@
    "i": 6,
    "h": "Flat-earth club in {} expels its treasurer for coming home from Antarctica with a polar bear selfie",
    "tell": "Polar bears live in the Arctic; there are none in Antarctica.",
-   "n": 565,
-   "pct": 22.8
+   "n": 566,
+   "pct": 23.0
+  },
+  {
+   "day": "2027-01-01",
+   "i": 1,
+   "h": "Snail trainer in {} is banned from racing after a judge spots tiny shoes on all four of his snail's feet",
+   "tell": "A snail has only one foot.",
+   "n": 550,
+   "pct": 17.1
+  },
+  {
+   "day": "2027-01-01",
+   "i": 6,
+   "h": "Thieves break into a wax museum in {} and steal the heads of Henry VIII's three beheaded wives",
+   "tell": "Only two of Henry VIII's wives were beheaded, Anne Boleyn and Catherine Howard.",
+   "n": 550,
+   "pct": 29.3
   }
  ]
 }
